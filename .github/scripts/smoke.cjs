@@ -153,10 +153,15 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   await a.waitForSelector('.day-card');
   await a.click('.nav button:has-text("Admin")');
   // 🏅 the batch scorecard: every trainee once, and one panel per trainee
-  await a.waitForSelector('.ad-table td:has-text("Ada Lovelace1366")');
-  assert.equal(await a.locator('.ad-table tbody tr').count(), 2);
+  await a.waitForSelector('.adm-sc .lsc-t td:has-text("Ada Lovelace1366")');
+  assert.equal(await a.locator('.adm-sc .lsc-t tbody tr[tabindex]').count(), 2);
   await noSideScroll(a, 'admin');
-  await a.locator('.ad-table tbody tr', { hasText: 'Ada Lovelace1366' }).locator('button:has-text("Open")').click();
+  // 🛡 the EA / PA sections: 👥 Trainees & Actions lists both, with their actions; 🛡 Admin Master Control holds the trainee files
+  await a.click('.eash-sub-b:has-text("Trainees & Actions")'); await a.waitForSelector('.eash-people tbody tr');
+  assert.equal(await a.locator('.eash-people tbody tr').count(), 2, 'Trainees & Actions: every trainee once');
+  assert.ok(await a.locator('.eash-banner button:has-text("Records (CSV)")').count(), 'the banner has the batch buttons');
+  await a.click('.eash-pill:has-text("Admin Master Control")');
+  await a.waitForFunction((n) => [...document.querySelectorAll('#ad-file-pick option')].some((o) => o.textContent.includes(n)), 'Ada Lovelace1366'); await a.selectOption('#ad-file-pick', { label: (await a.$$eval('#ad-file-pick option', (os, n) => os.map((o) => o.textContent).find((t) => t.includes(n)), 'Ada Lovelace1366')) }); await a.click('.ad-files button:has-text("Open")');
   await a.waitForSelector('#overlay .sc-card');
   assert.equal(await a.locator('#overlay .ad-tabs button:has-text("Lien Desk")').count(), 0, 'no Lien Desk in this course');
   await a.click('#overlay .overlay-foot .btn');

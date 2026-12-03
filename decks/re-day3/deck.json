@@ -1,0 +1,896 @@
+{
+ "title": "Real Estate Law Training · Day 3",
+ "sections": [
+  [
+   1,
+   4,
+   "Overview"
+  ],
+  [
+   5,
+   8,
+   "Introduction: Understanding Real Estate Contracts"
+  ],
+  [
+   9,
+   25,
+   "Sample Purchase Agreement"
+  ],
+  [
+   26,
+   41,
+   "Sample Listing Agreement"
+  ],
+  [
+   42,
+   56,
+   "Sample Residential Lease"
+  ],
+  [
+   57,
+   70,
+   "Sample Option to Purchase"
+  ],
+  [
+   71,
+   85,
+   "Sample Assignment Agreement"
+  ],
+  [
+   86,
+   94,
+   "Core Elements of a Valid Contract"
+  ],
+  [
+   95,
+   98,
+   "Drafting and Editing Real Estate Contracts"
+  ],
+  [
+   99,
+   105,
+   "Contract Management & Tracking"
+  ],
+  [
+   106,
+   110,
+   "E-Signature & Execution Procedures"
+  ],
+  [
+   111,
+   118,
+   "Managing Amendments, Addenda & Extensions"
+  ],
+  [
+   119,
+   124,
+   "Confidentiality and Compliance"
+  ],
+  [
+   125,
+   130,
+   "Common Issues & How to Prevent Them"
+  ],
+  [
+   131,
+   131,
+   "Wrap-up"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "re-day3",
+   "n": 1
+  },
+  {
+   "src": "re-day3",
+   "n": 2
+  },
+  {
+   "src": "re-day3",
+   "n": 3
+  },
+  {
+   "src": "re-day3",
+   "n": 4
+  },
+  {
+   "src": "re-day3",
+   "n": 5
+  },
+  {
+   "src": "re-day3",
+   "n": 6
+  },
+  {
+   "src": "re-day3",
+   "n": 7
+  },
+  {
+   "src": "re-day3",
+   "n": 8
+  },
+  {
+   "src": "re-day3",
+   "n": 9
+  },
+  {
+   "src": "re-day3",
+   "n": 10
+  },
+  {
+   "src": "re-day3",
+   "n": 11
+  },
+  {
+   "src": "re-day3",
+   "n": 12
+  },
+  {
+   "src": "re-day3",
+   "n": 13
+  },
+  {
+   "src": "re-day3",
+   "n": 14
+  },
+  {
+   "src": "re-day3",
+   "n": 15
+  },
+  {
+   "src": "re-day3",
+   "n": 16
+  },
+  {
+   "src": "re-day3",
+   "n": 17
+  },
+  {
+   "src": "re-day3",
+   "n": 18
+  },
+  {
+   "src": "re-day3",
+   "n": 19
+  },
+  {
+   "src": "re-day3",
+   "n": 20
+  },
+  {
+   "src": "re-day3",
+   "n": 21
+  },
+  {
+   "src": "re-day3",
+   "n": 22
+  },
+  {
+   "src": "re-day3",
+   "n": 23
+  },
+  {
+   "src": "re-day3",
+   "n": 24
+  },
+  {
+   "src": "re-day3",
+   "n": 25
+  },
+  {
+   "src": "re-day3",
+   "n": 26
+  },
+  {
+   "src": "re-day3",
+   "n": 27
+  },
+  {
+   "src": "re-day3",
+   "n": 28
+  },
+  {
+   "src": "re-day3",
+   "n": 29
+  },
+  {
+   "src": "re-day3",
+   "n": 30
+  },
+  {
+   "src": "re-day3",
+   "n": 31
+  },
+  {
+   "src": "re-day3",
+   "n": 32
+  },
+  {
+   "src": "re-day3",
+   "n": 33
+  },
+  {
+   "src": "re-day3",
+   "n": 34
+  },
+  {
+   "src": "re-day3",
+   "n": 35
+  },
+  {
+   "src": "re-day3",
+   "n": 36
+  },
+  {
+   "src": "re-day3",
+   "n": 37
+  },
+  {
+   "src": "re-day3",
+   "n": 38
+  },
+  {
+   "src": "re-day3",
+   "n": 39
+  },
+  {
+   "src": "re-day3",
+   "n": 40
+  },
+  {
+   "src": "re-day3",
+   "n": 41
+  },
+  {
+   "src": "re-day3",
+   "n": 42
+  },
+  {
+   "src": "re-day3",
+   "n": 43
+  },
+  {
+   "src": "re-day3",
+   "n": 44
+  },
+  {
+   "src": "re-day3",
+   "n": 45
+  },
+  {
+   "src": "re-day3",
+   "n": 46
+  },
+  {
+   "src": "re-day3",
+   "n": 47
+  },
+  {
+   "src": "re-day3",
+   "n": 48
+  },
+  {
+   "src": "re-day3",
+   "n": 49
+  },
+  {
+   "src": "re-day3",
+   "n": 50
+  },
+  {
+   "src": "re-day3",
+   "n": 51
+  },
+  {
+   "src": "re-day3",
+   "n": 52
+  },
+  {
+   "src": "re-day3",
+   "n": 53
+  },
+  {
+   "src": "re-day3",
+   "n": 54
+  },
+  {
+   "src": "re-day3",
+   "n": 55
+  },
+  {
+   "src": "re-day3",
+   "n": 56
+  },
+  {
+   "src": "re-day3",
+   "n": 57
+  },
+  {
+   "src": "re-day3",
+   "n": 58
+  },
+  {
+   "src": "re-day3",
+   "n": 59
+  },
+  {
+   "src": "re-day3",
+   "n": 60
+  },
+  {
+   "src": "re-day3",
+   "n": 61
+  },
+  {
+   "src": "re-day3",
+   "n": 62
+  },
+  {
+   "src": "re-day3",
+   "n": 63
+  },
+  {
+   "src": "re-day3",
+   "n": 64
+  },
+  {
+   "src": "re-day3",
+   "n": 65
+  },
+  {
+   "src": "re-day3",
+   "n": 66
+  },
+  {
+   "src": "re-day3",
+   "n": 67
+  },
+  {
+   "src": "re-day3",
+   "n": 68
+  },
+  {
+   "src": "re-day3",
+   "n": 69
+  },
+  {
+   "src": "re-day3",
+   "n": 70
+  },
+  {
+   "src": "re-day3",
+   "n": 71
+  },
+  {
+   "src": "re-day3",
+   "n": 72
+  },
+  {
+   "src": "re-day3",
+   "n": 73
+  },
+  {
+   "src": "re-day3",
+   "n": 74
+  },
+  {
+   "src": "re-day3",
+   "n": 75
+  },
+  {
+   "src": "re-day3",
+   "n": 76
+  },
+  {
+   "src": "re-day3",
+   "n": 77
+  },
+  {
+   "src": "re-day3",
+   "n": 78
+  },
+  {
+   "src": "re-day3",
+   "n": 79
+  },
+  {
+   "src": "re-day3",
+   "n": 80
+  },
+  {
+   "src": "re-day3",
+   "n": 81
+  },
+  {
+   "src": "re-day3",
+   "n": 82
+  },
+  {
+   "src": "re-day3",
+   "n": 83
+  },
+  {
+   "src": "re-day3",
+   "n": 84
+  },
+  {
+   "src": "re-day3",
+   "n": 85
+  },
+  {
+   "src": "re-day3",
+   "n": 86
+  },
+  {
+   "src": "re-day3",
+   "n": 87
+  },
+  {
+   "src": "re-day3",
+   "n": 88
+  },
+  {
+   "src": "re-day3",
+   "n": 89
+  },
+  {
+   "src": "re-day3",
+   "n": 90
+  },
+  {
+   "src": "re-day3",
+   "n": 91
+  },
+  {
+   "src": "re-day3",
+   "n": 92
+  },
+  {
+   "src": "re-day3",
+   "n": 93
+  },
+  {
+   "src": "re-day3",
+   "n": 94
+  },
+  {
+   "src": "re-day3",
+   "n": 95
+  },
+  {
+   "src": "re-day3",
+   "n": 96
+  },
+  {
+   "src": "re-day3",
+   "n": 97
+  },
+  {
+   "src": "re-day3",
+   "n": 98
+  },
+  {
+   "src": "re-day3",
+   "n": 99
+  },
+  {
+   "src": "re-day3",
+   "n": 100
+  },
+  {
+   "src": "re-day3",
+   "n": 101
+  },
+  {
+   "src": "re-day3",
+   "n": 102
+  },
+  {
+   "src": "re-day3",
+   "n": 103
+  },
+  {
+   "src": "re-day3",
+   "n": 104
+  },
+  {
+   "src": "re-day3",
+   "n": 105
+  },
+  {
+   "src": "re-day3",
+   "n": 106
+  },
+  {
+   "src": "re-day3",
+   "n": 107
+  },
+  {
+   "src": "re-day3",
+   "n": 108
+  },
+  {
+   "src": "re-day3",
+   "n": 109
+  },
+  {
+   "src": "re-day3",
+   "n": 110
+  },
+  {
+   "src": "re-day3",
+   "n": 111
+  },
+  {
+   "src": "re-day3",
+   "n": 112
+  },
+  {
+   "src": "re-day3",
+   "n": 113
+  },
+  {
+   "src": "re-day3",
+   "n": 114
+  },
+  {
+   "src": "re-day3",
+   "n": 115
+  },
+  {
+   "src": "re-day3",
+   "n": 116
+  },
+  {
+   "src": "re-day3",
+   "n": 117
+  },
+  {
+   "src": "re-day3",
+   "n": 118
+  },
+  {
+   "src": "re-day3",
+   "n": 119
+  },
+  {
+   "src": "re-day3",
+   "n": 120
+  },
+  {
+   "src": "re-day3",
+   "n": 121
+  },
+  {
+   "src": "re-day3",
+   "n": 122
+  },
+  {
+   "src": "re-day3",
+   "n": 123
+  },
+  {
+   "src": "re-day3",
+   "n": 124
+  },
+  {
+   "src": "re-day3",
+   "n": 125
+  },
+  {
+   "src": "re-day3",
+   "n": 126
+  },
+  {
+   "src": "re-day3",
+   "n": 127
+  },
+  {
+   "src": "re-day3",
+   "n": 128
+  },
+  {
+   "src": "re-day3",
+   "n": 129
+  },
+  {
+   "src": "re-day3",
+   "n": 130
+  },
+  {
+   "src": "re-day3",
+   "n": 131
+  }
+ ],
+ "titles": [
+  "Real Estate Law - Training Day 3",
+  "Drafting & Managing Real Estate Contracts",
+  "Objectives",
+  "Training Agenda",
+  "01 Introduction: Understanding Real Estate Contracts",
+  "Understanding Real Estate Contracts",
+  "Understanding Real Estate Contracts",
+  "Understanding Real Estate Contracts: Key Types",
+  "Sample Purchase Agreement",
+  "Sample Purchase Agreement: 1. Parties and Property",
+  "Sample Purchase Agreement: 1. Parties and Property",
+  "Sample Purchase Agreement: 2. Purchase Price and Terms",
+  "Sample Purchase Agreement: 3. Financing",
+  "Sample Purchase Agreement: 4. Closing Date and Possession",
+  "Sample Purchase Agreement: 5. Inspection Period",
+  "Sample Purchase Agreement: 6. Title and Survey",
+  "Sample Purchase Agreement: 7. Prorations and Closing Costs",
+  "Sample Purchase Agreement: 8. Disclosures",
+  "Sample Purchase Agreement: 9. Default and Remedies",
+  "Sample Purchase Agreement: 10. Risk of Loss",
+  "Sample Purchase Agreement: 11. Brokerage Disclosure",
+  "Sample Purchase Agreement: 12-13. Governing Law; Entire Agreement",
+  "Sample Purchase Agreement: 14. Signatures",
+  "Sample Purchase Agreement: Exhibit A - Earnest Money Receipt",
+  "Sample Purchase Agreement: Exhibit B - Property Condition Summary",
+  "Sample Listing Agreement: 1. Parties",
+  "Sample Listing Agreement: 2. Property Description",
+  "Sample Listing Agreement: 3. Listing Price and Terms",
+  "Sample Listing Agreement: 4. Broker's Duties",
+  "Sample Listing Agreement: 5. Seller's Duties",
+  "Sample Listing Agreement: 6. Commission",
+  "Sample Listing Agreement: 7. Term of Agreement",
+  "Sample Listing Agreement: 8. Cooperating Brokers",
+  "Sample Listing Agreement: 9. Agency Disclosure",
+  "Sample Listing Agreement: 10. Disclosures and Addenda",
+  "Sample Listing Agreement: 11. Termination",
+  "Sample Listing Agreement: 12. Equal Housing Opportunity",
+  "Sample Listing Agreement: 13. Governing Law",
+  "Sample Listing Agreement: 14. Entire Agreement",
+  "Sample Listing Agreement: 15. Signatures",
+  "Sample Listing Agreement: Attachment A - MLS Listing Input Summary",
+  "Residential Lease Agreement: 1. Parties and Premises",
+  "Residential Lease Agreement: 2. Term",
+  "Residential Lease Agreement: 3. Rent",
+  "Residential Lease Agreement: 4. Security Deposit",
+  "Residential Lease Agreement: 5. Use and Occupancy",
+  "Residential Lease Agreement: 6. Utilities",
+  "Residential Lease Agreement: 7. Maintenance and Repairs",
+  "Residential Lease Agreement: 8. Rules and Regulations",
+  "Residential Lease Agreement: 9. Entry and Inspection",
+  "Residential Lease Agreement: 10. Default and Remedies",
+  "Residential Lease Agreement: 11. Renewal and Holdover",
+  "Residential Lease Agreement: 12. Insurance",
+  "Residential Lease Agreement: 13-14. Governing Law; Entire Agreement",
+  "Residential Lease Agreement: 15. Signatures; Attachments and Addenda",
+  "Residential Lease Agreement: Move-In Condition Checklist",
+  "Sample Option to Purchase: 1. Parties",
+  "Sample Option to Purchase: 2. Property Description",
+  "Sample Option to Purchase: 3. Grant of Option",
+  "Sample Option to Purchase: 4. Option Period",
+  "Sample Option to Purchase: 5. Purchase Price",
+  "Sample Option to Purchase: 6. Exercise of Option",
+  "Sample Option to Purchase: 7. Apportionments and Costs",
+  "Sample Option to Purchase: 8. Assignment",
+  "Sample Option to Purchase: 9. Default and Termination",
+  "Sample Option to Purchase: 10. Representations and Warranties",
+  "Sample Option to Purchase: 11-12. Governing Law; Entire Agreement",
+  "Sample Option to Purchase: 13. Signatures",
+  "Sample Option to Purchase: Exhibit A - Summary of Purchase Terms",
+  "Sample Option to Purchase: Exhibit B - Receipt for Option Consideration",
+  "Sample Assignment Agreement: 1. Parties",
+  "Sample Assignment Agreement: 2. Background",
+  "Sample Assignment Agreement: 3. Assignment",
+  "Sample Assignment Agreement: 4. Assumption by Assignee",
+  "Sample Assignment Agreement: 5. Consideration",
+  "Sample Assignment Agreement: 6. Representations and Warranties of Assignor",
+  "Sample Assignment Agreement: 7. Consent of Original Contracting Party",
+  "Sample Assignment Agreement: 8. Indemnification",
+  "Sample Assignment Agreement: 9. Closing and Delivery of Documents",
+  "Sample Assignment Agreement: 10. Governing Law",
+  "Sample Assignment Agreement: 11. Entire Agreement",
+  "Sample Assignment Agreement: 12. Signatures",
+  "Sample Assignment Agreement: Outline (1 of 2)",
+  "Sample Assignment Agreement: Outline (2 of 2)",
+  "Sample Assignment Agreement: Exhibit B - Consent of Seller",
+  "02 Core Elements of a Valid Contract",
+  "Core Elements: 1. Offer and Acceptance",
+  "Core Elements: 2. Consideration",
+  "Core Elements: 3. Legal Purpose",
+  "Core Elements: 4. Competent Parties",
+  "VA Role in Contract Management: 1. Verify Signatures",
+  "VA Role in Contract Management: 2. Confirm Dates and Amounts",
+  "VA Role in Contract Management: 3. Track Deadlines",
+  "VA Role in Contract Management: 4. Organized Files",
+  "03 Drafting and Editing Real Estate Contracts",
+  "Drafting Step-by-Step: Template and Key Details",
+  "Drafting Step-by-Step: Contingencies and Accuracy",
+  "Drafting Step-by-Step: Addenda and Execution",
+  "04 Contract Management & Tracking",
+  "Contract Management: Purpose",
+  "Key Phases of Contract Management (1-3)",
+  "Key Phases of Contract Management (4-6)",
+  "Contract Tracking Tools, Methods & Digital Tools",
+  "Manual Aids",
+  "Sample Tracker Fields",
+  "05 E-Signature & Execution Procedures",
+  "E-Signature: Key Practices and Tools",
+  "Tools Commonly Used for E-Signatures",
+  "Sample: Execution Tracking Log",
+  "Practical Tip for VAs",
+  "06 Managing Amendments, Addenda & Extensions",
+  "Managing Amendments, Addenda & Extensions",
+  "Amendments: Practical Example",
+  "Sample Addendum: Heading and Recitals",
+  "Sample Addendum: Operative Terms",
+  "Sample Addendum: Counterparts & E-Signature",
+  "Sample Addendum: Signatures",
+  "Sample Addendum: Contract Tracker Entry",
+  "07 Confidentiality and Compliance",
+  "Best Practices: 1. Do Not Share Client Information",
+  "Best Practices: 2. Redact Personal Identifiers",
+  "Best Practices: 3. Data Privacy and Recordkeeping",
+  "Best Practices: 4. Secure File-Sharing",
+  "Best Practices: 5. Professional Responsibility",
+  "08 Common Issues & How to Prevent Them",
+  "Common Drafting Issues (1-5)",
+  "Common Drafting Issues (6-10)",
+  "Contract Management Mistakes in Real Estate Practice",
+  "Role of the Legal Assistant",
+  "Practical Tools",
+  "Thank You"
+ ],
+ "handouts": {
+  "re-day3": "/handouts/re-day3.pdf"
+ },
+ "updates": {
+  "9": {
+   "kind": "Context added",
+   "title": "The sample contracts follow Florida, Texas and South Carolina law",
+   "text": "The sample agreements in this deck are governed by Florida, Texas and South Carolina law. Langford's California transactions use California forms (usually the C.A.R. Residential Purchase Agreement), convey title by grant deed rather than a 'general warranty deed', and pay a county and city documentary transfer tax instead of Florida's 'documentary stamp tax'. Use the samples to learn the structure of each clause, not the state-specific rules.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1092 (form of grant deed)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1092"
+    },
+    {
+     "t": "Cal. Revenue & Taxation Code 11911 (documentary transfer tax)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911"
+    }
+   ]
+  },
+  "19": {
+   "kind": "Context added",
+   "title": "California limits liquidated damages on a home the buyer will occupy",
+   "text": "For a residential property of one to four units that the buyer intends to occupy, a liquidated damages clause is valid only if it is separately signed or initialed by both parties, and an amount actually paid that is no more than 3% of the purchase price is presumed valid; any excess must be returned unless the seller proves it is reasonable.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1675 (residential liquidated damages)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1675"
+    },
+    {
+     "t": "Cal. Civil Code 1677 (separate initials, type size)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1677"
+    }
+   ]
+  },
+  "33": {
+   "kind": "Context added",
+   "title": "Commissions are negotiable and California requires buyer-broker agreements",
+   "text": "Broker commissions are not set by law and are negotiable; a listing broker's offer of compensation to a buyer's broker is a matter of agreement. Since January 1, 2025, a California buyer's broker must have a written buyer representation agreement, stating the compensation, services, and an expiration date no more than three months out, no later than when the buyer signs an offer (Civ. Code 1670.50).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1670.50 (buyer representation agreements)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1670.50"
+    },
+    {
+     "t": "DRE licensee advisory on buyer representation (Nov. 14, 2024)",
+     "u": "https://www.dre.ca.gov/Licensees/Advisory_2024_11_14_Changes_to_Buyer_Representation.html"
+    }
+   ]
+  },
+  "37": {
+   "kind": "Context added",
+   "title": "California protects more classes than the federal Fair Housing Act",
+   "text": "The federal Fair Housing Act protects race, color, religion, sex, disability (the statute's older word is 'handicap'), familial status and national origin. California's Fair Employment and Housing Act also protects ancestry, marital status, sexual orientation, gender identity and expression, age, source of income, military or veteran status, genetic information, citizenship, immigration status and primary language, among others. Listing and lease forms used in California should not suggest the federal list is complete.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Government Code 12955 (housing discrimination)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=12955"
+    },
+    {
+     "t": "HUD: Fair Housing Act overview",
+     "u": "https://www.hud.gov/program_offices/fair_housing_equal_opp/fair_housing_act_overview"
+    }
+   ]
+  },
+  "45": {
+   "kind": "Context added",
+   "title": "California security deposits: 21 days to return, one month's rent cap",
+   "text": "Under Civil Code 1950.5, a California landlord must return the deposit, with an itemized statement of any deductions, within 21 days after the tenant moves out (not 15 days, as in the Florida sample). Since July 1, 2024 (AB 12), a deposit generally may not exceed one month's rent; a small landlord who is a natural person (or an LLC whose members are all natural persons) owning no more than two residential rental properties with no more than four units in total may take up to two months.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1950.5 (security deposits)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.5"
+    },
+    {
+     "t": "AB 12 (2023), security deposit limit",
+     "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB12"
+    }
+   ]
+  },
+  "51": {
+   "kind": "Error corrected",
+   "title": "Unpaid rent requires a 3-day notice, not a 7-day notice",
+   "text": "In California a landlord starts the eviction process for unpaid rent by serving a 3-day notice to pay rent or quit, and for a curable breach a 3-day notice to perform or quit (Code Civ. Proc. 1161); the three days exclude Saturdays, Sundays and judicial holidays. Most tenancies are also covered by the just-cause rules of Civil Code 1946.2 and local ordinances such as Los Angeles's. The slide has been corrected.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Code of Civil Procedure 1161 (3-day notices)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1161"
+    },
+    {
+     "t": "Cal. Civil Code 1946.2 (just cause)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1946.2"
+    }
+   ]
+  },
+  "87": {
+   "kind": "Context added",
+   "title": "Real estate contracts must be in writing",
+   "text": "Offer, acceptance and consideration are not enough on their own for real property. California's statute of frauds requires an agreement to sell real property or an interest in it, and a lease for longer than one year, to be in writing and signed by the party to be charged or that party's agent (Civ. Code 1624). An agent's authority to sign for a principal must also be in writing.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1624 (statute of frauds)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1624"
+    },
+    {
+     "t": "Cal. Civil Code 2309 (written authority for agents)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2309"
+    }
+   ]
+  },
+  "116": {
+   "kind": "Context added",
+   "title": "E-signatures do not replace notarization of recorded documents",
+   "text": "Purchase agreements, addenda and leases may be signed electronically (Civ. Code 1633.7; federal E-SIGN Act). Deeds, deeds of trust and other documents to be recorded must still be acknowledged before a notary. California notaries cannot yet perform remote online notarizations: the Online Notarization Act (SB 696, 2023) is not operative until the Secretary of State completes its system, which was still being built in late 2026.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1633.7 (electronic signatures)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1633.7"
+    },
+    {
+     "t": "Cal. Government Code 27287 (acknowledgment before recording)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=27287"
+    },
+    {
+     "t": "CA Secretary of State: notary customer alerts (SB 696)",
+     "u": "https://www.sos.ca.gov/notary/customer-alerts"
+    }
+   ]
+  },
+  "122": {
+   "kind": "Error corrected",
+   "title": "Name the privacy laws correctly: CCPA/CPRA, not 'FPPA'",
+   "text": "There is no general privacy statute called the 'FPPA' that applies to a California law office's client files. The California Consumer Privacy Act, as amended by the California Privacy Rights Act (CPRA), applies to businesses that meet its thresholds, and the EU's GDPR applies only to certain data about people in the EU. Separately, Civil Code 1798.81.5 requires reasonable security for personal information and Civil Code 1798.82 requires breach notices; the firm's duty of confidentiality comes from Bus. & Prof. Code 6068(e). The slide has been corrected.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Attorney General: CCPA",
+     "u": "https://oag.ca.gov/privacy/ccpa"
+    },
+    {
+     "t": "Cal. Civil Code 1798.82 (data breach notice)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.82"
+    },
+    {
+     "t": "Cal. Business & Professions Code 6068",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=6068"
+    }
+   ]
+  }
+ }
+}

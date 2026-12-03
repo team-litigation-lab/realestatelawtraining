@@ -1,5 +1,5 @@
 /* ============================================================
-   📚 The Family Law course, in the CM course's format:
+   📚 The Real Estate Law course, in the CM course's format:
    the dashboard's Day cards → a day's Objectives page (what the trainee
    will be able to do, and the day's outline) → the day's steps, one at a
    time: the Training Agenda, then each module, then Day complete.
@@ -12,61 +12,67 @@
                 renumber a day.
    modules    — kind "slides" (the lesson deck, js/cs-decks.js), "guide"
                 (the day's Legal Updates), "practice" (the Practice Lab and the
-                Knowledge Check, js/fl-practice.js) and "files" (handouts).
+                Knowledge Check, js/re-practice.js) and "files" (handouts).
    ============================================================ */
 window.LN_COURSE = {
- "title": "Family Law Training",
- "track": "Family Law Track",
- "headline": "Family Law Professional Training Workshop",
- "role": "Family Law Legal Assistant",
- "strapline": "Five days for family law legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.",
+ "title": "Real Estate Law Training",
+ "track": "Real Estate Law Track",
+ "headline": "Real Estate Law Professional Training Workshop",
+ "role": "Real Estate Legal Assistant",
+ "strapline": "Five days for real estate legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.",
  "days": [
   {
    "day": 1,
-   "title": "Introduction to Family Law",
-   "theme": "Foundations, Terms, Process & Retainers",
-   "icon": "⚖️",
+   "title": "Introduction to Real Estate Law & Client Intake",
+   "theme": "Foundations, Ownership, Deeds & Client Intake",
+   "icon": "🏠",
    "objectives": [
-    "Describe what family law covers and its main branches",
-    "Define the family law terms a legal assistant uses every day",
-    "Put the stages of a family law case in order, from intake to case closure",
-    "Explain marriage, domestic partnership and dissolution, including California's no-fault rule",
-    "Distinguish legal and physical custody, and how domestic violence affects a case",
-    "Explain retainers, billable hours, evergreen retainers and client trust balances"
+    "Describe what real estate law covers and the key documents in a real estate matter",
+    "Distinguish real property, fixtures and personal property",
+    "Compare sole ownership, joint tenancy, tenancy in common and community property",
+    "Explain how property is transferred by sale, gift, inheritance and foreclosure",
+    "Identify the key parties and explain how recording and title protect ownership",
+    "Run a real estate client intake and open an organized file for the attorney"
    ],
    "topics": [
     {
-     "h": "Introduction to Family Law"
+     "h": "What Is Real Estate Law?"
     },
     {
-     "h": "Branches of Family Law"
+     "h": "Key Documents: Deeds and the Purchase Agreement"
     },
     {
-     "h": "Family Law Common Terms"
+     "h": "Key Documents: Leases and Title Insurance"
     },
     {
-     "h": "Family Law Process Flow"
+     "h": "Key Documents: Mortgages, Deeds of Trust and HOA Documents"
     },
     {
-     "h": "Foundations, Core Areas and Legal Framework"
+     "h": "Key Documents: Disclosures, Parties and Glossary"
     },
     {
-     "h": "Marriage, Civil Unions and Domestic Partnerships"
+     "h": "Buying, Selling and Other Transfers"
     },
     {
-     "h": "Dissolution: Divorce, Annulment, Property and Support"
+     "h": "Property Rights, Zoning and Disputes"
     },
     {
-     "h": "Ethics and Domestic Violence"
+     "h": "Real vs. Personal Property"
     },
     {
-     "h": "Parenting and Children"
+     "h": "Types of Property Ownership"
     },
     {
-     "h": "Retainer Fees and Billable Hours"
+     "h": "Property Transfers"
     },
     {
-     "h": "Trust Balances"
+     "h": "Key Parties in Real Estate Matters"
+    },
+    {
+     "h": "Recording & Title"
+    },
+    {
+     "h": "VA's Role in Client Intake"
     }
    ],
    "modules": [
@@ -75,77 +81,76 @@ window.LN_COURSE = {
      "kind": "tools",
      "title": "Know Your Tools",
      "label": "Know Your Tools",
-     "note": "Every tool the family law legal assistant uses. Open each one now, and keep them to hand every day.",
+     "note": "Every tool the real estate legal assistant uses. Open each one now, and keep them to hand every day.",
      "items": [
       {
        "icon": "🗂",
        "name": "The Client File (case management)",
-       "what": "The firm's file of record for each matter: parties, opposing counsel, the court case number, the calendar, documents, notes and the trust ledger.",
-       "how": "Every day. Each Practice Lab hands you a Whitmore Family Law Group client file to work from."
-      },
-      {
-       "icon": "📘",
-       "name": "California Family Code",
-       "what": "The statutes behind every family law case: marriage, dissolution, custody, support, property and domestic violence.",
-       "how": "Days 1 to 5. Look up the section a slide cites; Atty. Whitmore applies it to the client.",
-       "link": "https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=FAM"
-      },
-      {
-       "icon": "📄",
-       "name": "Judicial Council Forms",
-       "what": "The mandatory and optional court forms: FL-100 Petition, FL-110 Summons, FL-140 and FL-150 disclosures, FL-300 Request for Order and more.",
-       "how": "Days 2 to 5. Always download the current revision; the date is in the form's footer.",
-       "link": "https://courts.ca.gov/rules-forms/find-your-court-forms"
-      },
-      {
-       "icon": "⚖",
-       "name": "California Rules of Court",
-       "what": "The statewide court rules, including Title 5 (family and juvenile) on filing, service and hearings.",
-       "how": "Whenever you calendar a deadline or prepare a filing.",
-       "link": "https://courts.ca.gov/rules-forms/rules-court"
-      },
-      {
-       "icon": "🧮",
-       "name": "Child Support Guideline Calculator",
-       "what": "The state's official calculator for guideline child support, from each parent's income and timeshare.",
-       "how": "Days 3 and 4. You gather the numbers; the attorney runs and reviews the figure.",
-       "link": "https://childsupport.ca.gov/guideline-calculator/"
+       "what": "The firm's file of record for each matter: the parties, the property, the escrow and title numbers, the deadline calendar, documents, notes and the communications log.",
+       "how": "Every day. Each Practice Lab hands you a Langford Real Estate Law Group client file to work from."
       },
       {
        "icon": "🏛",
-       "name": "Los Angeles Superior Court",
-       "what": "The local court's family law pages, local rules, case access and e-filing.",
-       "how": "Every filing and hearing date at the Stanley Mosk and district courthouses.",
-       "link": "https://www.lacourt.ca.gov/"
+       "name": "LA County Registrar-Recorder/County Clerk",
+       "what": "Where deeds, deeds of trust, reconveyances and liens are recorded, with the recording fees, cover-sheet rules and the grantor-grantee index.",
+       "how": "Days 1, 2, 4 and 5. Check the current fees and requirements before you send anything for recording.",
+       "link": "https://www.lavote.gov/home/records/real-estate-records"
       },
       {
-       "icon": "🧭",
-       "name": "California Courts Self-Help",
-       "what": "Plain-English guides to each family law process, useful for explaining steps (never advice) to clients.",
-       "how": "When a client asks what happens next: share the guide, and send legal questions to Atty. Whitmore.",
-       "link": "https://selfhelp.courts.ca.gov/"
+       "icon": "🗺",
+       "name": "LA County Assessor Portal",
+       "what": "Parcel (APN) look-up: the owner of record, the assessed value, the parcel map and the property's characteristics.",
+       "how": "Days 1 and 2. Confirm the APN and the owner of record on every new file.",
+       "link": "https://portal.assessor.lacounty.gov/"
+      },
+      {
+       "icon": "💵",
+       "name": "LA County Treasurer and Tax Collector",
+       "what": "Secured property tax bills, installments and delinquencies for each parcel.",
+       "how": "Days 2 and 4. Pull the current tax status for due diligence and the closing statement.",
+       "link": "https://ttc.lacounty.gov/"
+      },
+      {
+       "icon": "📘",
+       "name": "California Civil Code",
+       "what": "The statutes behind property, deeds, recording, seller disclosures, leases and escrow.",
+       "how": "Days 1 to 5. Look up the section a slide cites; Atty. Langford applies it to the client.",
+       "link": "https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=CIV"
+      },
+      {
+       "icon": "✍",
+       "name": "E-signature platform (DocuSign)",
+       "what": "Sends contracts, addenda and disclosures for electronic signature, with an audit trail of who signed and when.",
+       "how": "Days 3 and 4. Prepare envelopes for attorney review; never sign or send without approval."
+      },
+      {
+       "icon": "🧾",
+       "name": "IRS FIRPTA guidance",
+       "what": "The federal withholding rules when a seller is a foreign person, and the forms the closing needs.",
+       "how": "Day 4. Flag any seller who may be a foreign person to Atty. Langford before closing.",
+       "link": "https://www.irs.gov/individuals/international-taxpayers/firpta-withholding"
       }
      ]
     },
     {
      "id": "d1-deck",
      "kind": "slides",
-     "deck": "fl-day1",
-     "title": "Family Law Training · Day 1",
-     "slides": 92
+     "deck": "re-day1",
+     "title": "Real Estate Law Training · Day 1",
+     "slides": 127
     },
     {
      "id": "d1-sim",
      "kind": "practice",
-     "sim": "fl1-sim",
-     "title": "Practice Lab: The Castellanos File",
+     "sim": "re1-sim",
+     "title": "Practice Lab: The Delgado File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Whitmore Family Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100."
     },
     {
      "id": "d1-check",
      "kind": "practice",
-     "sim": "fl1-check",
+     "sim": "re1-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -158,8 +163,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Family Law Training · Day 1",
-       "link": "/handouts/fl-day1.pdf"
+       "title": "Real Estate Law Training · Day 1",
+       "link": "/handouts/re-day1.pdf"
       }
      ]
     }
@@ -167,78 +172,75 @@ window.LN_COURSE = {
   },
   {
    "day": 2,
-   "title": "Sources of Family Law and Handling Family Law Cases",
-   "theme": "Sources of Law & Handling Cases",
-   "icon": "📚",
+   "title": "Title Search, Due Diligence, and Property Research",
+   "theme": "Title Search, Due Diligence & Property Research",
+   "icon": "🔎",
    "objectives": [
-    "Name the five sources of family law and how each shapes a case",
-    "Identify the key statutory areas of family law",
-    "Describe major statutes such as the UCCJEA, FMLA and CAPTA",
-    "Explain administrative rules and the constitutional principles behind family law",
-    "Recognize how treaties, such as the Hague Convention, affect cross-border cases",
-    "Follow the steps of a family law case while staying within the legal assistant's role"
+    "Explain what title is and what a title search verifies before a property transfer",
+    "Identify liens, encumbrances, easements and chain-of-title gaps in a preliminary title report",
+    "Distinguish title insurance from a preliminary report, and an owner's policy from a lender's policy",
+    "Carry out due diligence checks on zoning, permits, environmental hazards, property taxes and HOA obligations",
+    "Request, track, name and file title reports and related records so nothing is missing before closing",
+    "Prepare a concise, factual property summary that flags issues for the attorney without giving legal advice"
    ],
    "topics": [
     {
-     "h": "Sources of Family Law and Statutory Law"
+     "h": "Title Examination Basics"
     },
     {
-     "h": "Statutory Law: Divorce, Custody and Child Support"
+     "h": "Common Title Issues to Identify"
     },
     {
-     "h": "Statutory Law: Adoption, Domestic Violence, Spousal Support and Reproductive Law"
+     "h": "Legal Assistant's Role in Title Examination"
     },
     {
-     "h": "Examples of Statutory Laws in Family Law"
+     "h": "Title Insurance"
     },
     {
-     "h": "Importance and Challenges of Statutory Law"
+     "h": "Title Reports"
     },
     {
-     "h": "Case Law"
+     "h": "Legal Assistant's Role with Title Reports"
     },
     {
-     "h": "Administrative Rules"
+     "h": "Due Diligence: Purpose and the Legal Assistant's Role"
     },
     {
-     "h": "Constitutional Law"
+     "h": "Zoning and Permits"
     },
     {
-     "h": "International Treaties"
+     "h": "Environmental Issues"
     },
     {
-     "h": "Handling Family Law Cases: Consultation, Strategy and Filing"
+     "h": "Property Tax Review"
     },
     {
-     "h": "Handling Family Law Cases: Discovery, Mediation and Court"
+     "h": "HOA Requirements"
     },
     {
-     "h": "Normal Cases in Family Law"
-    },
-    {
-     "h": "Steps for Handling Normal Cases"
+     "h": "VA's Role in Property Research"
     }
    ],
    "modules": [
     {
      "id": "d2-deck",
      "kind": "slides",
-     "deck": "fl-day2",
-     "title": "Family Law Training · Day 2",
-     "slides": 98
+     "deck": "re-day2",
+     "title": "Real Estate Law Training · Day 2",
+     "slides": 101
     },
     {
      "id": "d2-sim",
      "kind": "practice",
-     "sim": "fl2-sim",
-     "title": "Practice Lab: The Delgado File",
+     "sim": "re2-sim",
+     "title": "Practice Lab: The Okonkwo File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Whitmore Family Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100."
     },
     {
      "id": "d2-check",
      "kind": "practice",
-     "sim": "fl2-check",
+     "sim": "re2-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -251,8 +253,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Family Law Training · Day 2",
-       "link": "/handouts/fl-day2.pdf"
+       "title": "Real Estate Law Training · Day 2",
+       "link": "/handouts/re-day2.pdf"
       }
      ]
     }
@@ -260,69 +262,78 @@ window.LN_COURSE = {
   },
   {
    "day": 3,
-   "title": "Divorce, Support and Other Family Court Proceedings",
-   "theme": "Divorce, Support & Court Proceedings",
-   "icon": "👨‍👩‍👧",
+   "title": "Drafting & Managing Real Estate Contracts",
+   "theme": "Drafting & Managing Real Estate Contracts",
+   "icon": "✍️",
    "objectives": [
-    "Distinguish the types of divorce and put the divorce process in order",
-    "Explain what a paralegal may and may not do under attorney supervision",
-    "Describe how custody and child support are decided, modified and enforced",
-    "Explain the roles of a Guardian ad Litem and DCFS",
-    "Identify the types of spousal support and how debts are allocated",
-    "Outline protective orders, paternity, adoption and name changes"
+    "Identify the main types of real estate contracts and the standard clauses in purchase, listing, lease, option and assignment agreements",
+    "Explain the elements of a valid contract, including California's rule that contracts to sell real property must be in writing",
+    "Prepare and proofread a contract draft from an attorney-approved form, with contingencies, exhibits and addenda in place",
+    "Build and maintain a key dates tracker, version log and execution log for a live transaction",
+    "Prepare an addendum or extension and route it for e-signature, confirming authority, signing order and the audit trail",
+    "Protect client confidentiality and escalate discrepancies and legal questions to the supervising attorney"
    ],
    "topics": [
     {
-     "h": "Divorce: Types and Process"
+     "h": "Introduction: Understanding Real Estate Contracts"
     },
     {
-     "h": "LLPs and Paralegals in Divorce Cases"
+     "h": "Sample Purchase Agreement"
     },
     {
-     "h": "Child Custody and Child Support"
+     "h": "Sample Listing Agreement"
     },
     {
-     "h": "Guardian ad Litem"
+     "h": "Sample Residential Lease"
     },
     {
-     "h": "DCFS in Juvenile Cases"
+     "h": "Sample Option to Purchase"
     },
     {
-     "h": "Alimony / Spousal Support"
+     "h": "Sample Assignment Agreement"
     },
     {
-     "h": "Debt Allocation"
+     "h": "Core Elements of a Valid Contract"
     },
     {
-     "h": "Protective Orders and Paternity"
+     "h": "Drafting and Editing Real Estate Contracts"
     },
     {
-     "h": "Modification and Enforcement"
+     "h": "Contract Management & Tracking"
     },
     {
-     "h": "Adoption and Name Change"
+     "h": "E-Signature & Execution Procedures"
+    },
+    {
+     "h": "Managing Amendments, Addenda & Extensions"
+    },
+    {
+     "h": "Confidentiality and Compliance"
+    },
+    {
+     "h": "Common Issues & How to Prevent Them"
     }
    ],
    "modules": [
     {
      "id": "d3-deck",
      "kind": "slides",
-     "deck": "fl-day3",
-     "title": "Family Law Training · Day 3",
-     "slides": 112
+     "deck": "re-day3",
+     "title": "Real Estate Law Training · Day 3",
+     "slides": 131
     },
     {
      "id": "d3-sim",
      "kind": "practice",
-     "sim": "fl3-sim",
-     "title": "Practice Lab: The Harmon File",
+     "sim": "re3-sim",
+     "title": "Practice Lab: The Okafor File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Whitmore Family Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100."
     },
     {
      "id": "d3-check",
      "kind": "practice",
-     "sim": "fl3-check",
+     "sim": "re3-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -335,8 +346,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Family Law Training · Day 3",
-       "link": "/handouts/fl-day3.pdf"
+       "title": "Real Estate Law Training · Day 3",
+       "link": "/handouts/re-day3.pdf"
       }
      ]
     }
@@ -344,87 +355,75 @@ window.LN_COURSE = {
   },
   {
    "day": 4,
-   "title": "Specialized Areas of Family Law",
-   "theme": "Protective Orders, Grandparents, Surrogacy & Juvenile",
-   "icon": "🛡️",
+   "title": "Closing Preparation & Filing",
+   "theme": "Closing Preparation, Execution & Recording",
+   "icon": "🔑",
    "objectives": [
-    "Recognize the forms of domestic violence and the types of protective orders",
-    "Describe how a protective order is obtained and enforced",
-    "Explain when grandparents can seek visitation, custody or guardianship",
-    "Compare traditional and gestational surrogacy and the law that governs them",
-    "Contrast cohabitation, domestic partnership and marriage",
-    "Describe juvenile law and the child welfare system"
+    "Describe the six stages of a real estate closing and the legal assistant's tasks at each stage",
+    "Identify the key closing documents, including the deed, Closing Disclosure, settlement statement, note and deed of trust, title commitment or preliminary report, and closing affidavits",
+    "Check a settlement statement against the contract, the Closing Disclosure, payoff letters and the HOA statement, including prorations and transfer taxes",
+    "Coordinate signing appointments and verify signatures, notarial acknowledgments and signing authority before funding",
+    "Apply wire-fraud verification steps and track the collection and disbursement of escrow funds",
+    "Prepare documents for recording and keep a recording log through reconveyance and the final title policy"
    ],
    "topics": [
     {
-     "h": "Domestic Violence Defined"
+     "h": "Overview of the Closing Process"
     },
     {
-     "h": "Types of Protective Orders and How to Obtain One"
+     "h": "Preparation of Documents: Deeds and the Closing Disclosure"
     },
     {
-     "h": "Remedies, Enforcement and Consequences"
+     "h": "Preparation of Documents: The Settlement Statement"
     },
     {
-     "h": "Resources for Victims"
+     "h": "Preparation of Documents: The Note, Deed of Trust and Title Commitment"
     },
     {
-     "h": "Grandparents' Rights: Visitation, Custody and Guardianship"
+     "h": "Preparation of Documents: Affidavits and Certifications"
     },
     {
-     "h": "When and How Grandparents Seek Rights"
+     "h": "Preparation of Documents: Tax, HOA and Utility Documents"
     },
     {
-     "h": "Limits on Grandparents' Rights and How Courts Decide"
+     "h": "Preparation of Documents: Reviewing Loan Documents"
     },
     {
-     "h": "Surrogacy: Types and Legal Framework"
+     "h": "Preparation of Documents: Title Insurance and FIRPTA Certificates"
     },
     {
-     "h": "Surrogacy Issues, Surrogates and Intended Parents"
+     "h": "Coordination & Communication"
     },
     {
-     "h": "Ethics and Other Assisted Reproductive Technologies"
+     "h": "Execution & Verification"
     },
     {
-     "h": "Cohabitation, Domestic Partnership and Marriage"
+     "h": "Funds Collection & Disbursement"
     },
     {
-     "h": "Rights and Responsibilities of Cohabiting Couples"
-    },
-    {
-     "h": "Ending Relationships and Legal and Social Considerations"
-    },
-    {
-     "h": "Juvenile Law"
-    },
-    {
-     "h": "Child Welfare"
-    },
-    {
-     "h": "Legal Considerations, Challenges and Reforms"
+     "h": "Post-Closing Filing & Recording"
     }
    ],
    "modules": [
     {
      "id": "d4-deck",
      "kind": "slides",
-     "deck": "fl-day4",
-     "title": "Family Law Training · Day 4",
-     "slides": 101
+     "deck": "re-day4",
+     "title": "Real Estate Law Training · Day 4",
+     "slides": 146
     },
     {
      "id": "d4-sim",
      "kind": "practice",
-     "sim": "fl4-sim",
-     "title": "Practice Lab: The Navarro File",
+     "sim": "re4-sim",
+     "title": "Practice Lab: The Whitcombe File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Whitmore Family Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100."
     },
     {
      "id": "d4-check",
      "kind": "practice",
-     "sim": "fl4-check",
+     "sim": "re4-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -437,8 +436,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Family Law Training · Day 4",
-       "link": "/handouts/fl-day4.pdf"
+       "title": "Real Estate Law Training · Day 4",
+       "link": "/handouts/re-day4.pdf"
       }
      ]
     }
@@ -446,75 +445,63 @@ window.LN_COURSE = {
   },
   {
    "day": 5,
-   "title": "Ethics, Changing Family Law, Roles and Common Documents",
-   "theme": "Ethics, Roles & Common Documents",
-   "icon": "🗂️",
+   "title": "Post-Closing Tasks & Real Estate Disputes",
+   "theme": "Post-Closing Tasks & Real Estate Disputes",
+   "icon": "⚖️",
    "objectives": [
-    "Recognize ethical dilemmas in family law and route them to the attorney",
-    "Explain how family law has changed with society",
-    "Describe a legal assistant's client, case and scheduling duties",
-    "Describe a family law paralegal's research, discovery and court support",
-    "Identify common family law documents and their California forms",
-    "Apply the key California deadlines and filing rules"
+    "Track recordings after closing, verify instrument numbers and follow up on rejected or unrecorded documents",
+    "Organize, name and archive a post-closing file and prepare a closing summary sheet for attorney sign-off",
+    "Assemble a client closing package and a professional post-closing summary email",
+    "Identify the common types of real estate disputes, the parties, the key documents and the ways they are resolved",
+    "Explain the basic stages of California civil litigation, including the response deadline and the lis pendens",
+    "Maintain dispute trackers, filing checklists, exhibit lists, communications logs and summary sheets for attorney review"
    ],
    "topics": [
     {
-     "h": "Ethical Dilemmas in Family Law Practice"
+     "h": "Post-Closing File Management"
     },
     {
-     "h": "Family Law in a Changing Society"
+     "h": "File Closure Checklists"
     },
     {
-     "h": "Technology, Divorce Trends and Domestic Violence"
+     "h": "Client Communications and Final Summaries"
     },
     {
-     "h": "Cultural and Economic Factors"
+     "h": "Introduction to Real Estate Disputes"
     },
     {
-     "h": "The Role of a Legal Assistant: Client Work"
+     "h": "Dispute Resolution and Litigation"
     },
     {
-     "h": "The Role of a Legal Assistant: Case Management and Skills"
+     "h": "VA's Role in Disputes"
     },
     {
-     "h": "The Role of a Paralegal: Research, Discovery and Court Support"
+     "h": "Data Preparation & Summaries"
     },
     {
-     "h": "The Role of a Paralegal: Sensitive Matters and Support"
-    },
-    {
-     "h": "Key Responsibilities and Skills of a Paralegal"
-    },
-    {
-     "h": "Common Documents: Pleadings, Orders and Summons"
-    },
-    {
-     "h": "Common Documents: Service, Disclosure, Defaults and Notices"
-    },
-    {
-     "h": "Conclusion"
+     "h": "Tools, Templates and VA Workflow"
     }
    ],
    "modules": [
     {
      "id": "d5-deck",
      "kind": "slides",
-     "deck": "fl-day5",
-     "title": "Family Law Training · Day 5",
-     "slides": 95
+     "deck": "re-day5",
+     "title": "Real Estate Law Training · Day 5",
+     "slides": 102
     },
     {
      "id": "d5-sim",
      "kind": "practice",
-     "sim": "fl5-sim",
-     "title": "Practice Lab: The Pham File",
+     "sim": "re5-sim",
+     "title": "Practice Lab: The Herrera File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Whitmore Family Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100."
     },
     {
      "id": "d5-check",
      "kind": "practice",
-     "sim": "fl5-check",
+     "sim": "re5-check",
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
@@ -527,8 +514,8 @@ window.LN_COURSE = {
      "note": "The full deck, to keep and read after the session.",
      "items": [
       {
-       "title": "Family Law Training · Day 5",
-       "link": "/handouts/fl-day5.pdf"
+       "title": "Real Estate Law Training · Day 5",
+       "link": "/handouts/re-day5.pdf"
       }
      ]
     }

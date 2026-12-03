@@ -6,7 +6,12 @@
    ============================================================ */
 
 /* the top bar: the course name and the nav, heavier */
-.topbar .brand-text b{font-weight:900 !important;letter-spacing:.06em;}
+.topbar .brand-text b{font-weight:900 !important;}
+/* phones: "REAL ESTATE LAW TRACK" is longer than most tracks' names, so the brand gives way and the ☰ Menu stays on screen */
+@media (max-width:520px){
+  html:root body:not(#re-x):not(#re-y):not(#re-z) .topbar .brand{min-width:0 !important;flex:1 1 auto !important;overflow:hidden !important;}
+  html:root body:not(#re-x):not(#re-y):not(#re-z) .topbar .brand-text b{font-size:11.5px !important;letter-spacing:.02em !important;}
+}
 .topbar nav button,.topbar nav a,.topbar .nav button,.topbar .nav a{font-weight:800 !important;font-size:15px !important;}
 
 /* 📚 the dashboard: the hero, the stats and the Day cards */

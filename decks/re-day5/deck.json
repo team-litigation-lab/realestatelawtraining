@@ -1,0 +1,726 @@
+{
+ "title": "Real Estate Law Training · Day 5",
+ "sections": [
+  [
+   1,
+   4,
+   "Overview"
+  ],
+  [
+   5,
+   28,
+   "Post-Closing File Management"
+  ],
+  [
+   29,
+   43,
+   "File Closure Checklists"
+  ],
+  [
+   44,
+   54,
+   "Client Communications and Final Summaries"
+  ],
+  [
+   55,
+   68,
+   "Introduction to Real Estate Disputes"
+  ],
+  [
+   69,
+   74,
+   "Dispute Resolution and Litigation"
+  ],
+  [
+   75,
+   87,
+   "VA's Role in Disputes"
+  ],
+  [
+   88,
+   92,
+   "Data Preparation & Summaries"
+  ],
+  [
+   93,
+   100,
+   "Tools, Templates and VA Workflow"
+  ],
+  [
+   101,
+   102,
+   "Wrap-up"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "re-day5",
+   "n": 1
+  },
+  {
+   "src": "re-day5",
+   "n": 2
+  },
+  {
+   "src": "re-day5",
+   "n": 3
+  },
+  {
+   "src": "re-day5",
+   "n": 4
+  },
+  {
+   "src": "re-day5",
+   "n": 5
+  },
+  {
+   "src": "re-day5",
+   "n": 6
+  },
+  {
+   "src": "re-day5",
+   "n": 7
+  },
+  {
+   "src": "re-day5",
+   "n": 8
+  },
+  {
+   "src": "re-day5",
+   "n": 9
+  },
+  {
+   "src": "re-day5",
+   "n": 10
+  },
+  {
+   "src": "re-day5",
+   "n": 11
+  },
+  {
+   "src": "re-day5",
+   "n": 12
+  },
+  {
+   "src": "re-day5",
+   "n": 13
+  },
+  {
+   "src": "re-day5",
+   "n": 14
+  },
+  {
+   "src": "re-day5",
+   "n": 15
+  },
+  {
+   "src": "re-day5",
+   "n": 16
+  },
+  {
+   "src": "re-day5",
+   "n": 17
+  },
+  {
+   "src": "re-day5",
+   "n": 18
+  },
+  {
+   "src": "re-day5",
+   "n": 19
+  },
+  {
+   "src": "re-day5",
+   "n": 20
+  },
+  {
+   "src": "re-day5",
+   "n": 21
+  },
+  {
+   "src": "re-day5",
+   "n": 22
+  },
+  {
+   "src": "re-day5",
+   "n": 23
+  },
+  {
+   "src": "re-day5",
+   "n": 24
+  },
+  {
+   "src": "re-day5",
+   "n": 25
+  },
+  {
+   "src": "re-day5",
+   "n": 26
+  },
+  {
+   "src": "re-day5",
+   "n": 27
+  },
+  {
+   "src": "re-day5",
+   "n": 28
+  },
+  {
+   "src": "re-day5",
+   "n": 29
+  },
+  {
+   "src": "re-day5",
+   "n": 30
+  },
+  {
+   "src": "re-day5",
+   "n": 31
+  },
+  {
+   "src": "re-day5",
+   "n": 32
+  },
+  {
+   "src": "re-day5",
+   "n": 33
+  },
+  {
+   "src": "re-day5",
+   "n": 34
+  },
+  {
+   "src": "re-day5",
+   "n": 35
+  },
+  {
+   "src": "re-day5",
+   "n": 36
+  },
+  {
+   "src": "re-day5",
+   "n": 37
+  },
+  {
+   "src": "re-day5",
+   "n": 38
+  },
+  {
+   "src": "re-day5",
+   "n": 39
+  },
+  {
+   "src": "re-day5",
+   "n": 40
+  },
+  {
+   "src": "re-day5",
+   "n": 41
+  },
+  {
+   "src": "re-day5",
+   "n": 42
+  },
+  {
+   "src": "re-day5",
+   "n": 43
+  },
+  {
+   "src": "re-day5",
+   "n": 44
+  },
+  {
+   "src": "re-day5",
+   "n": 45
+  },
+  {
+   "src": "re-day5",
+   "n": 46
+  },
+  {
+   "src": "re-day5",
+   "n": 47
+  },
+  {
+   "src": "re-day5",
+   "n": 48
+  },
+  {
+   "src": "re-day5",
+   "n": 49
+  },
+  {
+   "src": "re-day5",
+   "n": 50
+  },
+  {
+   "src": "re-day5",
+   "n": 51
+  },
+  {
+   "src": "re-day5",
+   "n": 52
+  },
+  {
+   "src": "re-day5",
+   "n": 53
+  },
+  {
+   "src": "re-day5",
+   "n": 54
+  },
+  {
+   "src": "re-day5",
+   "n": 55
+  },
+  {
+   "src": "re-day5",
+   "n": 56
+  },
+  {
+   "src": "re-day5",
+   "n": 57
+  },
+  {
+   "src": "re-day5",
+   "n": 58
+  },
+  {
+   "src": "re-day5",
+   "n": 59
+  },
+  {
+   "src": "re-day5",
+   "n": 60
+  },
+  {
+   "src": "re-day5",
+   "n": 61
+  },
+  {
+   "src": "re-day5",
+   "n": 62
+  },
+  {
+   "src": "re-day5",
+   "n": 63
+  },
+  {
+   "src": "re-day5",
+   "n": 64
+  },
+  {
+   "src": "re-day5",
+   "n": 65
+  },
+  {
+   "src": "re-day5",
+   "n": 66
+  },
+  {
+   "src": "re-day5",
+   "n": 67
+  },
+  {
+   "src": "re-day5",
+   "n": 68
+  },
+  {
+   "src": "re-day5",
+   "n": 69
+  },
+  {
+   "src": "re-day5",
+   "n": 70
+  },
+  {
+   "src": "re-day5",
+   "n": 71
+  },
+  {
+   "src": "re-day5",
+   "n": 72
+  },
+  {
+   "src": "re-day5",
+   "n": 73
+  },
+  {
+   "src": "re-day5",
+   "n": 74
+  },
+  {
+   "src": "re-day5",
+   "n": 75
+  },
+  {
+   "src": "re-day5",
+   "n": 76
+  },
+  {
+   "src": "re-day5",
+   "n": 77
+  },
+  {
+   "src": "re-day5",
+   "n": 78
+  },
+  {
+   "src": "re-day5",
+   "n": 79
+  },
+  {
+   "src": "re-day5",
+   "n": 80
+  },
+  {
+   "src": "re-day5",
+   "n": 81
+  },
+  {
+   "src": "re-day5",
+   "n": 82
+  },
+  {
+   "src": "re-day5",
+   "n": 83
+  },
+  {
+   "src": "re-day5",
+   "n": 84
+  },
+  {
+   "src": "re-day5",
+   "n": 85
+  },
+  {
+   "src": "re-day5",
+   "n": 86
+  },
+  {
+   "src": "re-day5",
+   "n": 87
+  },
+  {
+   "src": "re-day5",
+   "n": 88
+  },
+  {
+   "src": "re-day5",
+   "n": 89
+  },
+  {
+   "src": "re-day5",
+   "n": 90
+  },
+  {
+   "src": "re-day5",
+   "n": 91
+  },
+  {
+   "src": "re-day5",
+   "n": 92
+  },
+  {
+   "src": "re-day5",
+   "n": 93
+  },
+  {
+   "src": "re-day5",
+   "n": 94
+  },
+  {
+   "src": "re-day5",
+   "n": 95
+  },
+  {
+   "src": "re-day5",
+   "n": 96
+  },
+  {
+   "src": "re-day5",
+   "n": 97
+  },
+  {
+   "src": "re-day5",
+   "n": 98
+  },
+  {
+   "src": "re-day5",
+   "n": 99
+  },
+  {
+   "src": "re-day5",
+   "n": 100
+  },
+  {
+   "src": "re-day5",
+   "n": 101
+  },
+  {
+   "src": "re-day5",
+   "n": 102
+  }
+ ],
+ "titles": [
+  "Real Estate Law - Training Day 5",
+  "Post-Closing Tasks & Real Estate Disputes",
+  "Objectives",
+  "Training Agenda",
+  "01 - Post-Closing File Management",
+  "Purpose",
+  "Recording Confirmations and Certified Copies",
+  "Track the Recording Process",
+  "Verify Recording Details",
+  "Obtain Certified Copies",
+  "Sample Tracking",
+  "Update the Client File",
+  "Sample Labelling",
+  "Track Unrecorded Items",
+  "Best Practice - Recording Tracker",
+  "Best Practice - Sample Recording Tracker",
+  "Finalizing and Archiving Case Files",
+  "Organize and Label Documents",
+  "Folder Structure",
+  "Digital Archiving",
+  "Sample Digital Archiving",
+  "01 - Contract Documents",
+  "02 - Title & Escrow",
+  "03 - Closing Documents",
+  "04 - Recorded Instruments",
+  "05 - Communications & Notes",
+  "06 - Post-Closing & Follow-Up",
+  "Tips for Use",
+  "File Closure Confirmation",
+  "What Is a Closing Statement Form?",
+  "Closing Statement Form",
+  "Closing Summary Sheet - Sample",
+  "Parties Involved",
+  "Document Checklist",
+  "Sample Post-Closing File Checklist",
+  "Recording & Document Verification",
+  "Title & Escrow Checklist",
+  "Funds & Accounting Checklist",
+  "Digital & Physical File Archiving",
+  "Create a Logical Folder Structure",
+  "Digital Archiving",
+  "File Closure Confirmation",
+  "Best Practice Tip",
+  "Client Communications and Final Summaries",
+  "Client Closing Package",
+  "a. Recorded Documents",
+  "b. Title & Insurance",
+  "c. Settlement & Financials",
+  "d. Property & Warranty Information",
+  "e. Communications & Reference",
+  "Send a Professional Summary Email",
+  "Maintain a Communication Log",
+  "Example Client Closing Summary Email",
+  "VA Takeaway",
+  "02 - Introduction to Real Estate Disputes",
+  "Purpose",
+  "What Are Real Estate Disputes?",
+  "Common Parties Involved",
+  "A. Breach of Real Estate Contract",
+  "Title Disputes",
+  "Landlord-Tenant Disputes",
+  "Construction & Development Disputes",
+  "Dispute Breakdown",
+  "Zoning and Land Use Conflicts",
+  "Boundary and Access Examples",
+  "HOA (Homeowners Association) Disputes",
+  "Legal Foundations and Relevant Laws",
+  "Key Documents in Disputes",
+  "Dispute Resolution Methods - Negotiation and Mediation",
+  "Arbitration and Litigation",
+  "Litigation Process Overview",
+  "Trial, Judgment and Appeals",
+  "Preventing Real Estate Disputes",
+  "Conclusion - Key Takeaways",
+  "03 - VA's Role in Disputes",
+  "Overview",
+  "Collect Relevant Documents (1-2)",
+  "Collect Relevant Documents (3-4)",
+  "Organize by Type and Date",
+  "Maintain Version Control",
+  "Dispute Tracker",
+  "Tracker Status",
+  "Sample Dispute Tracker",
+  "Communication Support",
+  "Filing & Court Support",
+  "Sample Tasks",
+  "Sample Master Filing Checklist Layout",
+  "Data Preparation & Summaries",
+  "Sample Case Summary Table",
+  "Data Preparation - Visual Aids",
+  "Timeline Chart - Contract Deadlines / Payments",
+  "Encumbrance Table and Boundary Diagram",
+  "VA Best Practices in Disputes",
+  "Tools and Templates for VA Support",
+  "Organize Digital Files by Category",
+  "Dispute Tracker Spreadsheet",
+  "Summary Sheet Template",
+  "VA Checklist",
+  "VA Workflow for a Dispute (Steps 1-3)",
+  "VA Workflow for a Dispute (Steps 4-6)",
+  "Key Takeaways",
+  "Thank You"
+ ],
+ "handouts": {
+  "re-day5": "/handouts/re-day5.pdf"
+ },
+ "updates": {
+  "7": {
+   "kind": "Error corrected",
+   "title": "Recording gives notice and priority; it does not create title",
+   "text": "In California the deed and deed of trust are recorded with the County Recorder (in Los Angeles, the Registrar-Recorder/County Clerk), not a city office. Title passes when a valid deed is delivered; recording gives constructive notice to everyone and protects the buyer and lender against later purchasers and encumbrancers, since an unrecorded conveyance is void against a later good-faith buyer who records first. The slide now says the documents are recorded with the County Recorder to give constructive notice and set priority.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1213 (recording as constructive notice)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1213"
+    },
+    {
+     "t": "Cal. Civil Code 1214 (unrecorded conveyances)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1214"
+    },
+    {
+     "t": "LA County RR/CC: Recording requirements",
+     "u": "https://lavote.gov/home/recorder/property-document-recording/recording-requirements"
+    }
+   ]
+  },
+  "10": {
+   "kind": "Context added",
+   "title": "Certified copies come from the County Recorder",
+   "text": "Only the County Recorder can issue a certified copy of a recorded document; the Los Angeles County Registrar-Recorder/County Clerk charges a per-page fee and accepts requests in person, by mail or online. A title or escrow company usually sends a conformed copy (stamped with the document number and recording date), which is good proof of recording for the file but is not a certified copy. The slide now makes this distinction.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "LA County RR/CC: Recording and copy fees",
+     "u": "https://lavote.gov/home/records/property-document-recording/fees"
+    },
+    {
+     "t": "LA County RR/CC: Real estate records request",
+     "u": "https://lavote.gov/home/records/real-estate-records/real-estate-records-request"
+    }
+   ]
+  },
+  "18": {
+   "kind": "Rule updated",
+   "title": "The HUD-1 no longer applies to most home loans",
+   "text": "Since October 3, 2015, the TILA-RESPA Integrated Disclosure (TRID) rule has replaced the HUD-1 Settlement Statement with the Closing Disclosure for most closed-end consumer mortgage loans; the HUD-1 is now used mainly for reverse mortgages. A current closing file holds the Closing Disclosure and the escrow company's settlement statement (often in ALTA format). The slide now lists an 'ALTA / Escrow Settlement Statement'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "CFPB: TILA-RESPA integrated disclosures",
+     "u": "https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/"
+    },
+    {
+     "t": "12 CFR 1026.38 (Closing Disclosure content)",
+     "u": "https://www.consumerfinance.gov/rules-policy/regulations/1026/38/"
+    }
+   ]
+  },
+  "34": {
+   "kind": "Error corrected",
+   "title": "California files show a grant deed and a recorded deed of trust",
+   "text": "California residential sales are normally made by grant deed, which carries the limited implied covenants of Civil Code 1113; warranty deeds are rarely used. The lender's security instrument is a deed of trust, which is recorded; the promissory note is never recorded and stays with the lender. The checklist now reads 'Grant Deed, CA' and 'Deed of Trust'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1113 (implied covenants in a grant)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1113"
+    },
+    {
+     "t": "Cal. Civil Code 2924 (deeds of trust and mortgages)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2924"
+    }
+   ]
+  },
+  "50": {
+   "kind": "Error corrected",
+   "title": "California has a homeowners' exemption, not a homestead tax exemption",
+   "text": "The property tax benefit a new California owner-occupant claims is the homeowners' exemption: a $7,000 reduction in assessed value for a principal residence, claimed on form BOE-266 with the County Assessor. A new owner must file even if the seller had it; file by February 15 for the full exemption that year. A 'homestead' in California is a separate protection of home equity from creditors. New owners should also expect a supplemental tax bill after the purchase is reassessed. The slide now says 'homeowners' exemption'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "LA County Assessor: Homeowners' Exemption",
+     "u": "https://assessor.lacounty.gov/exemptions/homeowners-exemption"
+    },
+    {
+     "t": "CA Board of Equalization: Homeowners' Exemption",
+     "u": "https://www.boe.ca.gov/proptaxes/homeowners_exemption.htm"
+    }
+   ]
+  },
+  "60": {
+   "kind": "Context added",
+   "title": "California adverse possession requires paying the property taxes",
+   "text": "In California a person can acquire title by adverse possession only after five years of open, notorious, continuous and hostile possession under a claim of right or color of title, and only if they paid all state, county and city taxes levied on the land during those five years (CCP 318, 321-325). Because neighbors rarely pay taxes on a strip of someone else's lot, boundary claims are more often brought as prescriptive easement, encroachment or quiet title claims (CCP 760.010 and following). A short note was added to the slide.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Code of Civil Procedure 325",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=325"
+    },
+    {
+     "t": "Cal. Code of Civil Procedure 760.020 (quiet title complaint)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=760.020"
+    }
+   ]
+  },
+  "61": {
+   "kind": "Context added",
+   "title": "California tenancies are governed by state law as well as local rules",
+   "text": "California landlord-tenant disputes are governed by the lease and by state law, including Civil Code 1940 and following, the Tenant Protection Act (Civil Code 1946.2 just-cause rules and 1947.12 rent cap) and the security deposit statute (Civil Code 1950.5, capped at one month's rent for most landlords since July 1, 2024), plus local ordinances such as the Los Angeles Rent Stabilization Ordinance. The slide now says 'state and local tenancy laws'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1946.2 (Tenant Protection Act just cause)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1946.2"
+    },
+    {
+     "t": "Cal. Civil Code 1950.5 (security deposits)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.5"
+    }
+   ]
+  },
+  "71": {
+   "kind": "Context added",
+   "title": "California response deadline and the lis pendens",
+   "text": "After a summons and complaint are served in a California civil case, the defendant generally has 30 days to respond (CCP 412.20); if the last day falls on a weekend or court holiday it moves to the next court day (CCP 12, 12a). When the action affects title to or possession of real property, the attorney may record a lis pendens (CCP 405.20); it must be signed by the attorney of record, mailed by registered or certified mail to the adverse parties and owners of record before recording, and filed with the court immediately after recording, or it is void (CCP 405.21-405.23). A short note was added to the slide.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Code of Civil Procedure 412.20",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=412.20"
+    },
+    {
+     "t": "Cal. Code of Civil Procedure 405.20",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=405.20"
+    },
+    {
+     "t": "Cal. Code of Civil Procedure 405.22",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=405.22"
+    }
+   ]
+  },
+  "87": {
+   "kind": "Context added",
+   "title": "A California eviction is an unlawful detainer complaint",
+   "text": "In California an eviction is filed as an unlawful detainer complaint, not a petition, usually after the proper written notice (for example a 3-day notice to pay rent or quit under CCP 1161). Since January 1, 2025 (AB 2347) the tenant has 10 court days after service to respond, so these deadlines should be tracked in court days. The sample checklist now reads 'Unlawful Detainer Complaint'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Eviction (tenant)",
+     "u": "https://selfhelp.courts.ca.gov/eviction-tenant"
+    },
+    {
+     "t": "Cal. Code of Civil Procedure 1167 (response time)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1167"
+    }
+   ]
+  }
+ }
+}
