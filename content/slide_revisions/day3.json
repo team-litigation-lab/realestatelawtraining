@@ -1,0 +1,133 @@
+{
+ "day": 3,
+ "slides": [
+  {
+   "day": 3,
+   "n": 9,
+   "patches": [
+    {
+     "x": 62,
+     "y": 770,
+     "w": 420,
+     "h": 240,
+     "style": "font-family:'Poppins',sans-serif;font-weight:500;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.55);justify-content:flex-start;font-size:27px;line-height:1.25;",
+     "html": "<div><span style=\"color:#f0883e;font-weight:700\">California note:</span> these samples use Florida, Texas and South Carolina law. Our California deals use C.A.R. forms and a grant deed.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 19,
+   "patches": [
+    {
+     "x": 750,
+     "y": 780,
+     "w": 1120,
+     "h": 150,
+     "style": "font-family:'Poppins',sans-serif;font-weight:500;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.55);justify-content:flex-start;font-size:30px;line-height:1.25;",
+     "html": "<div><span style=\"color:#f0883e;font-weight:700\">California:</span> for a 1&ndash;4 unit home the buyer will live in, the seller may keep no more than 3% of the price, and the clause must be separately initialed (Civ. Code 1675).</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 33,
+   "patches": [
+    {
+     "x": 662,
+     "y": 795,
+     "w": 1200,
+     "h": 150,
+     "style": "font-family:'Poppins',sans-serif;font-weight:500;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.55);justify-content:flex-start;font-size:30px;line-height:1.25;",
+     "html": "<div><span style=\"color:#f0883e;font-weight:700\">Note:</span> commissions are not set by law and are fully negotiable. Since 2025, California requires a written buyer-broker agreement (Civ. Code 1670.50).</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 37,
+   "patches": [
+    {
+     "x": 662,
+     "y": 650,
+     "w": 1210,
+     "h": 230,
+     "style": "font-family:'Poppins',sans-serif;font-weight:500;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.55);justify-content:flex-start;font-size:30px;line-height:1.25;",
+     "html": "<div><span style=\"color:#f0883e;font-weight:700\">Note:</span> federal law now says &ldquo;disability.&rdquo; California (Gov. Code 12955) protects more classes, including ancestry, marital status, sexual orientation, gender identity, age, veteran status and source of income.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 45,
+   "patches": [
+    {
+     "x": 672,
+     "y": 812,
+     "w": 1210,
+     "h": 150,
+     "style": "font-family:'Poppins',sans-serif;font-weight:500;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.55);justify-content:flex-start;font-size:30px;line-height:1.25;",
+     "html": "<div><span style=\"color:#f0883e;font-weight:700\">California:</span> return the deposit with an itemized statement within 21 days of move-out; most deposits are capped at one month&rsquo;s rent (Civ. Code 1950.5).</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 51,
+   "patches": [
+    {
+     "x": 668,
+     "y": 440,
+     "w": 1090,
+     "h": 72,
+     "bg": "#4b4047",
+     "style": "background-image:url(data:image/webp;base64,UklGRr4BAABXRUJQVlA4ILIBAABQDwCdASohAiQAPp1Kn004r6aloVQJ0xATiWlJAlQdfdsfCzBaH+T9ABeHIju0UV9Q8sL2XdMLIjevYlV0C2sAIbIsi874/M5o7d9SMP15wwjBYkflutlcf1kQRnM3Hv3X4AMi+dmrPDWzIkq4vZiPTSzNfoWyO9ciPQDXOwZnuSw5QAD+76fwfLfGmOzGufRiwlFOqV6akLTNgNnxZcX/HNtiSt4DUq9rqgemgJ5IySlzKuJ0EOVTPsGvrnxKk291krC2NQVWUqKRF2wrRxqckXO4Q9eusGm45twjN5WA042PyGNzYOC7NLObK8bk2KAAGApQ15i98q9VYVXnJoiZ/SvzMNmIJ1rF5n5BXa+q1MEZeCPmHJ7H5Q4whiFUXuJAnD3eLYO+mp9v2RTab5+1wkKC8GtUM5naobtWHb49TB4daH0XGEOJEVgqlgphaGulSmUm7THlxNklXxa4HQUcDPbXKui9wwAA53MZNeJTK2+PYjQI0NUP9/m14OsIeTV9EeCw8IuguR7SDo0O+8DPTVqHPIGfJYtITADSP5ynRF4H9xVdzEsYJt9dVSh3PgAAAA==);background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;font-size:43px;letter-spacing:-0.3px;line-height:1;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:center;padding-left:6px",
+     "html": "<div>Landlord may serve a 3-day notice to pay or quit,</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 87,
+   "patches": [
+    {
+     "x": 690,
+     "y": 790,
+     "w": 1170,
+     "h": 170,
+     "style": "font-family:'Poppins',sans-serif;font-weight:500;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.55);justify-content:flex-start;font-size:30px;line-height:1.25;",
+     "html": "<div><span style=\"color:#f0883e;font-weight:700\">California:</span> a contract to sell real property, or a lease over one year, must be in writing and signed by the party to be bound (Civ. Code 1624).</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 116,
+   "patches": [
+    {
+     "x": 680,
+     "y": 815,
+     "w": 1200,
+     "h": 150,
+     "style": "font-family:'Poppins',sans-serif;font-weight:500;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.55);justify-content:flex-start;font-size:30px;line-height:1.25;",
+     "html": "<div><span style=\"color:#f0883e;font-weight:700\">Note:</span> e-signatures are valid for the contract (Civ. Code 1633.7), but a deed or deed of trust to be recorded still needs a notary acknowledgment.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 122,
+   "patches": [
+    {
+     "x": 666,
+     "y": 496,
+     "w": 1226,
+     "h": 62,
+     "bg": "#4a3e46",
+     "style": "background-image:url(data:image/webp;base64,UklGRugBAABXRUJQVlA4INwBAACwEQCdASplAh8APp1GnkwlozAoJXFKsgATiWlJAlQdfdn94Jyo96ku4uiFID5Akv026wRh4lxqv3RwzAlG/pAx5N2iciWfTLxc2b2NHjL5FRsTLVtOnMLzaodBGGNtagK2e2QD/DMH8Ga1+Of4T32D67uqs72q9JAzpwOmGGui6x6FIDqJddQ7iuPkvRtOb0QA9nIOpvAA/u5M31sDyCmwMuF6JAM+nXrBoXAmwGtOsuVBBDBKr8vpGvHSZ5kXSlnJ3UeSHkDZyNjB0S/pULd/s1Vf0rOBwmR0iczmP1mjq4GHRaA0Cb7AagtgygemAXYd1b9EjFnbxiOx7eS2Jr8hXKD5LiIg4ouwdNND+gcARl4A6hJE/VfL2qfQwJiIKa4p7lbLUWOPWdUbHIaPTy2VK3gH94wXJTmtTIu9tQZ78WlR2n/G57/79qWzsFWJ2VC9iThQiiCU4BTE1EIFWrF9N8Phv6EoFsv+IY1AsjTZmc7WqqXuOlYhWjktB5htvDqGVofti1+J+tSM1ZNUhV3watcp5OuE+49WjP2mKd0GLu4PMKJEAOO6P2PbbTmm8keqXxx30kr25rbDtws9wz8gZ2+NVOF05N/ZEqgQldKBL5nVmemBVyq62AAAAA==);background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;font-size:44px;letter-spacing:-0.3px;line-height:1;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:center;padding:0 8px 0 4px;text-align:justify;text-align-last:justify",
+     "html": "<div>Follow privacy laws (CCPA/CPRA, GDPR) and record</div>"
+    }
+   ]
+  }
+ ]
+}
