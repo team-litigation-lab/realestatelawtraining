@@ -1,0 +1,1670 @@
+{
+ "day": 2,
+ "title": "Title Search, Due Diligence, and Property Research",
+ "subtitle": "How a real estate legal assistant supports title and due diligence work: what title is, the liens, encumbrances, easements and chain-of-title problems a search uncovers, title insurance and preliminary reports, zoning, permit, environmental, tax and HOA review, and how to request, track, organize and summarize property research for attorney review.",
+ "objective": "Title work ensures clear ownership and uncovers issues affecting property transfer. It involves searching records, coordinating with title companies and surveyors, and preparing concise summaries for attorney review.",
+ "learningOutcomes": [
+  "Explain what title is and what a title search verifies before a property transfer",
+  "Identify liens, encumbrances, easements and chain-of-title gaps in a preliminary title report",
+  "Distinguish title insurance from a preliminary report, and an owner's policy from a lender's policy",
+  "Carry out due diligence checks on zoning, permits, environmental hazards, property taxes and HOA obligations",
+  "Request, track, name and file title reports and related records so nothing is missing before closing",
+  "Prepare a concise, factual property summary that flags issues for the attorney without giving legal advice"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 4,
+   "summary": "The deck opens with the Day 2 title, the topic of title search, due diligence and property research, the objective and the training agenda.",
+   "keyPoints": [
+    "Objective: title work ensures clear ownership and uncovers issues affecting a property transfer.",
+    "The work involves searching records, coordinating with title companies and surveyors, and preparing concise summaries for attorney review.",
+    "Agenda: Title Examination Basics; Title Insurance and Reports; Due Diligence Tasks; VA's Role in Property Research."
+   ]
+  },
+  {
+   "title": "Title Examination Basics",
+   "start": 5,
+   "end": 9,
+   "summary": "Title is the legal right to own, use and transfer property. A title search investigates public records to confirm who owns the property and whether debts, restrictions or claims attach to it, so the buyer receives clear title.",
+   "keyPoints": [
+    "Title establishes ownership and the owner's right to sell, lease or transfer the property.",
+    "A buyer must receive clear title: no hidden claims, debts or disputes attached.",
+    "Title searches verify who legally owns the property and whether any debts, restrictions or claims exist.",
+    "Legal assistants retrieve and review deeds, deeds of trust, tax records and court filings, and flag issues for attorney review."
+   ]
+  },
+  {
+   "title": "Common Title Issues to Identify",
+   "start": 10,
+   "end": 17,
+   "summary": "The main problems a search turns up are liens (deeds of trust, tax liens, mechanics liens), encumbrances such as deed restrictions and HOA covenants, easements that let others use part of the property, and gaps or defects in the chain of title.",
+   "keyPoints": [
+    "A lien is a legal claim on property that secures a debt; a property usually cannot be sold or refinanced until liens are satisfied.",
+    "In California most home loans are secured by deeds of trust; a paid loan is cleared by a recorded full reconveyance.",
+    "Mechanics liens are recorded by contractors, suppliers or workers for unpaid work and have strict recording and enforcement deadlines.",
+    "Encumbrances (deed restrictions, HOA covenants) can reduce value or limit use; easements give others permanent use rights, such as utility lines or a shared driveway.",
+    "The chain of title is the ownership history; gaps, disputes or fraudulent transfers can invalidate a transfer."
+   ]
+  },
+  {
+   "title": "Legal Assistant's Role in Title Examination",
+   "start": 18,
+   "end": 20,
+   "summary": "The legal assistant retrieves deeds and official records, organizes findings into a title summary report, contacts title companies, surveyors and clerks about unclear records, and prepares concise notes for the attorney.",
+   "keyPoints": [
+    "Retrieve deeds and official records from the county recorder or online databases.",
+    "Organize findings into a title summary: address, current owner, chain of title, liens, encumbrances and easements.",
+    "All findings require attorney confirmation before closing.",
+    "Title searches protect buyers and lenders by confirming clear ownership."
+   ]
+  },
+  {
+   "title": "Title Insurance",
+   "start": 21,
+   "end": 29,
+   "summary": "Title insurance protects against loss from title defects that already exist at the policy date, such as record errors, unknown heirs, forgery and undisclosed liens. Lenders require a lender's policy; an owner's policy protects the buyer's equity. The premium is paid once, at closing.",
+   "keyPoints": [
+    "Title insurance covers past defects and undiscovered claims, not future events.",
+    "Covered examples: errors in public records, undisclosed heirs, fraud or forgery in earlier transfers, unknown liens or encumbrances.",
+    "A lender's policy protects the lender and is usually required for financing; an owner's policy protects the owner's equity and rights.",
+    "The premium is a one-time payment at closing; before issuing a policy the title company examines the records and often clears defects."
+   ]
+  },
+  {
+   "title": "Title Reports",
+   "start": 30,
+   "end": 39,
+   "summary": "A title report summarizes a property's legal status: ownership history, liens and deeds of trust, easements and encumbrances, and restrictions on use. In California the preliminary report is an offer to insure on stated terms, not a guarantee of title.",
+   "keyPoints": [
+    "In California a preliminary report is an offer to issue title insurance, not an abstract of title or a guarantee (Ins. Code 12340.11).",
+    "Ownership history (chain of title) shows how title passed and confirms the seller's right to sell.",
+    "The report lists liens, deeds of trust, tax liens and mechanics liens that must be addressed before closing.",
+    "It notes easements and encumbrances, and restrictions such as zoning, deed restrictions and HOA covenants.",
+    "Attorneys use it to advise and negotiate; buyers and lenders use it to avoid hidden obligations."
+   ]
+  },
+  {
+   "title": "Legal Assistant's Role with Title Reports",
+   "start": 40,
+   "end": 45,
+   "summary": "The legal assistant makes sure preliminary and final reports arrive on time, files them in the client folder under a consistent naming convention, keeps a checklist of title documents, and prepares short summaries with notes for the attorney.",
+   "keyPoints": [
+    "Track deadlines for preliminary and final reports and follow up promptly with the title company.",
+    "Save digital (and, if required, physical) copies in the client's case folder.",
+    "Use a standard file name such as Client_Property_DocumentType_Date.pdf.",
+    "Keep a checklist so the file is complete and audit-ready; add notes for the attorney such as 'confirm payoff before closing'."
+   ]
+  },
+  {
+   "title": "Due Diligence: Purpose and the Legal Assistant's Role",
+   "start": 46,
+   "end": 54,
+   "summary": "Due diligence verifies the property's legal, financial and regulatory status before the sale so buyers, lenders and attorneys see the risks before closing. The legal assistant gathers documents, organizes the file, tracks contingency deadlines and flags red flags for the attorney.",
+   "keyPoints": [
+    "Buyers learn exactly what they are acquiring, including debts, restrictions and defects.",
+    "Lenders confirm valid collateral; attorneys get a foundation for advice and contract terms.",
+    "Legal assistants gather deeds, prior title reports, surveys, tax records and HOA rules.",
+    "They track contractual due diligence (contingency) periods and flag missing documents or red flags such as unpaid taxes or zoning concerns."
+   ]
+  },
+  {
+   "title": "Zoning and Permits",
+   "start": 55,
+   "end": 65,
+   "summary": "Zoning review confirms the property's allowed use, density and setbacks; permit review confirms that existing construction was authorized. Unpermitted work, pending zoning changes or conditional approvals can bring fines, demolition or financing and insurance problems. A sample zoning compliance permit illustrates the parts of a permit.",
+   "keyPoints": [
+    "Zoning defines allowed uses and limits on size, density and setbacks.",
+    "Missing or invalid building or occupancy permits may signal unpermitted work.",
+    "Pending zoning changes, variances and conditional use permits can bind the new owner.",
+    "VAs research zoning classifications, obtain permit records, summarize restrictions and code actions, and track seller corrections.",
+    "A permit shows the property, applicant, owner, proposed work, zoning review and conditions of approval."
+   ]
+  },
+  {
+   "title": "Environmental Issues",
+   "start": 66,
+   "end": 73,
+   "summary": "Environmental review looks at flood and natural hazard zones, soil conditions, contamination and hazardous materials, environmental assessments (Phase I and II ESAs) and regulatory restrictions. In California the seller's Natural Hazard Disclosure Statement is a key source.",
+   "keyPoints": [
+    "Special flood hazard areas can require flood insurance and limit construction; check FEMA maps.",
+    "California sellers give a Natural Hazard Disclosure Statement covering flood, fire, earthquake fault and seismic hazard zones (Civ. Code 1103).",
+    "Owners can be liable for contamination cleanup even when it predates their ownership.",
+    "A Phase I ESA screens for contamination, usually for commercial property; a Phase II adds soil and groundwater testing.",
+    "VAs check maps and databases, collect prior reports and summarize disclosures for attorney review."
+   ]
+  },
+  {
+   "title": "Property Tax Review",
+   "start": 74,
+   "end": 81,
+   "summary": "Tax due diligence confirms current and past taxes are paid, checks for tax liens and defaults, reviews assessed value, special assessments and exemptions, and anticipates the buyer's future tax bill. In California a sale triggers Prop. 13 reassessment and supplemental bills.",
+   "keyPoints": [
+    "Confirm current taxes are paid and check prior years for defaults; taxes are prorated at closing.",
+    "In Los Angeles County the installments become delinquent after December 10 and April 10, with a 10% penalty.",
+    "A sale is a change in ownership: the property is reassessed and the buyer receives supplemental tax bills.",
+    "Check special assessments and fees (such as stormwater or Mello-Roos taxes) that will pass to the buyer.",
+    "The homeowners' exemption does not transfer; an owner-occupant buyer files a new claim."
+   ]
+  },
+  {
+   "title": "HOA Requirements",
+   "start": 82,
+   "end": 90,
+   "summary": "HOA review covers mandatory membership and dues, the seller's compliance and delinquencies, CC&R restrictions, governance and disputes, and the association's financial health and reserves. VAs request disclosure packages and track required HOA clearances.",
+   "keyPoints": [
+    "Verify mandatory membership, dues status and upcoming or special assessments.",
+    "Check the seller's account for unpaid dues, fines or violations, which should be resolved before closing.",
+    "CC&Rs can restrict exterior design, fencing, parking, pets and leasing.",
+    "Review budgets, reserves, minutes and litigation for risks of higher dues or special assessments.",
+    "In California the seller provides the Civ. Code 4525 documents; the association must deliver them within 10 days of a request."
+   ]
+  },
+  {
+   "title": "VA's Role in Property Research",
+   "start": 91,
+   "end": 100,
+   "summary": "The VA requests title searches and tracks delivery, organizes title reports and related documents with consistent naming and folders, and prepares concise property summaries that let the attorney focus on legal analysis.",
+   "keyPoints": [
+    "Give the title company the property details, the type of report and the needed-by date; log and follow up.",
+    "Gather deeds, liens, easements, surveys and plats, and title commitments or reports.",
+    "Use ClientName_PropertyAddress_DocumentType_Date naming and subfolders such as /Title Reports/, /Surveys/ and /Liens and Encumbrances/.",
+    "Summaries cover the legal description, liens and encumbrances, zoning and permits, and HOA status, with notes for the attorney."
+   ]
+  },
+  {
+   "title": "Wrap-up",
+   "start": 101,
+   "end": 101,
+   "summary": "The deck closes with a thank-you slide.",
+   "keyPoints": [
+    "Title, insurance and due diligence work all end in a clear, factual summary for the attorney."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Title",
+   "definition": "The legal right to own, use and transfer real property. Title passes by a recorded deed; in California most transfers use a grant deed."
+  },
+  {
+   "term": "Clear (marketable) title",
+   "definition": "Title free of undisclosed liens, claims or defects that would make a reasonable buyer refuse it. Whether title is marketable is a legal judgment for the attorney."
+  },
+  {
+   "term": "Title search",
+   "definition": "A review of public records (recorded documents, tax records, court filings) to confirm who owns a property and what liens, restrictions and claims affect it."
+  },
+  {
+   "term": "Chain of title",
+   "definition": "The sequence of recorded transfers from one owner to the next. A gap, name mismatch or missing document (such as an affidavit of death) can break the chain."
+  },
+  {
+   "term": "Grant deed",
+   "definition": "The standard California deed. Using the word 'grant' implies that the grantor has not already conveyed the property and that it is free of encumbrances made by the grantor, except those disclosed (Civ. Code 1113)."
+  },
+  {
+   "term": "Deed of trust",
+   "definition": "The security instrument used for most California home loans. The borrower (trustor) conveys title to a trustee to secure the debt owed to the lender (beneficiary); it is a lien recorded against the property."
+  },
+  {
+   "term": "Full reconveyance",
+   "definition": "The recorded document by which the trustee releases a deed of trust after the loan is paid off (Civ. Code 2941). It is the California counterpart of a mortgage satisfaction."
+  },
+  {
+   "term": "Lien",
+   "definition": "A legal claim against property that secures payment of a debt, such as a deed of trust, property tax lien, federal tax lien, judgment lien, HOA assessment lien or mechanics lien."
+  },
+  {
+   "term": "Mechanics lien",
+   "definition": "A lien recorded by a contractor, subcontractor, supplier or worker who improved the property and was not paid. In California the claimant must sue to foreclose within 90 days after recording, or the lien becomes unenforceable (Civ. Code 8460)."
+  },
+  {
+   "term": "Abstract of judgment",
+   "definition": "A recorded summary of a money judgment. Once recorded in a county, it creates a judgment lien on the debtor's real property there. Title companies often ask for a Statement of Information to rule out name matches."
+  },
+  {
+   "term": "Encumbrance",
+   "definition": "Any claim, lien, restriction or right of another party that affects a property's title, value or use, such as a lien, easement or CC&R."
+  },
+  {
+   "term": "Easement",
+   "definition": "A right to use part of someone else's land for a specific purpose, such as utility lines or a shared driveway, without owning it. Recorded easements usually run with the land and bind new owners."
+  },
+  {
+   "term": "CC&Rs",
+   "definition": "Covenants, conditions and restrictions: recorded rules that limit how property in a subdivision or common interest development may be used. An HOA enforces them."
+  },
+  {
+   "term": "Preliminary title report",
+   "definition": "A report a California title company issues before closing. It shows the vesting, the exceptions it will not insure (Schedule B) and its requirements. It is an offer to insure, not a guarantee of title (Ins. Code 12340.11)."
+  },
+  {
+   "term": "Owner's policy / lender's policy",
+   "definition": "Title insurance policies issued at closing. The lender's policy protects the lender's lien up to the loan amount; the owner's policy protects the buyer's ownership up to the purchase price. Each is paid for once."
+  },
+  {
+   "term": "Statement of Information",
+   "definition": "A confidential form the buyer and seller give the title company, with identifying details (full name, prior addresses, spouse). It lets the title company rule out judgments and liens against people with similar names."
+  },
+  {
+   "term": "Supplemental assessment",
+   "definition": "Under Prop. 13 a change in ownership resets the property's assessed value to market value. The county then issues supplemental tax bills for the rest of the fiscal year (Rev. & Tax. Code 75 and following)."
+  },
+  {
+   "term": "Homeowners' exemption",
+   "definition": "A $7,000 reduction in assessed value for an owner-occupied principal residence. It does not transfer on sale; the new owner must file a claim (BOE-266)."
+  },
+  {
+   "term": "Natural Hazard Disclosure (NHD) Statement",
+   "definition": "The disclosure a California seller gives the buyer saying whether the property lies in a special flood hazard area, a fire hazard severity zone, an earthquake fault zone or a seismic hazard zone, among others (Civ. Code 1103.2)."
+  },
+  {
+   "term": "Phase I Environmental Site Assessment",
+   "definition": "A records-based environmental screening, usually for commercial property, that looks for signs of contamination. If it finds concerns, a Phase II assessment adds soil and groundwater testing."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Real Estate Law - Training Day 2",
+   "text": "Title slide: 'Day 2, Real Estate Law' with the Legal Support Help logo, an image of house outlines over a rising market graph, and a gavel resting on an open law book."
+  },
+  {
+   "n": 2,
+   "title": "Title Search, Due Diligence, and Property Research",
+   "text": "Deck title: Title Search, Due Diligence, and Property Research, shown over a dim suburban house with a glass office tower and clouds on the right."
+  },
+  {
+   "n": 3,
+   "title": "Objectives",
+   "text": "Objectives: Title work ensures clear ownership and uncovers issues affecting property transfer. It involves searching records, coordinating with title companies and surveyors, and preparing concise summaries for attorney review."
+  },
+  {
+   "n": 4,
+   "title": "Training Agenda",
+   "text": "Training Agenda: 01 Title Examination Basics; 02 Title Insurance and Reports; 03 Due Diligence Tasks; 04 VA's Role in Property Research."
+  },
+  {
+   "n": 5,
+   "title": "01 Title Examination Basics",
+   "text": "Section divider 01: Title Examination Basics, with an image of an old stamped title document on a tablet."
+  },
+  {
+   "n": 6,
+   "title": "What Is a Title?",
+   "text": "A title is the legal right to own, use, and transfer property. Title establishes ownership rights and ensures the owner can sell, lease, or transfer the property."
+  },
+  {
+   "n": 7,
+   "title": "Example",
+   "text": "Example: If a homeowner sells their property, the buyer must receive clear title, meaning no hidden claims, debts, or disputes attached."
+  },
+  {
+   "n": 8,
+   "title": "The Purpose of Title Searches",
+   "text": "Title searches are investigations of public records to verify who legally owns the property and whether there are any debts, restrictions, or claims on the property. The goal is to confirm that the seller has the legal right to transfer ownership without issues."
+  },
+  {
+   "n": 9,
+   "title": "The Purpose of Title Searches",
+   "text": "Practical role of legal assistants: retrieve and review property deeds, mortgages, tax records, and court filings; flag potential title issues for attorney review."
+  },
+  {
+   "n": 10,
+   "title": "Common Title Issues to Identify: Liens",
+   "text": "Liens: A lien is a legal claim on property used to secure a debt. Types of liens: Deed of trust (mortgage): secures repayment of a home loan. Tax lien: imposed by the government for unpaid property, income or other taxes. Mechanic's lien: recorded by contractors, suppliers or workers for unpaid work. Why it matters: a property cannot usually be sold or refinanced until liens are satisfied. (Revised slide.)"
+  },
+  {
+   "n": 11,
+   "title": "Common Title Issues to Identify: Sample Lien Release",
+   "text": "Sample form labelled 'Sample Lien Release' (revised; originally 'Sample Mortgage lien'): a 'Satisfaction or Release of Mortgage, Claim of Lien or Preferred Mortgage' form for a vessel, with blanks for the vessel name, mortgagor, mortgagee or claimant, amount, recording reference, signature and notary acknowledgment."
+  },
+  {
+   "n": 12,
+   "title": "Common Title Issues to Identify: Sample Federal Tax Lien Withdrawal",
+   "text": "Sample form labelled 'Sample Federal Tax Lien Withdrawal' (revised; originally 'Sample Tax lien'): IRS Form 10916(c), Withdrawal of Filed Notice of Federal Tax Lien, showing the kind of tax (1040), tax period, unpaid balance of $21,290.82 and the place of filing (a county Register of Deeds)."
+  },
+  {
+   "n": 13,
+   "title": "Common Title Issues to Identify: Sample Mechanic's Lien",
+   "text": "Sample Mechanic's Lien form: notice that the claimant claims a lien for labor, services, materials or equipment furnished for the improvement of described real property, with blanks for the owner, contract price, first and last days of work and the property description."
+  },
+  {
+   "n": 14,
+   "title": "Common Title Issues to Identify: Encumbrances",
+   "text": "Encumbrances: any claim, restriction, or legal right that affects how the property can be used. Examples: restrictions in a deed (e.g., cannot build commercial structures); covenants from homeowners' associations (HOAs). Why it matters: encumbrances may reduce the property's value or limit its use."
+  },
+  {
+   "n": 15,
+   "title": "Common Title Issues to Identify: Easements",
+   "text": "Easements: a legal right that allows someone else to use part of the property. Examples: utility company rights to access land for power lines; shared driveway agreements. Why it matters: buyers must know if others have permanent usage rights."
+  },
+  {
+   "n": 16,
+   "title": "Common Title Issues to Identify: Easements",
+   "text": "Easements (repeated slide): a legal right that allows someone else to use part of the property, such as utility company rights to access land for power lines or shared driveway agreements. Why it matters: buyers must know if others have permanent usage rights."
+  },
+  {
+   "n": 17,
+   "title": "Common Title Issues to Identify: Chain of Title",
+   "text": "Chain of Title: a historical record of who has owned the property over time. It ensures there are no gaps, disputes, or fraudulent transfers. Why it matters: breaks in the chain of title can invalidate ownership transfers."
+  },
+  {
+   "n": 18,
+   "title": "VA/Legal Assistant's Role in Title Examination",
+   "text": "Retrieve property deeds and official records from county offices or online databases. Organize findings into a title summary report. Communicate with title companies, surveyors, and clerks to clarify unclear records. Prepare concise notes for attorney review."
+  },
+  {
+   "n": 19,
+   "title": "Sample Title Summary Report (Template)",
+   "text": "Property Address: 123 Main St., Los Angeles, CA. Current Owner: John and Jane Doe. Chain of Title: Clear (last 3 transfers documented). Liens Found: $15,000 deed of trust (First Coastal Bank). Encumbrances: HOA restriction on fencing. Easements: Utility company easement (rear property line). Notes: All findings require attorney confirmation before closing. (Revised slide; the original sample used an Austin, Texas address and a 'mortgage lien'.)"
+  },
+  {
+   "n": 20,
+   "title": "Key Takeaways",
+   "text": "Title represents legal ownership and the right to transfer property. Title searches protect buyers and lenders by ensuring clear ownership. Legal assistants play a crucial role in identifying liens, encumbrances, easements, and chain of title issues. Findings must be organized into clear, concise reports for attorney review."
+  },
+  {
+   "n": 21,
+   "title": "02 Title Insurance and Reports",
+   "text": "Section divider 02: Title Insurance and Reports, with an image of a rolled 'Title Insurance Policy' document and icons of a house, furniture and parking."
+  },
+  {
+   "n": 22,
+   "title": "What is Title Insurance?",
+   "text": "Title insurance protects buyers and lenders from financial losses due to past title defects or undiscovered claims, safeguarding ownership against prior issues rather than future risks."
+  },
+  {
+   "n": 23,
+   "title": "Coverage Examples: Errors in Public Records",
+   "text": "1. Errors in public records: Mistakes or omissions in county records, such as incorrect property descriptions, misspelled names, or misfiled documents, can create disputes over ownership. Title insurance covers losses stemming from these errors."
+  },
+  {
+   "n": 24,
+   "title": "Coverage Examples: Undisclosed Heirs Claiming Ownership",
+   "text": "2. Undisclosed heirs claiming ownership: Sometimes, after a property transfer, a previously unknown family member may surface claiming a right to the property. Title insurance protects the owner and lender from the financial impact of such claims."
+  },
+  {
+   "n": 25,
+   "title": "Coverage Examples: Fraud or Forgery in Previous Transfers",
+   "text": "3. Fraud or forgery in previous transfers: If a prior deed or mortgage involved fraud, forgery, or unauthorized signatures, it could invalidate the transfer and threaten ownership. Title insurance provides legal defense and financial coverage in these situations."
+  },
+  {
+   "n": 26,
+   "title": "Coverage Examples: Sample Forgeries",
+   "text": "Sample: a table of signatures in four columns: Genuine; Skilled forgery; Unskilled forgery; Random forgery, showing how forged signatures compare with a genuine one."
+  },
+  {
+   "n": 27,
+   "title": "Coverage Examples: Unknown Liens or Encumbrances",
+   "text": "4. Unknown liens or encumbrances: Liens, such as unpaid taxes, contractor bills, or judgments against prior owners, can attach to the property. Title insurance covers losses or legal costs if these undisclosed obligations surface after purchase."
+  },
+  {
+   "n": 28,
+   "title": "Additional Notes: Lender vs. Owner Coverage",
+   "text": "Lender vs. Owner Coverage: Lender's Policy: protects the lender's investment in the property (usually required for mortgage financing). Owner's Policy: protects the homeowner's equity and rights in the property."
+  },
+  {
+   "n": 29,
+   "title": "Additional Notes",
+   "text": "One-Time Premium: paid at closing; coverage lasts as long as the insured owns the property. Title Search Role: before issuing a policy, the title company examines records to uncover potential defects and often resolves them before closing."
+  },
+  {
+   "n": 30,
+   "title": "What is a Title Report?",
+   "text": "A title report is a formal document prepared by a title company that provides a detailed summary of the legal status of a property. It is an essential tool used by buyers, lenders, and attorneys to ensure the property can be safely transferred without unexpected claims or restrictions. In California: a preliminary report is an offer to issue title insurance, not a guarantee or abstract of title (Ins. Code 12340.11). (Revised slide.)"
+  },
+  {
+   "n": 31,
+   "title": "Key Components of a Title Report: Ownership History",
+   "text": "1. Ownership history (chain of title): lists all previous owners of the property and how ownership was transferred over time. Confirms that the current seller has the legal right to sell the property."
+  },
+  {
+   "n": 32,
+   "title": "Key Components of a Title Report: What Is the Chain of Title?",
+   "text": "Image 'What is the chain of title?' over a chain: 1. Grant deed from Jane Doe to John Doe dated 10/3/1927. 2. Grant deed from John Doe to John Smith and Regina George dated 7/5/1949. 3. Warranty deed from John Smith and Regina George to Harvey Dent and Gretchen Wieners dated 3/24/1970. 4. Deed to secure debt from Harvey Dent and Gretchen Wieners to the Gotham Metropolis Bank dated 5/16/1977."
+  },
+  {
+   "n": 33,
+   "title": "Key Components of a Title Report: Liens and Mortgages",
+   "text": "2. Liens and mortgages: identifies debts or financial claims against the property, such as mortgages, tax liens, or mechanic's liens. Ensures that any outstanding obligations are addressed before the sale closes."
+  },
+  {
+   "n": 34,
+   "title": "Key Components of a Title Report: Lien and Mortgage Defined",
+   "text": "Definition cards: Lien: a legal right to possess another's property until a debt is repaid or an obligation is met. Mortgage: a loan used to purchase or maintain a home, land, or other types of real estate, secured by the property itself."
+  },
+  {
+   "n": 35,
+   "title": "Key Components of a Title Report: Easements and Encumbrances",
+   "text": "3. Easements and encumbrances: notes rights others may have to use a portion of the property (easements) or restrictions that limit ownership rights (encumbrances). Examples include utility access, shared driveways, or conservation easements."
+  },
+  {
+   "n": 36,
+   "title": "Key Components of a Title Report: Easement and Encumbrance Defined",
+   "text": "Definition cards: Easement: a right that gives one or more people access or certain use rights over a piece of real estate despite not having any ownership interest. Encumbrance: a claim against a property by a party that is not the owner (Investopedia)."
+  },
+  {
+   "n": 37,
+   "title": "Key Components of a Title Report: Restrictions Affecting Use",
+   "text": "4. Restrictions affecting use of the property: highlights zoning rules, deed restrictions, or homeowners association (HOA) covenants that may limit how the property can be used. Helps buyers understand legal limitations before making a purchase."
+  },
+  {
+   "n": 38,
+   "title": "Purpose and Importance: For Attorneys",
+   "text": "For attorneys: provides a complete picture of the property's legal status, allowing them to advise clients, resolve issues, or negotiate remedies before closing."
+  },
+  {
+   "n": 39,
+   "title": "Purpose and Importance: For Buyers and Lenders",
+   "text": "For buyers: offers transparency, helping them avoid unexpected legal or financial obligations after purchase. For lenders: confirms that the property can be used as collateral without hidden claims or liens."
+  },
+  {
+   "n": 40,
+   "title": "Legal Assistant's Role: Ensuring Reports Are Received on Time",
+   "text": "Ensuring reports are received on time: track deadlines for preliminary and final title reports to keep the transaction on schedule. If delayed, promptly follow up with the title company to confirm delivery. Proactive communication helps prevent issues, allows time for review, and ensures discrepancies are resolved before closing."
+  },
+  {
+   "n": 41,
+   "title": "Legal Assistant's Role: Filing and Organization",
+   "text": "Filing and organization: save reports in the client's case folder. Ensure that both digital copies and physical copies (if required) of all title reports are securely stored in the client's case folder for easy access and future reference."
+  },
+  {
+   "n": 42,
+   "title": "Legal Assistant's Role: Naming Conventions",
+   "text": "Use consistent naming conventions: adopt a standardized naming system for all documents, such as 'Doe_123Main_PrelimTitleReport.pdf', so files are easy to identify, retrieve, and track."
+  },
+  {
+   "n": 43,
+   "title": "Legal Assistant's Role: Maintain a Checklist",
+   "text": "Maintain a checklist: keep a comprehensive checklist to confirm that all required title-related documents have been received, properly filed, and organized, helping to prevent missing items and ensuring that the case file remains complete and audit-ready."
+  },
+  {
+   "n": 44,
+   "title": "Legal Assistant's Role: Sample Title Report Summary (Template)",
+   "text": "Sample title report summary (template): an image of a 'Legal Title Report' letter addressed to MahaRERA (an Indian form) listing the documents reviewed (property description, allotment documents, property card extract, 30-year search report) and the opinion that title is clear and marketable. Notes for attorney: confirm payoff of mortgage prior to closing; review HOA restrictions with client."
+  },
+  {
+   "n": 45,
+   "title": "Legal Assistant's Role: Key Takeaways",
+   "text": "Key takeaways: title insurance protects against ownership disputes, while title reports show ownership, liens, and restrictions. Legal assistants track deadlines, spot issues, and prepare clear summaries to help attorneys resolve problems before closing."
+  },
+  {
+   "n": 46,
+   "title": "03 Due Diligence Tasks",
+   "text": "Section divider 03: Due Diligence Tasks, with an image of a man drawing business icons and the words 'Due diligence' on a chalkboard."
+  },
+  {
+   "n": 47,
+   "title": "What is Due Diligence?",
+   "text": "Definition: due diligence verifies key property details and ensures legal, financial, and regulatory compliance before a sale, helping identify and prevent hidden risks that could affect ownership or value."
+  },
+  {
+   "n": 48,
+   "title": "Purpose and Importance: For Buyers",
+   "text": "For buyers: due diligence ensures that the buyer knows exactly what they are acquiring, including any debts, restrictions, or defects attached to the property."
+  },
+  {
+   "n": 49,
+   "title": "Purpose and Importance: For Lenders and Attorneys",
+   "text": "For lenders: it helps confirm that the property provides valid collateral for a loan, free from undisclosed claims. For attorneys: it provides a foundation for advising clients and structuring contracts that minimize risk."
+  },
+  {
+   "n": 50,
+   "title": "Purpose and Importance",
+   "text": "By completing due diligence, all parties gain a clear, accurate picture of potential risks before closing, which helps prevent disputes and costly surprises after the transaction."
+  },
+  {
+   "n": 51,
+   "title": "Role of Legal Assistants in Due Diligence: Gathering Documents",
+   "text": "Legal assistants play a vital role in supporting attorneys during this process by gathering documents: collecting deeds, prior title reports, surveys, tax records, HOA rules, and other relevant paperwork."
+  },
+  {
+   "n": 52,
+   "title": "Role of Legal Assistants in Due Diligence: Organizing Information",
+   "text": "Organizing information: creating well-structured case files (both digital and physical) for efficient review."
+  },
+  {
+   "n": 53,
+   "title": "Role of Legal Assistants in Due Diligence: Tracking Deadlines",
+   "text": "Tracking deadlines: monitoring contractual due diligence periods and ensuring all required documents and inspections are completed on time."
+  },
+  {
+   "n": 54,
+   "title": "Role of Legal Assistants in Due Diligence: Identifying Issues for Review",
+   "text": "Identifying issues for review: flagging missing documents or potential red flags (such as unpaid taxes or zoning concerns) so the attorney can evaluate them."
+  },
+  {
+   "n": 55,
+   "title": "Scope of VA/Legal Assistant Involvement: Zoning and Permits",
+   "text": "Zoning and permits: due diligence includes verifying zoning and land-use compliance. Zoning defines allowed uses (residential, commercial, industrial) and sets limits on building size, density, and setbacks to ensure the property's intended use and avoid costly violations."
+  },
+  {
+   "n": 56,
+   "title": "Scope of VA/Legal Assistant Involvement: Building and Occupancy Permits",
+   "text": "Zoning and permits: review building and occupancy permits to confirm authorized construction and code compliance. Missing or invalid permits may signal unpermitted work, risking fines, demolition, or financing and insurance issues."
+  },
+  {
+   "n": 57,
+   "title": "Scope of VA/Legal Assistant Involvement: Pending Changes and Variances",
+   "text": "Zoning and permits: check for pending zoning changes, variances, or conditional use permits, which may impose restrictions or obligations, like limiting renovations or requiring compliance with local standards, on the new owner."
+  },
+  {
+   "n": 58,
+   "title": "Scope of VA/Legal Assistant Involvement: Addressing Conflicts Early",
+   "text": "Zoning and permits: identifying zoning conflicts, permit issues, or violations early lets attorneys address them before closing, through repairs, seller resolutions, or purchase agreement adjustments, preventing delays, litigation, or restrictions on property use."
+  },
+  {
+   "n": 59,
+   "title": "Scope of VA/Legal Assistant Involvement: How VAs Support Attorneys",
+   "text": "Zoning and permits: VAs can support attorneys by researching zoning classifications online; obtaining building and occupancy permits; summarizing zoning restrictions, code actions, or pending changes; and tracking seller compliance or corrections."
+  },
+  {
+   "n": 60,
+   "title": "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit",
+   "text": "Sample zoning permit: City of Springfield, Department of Planning & Development, Zoning Compliance Permit No. ZP-2025-104, issued October 14, 2025. 1. Property information: 245 Oakwood Avenue, Springfield, IL 62704; Parcel Number 12-08-376-002; Zoning District R-2 (Medium-Density Residential); lot size 9,500 sq. ft."
+  },
+  {
+   "n": 61,
+   "title": "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit (Applicant)",
+   "text": "2. Applicant information: John A. Thompson, 1207 Pine Street, Springfield, IL 62702; phone (217) 555-6210; email johnthompson@buildergroup.com."
+  },
+  {
+   "n": 62,
+   "title": "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit (Owner)",
+   "text": "3. Property owner information: Sarah L. Martinez, 245 Oakwood Avenue, Springfield, IL 62704; phone (217) 555-9821."
+  },
+  {
+   "n": 63,
+   "title": "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit (Proposed Work)",
+   "text": "4. Description of proposed work: project type, new single-family residence construction; construction of a two-story, 2,400 sq. ft. residential dwelling with attached two-car garage; accessory structures: none proposed."
+  },
+  {
+   "n": 64,
+   "title": "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit (Zoning Review)",
+   "text": "5. Zoning review table (Requirement: R-2 standard; proposed; complies?): Minimum lot area: 7,500 sq. ft.; 9,500 sq. ft.; yes. Front setback: 25 ft.; 27 ft.; yes. Rear setback: 25 ft.; 30 ft.; yes. Side setback: 7 ft. each side; 8 ft.; yes. Maximum height: 35 ft.; 30 ft.; yes. Lot coverage: 40% max; 36%; yes."
+  },
+  {
+   "n": 65,
+   "title": "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit (Conditions)",
+   "text": "6. Conditions of approval: a. construction must begin within 12 months from the date of permit issuance; b. the project must conform to the approved site plan and building elevations; c. any modifications require written approval from the Zoning Administrator; d. a separate building permit must be obtained prior to construction; e. all applicable state and local codes (plumbing, electrical, environmental) must be followed."
+  },
+  {
+   "n": 66,
+   "title": "Scope of VA/Legal Assistant Involvement: Environmental Issues",
+   "text": "Environmental issues: during due diligence, it is essential to identify any environmental hazards or restrictions that could affect the property's value, safety, or permissible use. These issues may impact financing, insurance, and even the ability to develop or occupy the land."
+  },
+  {
+   "n": 67,
+   "title": "Scope of VA/Legal Assistant Involvement: Flood Zones and Natural Hazards",
+   "text": "Key areas of review include: 1. Flood zones and natural hazards: check if the property is in a flood, hurricane, or wildfire risk zone. Special flood hazard areas may require mandatory insurance and limit future construction. Review county and FEMA maps for hazard disclosures. In California: also review the seller's Natural Hazard Disclosure Statement (Civ. Code 1103). (Revised slide.)"
+  },
+  {
+   "n": 68,
+   "title": "Scope of VA/Legal Assistant Involvement: Soil and Ground Conditions",
+   "text": "2. Soil and ground conditions: soil issues can restrict building; expansive or unstable soils may damage foundations, contaminated soil may need cleanup, and agricultural residues can limit residential use."
+  },
+  {
+   "n": 69,
+   "title": "Scope of VA/Legal Assistant Involvement: Contamination and Hazardous Materials",
+   "text": "3. Contamination and hazardous materials: check for USTs (underground storage tanks), asbestos, lead paint, or industrial waste. Former property uses like gas stations or factories may leave pollutants, and buyers can be liable for cleanup under strict environmental laws, even if contamination predates ownership."
+  },
+  {
+   "n": 70,
+   "title": "Scope of VA/Legal Assistant Involvement: Environmental Assessments and Reports",
+   "text": "4. Environmental assessments and reports: Phase I ESA identifies potential contamination, usually for commercial properties. Phase II ESA follows Phase I if concerns arise, including soil and groundwater testing. Review environmental studies, inspections, and disclosures to ensure compliance."
+  },
+  {
+   "n": 71,
+   "title": "Scope of VA/Legal Assistant Involvement: Regulatory Compliance and Restrictions",
+   "text": "5. Regulatory compliance and restrictions: check if the property is near protected wetlands, conservation areas, or regulated habitats. Environmental restrictions may limit land use, tree removal, or water use, with non-compliance risking fines or development limits."
+  },
+  {
+   "n": 72,
+   "title": "Scope of VA/Legal Assistant Involvement: VA's Role in Environmental Due Diligence",
+   "text": "VA's role in environmental due diligence. Virtual assistants supporting attorneys can: check FEMA flood maps for hazard zones; research contamination sites in county/state databases; collect prior environmental reports from sellers or public records; summarize disclosures for attorney review; track pending permits or remediation requirements."
+  },
+  {
+   "n": 73,
+   "title": "Scope of VA/Legal Assistant Involvement: Environmental Takeaway",
+   "text": "Takeaway: identifying hazards like flood risk, soil instability, or contamination early allows buyers to negotiate remedies, request disclosures, or adjust the purchase agreement, helping avoid unforeseen liabilities after closing."
+  },
+  {
+   "n": 74,
+   "title": "Scope of VA/Legal Assistant Involvement: Property Tax Assessments",
+   "text": "Property tax assessments: verify the property's tax status to uncover any liabilities. Confirm current year taxes are paid and check for outstanding tax liens or arrears, which usually must be resolved before closing. Obtain the latest tax statements from the county assessor's office or official online portals for accurate information."
+  },
+  {
+   "n": 75,
+   "title": "Scope of VA/Legal Assistant Involvement: Current and Past Tax Payments",
+   "text": "Key areas to review: 1. Current and past tax payments: confirm current taxes are paid, review past payments for arrears or delinquencies, and check if the seller prepaid taxes that may require prorated reimbursement at closing."
+  },
+  {
+   "n": 76,
+   "title": "Scope of VA/Legal Assistant Involvement: Tax Liens and Delinquencies",
+   "text": "2. Tax liens and delinquencies: check for tax liens, note any redemption periods or payment plans, and resolve them before closing, as they typically take priority over other claims. LA County: installments become delinquent after Dec. 10 and Apr. 10 (10% penalty). Defaulted taxes can be redeemed for 5 years before a tax sale. (Revised slide.)"
+  },
+  {
+   "n": 77,
+   "title": "Scope of VA/Legal Assistant Involvement: Property Tax Assessments and Valuations",
+   "text": "3. Property tax assessments and valuations: review the assessed value, compare it to market value and purchase price, and note that a sale triggers reassessment under Prop. 13 and supplemental tax bills that raise the buyer's taxes. (Revised slide.)"
+  },
+  {
+   "n": 78,
+   "title": "Scope of VA/Legal Assistant Involvement: Special Assessments and Fees",
+   "text": "4. Special assessments and fees: check for special assessments or municipal fees (e.g., roads, sewer, schools, stormwater) and confirm any pending charges that may transfer to the buyer."
+  },
+  {
+   "n": 79,
+   "title": "Scope of VA/Legal Assistant Involvement: Exemptions, Abatements, or Incentives",
+   "text": "5. Exemptions, abatements, or incentives: verify existing exemptions or abatements, whether they transfer to the buyer, and any incentives that could affect future tax obligations. In California: the $7,000 homeowners' exemption does not carry over to the buyer, who must file a new claim (BOE-266). (Revised slide.)"
+  },
+  {
+   "n": 80,
+   "title": "Scope of VA/Legal Assistant Involvement: VA's Role in Property Tax Due Diligence",
+   "text": "VA's role in property tax due diligence: VAs can assist by obtaining recent tax bills, checking for liens or delinquencies, summarizing assessed value and payment history, tracking tax deadlines, and preparing a concise report for attorney review."
+  },
+  {
+   "n": 81,
+   "title": "Scope of VA/Legal Assistant Involvement: Why This Matters (Taxes)",
+   "text": "Why this matters: confirming tax payments, liens, and assessment risks helps avoid hidden liabilities, anticipate future costs, and negotiate credits with sellers, preventing closing delays and unexpected financial burdens."
+  },
+  {
+   "n": 82,
+   "title": "Scope of VA/Legal Assistant Involvement: Homeowners Association (HOA) Requirements",
+   "text": "Homeowners Association (HOA) requirements: review HOA rules, CC&Rs, bylaws, and financial obligations, as they can impact property use and maintenance and influence the buyer's decision."
+  },
+  {
+   "n": 83,
+   "title": "Scope of VA/Legal Assistant Involvement: HOA Membership and Fees",
+   "text": "Key areas to review: 1. HOA membership and fees: verify if HOA membership is mandatory, check dues status, and identify any upcoming assessments the buyer may owe."
+  },
+  {
+   "n": 84,
+   "title": "Scope of VA/Legal Assistant Involvement: Owner's Compliance Status",
+   "text": "2. Owner's compliance status: verify the seller's HOA standing, check for unpaid dues or fines, and ensure pending violations are resolved before closing to avoid buyer liability."
+  },
+  {
+   "n": 85,
+   "title": "Scope of VA/Legal Assistant Involvement: HOA Rules and Restrictions (CC&Rs)",
+   "text": "3. HOA rules and restrictions (CC&Rs): review property restrictions affecting intended use, such as exterior design, fencing, landscaping, parking, pets, and leasing rules, as they can influence enjoyment and investment plans."
+  },
+  {
+   "n": 86,
+   "title": "Scope of VA/Legal Assistant Involvement: HOA Governance and Disputes",
+   "text": "4. HOA governance and disputes: check HOA bylaws, governance, and board authority; review litigation history and meeting minutes for disputes or projects that could raise dues."
+  },
+  {
+   "n": 87,
+   "title": "Scope of VA/Legal Assistant Involvement: HOA Financial Health",
+   "text": "5. HOA financial health: review the HOA's budget, reserves, and financials to ensure stability. Adequate reserves prevent unexpected special assessments for maintaining shared amenities."
+  },
+  {
+   "n": 88,
+   "title": "Scope of VA/Legal Assistant Involvement: HOA Financial Health",
+   "text": "5. HOA financial health (repeated): assess the HOA's budget and reserves to ensure financial stability and prevent unexpected special assessments for shared amenities."
+  },
+  {
+   "n": 89,
+   "title": "Scope of VA/Legal Assistant Involvement: VA's Role in HOA Due Diligence",
+   "text": "VA's role in HOA due diligence. Virtual assistants can support attorneys by: requesting estoppel certificates or disclosure packages, organizing governing documents, summarizing restrictions and financials, and tracking required HOA clearances before closing. In California: the seller gives the buyer the HOA documents listed in Civ. Code 4525 (the HOA delivers them within 10 days). (Revised slide.)"
+  },
+  {
+   "n": 90,
+   "title": "Scope of VA/Legal Assistant Involvement: Why This Matters (HOA)",
+   "text": "Why this matters: HOA rules affect a buyer's lifestyle, finances, and investment plans. Confirming fees, compliance, and restrictions upfront helps attorneys advise clients and avoid post-closing surprises like assessments, disputes, or usage limits."
+  },
+  {
+   "n": 91,
+   "title": "VA's Role in Property Research: Requesting Title Searches",
+   "text": "1. Requesting title searches and tracking delivery. VA's responsibility: provide title companies with property details, specify the type of report needed, and track deadlines to avoid closing delays."
+  },
+  {
+   "n": 92,
+   "title": "VA's Role in Property Research: Best Practices",
+   "text": "Best practices: use a standard Title Request Email Template (see below); log each request in a tracking sheet with the date requested, expected delivery, and follow-up schedule; send reminders if reports are not received on time."
+  },
+  {
+   "n": 93,
+   "title": "VA's Role in Property Research: Sample Title Request Email",
+   "text": "Sample title request email. Subject: Title Search Request - 123 Main Street. Dear [Title Company Contact], please provide a preliminary title report for the property located at 123 Main Street, Dallas, TX. Current owner: John and Jane Doe. Requested by: [Attorney/Client Name]. Needed by: [Insert Deadline]. Please confirm receipt and estimated delivery date. Thank you, [Your Name], Legal Assistant."
+  },
+  {
+   "n": 94,
+   "title": "VA's Role in Property Research: Organizing Title Reports and Related Documents",
+   "text": "2. Organizing title reports and related documents. VA's responsibility: gather all title-related documents, including deeds (current and historical); liens (mortgages, tax liens, mechanic's liens); easements and encumbrances; property surveys and plats; title insurance commitments/reports."
+  },
+  {
+   "n": 95,
+   "title": "VA's Role in Property Research: Document Management Tips",
+   "text": "Document management tips: use consistent file naming conventions, e.g. ClientName_PropertyAddress_DocumentType_Date.pdf (Doe_123Main_TitleReport_2025.pdf). Maintain digital and/or physical client folders with subfolders: /Title Reports/, /Surveys/, /Liens and Encumbrances/. Maintain a checklist for each file to confirm all key documents are received."
+  },
+  {
+   "n": 96,
+   "title": "VA's Role in Property Research: VA Tip",
+   "text": "VA tip: color-code or tag documents in digital storage systems to make it easier for attorneys to locate critical items quickly."
+  },
+  {
+   "n": 97,
+   "title": "VA's Role in Property Research: Creating Property Summaries for Attorney Review",
+   "text": "3. Creating property summaries for attorney review. VA's responsibility: create a concise property summary highlighting key issues for attorney review, including the legal description, liens or encumbrances, zoning and permit compliance, and HOA restrictions and compliance status."
+  },
+  {
+   "n": 98,
+   "title": "VA's Role in Property Research: Sample Property Data Sheet (Template)",
+   "text": "Sample property data sheet (template): a form listing building name (Cumberland Valley District Home Health Agency), owner (John Hamm), site address (211 Industrial Park Road, Mt. Vernon, KY), year of construction (1994), acreage (1.10 acres), square footage (8,640 sq. ft., 2 floors), parking (100-car blacktop), heating and cooling (HVAC), utilities, for sale (owner financing available), occupancy (vacant) and notes. Notes for attorney: property has HOA lien requiring payoff before closing; flood zone verification recommended."
+  },
+  {
+   "n": 99,
+   "title": "VA's Role in Property Research: Key Takeaways",
+   "text": "Key takeaways: VAs/legal assistants are responsible for initiating, tracking, and following up on title searches. Proper document organization ensures attorneys can quickly locate critical property details."
+  },
+  {
+   "n": 100,
+   "title": "VA's Role in Property Research: Key Takeaways",
+   "text": "Key takeaways: creating clear property summaries allows attorneys to focus on legal analysis rather than administrative sorting. A structured and reliable property research process reduces risks and improves transaction efficiency."
+  },
+  {
+   "n": 101,
+   "title": "Thank You",
+   "text": "Closing slide: 'Thank You' with the Legal Support Help logo over a dim photo of a suburban house."
+  }
+ ],
+ "updates": [
+  {
+   "slides": [
+    10,
+    19
+   ],
+   "kind": "Clarification",
+   "title": "California home loans are secured by deeds of trust, not mortgages",
+   "text": "In California almost every home loan is secured by a deed of trust, recorded with the county recorder, rather than a mortgage. When the loan is paid off, the trustee records a full reconveyance; the beneficiary must ask the trustee to reconvey within 30 days after payoff (Civ. Code 2941). Most California transfers use a grant deed, not the warranty deed and 'deed to secure debt' shown in the slide 32 chain-of-title image. The revised slides say 'deed of trust (mortgage)' and use a Los Angeles address in the sample summary.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 2941 (reconveyance)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2941"
+    },
+    {
+     "label": "Cal. Civil Code 1092 (grant deed form)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1092"
+    }
+   ]
+  },
+  {
+   "slides": [
+    10
+   ],
+   "kind": "Clarification",
+   "title": "Mechanics liens are recorded, with strict California deadlines",
+   "text": "In California a mechanics lien is recorded with the county recorder, not 'filed', and suppliers and subcontractors can claim one, not only contractors and workers. A direct contractor must record within 90 days after completion of the work, or within 60 days after the owner records a notice of completion or cessation; subcontractors and suppliers have 90 or 30 days. The claimant must then sue to foreclose within 90 days after recording, or the lien is unenforceable (Civ. Code 8460). The revised slide also broadens 'tax lien' to cover income and other taxes as well as property taxes.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 8412 (direct contractor recording deadline)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=8412"
+    },
+    {
+     "label": "Cal. Civil Code 8460 (90 days to sue to enforce)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=8460"
+    }
+   ]
+  },
+  {
+   "slides": [
+    11,
+    12
+   ],
+   "kind": "Slide error",
+   "title": "The 'sample liens' are release forms, not liens",
+   "text": "The slide 11 form labelled 'Sample Mortgage lien' is a release of a vessel mortgage or lien, which discharges a debt; it is not a lien. The slide 12 form labelled 'Sample Tax lien' is IRS Form 10916(c), a Withdrawal of Filed Notice of Federal Tax Lien, which also removes a lien and concerns federal income tax, not property tax. A federal tax lien arises when a taxpayer fails to pay assessed federal tax after demand, and in California the Notice of Federal Tax Lien is recorded with the county recorder. The labels are corrected on the revised slides.",
+   "sources": [
+    {
+     "label": "IRS: Understanding a federal tax lien",
+     "url": "https://www.irs.gov/businesses/small-businesses-self-employed/understanding-a-federal-tax-lien"
+    },
+    {
+     "label": "Taxpayer Advocate Service: Withdrawal of a Notice of Federal Tax Lien",
+     "url": "https://www.taxpayeradvocate.irs.gov/notices/withdrawal-of-nftl"
+    }
+   ]
+  },
+  {
+   "slides": [
+    30
+   ],
+   "kind": "Clarification",
+   "title": "A California preliminary report is an offer to insure, not a guarantee",
+   "text": "Under Insurance Code 12340.11 a preliminary report, commitment or binder is a report furnished in connection with an application for title insurance. It is an offer to issue a policy subject to the stated exceptions and conditions, not a representation of the condition of title and not an abstract of title. Only the issued policy gives coverage, and anything not shown, or listed as an exception, may be uninsured. The legal assistant summarizes the report; the attorney decides what it means for the client.",
+   "sources": [
+    {
+     "label": "Cal. Insurance Code 12340.11",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=12340.11"
+    },
+    {
+     "label": "Cal. Insurance Code 12340.10 (abstract of title)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=12340.10"
+    }
+   ]
+  },
+  {
+   "slides": [
+    67
+   ],
+   "kind": "Clarification",
+   "title": "California sellers must give a Natural Hazard Disclosure Statement",
+   "text": "In California the seller of residential property, or the seller's agent, must give the buyer a Natural Hazard Disclosure Statement. It says whether the property is in a special flood hazard area (FEMA Zone A or V), an area of potential flooding, a very high fire hazard severity zone, a wildland fire area, an earthquake fault zone or a seismic hazard zone (Civ. Code 1103 to 1103.2). Hurricanes are not a California hazard category. In addition to FEMA and county maps, the legal assistant should collect the NHD statement and report for the attorney.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1103.2 (NHD statement form)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1103.2"
+    },
+    {
+     "label": "Cal. Civil Code 1103 (applicability)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1103"
+    }
+   ]
+  },
+  {
+   "slides": [
+    76
+   ],
+   "kind": "Clarification",
+   "title": "Los Angeles County tax delinquency dates and the five-year redemption period",
+   "text": "California secured property taxes are paid in two installments. In Los Angeles County they are due November 1 and February 1 and become delinquent after 5 p.m. on December 10 and April 10 (or the next business day), with a 10% penalty, plus a $10 cost on the second installment (Rev. & Tax. Code 2617, 2618). Taxes unpaid at the end of the fiscal year make the property tax-defaulted. The owner can redeem by paying the taxes, penalties and interest, and the county gets the power to sell residential property after five years. The property tax lien has priority over private liens such as deeds of trust.",
+   "sources": [
+    {
+     "label": "LA County Treasurer and Tax Collector: secured property tax FAQs",
+     "url": "https://ttc.lacounty.gov/secured-property-taxes-frequently-asked-questions/"
+    },
+    {
+     "label": "Cal. Rev. & Tax. Code 2617 (first installment delinquency)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=2617"
+    },
+    {
+     "label": "Cal. Rev. & Tax. Code 3691 (power to sell after five years)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=3691"
+    }
+   ]
+  },
+  {
+   "slides": [
+    77
+   ],
+   "kind": "Clarification",
+   "title": "In California a sale triggers reassessment and supplemental tax bills",
+   "text": "Under Proposition 13 the assessed value is the base-year value plus at most 2% a year. A change in ownership, such as a sale, generally resets it to market value, usually the purchase price, unless an exclusion applies. Reassessment is not merely 'potential'. The assessor then issues supplemental assessments, and the buyer gets supplemental tax bills for the rest of the fiscal year in addition to the regular bill (Rev. & Tax. Code 75 and following). The buyer files a Preliminary Change of Ownership Report with the deed.",
+   "sources": [
+    {
+     "label": "Cal. Rev. & Tax. Code 110.1 (base year value)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=110.1"
+    },
+    {
+     "label": "Cal. Rev. & Tax. Code 75.10 (supplemental assessment on change in ownership)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=75.10"
+    },
+    {
+     "label": "LA County Assessor",
+     "url": "https://assessor.lacounty.gov/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    79
+   ],
+   "kind": "Clarification",
+   "title": "The California homeowners' exemption does not transfer to the buyer",
+   "text": "The homeowners' exemption reduces the assessed value of an owner-occupied principal residence by $7,000. It ends when the property is sold and does not pass to the buyer. A buyer who will live in the home must file a Claim for Homeowners' Property Tax Exemption (BOE-266) with the assessor: by February 15, or within 30 days of a supplemental assessment notice, for full credit. The Los Angeles County Assessor mails new owners a claim form.",
+   "sources": [
+    {
+     "label": "Cal. Rev. & Tax. Code 218 (homeowners' exemption)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=218"
+    },
+    {
+     "label": "CA Board of Equalization: Homeowners' Exemption",
+     "url": "https://boe.ca.gov/proptaxes/homeowners_exemption.htm"
+    }
+   ]
+  },
+  {
+   "slides": [
+    89
+   ],
+   "kind": "Clarification",
+   "title": "California HOA resale disclosures come from the seller under Civil Code 4525",
+   "text": "In a California common interest development, the owner selling a separate interest must give the prospective buyer the documents listed in Civil Code 4525: the governing documents, the budget and reserve information, assessment and delinquency information, notices of violation, and pending litigation, among others. After the owner's written request, the association must provide the documents within 10 days (Civ. Code 4530). The seller pays the association's authorized fees. Requesting these documents early and tracking the 10-day period is a typical VA task.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 4525",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=4525"
+    },
+    {
+     "label": "Cal. Civil Code 4530",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=4530"
+    }
+   ]
+  }
+ ],
+ "practiceLab": {
+  "title": "Practice Lab: The Okonkwo File",
+  "role": "Real estate legal assistant / virtual assistant at Langford Real Estate Law Group",
+  "caseFile": {
+   "client": "Adaeze and Martin Okonkwo (buyers), first-time homebuyers purchasing their principal residence",
+   "matter": "Purchase of 2218 Hollister Terrace, Los Angeles, CA 90041 (Eagle Rock; APN 5682-014-027) from Gerald T. Brandt, successor trustee of the Brandt Family Trust: title and due diligence review before contingency removal",
+   "summary": "On November 18, 2026 the Okonkwos' offer of $1,385,000 for 2218 Hollister Terrace, a 1964 single-family home in the small Hollister Terrace HOA, was accepted. They are financing $1,108,000 with Harborline Home Loans. The seller is Gerald T. Brandt, who says he is successor trustee of his late parents' trust. Escrow is open at Golden Poppy Escrow, Inc. (No. GP-26-04418), and Pacific Meridian Title Company (Order No. PMT-2611-08352) issued a preliminary report dated November 20, 2026. Under the purchase agreement the buyers must remove their investigation, title (preliminary report) and HOA document contingencies by December 8, 2026, and escrow is set to close January 8, 2027. Atty. Rebecca Langford (she/her) represents the buyers. Today is December 3, 2026. Your job is to review the title and due diligence records, flag issues, track deadlines and prepare a factual summary memo for Atty. Langford. You do not give the Okonkwos legal advice; every legal judgment goes to Atty. Langford."
+  },
+  "activities": [
+   {
+    "id": "d2a1",
+    "title": "Opening the Title File and Tracking the Preliminary Report",
+    "minutes": 10,
+    "slideRefs": [
+     40,
+     41,
+     42,
+     43,
+     91,
+     92,
+     93,
+     94,
+     95
+    ],
+    "brief": "Atty. Langford asked you to order the preliminary report on the day escrow opened and to keep the title file complete. Read her email and your tracking log, then work through ordering, tracking and filing. You are managing the paperwork, not deciding whether the title is acceptable.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Atty. Langford",
+      "content": "From: Rebecca Langford <rlangford@example.com>\nTo: Legal Assistant\nDate: 11/19/2026 9:12 AM\nRe: Okonkwo purchase - 2218 Hollister Terrace\n\nEscrow opened yesterday at Golden Poppy (GP-26-04418, officer Teresa Lam). Please order the preliminary report from Pacific Meridian Title (Dana Whitlock, dwhitlock@example.com, (213) 555-0187) with copies of all recorded exceptions, the tract map and the vesting deed. Contingency removal is December 8, so I need the prelim and your summary no later than December 4. Log everything. Also order the HOA resale documents through the seller's agent and track them.\n\nRL"
+     },
+     {
+      "label": "Exhibit 2 - Title and due diligence tracking log (excerpt)",
+      "content": "OKONKWO / 2218 HOLLISTER TERRACE - TRACKING LOG\n\nItem                          | Requested | Expected  | Received  | Follow-up\nPreliminary report + exceptions | 11/19     | 11/24     | 11/24     | -\nTract map (MB 312/18-20)       | 11/19     | 11/24     | 11/24     | -\nVesting deed (2009 trust deed) | 11/19     | 11/24     | 11/24     | -\nHOA docs (Civ. Code 4525)      | 11/20     | 11/30     | NOT RECEIVED | ?\nNHD report                     | 11/20     | 11/25     | 11/25     | -\nLADBS permit history           | 11/23     | 11/23     | 11/23     | -\nTax bill 2026-27 (TTC)         | 11/23     | 11/23     | 11/23     | -\n\nFile names used so far:\n  prelim.pdf\n  Okonkwo_2218Hollister_NHDReport_2026-11-25.pdf\n  scan0042.pdf (tract map)"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the steps for obtaining the preliminary report in the order the training recommends.",
+      "items": [
+       "Confirm the property details (address, APN, current vesting owner) from the purchase agreement and escrow instructions",
+       "Send the standard title request email to Pacific Meridian with the report type, the items needed and the needed-by date",
+       "Log the request with the date requested, expected delivery and follow-up date",
+       "Follow up with the title officer if the report has not arrived by the expected date",
+       "Save the report to the client folder under the naming convention and check it off the checklist"
+      ],
+      "explanation": "The VA gives the title company the property details and the type of report needed, logs each request with its expected delivery and follow-up schedule, sends reminders if reports are late, and then files the report under a consistent name and updates the checklist.",
+      "slideRef": 92
+     },
+     {
+      "type": "mc",
+      "prompt": "The tracking log shows the HOA documents were requested on November 20 and have not arrived. What should you do today?",
+      "options": [
+       "Nothing; HOA documents are optional and can arrive after closing",
+       "Tell the Okonkwos they should cancel the purchase because the HOA is late",
+       "Call the HOA board president and demand the documents under threat of a lawsuit",
+       "Follow up today with the seller's agent and the HOA manager, note it in the log, and tell Atty. Langford the documents are overdue ahead of the December 8 contingency deadline"
+      ],
+      "answer": 3,
+      "explanation": "Under Civil Code 4530 the association must deliver the Civil Code 4525 documents within 10 days of the request, so they were due about November 30. The VA tracks deadlines, sends reminders when items are late and tells the attorney, who decides whether to seek an extension or another remedy before the contingency date.",
+      "slideRef": 89
+     },
+     {
+      "type": "mc",
+      "prompt": "Two files in the log are named 'prelim.pdf' and 'scan0042.pdf'. Which name follows the training's convention for the preliminary report?",
+      "options": [
+       "Prelim FINAL v2 (use this one).pdf",
+       "2218.pdf",
+       "Okonkwo_2218Hollister_PrelimTitleReport_2026-11-24.pdf",
+       "TitleReport_Brandt.pdf"
+      ],
+      "answer": 2,
+      "explanation": "The convention is ClientName_PropertyAddress_DocumentType_Date.pdf. It identifies the client file, the property, the document and the date, so the attorney can find it quickly.",
+      "slideRef": 95
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL items that belong on the Okonkwo title file checklist.",
+      "options": [
+       "The preliminary report with copies of the recorded exception documents",
+       "The tract map (plat) for Tract No. 14562",
+       "The current vesting deed and earlier deeds in the chain of title",
+       "The recorded liens listed in Schedule B (deed of trust, mechanics lien, HOA lien)",
+       "Your own opinion on whether the title is marketable, to send to the buyers"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "The VA gathers deeds (current and historical), liens, easements and encumbrances, surveys and plats, and title reports. An opinion on marketability is legal analysis for Atty. Langford, not a file item the VA writes or sends to clients.",
+      "slideRef": 94
+     }
+    ]
+   },
+   {
+    "id": "d2a2",
+    "title": "Schedule B: Liens and Monetary Encumbrances",
+    "minutes": 10,
+    "slideRefs": [
+     10,
+     11,
+     13,
+     33,
+     34,
+     76,
+     84
+    ],
+    "brief": "The preliminary report lists the exceptions Pacific Meridian will not insure unless they are cleared. Read the Schedule B excerpt and the title officer's note, and sort out which items are money liens that must be paid or released before closing. Flag the rest; do not decide whether any lien is valid.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Preliminary report, Schedule B (excerpt)",
+      "content": "PACIFIC MERIDIAN TITLE COMPANY - PRELIMINARY REPORT\nOrder No. PMT-2611-08352   Dated as of November 20, 2026 at 7:30 a.m.\nProperty: 2218 Hollister Terrace, Los Angeles, CA 90041   APN 5682-014-027\nVesting: Harold Brandt and Eleanor M. Brandt, Trustees of the Brandt Family Trust dated April 2, 2009\n\nSCHEDULE B - EXCEPTIONS\n1. General and special taxes, fiscal year 2026-2027:\n   1st installment $2,463.19 OPEN; 2nd installment $2,463.19 OPEN.\n   Homeowners' exemption $7,000. Code area 00004.\n2. The lien of supplemental taxes, if any, under Chapter 3.5 (commencing with Section 75), Revenue and Taxation Code.\n3. Easement for pole lines and incidental purposes in favor of Pacific Light and Power Company, recorded May 3, 1948, Instrument No. 1948-1873. Affects: the rear 5 feet.\n4. Covenants, conditions, restrictions and a lien for assessments in the declaration recorded June 9, 1988, Instrument No. 88-912304 (Hollister Terrace Homeowners Association).\n5. Easement for ingress and egress (shared driveway) in favor of the owners of Lot 26, recorded August 14, 1972, Instrument No. 72-1148833. Affects: the westerly 6 feet.\n6. Deed of trust to secure $410,000, recorded June 14, 2013, Instrument No. 20130881275. Trustor: Harold Brandt and Eleanor M. Brandt, Trustees. Beneficiary: Summit Crest Bank, N.A.\n7. Notice of delinquent assessment, recorded August 19, 2026, Instrument No. 20260634512, by Hollister Terrace Homeowners Association. Amount: $2,140.00.\n8. Mechanics lien, recorded September 22, 2026, Instrument No. 20260711046. Claimant: Rivera Roofing & Gutters, Inc. Amount: $18,750.00. Work completed (per claim): August 4, 2026.\n9. Abstract of judgment, recorded February 9, 2021, Instrument No. 20210218840. Debtor: Gerald Brandt. Creditor: Crestline Auto Finance LLC. Amount: $11,420.00. LASC Case No. 20STLC04417.\n10. Any facts, rights, interests or claims that a correct ALTA/NSPS survey would disclose."
+     },
+     {
+      "label": "Exhibit 4 - Email from the title officer",
+      "content": "From: Dana Whitlock <dwhitlock@example.com>\nTo: Legal Assistant; Teresa Lam (escrow)\nDate: 11/25/2026\nRe: PMT-2611-08352\n\nNotes on the prelim:\n- Item 9 is a name match only. We need a completed Statement of Information from the seller before we can eliminate it.\n- Item 6: escrow will order the payoff demand from Summit Crest. We will require a full reconveyance.\n- Items 7 and 8 must be paid or released, or bonded around, before we can insure free of them.\n- No search has turned up a court action to foreclose the Rivera lien so far.\n\nDana"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Select ALL Schedule B items that are monetary liens that must be paid, released or otherwise cleared for the buyers to take title free of them.",
+      "options": [
+       "Item 6 - Summit Crest Bank deed of trust",
+       "Item 3 - pole line easement over the rear 5 feet",
+       "Item 7 - HOA notice of delinquent assessment",
+       "Item 8 - Rivera Roofing mechanics lien",
+       "Item 5 - shared driveway easement for Lot 26",
+       "Item 1 - the open 2026-2027 property tax installments"
+      ],
+      "answer": [
+       0,
+       2,
+       3,
+       5
+      ],
+      "explanation": "Liens secure debts and usually must be satisfied before a sale closes: the deed of trust, the recorded HOA assessment lien, the mechanics lien and the unpaid property taxes. Easements are encumbrances that give others use rights; they are not paid off, and they stay with the land.",
+      "slideRef": 10
+     },
+     {
+      "type": "mc",
+      "prompt": "Item 8 was recorded on September 22, 2026, and no foreclosure action has been found. What should your note to Atty. Langford say?",
+      "options": [
+       "The lien is void because it was recorded more than 30 days after the work was completed",
+       "Under Civ. Code 8460 Rivera must sue to foreclose within 90 days after recording, which ends December 21, 2026; no action has been found yet, and the lien must be paid, released or bonded before closing",
+       "Mechanics liens never expire, so the buyers must pay it themselves",
+       "I will call Rivera Roofing and negotiate a lower payoff"
+      ],
+      "answer": 1,
+      "explanation": "A mechanics lien claimant must start a foreclosure action within 90 days after recording, or the lien becomes unenforceable. Ninety days after September 22, 2026 is December 21, 2026, well after the December 8 contingency date, so the title company still requires it to be cleared. The VA reports the dates; the attorney decides strategy and handles any negotiation.",
+      "slideRef": 13
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for clearing the Summit Crest Bank deed of trust (item 6) in order.",
+      "items": [
+       "Escrow requests a payoff demand from Summit Crest Bank",
+       "At closing, escrow pays the loan in full from the seller's proceeds",
+       "Summit Crest sends a request for full reconveyance to the trustee",
+       "The trustee records a full reconveyance with the LA County Registrar-Recorder",
+       "You confirm the recorded reconveyance and update the title file"
+      ],
+      "explanation": "In California a deed of trust is removed by a recorded full reconveyance. After payoff, the beneficiary must ask the trustee to reconvey within 30 days, and the trustee then records the reconveyance (Civ. Code 2941). The VA confirms it was recorded and closes the item in the file.",
+      "slideRef": 33
+     },
+     {
+      "type": "mc",
+      "prompt": "Item 9 is an abstract of judgment against 'Gerald Brandt'. What is the right next step for you?",
+      "options": [
+       "Tell the Okonkwos the judgment is not the seller's, so they can ignore it",
+       "Remove item 9 from your summary because the title officer says it is only a name match",
+       "Contact Crestline Auto Finance to ask whether the debtor is the seller",
+       "Ask escrow to get the seller's completed Statement of Information to Pacific Meridian, and list item 9 as an open item for Atty. Langford"
+      ],
+      "answer": 3,
+      "explanation": "Title companies use the Statement of Information to rule out judgments against people with similar names. Until it is eliminated, item 9 stays an open exception. Whether it affects title, including because Gerald holds title only as trustee, is a legal question for the attorney. The VA does not contact the creditor or reassure the clients.",
+      "slideRef": 18
+     }
+    ]
+   },
+   {
+    "id": "d2a3",
+    "title": "Easements, CC&Rs and the Chain of Title",
+    "minutes": 10,
+    "slideRefs": [
+     14,
+     15,
+     17,
+     23,
+     31,
+     32,
+     35,
+     37
+    ],
+    "brief": "The Okonkwos plan to add a locked gate across the driveway and a backyard studio. Compare their plans with the recorded easements and CC&Rs, then review the chain of title the title officer sent you. Report what you find; you do not decide whether the title is insurable.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Chain of title (recorder's index, Pacific Meridian)",
+      "content": "2218 HOLLISTER TERRACE - CHAIN OF TITLE\n\n03/11/1987  Inst. 87-361245   Grant deed: Walter Okamoto and June Okamoto\n            to Harold Brandt and Eleanor M. Brandt, husband and wife, as joint tenants\n03/11/1987  Inst. 87-361246   Deed of trust, $96,000 (Western Pacific Savings)\n07/02/2001  Inst. 01-1157320  Full reconveyance of Inst. 87-361246\n05/06/2009  Inst. 20090651422 Trust transfer deed: Harold Brandt and Eleanor M. Brant\n            (signature and notary acknowledgment read 'Brant')\n            to Harold Brandt and Eleanor M. Brandt, Trustees of the Brandt Family Trust\n            dated April 2, 2009. DTT: $0 (R&T 11930)\n06/14/2013  Inst. 20130881275 Deed of trust, $410,000 (Summit Crest Bank, N.A.)\n11/18/2019  Inst. 20191287765 Affidavit - Death of Trustee (Harold Brandt)\n--          No recorded document concerning Eleanor M. Brandt (seller says she died 02/11/2025)\n\nTitle requirements: (a) certification of trust from the successor trustee (Prob. Code 18100.5);\n(b) recorded affidavit of death of trustee for Eleanor M. Brandt; (c) title to review the 2009 name variance."
+     },
+     {
+      "label": "Exhibit 6 - Client email",
+      "content": "From: Martin Okonkwo <m.okonkwo@example.com>\nTo: Legal Assistant\nDate: 12/01/2026\n\nHi! Quick plans: (1) we want a locked gate across the driveway at the street, since we hear the neighbor sometimes parks back there; (2) a 10x12 studio in the back corner of the yard; (3) a 6-foot fence along the front. The prelim says 'Clear' on the vesting page, right? So the title is fine?\n\nMartin"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Which Schedule B item most directly affects the plan for a locked gate across the driveway?",
+      "options": [
+       "Item 5 - the shared driveway easement in favor of the owners of Lot 26 over the westerly 6 feet",
+       "Item 2 - supplemental taxes",
+       "Item 6 - the Summit Crest deed of trust",
+       "Item 10 - the survey exception"
+      ],
+      "answer": 0,
+      "explanation": "An easement is a legal right that lets someone else use part of the property, such as a shared driveway. The neighbor's recorded ingress and egress rights may limit a locked gate. Flag it for Atty. Langford, together with item 3 (the rear 5-foot pole line easement), which may affect where the studio can go.",
+      "slideRef": 15
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL chain-of-title issues you should flag for Atty. Langford.",
+      "options": [
+       "The 2009 trust transfer deed was signed 'Eleanor M. Brant', which does not match the 1987 vesting name 'Brandt'",
+       "No affidavit of death of trustee has been recorded for Eleanor M. Brandt",
+       "Gerald T. Brandt's authority as successor trustee is not yet shown of record; title requires a certification of trust",
+       "The 1987 deed of trust is still open",
+       "The 2009 deed is invalid because no documentary transfer tax was paid"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "The name variance, the missing death affidavit and the unproven successor trustee authority are gaps that title has listed as requirements. The 1987 loan was reconveyed in 2001, and a transfer into the owners' own revocable trust is exempt from documentary transfer tax, so neither is a defect. Whether any issue prevents closing is for the attorney.",
+      "slideRef": 17
+     },
+     {
+      "type": "order",
+      "prompt": "Put these recorded documents in chain-of-title order, oldest first.",
+      "items": [
+       "Grant deed, Okamoto to Harold and Eleanor M. Brandt (1987)",
+       "Full reconveyance of the 1987 deed of trust (2001)",
+       "Trust transfer deed into the Brandt Family Trust (2009)",
+       "Deed of trust to Summit Crest Bank (2013)",
+       "Affidavit - Death of Trustee for Harold Brandt (2019)"
+      ],
+      "explanation": "The chain of title is the historical record of how ownership passed over time. Putting recorded documents in date order shows where the chain is complete and where something, such as an affidavit for Eleanor's death, is missing.",
+      "slideRef": 31
+     },
+     {
+      "type": "mc",
+      "prompt": "Martin asks whether the preliminary report means the title is 'fine'. What do you reply?",
+      "options": [
+       "Yes, the report says 'Clear', so you can remove your contingencies",
+       "No, the title is defective and you should cancel",
+       "A preliminary report is an offer to issue title insurance subject to its listed exceptions and requirements, not a guarantee of title. I will pass your question and your plans to Atty. Langford, who will review them with you before the December 8 deadline",
+       "Title insurance covers everything, so it does not matter what the report says"
+      ],
+      "answer": 2,
+      "explanation": "In California a preliminary report is an offer to insure, not a representation of the condition of title (Ins. Code 12340.11). The VA can explain what the document is but cannot advise on removing contingencies or say whether the title is acceptable. That goes to the attorney.",
+      "slideRef": 30
+     }
+    ]
+   },
+   {
+    "id": "d2a4",
+    "title": "Tax Status, Zoning, Permits and Hazards",
+    "minutes": 10,
+    "slideRefs": [
+     55,
+     56,
+     59,
+     66,
+     67,
+     74,
+     75,
+     76,
+     77,
+     79,
+     82,
+     83
+    ],
+    "brief": "Atty. Langford wants the non-title due diligence checked before the contingency deadline. Review the tax bill, the City of Los Angeles zoning and permit printouts, the NHD report summary and the HOA manager's note, then decide what to report.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - 2026-2027 secured tax bill (LA County TTC) and assessor data",
+      "content": "APN 5682-014-027   2218 HOLLISTER TERRACE   FISCAL YEAR 7/1/2026 - 6/30/2027\nLand $214,880   Improvements $148,322   Total $363,202\nLess homeowners' exemption ($7,000)   Net taxable $356,202\nGeneral tax levy (1%) $3,562.02  Voted indebtedness $797.96  Direct assessments $566.40\nTOTAL TAX $4,926.38\n1st installment $2,463.19   due 11/1/2026   delinquent after 12/10/2026   STATUS: UNPAID\n2nd installment $2,463.19   due 2/1/2027    delinquent after 4/10/2027    STATUS: UNPAID\nPrior-year defaulted taxes: NONE\nPurchase price under contract: $1,385,000"
+     },
+     {
+      "label": "Exhibit 8 - Zoning, permit and hazard research notes",
+      "content": "ZIMAS (City of LA) - APN 5682-014-027\nZone: R1-1 (one-family residential)   Hillside Area: Yes\nVery High Fire Hazard Severity Zone: YES   Alquist-Priolo fault zone: No\nFEMA flood zone: X (outside the special flood hazard area)\n\nLADBS permit history\n1964  New dwelling and 2-car garage - finaled\n2014  Kitchen remodel - finaled\n07/2026  Reroof (Rivera Roofing & Gutters) - ISSUED, NOT FINALED\nNo permit found for: garage conversion to 'studio/guest unit' (listing: 'converted 2017, legal studio!')\n\nNHD report (11/25/2026): Very high fire hazard severity zone - YES; seismic hazard zone (landslide) - YES; special flood hazard area - NO; earthquake fault zone - NO."
+     },
+     {
+      "label": "Exhibit 9 - Email from the HOA manager",
+      "content": "From: Lorena Ruiz, Crestview Community Management <lruiz@example.com>\nDate: 12/02/2026\nRe: 2218 Hollister Terrace\n\nDues are $185/month. The seller's account is delinquent $2,140 (lien recorded 8/19/2026). On 10/21/2026 the board approved a $3,600 per-lot special assessment for retaining wall repairs, payable in three installments starting 2/1/2027. The 4525 package will go out by Friday once the seller's fee is paid."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "How should your summary describe the 2026-2027 first installment on December 3, 2026?",
+      "options": [
+       "Delinquent since November 1 with a 10% penalty already added",
+       "Not an issue; property taxes are always the buyer's responsibility",
+       "Paid, because the prelim lists a homeowners' exemption",
+       "Unpaid but not yet delinquent; it becomes delinquent after December 10, 2026 (10% penalty), so confirm whether the seller will pay it or escrow will pay and prorate it"
+      ],
+      "answer": 3,
+      "explanation": "In Los Angeles County the first installment is due November 1 and becomes delinquent after December 10. Taxes are prorated at closing, so the VA notes the status and the date and lets the attorney and escrow decide how it is handled.",
+      "slideRef": 76
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL tax points you should include for Atty. Langford.",
+      "options": [
+       "The sale is a change in ownership: the property will be reassessed from about $363,202 toward the $1,385,000 price, and the buyers will get supplemental tax bills",
+       "The seller's $7,000 homeowners' exemption will not carry over; the Okonkwos must file their own claim (BOE-266) if they live there",
+       "Direct assessments of $566.40 a year appear on the bill and will continue",
+       "The buyers' taxes will stay near $4,926 a year because Prop. 13 limits increases to 2%",
+       "No defaulted taxes from prior years"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       4
+      ],
+      "explanation": "Prop. 13 limits annual increases only while ownership stays the same. A sale resets the assessed value and triggers supplemental bills, so the 2% limit does not keep the buyers at the seller's tax level. The homeowners' exemption does not transfer. Direct assessments and prior-year status are facts the attorney needs.",
+      "slideRef": 77
+     },
+     {
+      "type": "mc",
+      "prompt": "The listing calls the converted garage a 'legal studio', but LADBS shows no permit for the conversion, and the 2026 reroof permit is not finaled. What do you report?",
+      "options": [
+       "The studio is illegal and must be demolished",
+       "Nothing, because the listing says the studio is legal",
+       "Report both permit gaps as facts with the LADBS printout, note that unpermitted work can bring fines, removal orders and financing or insurance problems, and ask whether Atty. Langford wants to request seller documents or corrections",
+       "Email LADBS to report the seller for unpermitted construction"
+      ],
+      "answer": 2,
+      "explanation": "Missing or invalid permits may signal unpermitted work, which can bring fines, demolition, or financing and insurance problems. The VA documents and summarizes, and tracks any seller corrections. The attorney decides how to address it, for example through repairs, seller action or changes to the purchase agreement.",
+      "slideRef": 56
+     },
+     {
+      "type": "mc",
+      "prompt": "Which statement correctly summarizes the hazard findings for the memo?",
+      "options": [
+       "The property is in FEMA Zone X, outside the special flood hazard area, but the NHD report places it in a very high fire hazard severity zone and a seismic (landslide) hazard zone. Flag both for review, with possible insurance and building effects",
+       "The property is in a special flood hazard area, so flood insurance is mandatory",
+       "No hazards were found, because the property is not in an earthquake fault zone",
+       "Hazard zones only matter for commercial property and need no mention"
+      ],
+      "answer": 0,
+      "explanation": "The VA checks FEMA flood maps and summarizes the NHD disclosures. Zone X is outside the special flood hazard area, but the fire and landslide zones can affect insurance, defensible-space and building requirements, and the attorney should see them.",
+      "slideRef": 67
+     }
+    ]
+   },
+   {
+    "id": "d2a5",
+    "title": "The Summary Memo for Atty. Langford",
+    "minutes": 10,
+    "slideRefs": [
+     19,
+     20,
+     44,
+     45,
+     54,
+     81,
+     90,
+     97,
+     99,
+     100
+    ],
+    "brief": "Atty. Langford needs your summary by December 4 so she can advise the Okonkwos before the December 8 contingency deadline. Use everything from Activities 1 to 4. Your memo states facts, dates and open items; it does not reach legal conclusions or tell the clients what to do.",
+    "exhibits": [
+     {
+      "label": "Exhibit 10 - Draft memo (your colleague's first attempt)",
+      "content": "TO: Atty. Rebecca Langford   FROM: Legal Assistant   DATE: 12/03/2026\nRE: Okonkwo - 2218 Hollister Terrace - Title and due diligence summary\n\n1. Title is clear and marketable. Buyers can remove contingencies.\n2. Liens: bank loan, roofer lien (probably invalid), HOA dues.\n3. The judgment is not our seller's - ignore.\n4. Taxes paid.\n5. Garage studio is legal per listing.\n\n[No dates, instrument numbers or open items listed.]"
+     },
+     {
+      "label": "Exhibit 11 - Key dates",
+      "content": "12/04/2026  Summary due to Atty. Langford\n12/08/2026  Buyers' investigation, title and HOA document contingency removal\n12/10/2026  1st installment 2026-27 property taxes delinquent after this date\n12/21/2026  90 days after recording of Rivera mechanics lien (Civ. Code 8460)\n01/08/2027  Scheduled close of escrow\n02/01/2027  First installment of HOA special assessment ($3,600 total) due"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the sections of your summary memo in the order the training's property summary uses.",
+      "items": [
+       "Property identification: address, APN and legal description (Lot 27, Tract No. 14562)",
+       "Vesting and chain of title, with title's requirements",
+       "Liens and encumbrances (Schedule B items, with amounts and instrument numbers)",
+       "Zoning, permits, hazards and taxes",
+       "HOA restrictions, assessments and compliance status",
+       "Open items, deadlines and questions for attorney review"
+      ],
+      "explanation": "The property summary covers the legal description, liens or encumbrances, zoning and permit compliance, and HOA restrictions and compliance, with notes for the attorney at the end. Starting with the property and vesting, and ending with open items and dates, lets the attorney focus on legal analysis.",
+      "slideRef": 97
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL statements that belong in your memo as written.",
+      "options": [
+       "Item 8: Rivera Roofing mechanics lien, $18,750, recorded 9/22/2026 (Inst. 20260711046); the 90-day period to sue to foreclose ends 12/21/2026; no action found as of 11/25 (per title)",
+       "Title is clear and marketable; the buyers can remove contingencies",
+       "Item 9: abstract of judgment v. 'Gerald Brandt' ($11,420); title needs the seller's Statement of Information to eliminate it as a name match",
+       "LADBS shows no permit for the garage-to-studio conversion; the 7/2026 reroof permit is issued but not finaled",
+       "The roofer's lien is probably invalid, so we can ignore it",
+       "HOA: $2,140 delinquency (lien recorded 8/19/2026); $3,600 special assessment approved 10/21/2026, installments from 2/1/2027; 4525 package not yet received"
+      ],
+      "answer": [
+       0,
+       2,
+       3,
+       5
+      ],
+      "explanation": "A summary flags facts, sources, amounts and dates so the attorney can evaluate them. Saying the title is marketable, that contingencies can be removed, or that a lien is invalid are legal conclusions for Atty. Langford, and all findings require attorney confirmation.",
+      "slideRef": 19
+     },
+     {
+      "type": "mc",
+      "prompt": "What should go at the top of the memo, given the December 8 contingency deadline?",
+      "options": [
+       "A recommendation that the buyers remove their contingencies",
+       "A short list of deadline-driven open items: the HOA documents are overdue, title requirements (certification of trust, death affidavit for Eleanor, Statement of Information) are open, the tax installment is delinquent after 12/10, and the mechanics lien period runs to 12/21",
+       "The full text of the CC&Rs",
+       "A note that the colleague's draft was wrong"
+      ],
+      "answer": 1,
+      "explanation": "Legal assistants track contractual due diligence periods and flag missing documents and red flags so the attorney can act in time. Leading with the dated open items lets Atty. Langford decide whether to ask for an extension or other remedies before December 8.",
+      "slideRef": 53
+     },
+     {
+      "type": "mc",
+      "prompt": "After reading the colleague's draft (Exhibit 10), which problem is the most serious?",
+      "options": [
+       "It uses numbered paragraphs",
+       "It is addressed to Atty. Langford",
+       "It is dated December 3",
+       "It reaches legal conclusions (title is marketable, contingencies can be removed, a lien is invalid, a judgment can be ignored) and leaves out the instrument numbers, amounts and dates the attorney needs"
+      ],
+      "answer": 3,
+      "explanation": "Findings must be organized into clear, concise reports for attorney review, and all findings require attorney confirmation before closing. A legal assistant does not decide marketability or a lien's validity; doing so risks the unauthorized practice of law and misleads the attorney.",
+      "slideRef": 20
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A buyer asks what a title search actually checks. Which answer matches the training?",
+   "options": [
+    "Only the property's market value",
+    "Who legally owns the property and whether debts, restrictions or claims affect it",
+    "Whether the buyer's loan will be approved",
+    "The condition of the roof and foundation"
+   ],
+   "answer": 1,
+   "explanation": "A title search investigates public records to verify who legally owns the property and whether there are debts, restrictions or claims on it, so the seller can transfer ownership without issues.",
+   "slideRef": 8
+  },
+  {
+   "q": "The preliminary report for a Los Angeles home shows a $410,000 instrument securing the seller's bank loan. In California this lien is most likely a:",
+   "options": [
+    "Deed of trust, removed after payoff by a recorded full reconveyance",
+    "Mechanics lien",
+    "Warranty deed",
+    "Grant deed"
+   ],
+   "answer": 0,
+   "explanation": "California home loans are almost always secured by deeds of trust. After payoff, the trustee records a full reconveyance (Civ. Code 2941).",
+   "slideRef": 10
+  },
+  {
+   "q": "A roofer finished work on August 4 and recorded a mechanics lien on September 22. Under California law, by when must the roofer sue to foreclose to keep the lien enforceable?",
+   "options": [
+    "Within 30 days after recording",
+    "There is no deadline",
+    "Within 4 years, like a written contract",
+    "Within 90 days after recording, here December 21"
+   ],
+   "answer": 3,
+   "explanation": "Under Civil Code 8460 a claimant must start an action to foreclose within 90 days after recording the claim of lien, or the lien becomes unenforceable.",
+   "slideRef": 13
+  },
+  {
+   "q": "Which item is an easement rather than a lien?",
+   "options": [
+    "A recorded HOA notice of delinquent assessment",
+    "Unpaid property taxes",
+    "A neighbor's recorded right to use a shared driveway",
+    "An abstract of judgment"
+   ],
+   "answer": 2,
+   "explanation": "An easement is a legal right that lets someone else use part of the property, such as a shared driveway or utility lines. Liens secure debts.",
+   "slideRef": 15
+  },
+  {
+   "q": "The recorded documents show a 2009 deed signed 'Eleanor M. Brant' when the owner took title in 1987 as 'Eleanor M. Brandt'. Why does this matter?",
+   "options": [
+    "It does not matter; spelling is irrelevant in recorded documents",
+    "It is a possible break or defect in the chain of title that should be flagged for the attorney and the title company",
+    "It means the property must be reassessed",
+    "It cancels the owners' deed of trust"
+   ],
+   "answer": 1,
+   "explanation": "The chain of title should have no gaps or disputes, and record errors such as misspelled names can create ownership disputes. The VA flags the variance; the attorney and title company decide how to cure it.",
+   "slideRef": 17
+  },
+  {
+   "q": "What does title insurance protect against?",
+   "options": [
+    "Losses from title defects or claims that already existed when the policy was issued, such as forgery or unknown liens",
+    "Future damage from fire or earthquake",
+    "A drop in the property's market value",
+    "The buyer's failure to make loan payments"
+   ],
+   "answer": 0,
+   "explanation": "Title insurance protects against financial losses from past title defects or undiscovered claims, not future risks.",
+   "slideRef": 22
+  },
+  {
+   "q": "The Okonkwos' lender requires title insurance. Which policy protects the Okonkwos themselves?",
+   "options": [
+    "The lender's policy",
+    "A homeowners' insurance policy",
+    "The preliminary report",
+    "An owner's policy"
+   ],
+   "answer": 3,
+   "explanation": "A lender's policy protects the lender's investment; an owner's policy protects the homeowner's equity and rights in the property.",
+   "slideRef": 28
+  },
+  {
+   "q": "A client says, 'The preliminary report is a guarantee that the title is clean, right?' Under California law:",
+   "options": [
+    "Yes, the title company guarantees everything in it",
+    "Yes, but only for 30 days",
+    "No, it is an offer to issue title insurance subject to its stated exceptions, not a guarantee or abstract of title",
+    "No, it has no legal significance at all"
+   ],
+   "answer": 2,
+   "explanation": "Insurance Code 12340.11 says a preliminary report is an offer to issue a title policy on the stated terms and is not a representation of the condition of title.",
+   "slideRef": 30
+  },
+  {
+   "q": "Which part of a title report would show HOA covenants limiting fences and exterior colors?",
+   "options": [
+    "Restrictions affecting use of the property (CC&Rs and other encumbrances)",
+    "Ownership history",
+    "Liens and mortgages",
+    "The tax bill"
+   ],
+   "answer": 0,
+   "explanation": "Title reports highlight zoning rules, deed restrictions and HOA covenants that may limit how the property can be used.",
+   "slideRef": 37
+  },
+  {
+   "q": "The preliminary report was promised for November 24 and has not arrived on November 25. What should you do?",
+   "options": [
+    "Wait until closing week",
+    "Ask the client to call the title company",
+    "Order a second report from a different company without telling anyone",
+    "Follow up promptly with the title company to confirm delivery and note it in the tracking log"
+   ],
+   "answer": 3,
+   "explanation": "Track deadlines for preliminary and final title reports, and if a report is delayed, promptly follow up with the title company to confirm delivery.",
+   "slideRef": 40
+  },
+  {
+   "q": "Which file name follows the training's naming convention?",
+   "options": [
+    "final_FINAL.pdf",
+    "Okonkwo_2218Hollister_TitleReport_2026-11-24.pdf",
+    "scan0042.pdf",
+    "Title stuff.pdf"
+   ],
+   "answer": 1,
+   "explanation": "Use ClientName_PropertyAddress_DocumentType_Date.pdf so files are easy to identify, retrieve and track.",
+   "slideRef": 95
+  },
+  {
+   "q": "The purchase agreement gives the buyers until December 8 to remove their investigation contingency. What is the legal assistant's job regarding that date?",
+   "options": [
+    "Decide whether the buyers should remove the contingency",
+    "Remove the contingency on the buyers' behalf",
+    "Track the deadline, make sure documents and inspections come in on time, and flag what is missing to the attorney",
+    "Ignore it, because only escrow tracks contingencies"
+   ],
+   "answer": 2,
+   "explanation": "Legal assistants monitor contractual due diligence periods and make sure required documents and inspections are completed on time. Whether to remove a contingency is advice for the attorney to give.",
+   "slideRef": 53
+  },
+  {
+   "q": "City records show no permit for a garage converted into a studio. Which risk does the training link to unpermitted work?",
+   "options": [
+    "Fines, demolition, or financing and insurance problems",
+    "An automatic increase in the HOA dues",
+    "Loss of the homeowners' exemption",
+    "None, if the listing says it is legal"
+   ],
+   "answer": 0,
+   "explanation": "Missing or invalid permits may signal unpermitted work, risking fines, demolition, or financing and insurance issues.",
+   "slideRef": 56
+  },
+  {
+   "q": "For a home sale in Los Angeles County, which document lists whether the property is in a very high fire hazard severity zone or a seismic hazard zone?",
+   "options": [
+    "The grant deed",
+    "The Natural Hazard Disclosure Statement",
+    "The lender's policy",
+    "The tax bill"
+   ],
+   "answer": 1,
+   "explanation": "California sellers must give the buyer a Natural Hazard Disclosure Statement covering flood, fire, earthquake fault and seismic hazard zones (Civ. Code 1103.2), in addition to FEMA and county maps.",
+   "slideRef": 67
+  },
+  {
+   "q": "A former gas station site may have leaking underground tanks. Why does this matter to a buyer?",
+   "options": [
+    "Only the original polluter can ever be liable",
+    "Environmental laws never apply to private buyers",
+    "It only affects the property's paint color",
+    "A buyer can be liable for cleanup under strict environmental laws even if the contamination predates ownership"
+   ],
+   "answer": 3,
+   "explanation": "Former uses like gas stations may leave pollutants, and buyers can be liable for cleanup under strict environmental laws even when the contamination predates their ownership.",
+   "slideRef": 69
+  },
+  {
+   "q": "On December 3, 2026 the first 2026-2027 installment on a Los Angeles County home is unpaid. Which statement is correct?",
+   "options": [
+    "It has been delinquent since November 1",
+    "It is not delinquent until after December 10, when a 10% penalty applies",
+    "Property taxes in California are paid once a year in April",
+    "Unpaid taxes never affect title"
+   ],
+   "answer": 1,
+   "explanation": "The first installment is due November 1 and becomes delinquent after December 10 (Rev. & Tax. Code 2617), with a 10% penalty.",
+   "slideRef": 76
+  },
+  {
+   "q": "The seller bought in 1987 and pays about $4,900 a year in taxes. The buyers are paying $1,385,000. What should they expect?",
+   "options": [
+    "Their taxes will stay at the seller's level because of Prop. 13",
+    "Their taxes will go down",
+    "Reassessment on the change in ownership and supplemental tax bills, raising their taxes",
+    "No taxes for the first year"
+   ],
+   "answer": 2,
+   "explanation": "Under Prop. 13 a change in ownership resets the assessed value, usually to the purchase price, and the assessor issues supplemental assessments for the rest of the fiscal year.",
+   "slideRef": 77
+  },
+  {
+   "q": "The seller's tax bill shows a $7,000 homeowners' exemption. What happens to it after the Okonkwos buy the home and move in?",
+   "options": [
+    "It does not transfer; the Okonkwos must file their own claim (BOE-266)",
+    "It transfers automatically to the buyers",
+    "It doubles for first-time buyers",
+    "It becomes a lien on the property"
+   ],
+   "answer": 0,
+   "explanation": "The homeowners' exemption ends with the sale. An owner-occupant buyer must file a new claim with the assessor.",
+   "slideRef": 79
+  },
+  {
+   "q": "The HOA approved a $3,600 per-lot special assessment last month, payable starting February 2027. Why include it in the due diligence summary?",
+   "options": [
+    "It is irrelevant once the sale closes",
+    "Only the seller ever pays special assessments",
+    "HOA assessments are paid by the title company",
+    "Upcoming assessments may be owed by the buyer and affect the deal, so the attorney needs to see them"
+   ],
+   "answer": 3,
+   "explanation": "HOA due diligence includes identifying any upcoming assessments the buyer may owe, so the attorney can advise and negotiate, for example a credit from the seller.",
+   "slideRef": 83
+  },
+  {
+   "q": "Which note is appropriate for a legal assistant's property summary to the attorney?",
+   "options": [
+    "'Title is marketable; tell the clients to close.'",
+    "'The mechanics lien is invalid.'",
+    "'Item 6: deed of trust, $410,000, Summit Crest Bank, recorded 6/14/2013; payoff demand ordered by escrow; reconveyance required.'",
+    "'I advised the buyers they can ignore the judgment.'"
+   ],
+   "answer": 2,
+   "explanation": "Summaries should highlight key issues with facts, amounts and dates so the attorney can focus on legal analysis. Conclusions about marketability or validity, and advice to clients, belong to the attorney.",
+   "slideRef": 97
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Martin Okonkwo calls on December 4 and says: 'Our agent says the prelim looks fine and we should remove contingencies today. Can you confirm the title is clear?' Using the Okonkwo file, explain how you respond to Martin and what you send to Atty. Langford.",
+   "modelAnswer": "I would thank Martin and explain that I cannot tell him whether the title is clear or whether to remove contingencies; that is legal advice, and Atty. Langford will discuss it with him before the December 8 deadline. I could explain in general terms that a California preliminary report is an offer to issue title insurance subject to its listed exceptions, not a guarantee of title. I would then send Atty. Langford a note right away with Martin's question, the agent's suggestion and the open items: the Summit Crest deed of trust (payoff and reconveyance), the $2,140 HOA lien, the $18,750 Rivera mechanics lien (90-day period to foreclose ends December 21), the abstract of judgment against 'Gerald Brandt' pending a Statement of Information, the trust requirements (certification of trust, death affidavit for Eleanor, the Brant/Brandt name variance), the driveway and pole line easements that affect the clients' plans, and the overdue HOA 4525 documents. I would ask how she wants to respond and whether to request an extension.",
+   "rubric": [
+    "Declines to confirm the title or advise on removing contingencies, and routes the question to Atty. Langford",
+    "Correctly describes a preliminary report as an offer to insure, not a guarantee (Ins. Code 12340.11)",
+    "Lists the specific open title items with amounts and dates (deed of trust, HOA lien, mechanics lien and December 21 date, judgment name match, trust and name variance requirements)",
+    "Mentions the easements that affect the clients' plans and/or the overdue HOA documents",
+    "Gets the message to the attorney promptly because of the December 8 deadline"
+   ],
+   "slideRef": 30
+  },
+  {
+   "prompt": "Write the 'Taxes, Zoning, Permits and Hazards' section of your summary memo to Atty. Langford for 2218 Hollister Terrace. Use the exhibits and the correct California rules.",
+   "modelAnswer": "Taxes (APN 5682-014-027): the 2026-27 total is $4,926.38 on a net assessed value of $356,202 after the $7,000 homeowners' exemption. The first installment of $2,463.19 is unpaid and becomes delinquent after December 10, 2026 (10% penalty); the second installment is unpaid and becomes delinquent after April 10, 2027. There are no prior-year defaulted taxes, and direct assessments are $566.40 a year. The sale is a change in ownership, so the property will be reassessed under Prop. 13 toward the $1,385,000 price and the buyers will receive supplemental tax bills. The seller's homeowners' exemption will not carry over; the Okonkwos would file a BOE-266 claim if they occupy the home. Zoning: R1-1, Hillside Area. Permits: no LADBS permit found for the garage conversion advertised as a 'legal studio'; the July 2026 reroof permit is issued but not finaled. Hazards: FEMA Zone X (outside the special flood hazard area); the NHD report shows a very high fire hazard severity zone and a seismic (landslide) hazard zone. For your review: how to handle the tax installment in escrow, the permit gaps and the effect of the hazards on insurance and the clients' plans.",
+   "rubric": [
+    "States the tax installment status and the December 10 delinquency date correctly",
+    "Explains Prop. 13 reassessment and supplemental bills, and that the homeowners' exemption does not transfer",
+    "Reports the zoning and the two permit gaps (garage conversion, unfinaled reroof) as facts with their source",
+    "Summarizes the hazards correctly (Zone X; fire and landslide zones from the NHD)",
+    "Stays factual, makes no legal conclusions, and ends with items for attorney review"
+   ],
+   "slideRef": 77
+  }
+ ]
+}

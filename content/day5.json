@@ -908,9 +908,9 @@
   "title": "Practice Lab: The Herrera File",
   "role": "Real estate legal assistant / VA at Langford Real Estate Law Group, Los Angeles",
   "caseFile": {
-   "client": "Daniel and Marisol Herrera, buyers and now owners of 2318 Hollyridge Terrace, Los Angeles, CA 90041 (APN 5687-014-022)",
-   "matter": "Post-closing file for the purchase of 2318 Hollyridge Terrace, followed by Herrera v. Okonkwo, a driveway easement and fence boundary dispute, Los Angeles County Superior Court Case No. 26STCV41877",
-   "summary": "Daniel and Marisol Herrera bought 2318 Hollyridge Terrace in Eagle Rock from Gerald Pratt for $1,285,000, with a $1,028,000 loan from Pacific Harbor Home Loans. Escrow was Sunbridge Escrow, Inc. (No. SB-26-07741) and title was Golden Meridian Title Company (Order No. GMT-2609-3318). Escrow closed on Friday, September 18, 2026, and the grant deed and deed of trust recorded that day. The reconveyance of the seller's old loan has not yet been recorded. In November 2026 the next-door neighbor, Vincent Okonkwo (2322 Hollyridge Terrace), claimed that the Herreras' side fence sits on his lot and put planters across the shared driveway, which is covered by an easement recorded in 1987. On November 30, 2026 Atty. Rebecca Langford (she/her) filed a complaint for quiet title, declaratory relief and an injunction, and recorded a lis pendens on December 2. Today is Thursday, December 3, 2026. Your job is to finish the post-closing file and then support the dispute: deadlines, exhibit list, communications log and a summary sheet. You do not give the Herreras legal advice; every legal judgment goes to Atty. Langford."
+   "client": "Daniel and Marisol Herrera, buyers and now owners of 2318 Glenhaven Drive, Los Angeles, CA 90041 (APN 5687-014-022)",
+   "matter": "Post-closing file for the purchase of 2318 Glenhaven Drive, followed by Herrera v. Ashcombe, a driveway easement and fence boundary dispute, Los Angeles County Superior Court Case No. 26STCV41877",
+   "summary": "Daniel and Marisol Herrera bought 2318 Glenhaven Drive in Eagle Rock from Gerald Pratt for $1,285,000, with a $1,028,000 loan from Pacific Harbor Home Loans. Escrow was Sunbridge Escrow, Inc. (No. SB-26-07741) and title was Golden Meridian Title Company (Order No. GMT-2609-3318). Escrow closed on Friday, September 18, 2026, and the grant deed and deed of trust recorded that day. The reconveyance of the seller's old loan has not yet been recorded. In November 2026 the next-door neighbor, Vincent Ashcombe (2322 Glenhaven Drive), claimed that the Herreras' side fence sits on his lot and put planters across the shared driveway, which is covered by an easement recorded in 1987. On November 30, 2026 Atty. Rebecca Langford (she/her) filed a complaint for quiet title, declaratory relief and an injunction, and recorded a lis pendens on December 2. Today is Thursday, December 3, 2026. Your job is to finish the post-closing file and then support the dispute: deadlines, exhibit list, communications log and a summary sheet. You do not give the Herreras legal advice; every legal judgment goes to Atty. Langford."
   },
   "activities": [
    {
@@ -930,7 +930,7 @@
     "exhibits": [
      {
       "label": "Exhibit 1 - Golden Meridian Title recording report",
-      "content": "GOLDEN MERIDIAN TITLE COMPANY - RECORDING REPORT\nOrder No.: GMT-2609-3318   Escrow: Sunbridge Escrow, Inc. SB-26-07741\nProperty: 2318 Hollyridge Terrace, Los Angeles, CA 90041  APN 5687-014-022\nRecorder: Los Angeles County Registrar-Recorder/County Clerk\n\nDocument                         Submitted   Recorded    Document No.\nGrant Deed (Pratt to Herrera)    09/18/2026  09/18/2026  20260684512\nDeed of Trust (Herrera to        09/18/2026  09/18/2026  20260684513\n  Pacific Harbor Home Loans)\nFull Reconveyance (seller's      10/20/2026  REJECTED    --\n  2014 loan, Westline Bank,      10/23/2026: notary acknowledgment\n  DOT Doc. No. 20140822119)      incomplete (no notary seal). Returned\n                                 to Crestline Trustee Services.\n\nConformed copies of the recorded grant deed and deed of trust emailed to\nLangford Real Estate Law Group 09/22/2026.\nSeller's loan paid off through escrow 09/18/2026."
+      "content": "GOLDEN MERIDIAN TITLE COMPANY - RECORDING REPORT\nOrder No.: GMT-2609-3318   Escrow: Sunbridge Escrow, Inc. SB-26-07741\nProperty: 2318 Glenhaven Drive, Los Angeles, CA 90041  APN 5687-014-022\nRecorder: Los Angeles County Registrar-Recorder/County Clerk\n\nDocument                         Submitted   Recorded    Document No.\nGrant Deed (Pratt to Herrera)    09/18/2026  09/18/2026  20260684512\nDeed of Trust (Herrera to        09/18/2026  09/18/2026  20260684513\n  Pacific Harbor Home Loans)\nFull Reconveyance (seller's      10/20/2026  REJECTED    --\n  2014 loan, Westline Bank,      10/23/2026: notary acknowledgment\n  DOT Doc. No. 20140822119)      incomplete (no notary seal). Returned\n                                 to Crestline Trustee Services.\n\nConformed copies of the recorded grant deed and deed of trust emailed to\nLangford Real Estate Law Group 09/22/2026.\nSeller's loan paid off through escrow 09/18/2026."
      },
      {
       "label": "Exhibit 2 - Email from Atty. Langford",
@@ -942,7 +942,7 @@
       "type": "multi",
       "prompt": "Which details should the recording tracker show for the Herreras' recorded grant deed? Select ALL that apply.",
       "options": [
-       "Property address 2318 Hollyridge Terrace",
+       "Property address 2318 Glenhaven Drive",
        "A book and page reference, which must be obtained before the entry is complete",
        "Recording date 09/18/2026",
        "Document number 20260684512",
@@ -1020,7 +1020,7 @@
     "exhibits": [
      {
       "label": "Exhibit 3 - Draft Closing Summary Sheet (prepared by a former VA)",
-      "content": "CLOSING SUMMARY SHEET - DRAFT\nClient: Daniel and Marisol Herrera    File No.: LREL-26-0412\nProperty: 2318 Hollyridge Terrace, Los Angeles, CA 90041\n\nKey dates\n  Purchase agreement signed ..... 08/10/2026\n  Escrow opened ................. 08/12/2026 (Sunbridge SB-26-07741)\n  Close of escrow ............... 09/18/2026\n  Recording ..................... 09/18/2026\n\nDocument checklist\n  Deed .......................... Recorded - Warranty Deed, CA\n  Mortgage / Promissory Note .... Recorded - Doc. No. 20260684513\n  HUD-1 Settlement Statement .... Complete\n  Owner's title policy .......... Issued - Policy GMT-OP-26-55120\n  Seller's loan reconveyance .... Recorded\n  Homestead exemption ........... Filed by seller - no action\n\nStatus: READY TO CLOSE FILE"
+      "content": "CLOSING SUMMARY SHEET - DRAFT\nClient: Daniel and Marisol Herrera    File No.: LREL-26-0412\nProperty: 2318 Glenhaven Drive, Los Angeles, CA 90041\n\nKey dates\n  Purchase agreement signed ..... 08/10/2026\n  Escrow opened ................. 08/12/2026 (Sunbridge SB-26-07741)\n  Close of escrow ............... 09/18/2026\n  Recording ..................... 09/18/2026\n\nDocument checklist\n  Deed .......................... Recorded - Warranty Deed, CA\n  Mortgage / Promissory Note .... Recorded - Doc. No. 20260684513\n  HUD-1 Settlement Statement .... Complete\n  Owner's title policy .......... Issued - Policy GMT-OP-26-55120\n  Seller's loan reconveyance .... Recorded\n  Homestead exemption ........... Filed by seller - no action\n\nStatus: READY TO CLOSE FILE"
      },
      {
       "label": "Exhibit 4 - Email from Marisol Herrera",
@@ -1092,7 +1092,7 @@
    },
    {
     "id": "d5a3",
-    "title": "Dispute Intake: The Okonkwo Fence and Driveway",
+    "title": "Dispute Intake: The Ashcombe Fence and Driveway",
     "minutes": 10,
     "slideRefs": [
      56,
@@ -1108,11 +1108,11 @@
     "exhibits": [
      {
       "label": "Exhibit 5 - Call notes (Daniel Herrera)",
-      "content": "LANGFORD REAL ESTATE LAW GROUP - CALL NOTES\nTaken by: Real Estate VA   Date: 11/16/2026, 9:40 a.m.\nCaller: Daniel Herrera, (323) 555-0142\n\n- 11/09/2026: neighbor Vincent Okonkwo (2322 Hollyridge Terrace) left a\n  letter saying the Herreras' side fence is 'two feet onto my lot' and\n  must come down by 12/10/2026.\n- 11/14/2026 (Sat.): Okonkwo put three large planters across the shared\n  driveway. Herreras can't get their car into the garage.\n- Fence was built by the seller around 2009. Prelim title report listed\n  a 'reciprocal driveway easement' (exception no. 7).\n- Daniel asks: 'Can I just move the planters myself?' and 'Will title\n  insurance pay for this?'\n- Told him I would pass both questions to Atty. Langford."
+      "content": "LANGFORD REAL ESTATE LAW GROUP - CALL NOTES\nTaken by: Real Estate VA   Date: 11/16/2026, 9:40 a.m.\nCaller: Daniel Herrera, (323) 555-0142\n\n- 11/09/2026: neighbor Vincent Ashcombe (2322 Glenhaven Drive) left a\n  letter saying the Herreras' side fence is 'two feet onto my lot' and\n  must come down by 12/10/2026.\n- 11/14/2026 (Sat.): Ashcombe put three large planters across the shared\n  driveway. Herreras can't get their car into the garage.\n- Fence was built by the seller around 2009. Prelim title report listed\n  a 'reciprocal driveway easement' (exception no. 7).\n- Daniel asks: 'Can I just move the planters myself?' and 'Will title\n  insurance pay for this?'\n- Told him I would pass both questions to Atty. Langford."
      },
      {
       "label": "Exhibit 6 - Excerpts: neighbor letter, easement and survey",
-      "content": "(a) Letter, V. Okonkwo to D. and M. Herrera, 11/09/2026:\n\"Your fence is about two feet over the line onto my property. Remove\nit by December 10 or I will remove it. I am also closing off my half\nof the driveway.\"\n\n(b) Reciprocal Driveway Easement, recorded 03/02/1987, Doc. No.\n87-1143320: grants to the owners of 2318 and 2322 Hollyridge Terrace\na non-exclusive easement for ingress and egress over a 10-foot strip\ncentered on the common boundary.\n\n(c) Arroyo Land Surveying - Boundary survey, 11/20/2026:\nFence encroaches 2.1 ft onto APN 5687-014-023 along 48 ft. Planters\nobserved within the recorded 10-ft easement area."
+      "content": "(a) Letter, V. Ashcombe to D. and M. Herrera, 11/09/2026:\n\"Your fence is about two feet over the line onto my property. Remove\nit by December 10 or I will remove it. I am also closing off my half\nof the driveway.\"\n\n(b) Reciprocal Driveway Easement, recorded 03/02/1987, Doc. No.\n87-1143320: grants to the owners of 2318 and 2322 Glenhaven Drive\na non-exclusive easement for ingress and egress over a 10-foot strip\ncentered on the common boundary.\n\n(c) Arroyo Land Surveying - Boundary survey, 11/20/2026:\nFence encroaches 2.1 ft onto APN 5687-014-023 along 48 ft. Planters\nobserved within the recorded 10-ft easement area."
      }
     ],
     "tasks": [
@@ -1133,11 +1133,11 @@
       "type": "multi",
       "prompt": "Which documents should you collect for the new dispute file? Select ALL that apply.",
       "options": [
-       "Okonkwo's personal bank statements",
+       "Ashcombe's personal bank statements",
        "The preliminary title report and the owner's title policy, with exception no. 7",
        "The recorded 1987 reciprocal driveway easement (Doc. No. 87-1143320) and the legal descriptions",
        "The Arroyo boundary survey and any older surveys or plats",
-       "Okonkwo's 11/09 letter, photos of the planters and all correspondence",
+       "Ashcombe's 11/09 letter, photos of the planters and all correspondence",
        "The purchase agreement and addenda"
       ],
       "answer": [
@@ -1156,7 +1156,7 @@
       "options": [
        "Tell him to move them because the easement is recorded",
        "Tell him title insurance always covers fence encroachments",
-       "Call Mr. Okonkwo to ask him to remove the planters",
+       "Call Mr. Ashcombe to ask him to remove the planters",
        "Log the questions, tell him Atty. Langford will advise him, and send her a note with his questions, the 12/10 removal deadline in the letter and the survey results"
       ],
       "answer": 3,
@@ -1189,15 +1189,15 @@
      87,
      98
     ],
-    "brief": "Atty. Langford filed Herrera v. Okonkwo and recorded a lis pendens. Read her email and the filing log, then calendar the deadlines and finish the lis pendens steps. Today is Thursday, December 3, 2026. Calendar every deadline for the attorney to confirm.",
+    "brief": "Atty. Langford filed Herrera v. Ashcombe and recorded a lis pendens. Read her email and the filing log, then calendar the deadlines and finish the lis pendens steps. Today is Thursday, December 3, 2026. Calendar every deadline for the attorney to confirm.",
     "exhibits": [
      {
       "label": "Exhibit 7 - Email from Atty. Langford",
-      "content": "From: Rebecca Langford\nTo: Real Estate VA\nDate: 12/03/2026, 8:15 a.m.\nRe: Herrera v. Okonkwo, LASC No. 26STCV41877\n\nComplaint (quiet title to the easement, declaratory relief, injunction)\nfiled 11/30. I signed the lis pendens; you mailed it certified, return\nreceipt, to Okonkwo on 12/01 and it recorded yesterday. Okonkwo was\npersonally served with the summons and complaint yesterday too. Please:\n- make sure the recorded lis pendens gets filed with the court today,\n- calendar his response deadline and our proof-of-service deadline,\n- add the 12/10 'remove the fence' date from his letter as a flag,\n- update the master filing checklist."
+      "content": "From: Rebecca Langford\nTo: Real Estate VA\nDate: 12/03/2026, 8:15 a.m.\nRe: Herrera v. Ashcombe, LASC No. 26STCV41877\n\nComplaint (quiet title to the easement, declaratory relief, injunction)\nfiled 11/30. I signed the lis pendens; you mailed it certified, return\nreceipt, to Ashcombe on 12/01 and it recorded yesterday. Ashcombe was\npersonally served with the summons and complaint yesterday too. Please:\n- make sure the recorded lis pendens gets filed with the court today,\n- calendar his response deadline and our proof-of-service deadline,\n- add the 12/10 'remove the fence' date from his letter as a flag,\n- update the master filing checklist."
      },
      {
       "label": "Exhibit 8 - Filing and recording log",
-      "content": "HERRERA v. OKONKWO - FILING / RECORDING LOG\n11/30/2026 Mon  Complaint filed, LASC Stanley Mosk, No. 26STCV41877\n12/01/2026 Tue  Notice of Pendency of Action mailed certified, RRR,\n                to Vincent Okonkwo (owner of record, 2322 Hollyridge)\n12/02/2026 Wed  Lis pendens recorded, LA County Doc. No. 20260912204\n12/02/2026 Wed  Summons and complaint personally served on V. Okonkwo\n                (process server: Eastside Legal Couriers)\n12/03/2026 Thu  Proof of service of summons received from process server\n\nCourt holidays: Fri 01/01/2027 (New Year's Day). Court closed Sat/Sun."
+      "content": "HERRERA v. OKONKWO - FILING / RECORDING LOG\n11/30/2026 Mon  Complaint filed, LASC Stanley Mosk, No. 26STCV41877\n12/01/2026 Tue  Notice of Pendency of Action mailed certified, RRR,\n                to Vincent Ashcombe (owner of record, 2322 Glenhaven)\n12/02/2026 Wed  Lis pendens recorded, LA County Doc. No. 20260912204\n12/02/2026 Wed  Summons and complaint personally served on V. Ashcombe\n                (process server: Eastside Legal Couriers)\n12/03/2026 Thu  Proof of service of summons received from process server\n\nCourt holidays: Fri 01/01/2027 (New Year's Day). Court closed Sat/Sun."
      }
     ],
     "tasks": [
@@ -1216,7 +1216,7 @@
      },
      {
       "type": "mc",
-      "prompt": "Okonkwo was personally served on Wednesday, December 2, 2026. When is his response to the complaint due?",
+      "prompt": "Ashcombe was personally served on Wednesday, December 2, 2026. When is his response to the complaint due?",
       "options": [
        "Wednesday, December 16, 2026",
        "Friday, January 1, 2027",
@@ -1232,10 +1232,10 @@
       "prompt": "Which entries belong on the Herrera deadline calendar and master filing checklist? Select ALL that apply.",
       "options": [
        "12/03/2026: file the recorded lis pendens with the court (due immediately)",
-       "12/31/2026: Okonkwo's answer due, 30 days after the complaint was filed",
-       "01/04/2027: Okonkwo's response to the complaint due",
+       "12/31/2026: Ashcombe's answer due, 30 days after the complaint was filed",
+       "01/04/2027: Ashcombe's response to the complaint due",
        "Proof of service of summons to be filed within 60 days after the complaint was filed (by 01/29/2027)",
-       "12/10/2026: Okonkwo's 'remove the fence' date, flagged urgent for Atty. Langford"
+       "12/10/2026: Ashcombe's 'remove the fence' date, flagged urgent for Atty. Langford"
       ],
       "answer": [
        0,
@@ -1277,11 +1277,11 @@
     "exhibits": [
      {
       "label": "Exhibit 9 - Draft exhibit list (unsorted)",
-      "content": "HERRERA v. OKONKWO - DRAFT EXHIBIT LIST (not yet in order)\n- Arroyo Land Surveying boundary survey, 11/20/2026\n- Reciprocal Driveway Easement, Doc. No. 87-1143320, recorded 03/02/1987\n- Grant Deed Pratt to Herrera, Doc. No. 20260684512, recorded 09/18/2026\n- Photos of planters across driveway, taken 11/14/2026\n- Letter, V. Okonkwo to the Herreras, 11/09/2026\n- 'Herrera_strategy_notes_v3.docx' (Atty. Langford's internal notes)"
+      "content": "HERRERA v. OKONKWO - DRAFT EXHIBIT LIST (not yet in order)\n- Arroyo Land Surveying boundary survey, 11/20/2026\n- Reciprocal Driveway Easement, Doc. No. 87-1143320, recorded 03/02/1987\n- Grant Deed Pratt to Herrera, Doc. No. 20260684512, recorded 09/18/2026\n- Photos of planters across driveway, taken 11/14/2026\n- Letter, V. Ashcombe to the Herreras, 11/09/2026\n- 'Herrera_strategy_notes_v3.docx' (Atty. Langford's internal notes)"
      },
      {
       "label": "Exhibit 10 - Communications log (excerpt)",
-      "content": "HERRERA - COMMUNICATIONS LOG\n11/16/2026 9:40a  Call in  D. Herrera   Reported fence letter and planters;\n                                       questions routed to RL. (VA)\n11/24/2026 2:05p  Call in  M. Herrera   Asked if they will win. VA told her\n                                       'the easement is recorded, so you\n                                       will definitely win.' (temp VA)\n12/02/2026 4:30p  Email in Eastside     Proof of personal service on\n                           Legal        Okonkwo, 12/02. Saved to /Court\n                                       Filings/. (VA)\n12/03/2026 10:10a Call in  Priya Raman, Says she now represents Okonkwo;\n                           Raman & Cole asks the VA to email her 'the\n                           LLP          survey and the Herreras' title\n                                       policy'. No action yet. (VA)"
+      "content": "HERRERA - COMMUNICATIONS LOG\n11/16/2026 9:40a  Call in  D. Herrera   Reported fence letter and planters;\n                                       questions routed to RL. (VA)\n11/24/2026 2:05p  Call in  M. Herrera   Asked if they will win. VA told her\n                                       'the easement is recorded, so you\n                                       will definitely win.' (temp VA)\n12/02/2026 4:30p  Email in Eastside     Proof of personal service on\n                           Legal        Ashcombe, 12/02. Saved to /Court\n                                       Filings/. (VA)\n12/03/2026 10:10a Call in  Priya Raman, Says she now represents Ashcombe;\n                           Raman & Cole asks the VA to email her 'the\n                           LLP          survey and the Herreras' title\n                                       policy'. No action yet. (VA)"
      }
     ],
     "tasks": [
@@ -1291,7 +1291,7 @@
       "items": [
        "Reciprocal Driveway Easement, recorded 03/02/1987",
        "Grant Deed Pratt to Herrera, recorded 09/18/2026",
-       "Okonkwo letter, 11/09/2026",
+       "Ashcombe letter, 11/09/2026",
        "Photos of planters, 11/14/2026",
        "Arroyo boundary survey, 11/20/2026"
       ],
@@ -1313,12 +1313,12 @@
      },
      {
       "type": "mc",
-      "prompt": "Priya Raman, who says she now represents Okonkwo, asks you to email her the survey and the Herreras' title policy. What do you do?",
+      "prompt": "Priya Raman, who says she now represents Ashcombe, asks you to email her the survey and the Herreras' title policy. What do you do?",
       "options": [
        "Do not send anything; log the call and tell Atty. Langford right away, with Ms. Raman's contact details and the request",
        "Email only the survey",
        "Email both documents, since the survey will be an exhibit anyway",
-       "Ask Ms. Raman to send you Okonkwo's documents in exchange"
+       "Ask Ms. Raman to send you Ashcombe's documents in exchange"
       ],
       "answer": 0,
       "explanation": "Sharing client documents with the other side is a decision for the attorney, and documents go out only as directed. Log the call and flag it as urgent, because a new opposing counsel changes who the firm communicates with.",
@@ -1329,7 +1329,7 @@
       "prompt": "Which items should go on the one-page summary sheet for Atty. Langford? Select ALL that apply.",
       "options": [
        "Issue: fence 2.1 ft over the line along 48 ft; planters blocking the recorded 10-ft driveway easement",
-       "Case and client: Herrera v. Okonkwo, LASC No. 26STCV41877",
+       "Case and client: Herrera v. Ashcombe, LASC No. 26STCV41877",
        "Documents attached: easement, grant deed, survey, letter, photos, lis pendens",
        "Your opinion on whether the Herreras will win",
        "Missing items and next steps: reconveyance still pending; new opposing counsel's contact; confirm the hearing strategy",
@@ -1605,8 +1605,8 @@
    "slideRef": 29
   },
   {
-   "prompt": "Marisol Herrera calls on December 3, 2026, upset: 'Mr. Okonkwo says he will tear down our fence on December 10. Can we just move his planters off the driveway? And when does he have to answer our lawsuit?' Explain how you respond to her and what you send to Atty. Langford, and list the deadlines you put on the calendar.",
-   "modelAnswer": "I would tell Marisol kindly that I understand the urgency, that I cannot give legal advice about moving the planters or what Mr. Okonkwo can do, and that I will get her questions to Atty. Langford right away. I would not predict the outcome. I would log the call in the communications log with the date, time and her questions, then send Atty. Langford an urgent note covering: the threat to remove the fence on December 10; Marisol's question about the planters; the survey showing a 2.1-foot encroachment along 48 feet with the planters inside the recorded 10-foot easement (Doc. No. 87-1143320); and that Priya Raman of Raman & Cole LLP called saying she represents Okonkwo. On the calendar I would put: filing the recorded lis pendens (Doc. No. 20260912204) with the court today, because it must be filed immediately after recording; the December 10 date as an urgent flag; Okonkwo's response due Monday, January 4, 2027 (30 days after personal service on December 2 lands on the January 1 holiday, followed by a weekend); and the proof of service of summons due by January 29, 2027, 60 days after the November 30 filing. I would ask Atty. Langford to confirm each date.",
+   "prompt": "Marisol Herrera calls on December 3, 2026, upset: 'Mr. Ashcombe says he will tear down our fence on December 10. Can we just move his planters off the driveway? And when does he have to answer our lawsuit?' Explain how you respond to her and what you send to Atty. Langford, and list the deadlines you put on the calendar.",
+   "modelAnswer": "I would tell Marisol kindly that I understand the urgency, that I cannot give legal advice about moving the planters or what Mr. Ashcombe can do, and that I will get her questions to Atty. Langford right away. I would not predict the outcome. I would log the call in the communications log with the date, time and her questions, then send Atty. Langford an urgent note covering: the threat to remove the fence on December 10; Marisol's question about the planters; the survey showing a 2.1-foot encroachment along 48 feet with the planters inside the recorded 10-foot easement (Doc. No. 87-1143320); and that Priya Raman of Raman & Cole LLP called saying she represents Ashcombe. On the calendar I would put: filing the recorded lis pendens (Doc. No. 20260912204) with the court today, because it must be filed immediately after recording; the December 10 date as an urgent flag; Ashcombe's response due Monday, January 4, 2027 (30 days after personal service on December 2 lands on the January 1 holiday, followed by a weekend); and the proof of service of summons due by January 29, 2027, 60 days after the November 30 filing. I would ask Atty. Langford to confirm each date.",
    "rubric": [
     "Declines to give legal advice or predict the outcome and routes the questions to the attorney",
     "Logs the call and flags the December 10 threat as urgent with the relevant facts (survey, easement, new opposing counsel)",
