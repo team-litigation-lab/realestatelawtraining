@@ -1,0 +1,1620 @@
+{
+ "day": 5,
+ "title": "Post-Closing Tasks & Real Estate Disputes",
+ "subtitle": "Closing out a real estate file and supporting the attorney when a dispute follows: tracking recordings, certified copies and rejected documents, archiving and closing the file, client closing packages and summary emails, the common types of real estate disputes, how they are resolved, and the VA's tracking, filing and summary work.",
+ "objective": "By the end of this module, VA trainees will be able to manage post-closing documentation and client follow-ups efficiently, understand the basics of real estate litigation and the VA's support role, and draft notices, track court deadlines, and organize exhibits for dispute cases.",
+ "learningOutcomes": [
+  "Track recordings after closing, verify instrument numbers and follow up on rejected or unrecorded documents",
+  "Organize, name and archive a post-closing file and prepare a closing summary sheet for attorney sign-off",
+  "Assemble a client closing package and a professional post-closing summary email",
+  "Identify the common types of real estate disputes, the parties, the key documents and the ways they are resolved",
+  "Explain the basic stages of California civil litigation, including the response deadline and the lis pendens",
+  "Maintain dispute trackers, filing checklists, exhibit lists, communications logs and summary sheets for attorney review"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 4,
+   "summary": "The deck opens with the Day 5 title, the module objectives and the three-part agenda: post-closing file management, an introduction to real estate disputes, and the VA's role in disputes.",
+   "keyPoints": [
+    "Objectives: manage post-closing documentation and client follow-ups; understand the basics of real estate litigation and the VA's support role; draft notices, track court deadlines and organize exhibits for dispute cases.",
+    "Agenda: 01 Post-Closing File Management; 02 Introduction to Real Estate Disputes; 03 VA's Role in Disputes.",
+    "The day connects the end of a transaction to the disputes that can follow it, so a well-kept closing file becomes the starting point of a dispute file."
+   ]
+  },
+  {
+   "title": "Post-Closing File Management",
+   "start": 5,
+   "end": 28,
+   "summary": "After closing, the VA makes sure every document, fund and record is finalized and stored. That means tracking each recording with the title or escrow company, capturing instrument numbers and recording dates, getting certified or conformed copies, following up on rejected documents, and archiving the file in a logical, consistently named folder structure.",
+   "keyPoints": [
+    "A post-closing file provides legal protection, supports client confidence and shows compliance with firm and regulatory requirements.",
+    "Recording with the County Recorder gives constructive notice and sets priority; in California, title passes on delivery of the deed, and recording protects the buyer against later purchasers and lenders.",
+    "Follow up with title/escrow until each document (deed, deed of trust, reconveyance or release) is recorded; log the instrument number and recording date (Los Angeles County uses document numbers rather than book and page).",
+    "Certified copies come from the County Recorder; the title company typically provides conformed copies. Store proof of recordation in the client file.",
+    "Documents can be rejected for missing signatures or notarial acknowledgments, wrong fees or formatting problems; track them in a recording tracker until corrected and confirmed.",
+    "Use a consistent folder structure (01 Contract Documents, 02 Title & Escrow, 03 Closing Documents, 04 Recorded Instruments, 05 Communications & Notes, 06 Post-Closing & Follow-Up), clear file names, version control and a README or tracker."
+   ]
+  },
+  {
+   "title": "File Closure Checklists",
+   "start": 29,
+   "end": 43,
+   "summary": "Before a file is closed, the VA prepares a closing summary sheet (key dates, parties and document checklist) and works through a post-closing checklist covering recording, title and escrow, funds and accounting, and digital and physical archiving. The supervising attorney reviews the summary before the file is marked closed.",
+   "keyPoints": [
+    "The Closing Summary Sheet lists the client, property, file number, key dates (contract, escrow opening, closing, recording), parties and a document checklist.",
+    "A closing (settlement) statement summarizes the final costs, credits and debits; for most consumer mortgage loans the federal form is the Closing Disclosure, and California escrow companies also issue their own settlement statements.",
+    "In California the deed is normally a grant deed and the lender's security instrument is a deed of trust; the promissory note itself is not recorded.",
+    "Checklist areas: recording and document verification; title policy and escrow disbursement; funds and accounting; digital and physical archiving with backup.",
+    "Only the supervising attorney approves closing the file."
+   ]
+  },
+  {
+   "title": "Client Communications and Final Summaries",
+   "start": 44,
+   "end": 54,
+   "summary": "Clients expect confirmation that their transaction is complete. The VA assembles the client closing package (recorded documents, title policy, settlement statement, financial receipts, warranty information and reference material), sends a courteous summary email with the recording numbers, and logs every post-closing communication.",
+   "keyPoints": [
+    "Closing package: recorded deed and deed of trust, any reconveyance of the seller's prior loan, the owner's title policy, the Closing Disclosure or settlement statement, wire and escrow receipts, tax and HOA receipts or estoppel, warranties and inspection reports.",
+    "Reference material: welcome letter, key contacts list, and post-closing notes such as filing the California homeowners' exemption claim with the County Assessor.",
+    "The summary email confirms transfer, disbursement and recording, attaches the PDFs, gives recording reference numbers and thanks the client; it does not give legal advice.",
+    "A communication log of post-closing emails, calls and letters documents due diligence and supports audits.",
+    "Good post-closing management prevents future disputes and lets the firm respond quickly to client needs."
+   ]
+  },
+  {
+   "title": "Introduction to Real Estate Disputes",
+   "start": 55,
+   "end": 68,
+   "summary": "Post-closing disputes can arise over contracts, property conditions, boundaries or title. The deck defines real estate disputes, lists the usual parties and walks through the main types: breach of contract, title and boundary disputes, landlord-tenant, construction and development, zoning and land use, and HOA disputes, together with the sources of law and key documents.",
+   "keyPoints": [
+    "A real estate dispute is a legal disagreement about rights, ownership, use or obligations relating to land or buildings, in residential, commercial or industrial settings.",
+    "Parties include buyers and sellers, landlords and tenants, neighbors and HOAs, developers and contractors, and government entities and zoning boards.",
+    "Title disputes include boundary lines, adverse possession (in California five years' continuous possession plus payment of property taxes) and easement or right-of-way conflicts.",
+    "California landlord-tenant disputes are governed by the lease plus state law (Civil Code 1940 and following, including the Tenant Protection Act) and local rent ordinances.",
+    "Key documents: deeds and title documents, purchase agreements, leases, surveys and plats, zoning maps and permits, and HOA governing documents (CC&Rs and bylaws)."
+   ]
+  },
+  {
+   "title": "Dispute Resolution and Litigation",
+   "start": 69,
+   "end": 74,
+   "summary": "Disputes are resolved by negotiation, mediation, arbitration or litigation. If a dispute escalates, the case moves through the complaint, discovery, motions, trial, judgment and appeal. Prevention through clear contracts, due diligence and early legal advice is the best protection.",
+   "keyPoints": [
+    "Negotiation is informal and cheap; mediation uses a neutral facilitator and is non-binding; arbitration is private and usually binding with limited appeal rights; litigation is the formal court process and is needed for urgent remedies such as injunctions.",
+    "Many California residential purchase agreements require the parties to try mediation before suing.",
+    "In California a defendant usually has 30 days after service of the summons and complaint to respond (CCP 412.20); unlawful detainer defendants have 10 court days.",
+    "When a lawsuit affects title to or possession of real property, the attorney may record a lis pendens (notice of pendency of action, CCP 405.20) after mailing it to the adverse parties, then file it with the court.",
+    "Prevention: clear contracts, title searches and inspections, recorded and verified boundaries and easements, zoning compliance, open communication and early legal counsel."
+   ]
+  },
+  {
+   "title": "VA's Role in Disputes",
+   "start": 75,
+   "end": 87,
+   "summary": "VAs do not give legal advice, but they keep the dispute file organized: collecting the contract, title, survey and correspondence documents, organizing them by type and date with version control, keeping a dispute tracker, supporting internal and external communication, and tracking court deadlines, filings and binders.",
+   "keyPoints": [
+    "Collect purchase agreements and amendments, title policies and commitments, surveys, plats, easement documents and legal descriptions, and correspondence between the parties.",
+    "Organize by type and date (/Contracts/, /TitleDocs/, /Correspondence/, /Court Filings/) with dated file names and version control.",
+    "A dispute tracker lists the case, dispute type, key dates, assigned attorney and status, updated regularly.",
+    "Summarize communications for the attorney and flag urgent deadlines; send document requests and status emails only as directed and never with legal advice.",
+    "Track court deadlines and filing dates, organize pleadings, motions and exhibits, prepare tabbed and indexed hearing binders, and keep a master filing checklist. In California an eviction is an unlawful detainer complaint."
+   ]
+  },
+  {
+   "title": "Data Preparation & Summaries",
+   "start": 88,
+   "end": 92,
+   "summary": "The VA prepares case summaries and visual aids for attorney review: a brief overview, key dates and deadlines, documents collected and missing, and action items, plus timelines, boundary diagrams and encumbrance tables.",
+   "keyPoints": [
+    "A case summary gives the dispute overview, key dates and deadlines, documents collected, documents missing and action items.",
+    "Timeline charts show contract deadlines and payments with their status.",
+    "Boundary diagrams show property lines, fences, encroachments, dimensions, easements and neighboring parcels, with the areas of conflict annotated.",
+    "Encumbrance tables list recorded liens and easements with recording date, claimant, status and notes."
+   ]
+  },
+  {
+   "title": "Tools, Templates and VA Workflow",
+   "start": 93,
+   "end": 100,
+   "summary": "VA best practices in disputes (neutrality, accuracy, confidentiality, proactive organization and clear communication), the tools and templates that support them, and a six-step workflow for a boundary dispute discovered after closing.",
+   "keyPoints": [
+    "Best practices: give no legal opinions, double-check names, dates and versions, keep client information confidential, prepare trackers before they are requested, and use clear subject lines with case numbers.",
+    "Tools: separate document folders, a dispute tracker, a summary sheet template and checklists for filing deadlines, document completeness and discovery.",
+    "Workflow: 1 collect documents; 2 organize files; 3 create the tracker entry; 4 prepare the summary sheet; 5 monitor deadlines; 6 update the communications log.",
+    "The VA's task is to make sure nothing is overlooked and the records are consistent for attorney review."
+   ]
+  },
+  {
+   "title": "Wrap-up",
+   "start": 101,
+   "end": 102,
+   "summary": "The key takeaways: VAs support dispute resolution by being organized, proactive and detail-oriented, and their role is administrative, tracking and preparatory, never legal advisory.",
+   "keyPoints": [
+    "Consistent file management, trackers and communication logs streamline dispute handling and prevent costly delays.",
+    "The VA's role is administrative, tracking and preparatory; legal judgments belong to the attorney.",
+    "Mastering dispute management increases the VA's value to a real estate practice."
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Real Estate Law - Training Day 5",
+   "text": "Title slide: 'Day 5, Real Estate Law' with the Legal Support Help (LSH) logo, a photo of a suburban house at dusk, a graphic of houses over a rising market chart, and a gavel resting on an open book."
+  },
+  {
+   "n": 2,
+   "title": "Post-Closing Tasks & Real Estate Disputes",
+   "text": "Deck title slide: 'Post-Closing Tasks & Real Estate Disputes', over the house photo with a glass office tower and the LSH logo."
+  },
+  {
+   "n": 3,
+   "title": "Objectives",
+   "text": "By the end of this module, VA trainees will be able to: 1. Manage post-closing documentation and client follow-ups efficiently. 2. Understand the basics of real estate litigation and the VA's support role. 3. Draft notices, track court deadlines, and organize exhibits for dispute cases."
+  },
+  {
+   "n": 4,
+   "title": "Training Agenda",
+   "text": "Training Agenda: 01 Post-Closing File Management; 02 Introduction to Real Estate Disputes; 03 VA's Role in Disputes."
+  },
+  {
+   "n": 5,
+   "title": "01 - Post-Closing File Management",
+   "text": "Section divider: '01 Post-Closing File Management', with a photo of hands signing a property document beside a model house and keys."
+  },
+  {
+   "n": 6,
+   "title": "Purpose",
+   "text": "Purpose: To ensure all documents, funds, and records are properly finalized and stored after a real estate closing. A well-organized post-closing file provides legal protection, supports client confidence, and ensures compliance with firm and regulatory requirements."
+  },
+  {
+   "n": 7,
+   "title": "Recording Confirmations and Certified Copies",
+   "text": "Why Recording Matters: After closing, deeds and mortgages must be recorded with the County Recorder to give constructive notice, set priority over later claims, and protect against future disputes. (Revised slide: the original said 'with the county or city office to provide public notice, establish legal title'.)"
+  },
+  {
+   "n": 8,
+   "title": "Track the Recording Process",
+   "text": "Track the Recording Process: Follow up with the title or escrow company to confirm that all required documents (e.g., deed, mortgage, release of lien) have been submitted for recording."
+  },
+  {
+   "n": 9,
+   "title": "Verify Recording Details",
+   "text": "Verify Recording Details: Once recorded, obtain the instrument number, recording date, and book/page reference. These details confirm that the recording was officially completed."
+  },
+  {
+   "n": 10,
+   "title": "Obtain Certified Copies",
+   "text": "Obtain Certified Copies: Request certified or stamped copies of recorded documents from the County Recorder; the title company can supply conformed copies. These are proof of recordation; store them in the client's file. (Revised slide.)"
+  },
+  {
+   "n": 11,
+   "title": "Sample Tracking",
+   "text": "Sample Tracking table. Columns: Property Address; Document Name; Instrument Number; Date Recorded; Date Certified Copy Requested; Date Received; Filed By; Notes/Status. Rows: 245 Oakwood Ave, Springfield, IL; Warranty Deed; 2025R-08712; 10/3/2025; 10/7/2025; 10/9/2025; L. Brown; Filed in client binder. 112 Maple Dr, Austin, TX; Deed of Trust; Pending; Pending; -; -; -; Awaiting recording confirmation. 78 Harbor St, Tampa, FL; Satisfaction of Mortgage; 2025R-06789; 10/5/2025; 10/8/2025; 10/10/2025; J. Evans; Certified copy uploaded. 560 Pine Ln, Albany, NY; Affidavit of Title; 2025R-09433; 10/7/2025; 10/9/2025; 10/11/2025; A. Perez; Delivered to client folder. 902 Willow Rd, Chicago, IL; Power of Attorney; 2025R-07651; 10/1/2025; 10/3/2025; 10/5/2025; M. Carter; Copy certified and archived."
+  },
+  {
+   "n": 12,
+   "title": "Update the Client File",
+   "text": "Update the Client File: Label and file each recorded document clearly, for example: 'Recorded Warranty Deed - Smith to Jones - 2025-10-05.pdf'."
+  },
+  {
+   "n": 13,
+   "title": "Sample Labelling",
+   "text": "Sample Labelling table. Columns: Property/Client Name; Documents Added; Date Updated; Updated By; Attorney/Client Notified; Notes. Rows: 245 Oakwood Ave - Martinez; Warranty Deed, Title Policy, Certified Copy; 10/9/2025; L. Brown; Yes; File marked 'Complete'. 112 Maple Dr - Nguyen; Deed of Trust (Pending Recording); -; -; No; Awaiting recording confirmation. 78 Harbor St - Lopez; Satisfaction of Mortgage; 10/10/2025; J. Evans; Yes; Uploaded to shared folder."
+  },
+  {
+   "n": 14,
+   "title": "Track Unrecorded Items",
+   "text": "Track Unrecorded Items: Sometimes documents are rejected due to missing signatures, incorrect fees, or formatting issues. VAs must monitor for rejections and coordinate corrections promptly."
+  },
+  {
+   "n": 15,
+   "title": "Best Practice - Recording Tracker",
+   "text": "Best Practice: Maintain a Recording Tracker Spreadsheet that includes: property address; document name; date sent for recording; date recorded; instrument number; notes (e.g., pending, corrected, confirmed)."
+  },
+  {
+   "n": 16,
+   "title": "Best Practice - Sample Recording Tracker",
+   "text": "Best Practice sample tracker. Columns: Property Address; Document Name; Date Sent for Recording; Date Recorded; Instrument Number; Notes (Pending/Corrected/Confirmed). Rows: 123 Main St.; Warranty Deed; 10/1/2025; 10/5/2025; 2025-001234; Confirmed. 456 Oak Ave.; Release of Lien; 10/2/2025; Pending; -; Awaiting county confirmation."
+  },
+  {
+   "n": 17,
+   "title": "Finalizing and Archiving Case Files",
+   "text": "1. Importance of File Finalization: Once recording and disbursements are complete, all documentation must be consolidated and archived. A complete file helps protect the firm in the event of audits, client inquiries, or future disputes."
+  },
+  {
+   "n": 18,
+   "title": "Organize and Label Documents",
+   "text": "Organize and Label Documents: Ensure that all major closing documents are present and properly named, including: Purchase and Sale Agreement; Title Report and Insurance Policy; Closing Disclosure (CD); ALTA / Escrow Settlement Statement (revised slide; the original listed 'ALTA/HUD-1 Settlement Statement'); Recorded Deed and Mortgage; Affidavits, Disclosures, and Estoppel Certificates; Final Payoff Statements and Receipts."
+  },
+  {
+   "n": 19,
+   "title": "Folder Structure",
+   "text": "Create a Logical Folder Structure. Example: [Client Name] / [Property Address] / - 01 Contract Documents; - 02 Title & Escrow; - 03 Closing Documents; - 04 Recorded Instruments; - 05 Communications & Notes."
+  },
+  {
+   "n": 20,
+   "title": "Digital Archiving",
+   "text": "Digital Archiving: Save final files to the firm's secure cloud system (SharePoint, Clio, MyCase, etc.) using consistent naming conventions and version control."
+  },
+  {
+   "n": 21,
+   "title": "Sample Digital Archiving",
+   "text": "Save final documents to the firm's secure cloud system (e.g., SharePoint, Clio, MyCase) using: Consistent Naming Conventions: 'Recorded Warranty Deed - Smith to Jones - 2025-10-05.pdf'. Version Control: maintain updates or corrections with version numbers or dates (e.g., v2, corrected 2025-10-07). Tip: Organize files in client- or property-specific folders for easy retrieval and audit readiness."
+  },
+  {
+   "n": 22,
+   "title": "01 - Contract Documents",
+   "text": "01 - Contract Documents: Purchase & Sale Agreement (PSA); Counteroffers / Addenda; Agency Disclosures; Inspection Reports; Amendments / Extensions."
+  },
+  {
+   "n": 23,
+   "title": "02 - Title & Escrow",
+   "text": "02 - Title & Escrow: Title Commitment / Preliminary Report; Title Search / Abstract; Escrow Instructions; Payoff Statements; Wire Confirmations; Settlement Statements (ALTA/CD)."
+  },
+  {
+   "n": 24,
+   "title": "03 - Closing Documents",
+   "text": "03 - Closing Documents: Deed; Bill of Sale; Affidavits (Seller/Owner); Loan / Mortgage Documents; Closing Disclosure; Tax Prorations / Certificates."
+  },
+  {
+   "n": 25,
+   "title": "04 - Recorded Instruments",
+   "text": "04 - Recorded Instruments: Recorded Deed; Recorded Mortgage / Deed of Trust; Assignment of Mortgage (if any); Releases / Satisfactions; Zoning / Permit Approvals."
+  },
+  {
+   "n": 26,
+   "title": "05 - Communications & Notes",
+   "text": "05 - Communications & Notes: Email Correspondence; Call Logs / Meeting Notes; Client Updates; Attorney / Agent Instructions."
+  },
+  {
+   "n": 27,
+   "title": "06 - Post-Closing & Follow-Up",
+   "text": "06 - Post-Closing & Follow-Up (optional): Recording Confirmations; Final Title Policy; Disbursement Receipts; Post-Closing Checklist; Archival Notes."
+  },
+  {
+   "n": 28,
+   "title": "Tips for Use",
+   "text": "Tips for Use: Maintain consistent naming conventions (e.g., '2025-10-14_SettlementStatement.pdf'). Store editable and signed versions separately (e.g., Deed_Draft.docx vs. Deed_Signed.pdf). Use cloud folders (e.g., SharePoint, Google Drive, Dropbox Business) with restricted access for security. Include a README or Tracker file summarizing document status and key dates."
+  },
+  {
+   "n": 29,
+   "title": "File Closure Confirmation",
+   "text": "File Closure Confirmation: Prepare a short Closing Summary Sheet that lists key dates (contract, closing, recording), parties, and document checklist. Submit it to the supervising attorney for final review before marking the file as closed."
+  },
+  {
+   "n": 30,
+   "title": "What Is a Closing Statement Form?",
+   "text": "What is a Closing Statement Form? A Closing Statement Form outlines the final financial details of a transaction, including payments, fees, and obligations, ensuring agreement among parties. Often used in real estate, it promotes transparency by summarizing costs, credits, and debits, clarifying financial responsibilities before finalizing the deal."
+  },
+  {
+   "n": 31,
+   "title": "Closing Statement Form",
+   "text": "Sample 'Simple Closing Statement Form' with blank lines for: Personal Information (full name, address, contact number, email address); Transaction Details (transaction type, date of transaction, parties involved, amount); Outstanding Dues/Payments (final amount due, due date, payment method); Remarks (additional notes or remarks); Declaration ('I, the undersigned, confirm that all terms and conditions of the transaction have been met and agree to the closing of this deal.'), signature and date."
+  },
+  {
+   "n": 32,
+   "title": "Closing Summary Sheet - Sample",
+   "text": "Closing Summary Sheet - Sample. Client Name: John Smith. Property Address: 123 Main St, Anytown, CA 90001. File/Case Number: 2025-00123. Key Dates table (Event; Date; Notes): Contract Signed; 9/15/2025; Fully executed by buyer & seller. Escrow Opened; 9/16/2025; Escrow #ES-456789. Closing Date; 10/8/2025; Funds disbursed & CD signed. Recording Date; 10/10/2025; Deed & mortgage recorded, Instrument #789012."
+  },
+  {
+   "n": 33,
+   "title": "Parties Involved",
+   "text": "Parties Involved table (Role; Name/Company; Contact Info): Buyer; John Smith; john.smith@email.com. Seller; Jane Doe; jane.doe@email.com. Lender; Bank of Anytown; 555-123-4567. Escrow Officer; Mary Johnson; mary.johnson@escrowco.com. Closing Attorney; Robert Lee, Esq.; rlee@lawfirm.com."
+  },
+  {
+   "n": 34,
+   "title": "Document Checklist",
+   "text": "Document Checklist table (Document; Status; Notes): Purchase Agreement; Complete; Fully executed. Deed; Recorded; Grant Deed, CA. Deed of Trust; Recorded; Instrument #789012. (Revised slide: the original showed 'Warranty Deed, CA' and 'Mortgage / Promissory Note'.) Closing Disclosure (CD); Complete; Signed by parties. Title Insurance Policy; Issued; Policy #TI-987654. Recording Confirmations; Received; Deed & Mortgage. HOA / Utility Docs; Complete; Estoppel & final bills. Affidavits / Certifications; Complete; Seller's Affidavit, FIRPTA."
+  },
+  {
+   "n": 35,
+   "title": "Sample Post-Closing File Checklist",
+   "text": "Sample Post-Closing File Checklist header with blank lines for: Client Name; Property Address; File/Case Number; VA Responsible; Date Completed."
+  },
+  {
+   "n": 36,
+   "title": "Recording & Document Verification",
+   "text": "Recording & Document Verification checklist (Task; Status; Notes): Deed recorded; [ ]; Instrument # ____. Mortgage / Deed of Trust recorded; [ ]; Instrument # ____. Recording confirmations received; [ ]; Attach copy. Other recordable documents submitted; [ ]; Specify."
+  },
+  {
+   "n": 37,
+   "title": "Title & Escrow Checklist",
+   "text": "Title & Escrow checklist (Task; Status; Notes): Title Insurance Policy issued; [ ]; Policy # ____. Closing Disclosure verified; [ ]; Signed & complete. Escrow funds disbursed; [ ]; Confirmed in ledger. Lien / HOA / Utility payoffs confirmed; [ ]; Attach receipts."
+  },
+  {
+   "n": 38,
+   "title": "Funds & Accounting Checklist",
+   "text": "Funds & Accounting checklist (Task; Status; Notes): Purchase price and loan proceeds received; [ ]; Confirmed. Prorated taxes / HOA fees settled; [ ]; Documented. Wire transfers and disbursements logged; [ ]; Attach confirmation. Escrow account closed; [ ]; Confirmed."
+  },
+  {
+   "n": 39,
+   "title": "Digital & Physical File Archiving",
+   "text": "Digital & Physical File Archiving checklist (Task; Status; Notes): All final documents uploaded to cloud system; [ ]; SharePoint / Clio / MyCase. Consistent file naming convention applied; [ ]; See naming guide. Physical file organized (if applicable); [ ]; Include CD, recordings, correspondence. Backup confirmed; [ ]; External drive / secure storage."
+  },
+  {
+   "n": 40,
+   "title": "Create a Logical Folder Structure",
+   "text": "Create a Logical Folder Structure. Example: [Client Name] / [Property Address] / - 01 Contract Documents; - 02 Title & Escrow; - 03 Closing Documents; - 04 Recorded Instruments; - 05 Communications & Notes."
+  },
+  {
+   "n": 41,
+   "title": "Digital Archiving",
+   "text": "Digital Archiving: Save final files to the firm's secure cloud system (SharePoint, Clio, MyCase, etc.) using consistent naming conventions and version control."
+  },
+  {
+   "n": 42,
+   "title": "File Closure Confirmation",
+   "text": "File Closure Confirmation: Prepare a short Closing Summary Sheet that lists key dates (contract, closing, recording), parties, and document checklist. Submit it to the supervising attorney for final review before marking the file as closed."
+  },
+  {
+   "n": 43,
+   "title": "Best Practice Tip",
+   "text": "3. Best Practice Tip: Create a Post-Closing File Checklist to confirm all steps (recording, title policy, funds, file archive) are completed before file closure."
+  },
+  {
+   "n": 44,
+   "title": "Client Communications and Final Summaries",
+   "text": "1. Purpose of Client Communication: Clients expect closure and confirmation that their transaction is officially complete. Providing a clear post-closing summary strengthens professionalism, trust, and future business relationships."
+  },
+  {
+   "n": 45,
+   "title": "Client Closing Package",
+   "text": "Prepare the Client Closing Package: include key final documents such as: Recorded Deed; Final Title Insurance Policy; Closing Disclosure / Settlement Statement; Warranty Information (if applicable); Tax and HOA receipts."
+  },
+  {
+   "n": 46,
+   "title": "a. Recorded Documents",
+   "text": "a. Recorded Documents: Recorded Deed - official copy of the deed as recorded with the County Recorder's Office. Recorded Mortgage / Deed of Trust (if applicable) - confirms the lien recorded against the property. Release / Satisfaction of Mortgage - if applicable for payoff of seller's prior loan."
+  },
+  {
+   "n": 47,
+   "title": "b. Title & Insurance",
+   "text": "b. Title & Insurance: Final Title Insurance Policy (Owner's Policy) - protects ownership rights and outlines coverage. Title Commitment (Preliminary) - for reference; shows original title requirements and exceptions. Survey / Plat Map (if obtained) - shows property boundaries and improvements."
+  },
+  {
+   "n": 48,
+   "title": "c. Settlement & Financials",
+   "text": "c. Settlement & Financials: Closing Disclosure (CD) or Settlement Statement (ALTA) - details all funds paid and received at closing. Wire Confirmation / Escrow Receipts - proof of fund transfers. Tax Receipts - copies of property tax payments and prorations. HOA Receipts / Estoppel Certificate - confirms HOA dues are current and discloses any assessments."
+  },
+  {
+   "n": 49,
+   "title": "d. Property & Warranty Information",
+   "text": "d. Property & Warranty Information: Home Warranty Certificate (if purchased) - terms and coverage period. Builder / Contractor Warranties - for new or renovated properties. Appliance Manuals & Receipts - if transferred with property. Inspection & Repair Reports - final copies showing completion or waivers."
+  },
+  {
+   "n": 50,
+   "title": "e. Communications & Reference",
+   "text": "e. Communications & Reference: Welcome Letter - summary of closing, next steps, and contact information for title, attorney, and lender. Key Contacts List - includes title company, HOA, utility companies, and county tax office details. Post-Closing Notes - instructions for homeowners' exemption (revised slide; the original said 'homestead exemption'), property tax filings, or deed recording verification."
+  },
+  {
+   "n": 51,
+   "title": "Send a Professional Summary Email",
+   "text": "Send a Professional Summary Email: Use courteous, client-centered language confirming that ownership transfer, disbursement of funds, and document recording are complete. Attach all relevant PDFs. Include the recording reference numbers. Thank the client for their business."
+  },
+  {
+   "n": 52,
+   "title": "Maintain a Communication Log",
+   "text": "Maintain a Communication Log: Record all post-closing emails, calls, and correspondence in the client file. This log helps document due diligence and supports compliance audits."
+  },
+  {
+   "n": 53,
+   "title": "Example Client Closing Summary Email",
+   "text": "Example Client Closing Summary Email. Subject: Final Closing Documents - [Property Address]. 'Dear [Client Name], Congratulations on the successful closing of your property! Attached are your final closing documents, including the recorded deed, title policy, and closing disclosure. These confirm the legal transfer of ownership and completion of all financial disbursements. Please review the attached documents and keep them in your records. Should you need any assistance or copies in the future, feel free to contact our office. Best regards, [VA Name], [Firm Name / Real Estate Team]'."
+  },
+  {
+   "n": 54,
+   "title": "VA Takeaway",
+   "text": "VA Takeaway: Effective post-closing file management ensures that the transaction is fully complete, legally compliant, and easily auditable. By organizing files, confirming recordings, and maintaining professional communication, VAs help the firm prevent future disputes, respond quickly to client needs, and uphold the integrity of every real estate transaction."
+  },
+  {
+   "n": 55,
+   "title": "02 - Introduction to Real Estate Disputes",
+   "text": "Section divider: '02 Introduction to Real Estate Disputes', with a photo of a saw cutting through a model house."
+  },
+  {
+   "n": 56,
+   "title": "Purpose",
+   "text": "Purpose: Post-closing disputes may arise over contracts, property conditions, boundaries, or title defects. VAs supporting attorneys should understand dispute types, the litigation process, and their role in managing related files."
+  },
+  {
+   "n": 57,
+   "title": "What Are Real Estate Disputes?",
+   "text": "What Are Real Estate Disputes? Definition: Real estate disputes are legal disagreements involving rights, ownership, use, or obligations related to land or buildings. These can arise in residential, commercial, or industrial property contexts."
+  },
+  {
+   "n": 58,
+   "title": "Common Parties Involved",
+   "text": "Common Parties Involved: Buyers and sellers; Landlords and tenants; Neighbors and homeowners' associations; Developers and contractors; Government entities and zoning boards."
+  },
+  {
+   "n": 59,
+   "title": "A. Breach of Real Estate Contract",
+   "text": "Common Types of Real Estate Disputes. A. Breach of Real Estate Contract: arises when one party fails to fulfill contractual obligations (e.g., purchase agreements, sales contracts). Examples: buyer backs out without legal cause; seller fails to disclose property defects."
+  },
+  {
+   "n": 60,
+   "title": "Title Disputes",
+   "text": "Title Disputes: Issues involving unclear or defective property ownership. Examples: boundary line disputes; claims of adverse possession; easement or right-of-way conflicts. Added note: California: adverse possession needs 5 years of open, continuous possession plus payment of all property taxes (CCP 325)."
+  },
+  {
+   "n": 61,
+   "title": "Landlord-Tenant Disputes",
+   "text": "Landlord-Tenant Disputes: Governed by lease agreements and state and local tenancy laws (revised slide; the original said 'Typically governed by lease agreements and local tenancy laws'). Common issues: nonpayment of rent; unlawful eviction; security deposit disputes; habitability claims."
+  },
+  {
+   "n": 62,
+   "title": "Construction & Development Disputes",
+   "text": "Construction & Development Disputes: Arising from new developments, renovations, or land improvements. Examples: construction defects; contractor payment issues; delays and cost overruns."
+  },
+  {
+   "n": 63,
+   "title": "Dispute Breakdown",
+   "text": "Dispute Breakdown table (Issue; Dispute; Position of Each Party): Delay due to electrical materials; Extension of time & liquidated damages; Apex: delay due to external supply chain issues, seeks extension. Greenfield: denies, citing poor project management. Design variation; Additional costs & schedule extension; Apex: claims the variation was significant and entitles them to more time/money. Greenfield: says changes were foreseeable under building code responsibilities. Waterproofing defects; Withheld payment & repair costs; Greenfield: withholds $300,000 in final payment. Apex: argues defects are minor and not their fault. Subcontractor (waterproofing): not part of the dispute resolution process yet."
+  },
+  {
+   "n": 64,
+   "title": "Zoning and Land Use Conflicts",
+   "text": "Zoning and Land Use Conflicts: Disputes over how a property can be used or developed. Examples: violation of local zoning laws; disputes with planning commissions or neighbors."
+  },
+  {
+   "n": 65,
+   "title": "Boundary and Access Examples",
+   "text": "Examples: A neighbor claims a fence was built over their property line. Disputes about shared driveways or access rights."
+  },
+  {
+   "n": 66,
+   "title": "HOA (Homeowners Association) Disputes",
+   "text": "HOA (Homeowners Association) Disputes: Conflicts between property owners and governing associations. Examples: rule enforcement; fines or penalties; architectural restrictions."
+  },
+  {
+   "n": 67,
+   "title": "Legal Foundations and Relevant Laws",
+   "text": "Legal Foundations and Relevant Laws. Sources of Law: Real Property Law (state-specific statutes); Contract Law (for sale and lease agreements); Landlord-Tenant Law; Zoning and Planning Codes; Common Law Principles; Title Acts & Recording Statutes."
+  },
+  {
+   "n": 68,
+   "title": "Key Documents in Disputes",
+   "text": "Key Documents in Disputes: Deeds and titles; Purchase agreements; Leases; Surveys and plats; Zoning maps and permits; HOA bylaws and covenants."
+  },
+  {
+   "n": 69,
+   "title": "Dispute Resolution Methods - Negotiation and Mediation",
+   "text": "Dispute Resolution Methods. A. Negotiation: informal; parties work toward a mutually acceptable solution; cost-effective and quick. B. Mediation: neutral third party helps facilitate a resolution; non-binding but can be persuasive and collaborative."
+  },
+  {
+   "n": 70,
+   "title": "Arbitration and Litigation",
+   "text": "C. Arbitration: binding or non-binding resolution by a private arbitrator; typically faster than litigation but can limit appeal rights. D. Litigation: formal legal process in court; necessary when other methods fail or when urgent remedies (e.g., injunctions) are needed."
+  },
+  {
+   "n": 71,
+   "title": "Litigation Process Overview",
+   "text": "Litigation Process Overview (If Dispute Escalates): A. Filing a Complaint - plaintiff alleges legal wrongdoing. B. Discovery - exchange of evidence (e.g., contracts, communications, inspections). C. Motions - e.g., to dismiss, for summary judgment. Added note: California: a defendant usually has 30 days after service to respond (CCP 412.20); a lis pendens gives notice when title is at issue (CCP 405.20)."
+  },
+  {
+   "n": 72,
+   "title": "Trial, Judgment and Appeals",
+   "text": "Trial - evidence presented before a judge or jury. Judgment - court issues a decision and, if applicable, awards damages or equitable relief. Appeals - parties may challenge the decision in a higher court."
+  },
+  {
+   "n": 73,
+   "title": "Preventing Real Estate Disputes",
+   "text": "Preventing Real Estate Disputes: Use clear, detailed contracts and lease agreements. Conduct thorough due diligence (e.g., title searches, inspections). Record and verify all property boundaries and easements. Comply with local zoning regulations. Maintain open communication between parties. Consult legal counsel early, especially before closing major deals or developments."
+  },
+  {
+   "n": 74,
+   "title": "Conclusion - Key Takeaways",
+   "text": "Conclusion: Key Takeaways. Real estate disputes are diverse and often complex. Prevention through sound contracts and due diligence is crucial. Know your dispute resolution options - litigation isn't always the best or only path. Legal expertise early in a transaction can save time, money, and conflict later."
+  },
+  {
+   "n": 75,
+   "title": "03 - VA's Role in Disputes",
+   "text": "Section divider: '03 VA's Role in Disputes', with a photo of a smiling assistant taking notes at a laptop."
+  },
+  {
+   "n": 76,
+   "title": "Overview",
+   "text": "Overview: After a real estate transaction, disputes may arise involving contracts, title, boundaries, repairs, or landlord-tenant issues. VAs do not provide legal advice but play a critical administrative and organizational role, ensuring attorneys, clients, and stakeholders have accurate and organized information to resolve disputes efficiently."
+  },
+  {
+   "n": 77,
+   "title": "Collect Relevant Documents (1-2)",
+   "text": "Document Organization & Management. Collect Relevant Documents: 1. Purchase Agreements, Amendments, and Addenda: ensure all versions are complete, signed, and dated. 2. Title Policies and Commitments: gather the original policy, any endorsements, and related title commitments."
+  },
+  {
+   "n": 78,
+   "title": "Collect Relevant Documents (3-4)",
+   "text": "A. Document Organization & Management. Collect Relevant Documents: 3. Surveys, Plats, and Property Descriptions: include all maps, boundary surveys, easement documents, and legal descriptions. 4. Correspondence Between Parties: compile emails, letters, and notices exchanged between buyers, sellers, agents, or lenders."
+  },
+  {
+   "n": 79,
+   "title": "Organize by Type and Date",
+   "text": "Organize by Type and Date: Create folders such as /Contracts/, /TitleDocs/, /Correspondence/, /Court Filings/. Include the date and document type in filenames (e.g., Smith_Contract_Amendment_092025.pdf)."
+  },
+  {
+   "n": 80,
+   "title": "Maintain Version Control",
+   "text": "Maintain Version Control: Keep a record of drafts, revisions, and final versions. Use cloud platforms like SharePoint, Clio, or MyCase."
+  },
+  {
+   "n": 81,
+   "title": "Dispute Tracker",
+   "text": "Maintain a Dispute Tracker Spreadsheet with columns for: Case name / client; Type of dispute (contract, title, boundary, eviction, repairs); Key dates (contract signing, closing, issue discovery, court filings)."
+  },
+  {
+   "n": 82,
+   "title": "Tracker Status",
+   "text": "Assigned attorney or team member. Status updates (e.g., documents requested, letters sent, discovery completed). Update regularly to provide a real-time snapshot for attorneys."
+  },
+  {
+   "n": 83,
+   "title": "Sample Dispute Tracker",
+   "text": "Sample dispute tracker (Case Name/Client; Type of Dispute; Key Dates; Assigned Attorney/Team Member; Status Updates): Allen v. Rivera; Boundary; Contract Signed 01/05/2025, Issue Discovered 08/15/2025, Court [filing]; Atty. Smith; Survey received, letters exchanged, quiet title action filed. Rivera Condo HOA; Eviction; Notice Sent 07/20/2025, Filing Date 08/05/2025, Hearing 09/01/2025; Atty. Lopez; Complaint filed, discovery pending. Johnson Property; Repairs/Warranty; Issue Reported 06/12/2025, Contractor Visit 06/15/2025; Atty. Kim; Repairs completed, warranty claim submitted. Miller Estate; Title; Title Review 05/10/2025, Issue Discovered 05/22/2025; Atty. Davis; Title defect flagged, insurance claim initiated."
+  },
+  {
+   "n": 84,
+   "title": "Communication Support",
+   "text": "Communication Support. Internal: summarize communications for attorneys (emails, letters, phone notes); flag urgent matters (e.g., response deadlines, court dates). External: send follow-up requests for documents to parties as directed; draft professional status emails for client or team updates (no legal advice)."
+  },
+  {
+   "n": 85,
+   "title": "Filing & Court Support",
+   "text": "Filing & Court Support: Track court deadlines and filing dates. Organize pleadings, motions, and exhibits for attorney review. Prepare trial or hearing binders with tabbed, indexed documents. Maintain a master checklist for dispute-related filings to ensure nothing is missed."
+  },
+  {
+   "n": 86,
+   "title": "Sample Tasks",
+   "text": "Sample Tasks table (Task; Description; Notes/Sample Practices): Track Deadlines; record all court deadlines, hearing dates, and filing windows in a calendar or case management system; use color-coding for urgent vs. upcoming dates. Organize Documents; collect pleadings, motions, exhibits, affidavits, and supporting evidence; label files by case and document type, maintain digital and physical copies. Prepare Trial / Hearing Binders; assemble tabbed, indexed binders for attorneys; include table of contents, chronological organization, and highlighted key sections. Master Filing Checklist; maintain a checklist of required filings per dispute; track submitted documents, filing confirmations, and pending items."
+  },
+  {
+   "n": 87,
+   "title": "Sample Master Filing Checklist Layout",
+   "text": "Sample Master Filing Checklist Layout (Case/Client; Filing Type; Due Date; Filed?; Notes): Allen v. Rivera; Complaint / Quiet Title; 9/10/2025; Filed; Copy sent to opposing counsel. Rivera Condo HOA; Unlawful Detainer Complaint (revised slide; the original said 'Eviction Petition'); 8/5/2025; Filed; Hearing scheduled 09/01/2025. Johnson Property; Warranty Claim Submission; 6/15/2025; Pending; Awaiting contractor documentation."
+  },
+  {
+   "n": 88,
+   "title": "Data Preparation & Summaries",
+   "text": "Data Preparation & Summaries: Prepare case summaries for attorney review: brief overview of the dispute; key dates and deadlines; documents collected and missing; action items."
+  },
+  {
+   "n": 89,
+   "title": "Sample Case Summary Table",
+   "text": "Sample case summary table (Case/Client; Dispute Overview; Key Dates & Deadlines; Documents Collected; Documents Missing; Action Items): Allen v. Rivera; Boundary dispute over fence encroachment; Issue Discovered 08/15/2025, Court Filing 09/10/2025; Survey, deeds, correspondence; Previous title insurance policy; Draft quiet title complaint, confirm mediation date. Rivera Condo HOA; Tenant eviction for nonpayment; Notice Sent 07/20/2025, Filing 08/05/2025, Hearing 09/01/2025; Lease agreement, payment ledger; Proof of service; Prepare eviction petition, track court response. Johnson Property; Warranty / repair claim; Issue Reported 06/12/2025, Contractor Visit 06/15/2025; Inspection report, invoices; Contractor warranty documentation; Follow up with contractor, submit insurance claim."
+  },
+  {
+   "n": 90,
+   "title": "Data Preparation - Visual Aids",
+   "text": "Data Preparation & Summaries: Create visual aids, such as: timeline charts for contract deadlines or payments; maps or diagrams for boundary disputes; tables summarizing title issues or encumbrances (the slide's typo 'ables' is corrected)."
+  },
+  {
+   "n": 91,
+   "title": "Timeline Chart - Contract Deadlines / Payments",
+   "text": "Timeline Chart - Contract Deadlines / Payments (Date; Event/Action; Status): 1/5/2025; Contract Signed; Completed. 2/10/2025; Deposit Paid; Completed. 3/1/2025; Inspection Deadline; Pending. 3/15/2025; Final Payment Due; Pending. 3/30/2025; Closing Date; Pending."
+  },
+  {
+   "n": 92,
+   "title": "Encumbrance Table and Boundary Diagram",
+   "text": "Encumbrance table (Document/Issue; Date Recorded; Claimant/Lienholder; Status; Notes): Mortgage; 5/10/2020; ABC Bank; Cleared; Paid off, release recorded. Mechanic's Lien; 6/22/2025; XYZ Construction; Pending; Awaiting lien release. Easement; 3/15/2018; City Utilities; Active; Utility access for pipelines. Map / Diagram - Boundary Disputes: Diagram example: show property lines, fences, and encroachments. Include dimensions, easements, and neighboring properties. Annotate areas of conflict for attorney or client review."
+  },
+  {
+   "n": 93,
+   "title": "VA Best Practices in Disputes",
+   "text": "VA Best Practices in Disputes (Best Practice; Description/Example): Neutrality; do not give legal opinions or advice, only organize and report facts. Accuracy; double-check dates, names, addresses, and document versions. Confidentiality; use secure platforms, avoid sharing client info outside authorized personnel. Proactive Organization; prepare files and trackers before attorneys request them. Clear Communication; use concise subject lines and reference case numbers in emails."
+  },
+  {
+   "n": 94,
+   "title": "Tools and Templates for VA Support",
+   "text": "Tools and Templates for VA Support: Document Folders - separate folders for Contracts, Title Docs, Surveys, Correspondence, and Court Filings. Dispute Tracker Spreadsheet - columns for dispute type, key dates, parties, assigned attorney, and status. Summary Sheet Template - quick reference with issue, documents attached, and next steps. Checklists - filing deadlines, document completeness, and discovery requests."
+  },
+  {
+   "n": 95,
+   "title": "Organize Digital Files by Category",
+   "text": "Organize digital files by category for quick access: Contracts - purchase agreements, amendments, addenda. Title Documents - policies, commitments, lien releases. Surveys & Plats - property surveys, boundary maps, easement descriptions. Correspondence - emails, letters, notices exchanged between parties. Court Filings - complaints, motions, pleadings, exhibits."
+  },
+  {
+   "n": 96,
+   "title": "Dispute Tracker Spreadsheet",
+   "text": "Dispute Tracker Spreadsheet (Case/Client; Dispute Type; Key Dates; Parties Involved; Assigned Attorney; Status Updates): Allen v. Rivera; Boundary; Issue 08/15/2025, Filing 09/10/2025; Allen, Rivera; Atty. Smith; Survey received, letters sent, quiet title action filed. Rivera Condo HOA; Eviction; Notice 07/20/2025, Hearing 09/01/2025; HOA, Tenant; Atty. Lopez; Complaint filed, discovery pending."
+  },
+  {
+   "n": 97,
+   "title": "Summary Sheet Template",
+   "text": "Summary Sheet Template (Issue; Case/Client; Documents Attached; Key Dates; Next Steps): Fence encroachment; Allen v. Rivera; Survey, deeds, correspondence; Issue discovered 08/15/2025, Court filing 09/10/2025; Draft complaint, confirm mediation schedule."
+  },
+  {
+   "n": 98,
+   "title": "VA Checklist",
+   "text": "VA Checklist: Filing Deadlines - track court dates, submission deadlines, and hearing schedules. Document Completeness - confirm all required contracts, title docs, surveys, and correspondence are collected. Discovery Requests - log requested and received documents, depositions scheduled, and outstanding items. VA Task: Ensure nothing is overlooked and maintain consistent records for attorney review."
+  },
+  {
+   "n": 99,
+   "title": "VA Workflow for a Dispute (Steps 1-3)",
+   "text": "VA Workflow for a Dispute. Sample scenario: boundary dispute discovered post-closing. 1. Collect documents: purchase agreement, survey, title policy, emails with neighbor. 2. Organize files: label as /Boundary_Dispute_Smith_2025/ and subfolders for Surveys, Correspondence, Title Docs. 3. Create tracker entry: include dispute type, issue summary, key dates, attorney assigned."
+  },
+  {
+   "n": 100,
+   "title": "VA Workflow for a Dispute (Steps 4-6)",
+   "text": "4. Prepare Summary sheet: brief issue description, supporting documents attached, suggested next steps for attorney review. 5. Monitor Deadlines: track attorney requests, potential court filing dates, or settlement negotiations. 6. Update Communications Log: record all emails, calls, and correspondence received or sent."
+  },
+  {
+   "n": 101,
+   "title": "Key Takeaways",
+   "text": "Key Takeaways: VAs support dispute resolution by being organized, proactive, and detail-oriented. Your role is administrative, tracking, and preparatory, never legal advisory. Consistent file management, trackers, and communication logs can streamline dispute handling and prevent costly delays. Mastering dispute management enhances your value as a Real Estate Legal VA."
+  },
+  {
+   "n": 102,
+   "title": "Thank You",
+   "text": "Closing slide: 'Thank You' with the Legal Support Help logo over the house photo."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Recording",
+   "definition": "Filing a signed, acknowledged document (such as a grant deed or deed of trust) with the County Recorder so it becomes part of the public record. In California, recording gives constructive notice to everyone and sets priority against later buyers and lenders (Civil Code 1213-1214)."
+  },
+  {
+   "term": "Instrument (document) number",
+   "definition": "The unique number the County Recorder assigns to each recorded document, together with the recording date and time. Los Angeles County identifies recorded documents by document number (for example 20260684512) rather than by book and page."
+  },
+  {
+   "term": "Certified copy",
+   "definition": "A copy of a recorded document certified by the County Recorder as a true copy of the official record. It is ordered from the Recorder for a fee; a title company typically supplies conformed copies instead."
+  },
+  {
+   "term": "Conformed copy",
+   "definition": "A copy of a document stamped or marked with the recording information (document number, date and time) by the Recorder or title company. It shows the document was recorded but is not a certified copy."
+  },
+  {
+   "term": "Grant deed",
+   "definition": "The deed normally used to transfer California real property. Using the word 'grant' carries the limited implied warranties in Civil Code 1113: the grantor has not already conveyed the property and it is free of encumbrances made by the grantor, except those disclosed."
+  },
+  {
+   "term": "Deed of trust",
+   "definition": "The security instrument used for most California home loans. The borrower (trustor) conveys title to a trustee to secure the promissory note held by the lender (beneficiary). The deed of trust is recorded; the note is not."
+  },
+  {
+   "term": "Full reconveyance",
+   "definition": "The document the trustee records after a loan secured by a deed of trust is paid off, releasing the lien. Civil Code 2941 sets deadlines for the lender to request it and the trustee to record it after payoff."
+  },
+  {
+   "term": "Closing Disclosure (CD)",
+   "definition": "The five-page federal form (TRID rule, 12 CFR 1026.38) that shows the final loan terms and closing costs for most consumer mortgage loans. It replaced the HUD-1 Settlement Statement for those loans in October 2015."
+  },
+  {
+   "term": "Settlement statement",
+   "definition": "A statement of all charges, credits and disbursements in a closing. California escrow companies issue their own buyer's and seller's settlement statements, and many use the ALTA Settlement Statement format alongside the Closing Disclosure."
+  },
+  {
+   "term": "Homeowners' exemption",
+   "definition": "A California property tax exemption that reduces the assessed value of an owner-occupied principal residence by $7,000. A new owner must file a claim (form BOE-266) with the County Assessor even if the seller had the exemption."
+  },
+  {
+   "term": "Closing Summary Sheet",
+   "definition": "A short sheet the VA prepares at the end of a file listing the client, property, file number, key dates, parties and a document checklist, submitted to the supervising attorney before the file is marked closed."
+  },
+  {
+   "term": "Easement",
+   "definition": "A recorded or otherwise established right to use another person's land for a specific purpose, such as a shared driveway or utility line. Easement and right-of-way conflicts are a common type of title dispute."
+  },
+  {
+   "term": "Encroachment",
+   "definition": "A structure such as a fence, wall or driveway that extends over the boundary onto a neighbor's land. A survey is usually needed to show where the line actually is."
+  },
+  {
+   "term": "Adverse possession",
+   "definition": "Acquiring title to land by open, notorious, hostile and continuous possession for five years under a claim of right, and, in California, paying all property taxes levied on the land during that period (CCP 318-325)."
+  },
+  {
+   "term": "Quiet title action",
+   "definition": "A lawsuit asking the court to determine who owns property or an interest in it, such as an easement (CCP 760.010 and following)."
+  },
+  {
+   "term": "Lis pendens (notice of pendency of action)",
+   "definition": "A notice recorded with the County Recorder telling the world that a lawsuit affects title to or possession of specific real property (CCP 405.20). It must be signed by the attorney of record, mailed to the adverse parties and owners of record before recording, and filed with the court immediately after recording (CCP 405.21-405.23)."
+  },
+  {
+   "term": "Unlawful detainer",
+   "definition": "The California eviction lawsuit. It usually starts with a written notice (such as a 3-day notice to pay rent or quit); since January 1, 2025 the tenant has 10 court days after service to respond."
+  },
+  {
+   "term": "Mediation",
+   "definition": "A non-binding process in which a neutral mediator helps the parties reach their own settlement. Many California residential purchase agreements require mediation before a lawsuit."
+  },
+  {
+   "term": "Arbitration",
+   "definition": "A private process in which an arbitrator decides the dispute. It is usually binding and faster than litigation, but appeal rights are very limited."
+  },
+  {
+   "term": "Communications log",
+   "definition": "A dated record of every email, call, letter and meeting in a matter: who, what, how and what follow-up is needed. It documents due diligence and helps the attorney see the history at a glance."
+  }
+ ],
+ "updates": [
+  {
+   "slides": [
+    7
+   ],
+   "kind": "Slide error",
+   "title": "Recording gives notice and priority; it does not create title",
+   "text": "In California the deed and deed of trust are recorded with the County Recorder (in Los Angeles, the Registrar-Recorder/County Clerk), not a city office. Title passes when a valid deed is delivered; recording gives constructive notice to everyone and protects the buyer and lender against later purchasers and encumbrancers, since an unrecorded conveyance is void against a later good-faith buyer who records first. The slide now says the documents are recorded with the County Recorder to give constructive notice and set priority.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1213 (recording as constructive notice)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1213"
+    },
+    {
+     "label": "Cal. Civil Code 1214 (unrecorded conveyances)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1214"
+    },
+    {
+     "label": "LA County RR/CC: Recording requirements",
+     "url": "https://lavote.gov/home/recorder/property-document-recording/recording-requirements"
+    }
+   ]
+  },
+  {
+   "slides": [
+    10
+   ],
+   "kind": "Clarification",
+   "title": "Certified copies come from the County Recorder",
+   "text": "Only the County Recorder can issue a certified copy of a recorded document; the Los Angeles County Registrar-Recorder/County Clerk charges a per-page fee and accepts requests in person, by mail or online. A title or escrow company usually sends a conformed copy (stamped with the document number and recording date), which is good proof of recording for the file but is not a certified copy. The slide now makes this distinction.",
+   "sources": [
+    {
+     "label": "LA County RR/CC: Recording and copy fees",
+     "url": "https://lavote.gov/home/records/property-document-recording/fees"
+    },
+    {
+     "label": "LA County RR/CC: Real estate records request",
+     "url": "https://lavote.gov/home/records/real-estate-records/real-estate-records-request"
+    }
+   ]
+  },
+  {
+   "slides": [
+    18
+   ],
+   "kind": "Outdated",
+   "title": "The HUD-1 no longer applies to most home loans",
+   "text": "Since October 3, 2015, the TILA-RESPA Integrated Disclosure (TRID) rule has replaced the HUD-1 Settlement Statement with the Closing Disclosure for most closed-end consumer mortgage loans; the HUD-1 is now used mainly for reverse mortgages. A current closing file holds the Closing Disclosure and the escrow company's settlement statement (often in ALTA format). The slide now lists an 'ALTA / Escrow Settlement Statement'.",
+   "sources": [
+    {
+     "label": "CFPB: TILA-RESPA integrated disclosures",
+     "url": "https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/"
+    },
+    {
+     "label": "12 CFR 1026.38 (Closing Disclosure content)",
+     "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/38/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    34
+   ],
+   "kind": "Slide error",
+   "title": "California files show a grant deed and a recorded deed of trust",
+   "text": "California residential sales are normally made by grant deed, which carries the limited implied covenants of Civil Code 1113; warranty deeds are rarely used. The lender's security instrument is a deed of trust, which is recorded; the promissory note is never recorded and stays with the lender. The checklist now reads 'Grant Deed, CA' and 'Deed of Trust'.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1113 (implied covenants in a grant)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1113"
+    },
+    {
+     "label": "Cal. Civil Code 2924 (deeds of trust and mortgages)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2924"
+    }
+   ]
+  },
+  {
+   "slides": [
+    50
+   ],
+   "kind": "Slide error",
+   "title": "California has a homeowners' exemption, not a homestead tax exemption",
+   "text": "The property tax benefit a new California owner-occupant claims is the homeowners' exemption: a $7,000 reduction in assessed value for a principal residence, claimed on form BOE-266 with the County Assessor. A new owner must file even if the seller had it; file by February 15 for the full exemption that year. A 'homestead' in California is a separate protection of home equity from creditors. New owners should also expect a supplemental tax bill after the purchase is reassessed. The slide now says 'homeowners' exemption'.",
+   "sources": [
+    {
+     "label": "LA County Assessor: Homeowners' Exemption",
+     "url": "https://assessor.lacounty.gov/exemptions/homeowners-exemption"
+    },
+    {
+     "label": "CA Board of Equalization: Homeowners' Exemption",
+     "url": "https://www.boe.ca.gov/proptaxes/homeowners_exemption.htm"
+    }
+   ]
+  },
+  {
+   "slides": [
+    60
+   ],
+   "kind": "Clarification",
+   "title": "California adverse possession requires paying the property taxes",
+   "text": "In California a person can acquire title by adverse possession only after five years of open, notorious, continuous and hostile possession under a claim of right or color of title, and only if they paid all state, county and city taxes levied on the land during those five years (CCP 318, 321-325). Because neighbors rarely pay taxes on a strip of someone else's lot, boundary claims are more often brought as prescriptive easement, encroachment or quiet title claims (CCP 760.010 and following). A short note was added to the slide.",
+   "sources": [
+    {
+     "label": "Cal. Code of Civil Procedure 325",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=325"
+    },
+    {
+     "label": "Cal. Code of Civil Procedure 760.020 (quiet title complaint)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=760.020"
+    }
+   ]
+  },
+  {
+   "slides": [
+    61
+   ],
+   "kind": "Clarification",
+   "title": "California tenancies are governed by state law as well as local rules",
+   "text": "California landlord-tenant disputes are governed by the lease and by state law, including Civil Code 1940 and following, the Tenant Protection Act (Civil Code 1946.2 just-cause rules and 1947.12 rent cap) and the security deposit statute (Civil Code 1950.5, capped at one month's rent for most landlords since July 1, 2024), plus local ordinances such as the Los Angeles Rent Stabilization Ordinance. The slide now says 'state and local tenancy laws'.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1946.2 (Tenant Protection Act just cause)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1946.2"
+    },
+    {
+     "label": "Cal. Civil Code 1950.5 (security deposits)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.5"
+    }
+   ]
+  },
+  {
+   "slides": [
+    71
+   ],
+   "kind": "Clarification",
+   "title": "California response deadline and the lis pendens",
+   "text": "After a summons and complaint are served in a California civil case, the defendant generally has 30 days to respond (CCP 412.20); if the last day falls on a weekend or court holiday it moves to the next court day (CCP 12, 12a). When the action affects title to or possession of real property, the attorney may record a lis pendens (CCP 405.20); it must be signed by the attorney of record, mailed by registered or certified mail to the adverse parties and owners of record before recording, and filed with the court immediately after recording, or it is void (CCP 405.21-405.23). A short note was added to the slide.",
+   "sources": [
+    {
+     "label": "Cal. Code of Civil Procedure 412.20",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=412.20"
+    },
+    {
+     "label": "Cal. Code of Civil Procedure 405.20",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=405.20"
+    },
+    {
+     "label": "Cal. Code of Civil Procedure 405.22",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=405.22"
+    }
+   ]
+  },
+  {
+   "slides": [
+    87
+   ],
+   "kind": "Clarification",
+   "title": "A California eviction is an unlawful detainer complaint",
+   "text": "In California an eviction is filed as an unlawful detainer complaint, not a petition, usually after the proper written notice (for example a 3-day notice to pay rent or quit under CCP 1161). Since January 1, 2025 (AB 2347) the tenant has 10 court days after service to respond, so these deadlines should be tracked in court days. The sample checklist now reads 'Unlawful Detainer Complaint'.",
+   "sources": [
+    {
+     "label": "California Courts Self-Help: Eviction (tenant)",
+     "url": "https://selfhelp.courts.ca.gov/eviction-tenant"
+    },
+    {
+     "label": "Cal. Code of Civil Procedure 1167 (response time)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1167"
+    }
+   ]
+  }
+ ],
+ "practiceLab": {
+  "title": "Practice Lab: The Herrera File",
+  "role": "Real estate legal assistant / VA at Langford Real Estate Law Group, Los Angeles",
+  "caseFile": {
+   "client": "Daniel and Marisol Herrera, buyers and now owners of 2318 Hollyridge Terrace, Los Angeles, CA 90041 (APN 5687-014-022)",
+   "matter": "Post-closing file for the purchase of 2318 Hollyridge Terrace, followed by Herrera v. Okonkwo, a driveway easement and fence boundary dispute, Los Angeles County Superior Court Case No. 26STCV41877",
+   "summary": "Daniel and Marisol Herrera bought 2318 Hollyridge Terrace in Eagle Rock from Gerald Pratt for $1,285,000, with a $1,028,000 loan from Pacific Harbor Home Loans. Escrow was Sunbridge Escrow, Inc. (No. SB-26-07741) and title was Golden Meridian Title Company (Order No. GMT-2609-3318). Escrow closed on Friday, September 18, 2026, and the grant deed and deed of trust recorded that day. The reconveyance of the seller's old loan has not yet been recorded. In November 2026 the next-door neighbor, Vincent Okonkwo (2322 Hollyridge Terrace), claimed that the Herreras' side fence sits on his lot and put planters across the shared driveway, which is covered by an easement recorded in 1987. On November 30, 2026 Atty. Rebecca Langford (she/her) filed a complaint for quiet title, declaratory relief and an injunction, and recorded a lis pendens on December 2. Today is Thursday, December 3, 2026. Your job is to finish the post-closing file and then support the dispute: deadlines, exhibit list, communications log and a summary sheet. You do not give the Herreras legal advice; every legal judgment goes to Atty. Langford."
+  },
+  "activities": [
+   {
+    "id": "d5a1",
+    "title": "Recording Follow-Up and the Recording Tracker",
+    "minutes": 10,
+    "slideRefs": [
+     7,
+     8,
+     9,
+     10,
+     14,
+     15,
+     16
+    ],
+    "brief": "Ten weeks after closing, Atty. Langford wants to confirm that every document in the Herrera closing has recorded before the file is closed. Read the title company's recording report and her email, then bring the recording tracker up to date. You track and follow up; you do not decide what the rejection means legally.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Golden Meridian Title recording report",
+      "content": "GOLDEN MERIDIAN TITLE COMPANY - RECORDING REPORT\nOrder No.: GMT-2609-3318   Escrow: Sunbridge Escrow, Inc. SB-26-07741\nProperty: 2318 Hollyridge Terrace, Los Angeles, CA 90041  APN 5687-014-022\nRecorder: Los Angeles County Registrar-Recorder/County Clerk\n\nDocument                         Submitted   Recorded    Document No.\nGrant Deed (Pratt to Herrera)    09/18/2026  09/18/2026  20260684512\nDeed of Trust (Herrera to        09/18/2026  09/18/2026  20260684513\n  Pacific Harbor Home Loans)\nFull Reconveyance (seller's      10/20/2026  REJECTED    --\n  2014 loan, Westline Bank,      10/23/2026: notary acknowledgment\n  DOT Doc. No. 20140822119)      incomplete (no notary seal). Returned\n                                 to Crestline Trustee Services.\n\nConformed copies of the recorded grant deed and deed of trust emailed to\nLangford Real Estate Law Group 09/22/2026.\nSeller's loan paid off through escrow 09/18/2026."
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Langford",
+      "content": "From: Rebecca Langford\nTo: Real Estate VA\nDate: 12/03/2026\nRe: Herrera - closing out the purchase file\n\nBefore I sign off on closing the purchase file, I need the recording\ntracker current. Please (1) get the recorded grant deed and deed of\ntrust properly logged and get certified copies for the clients'\nbinder, and (2) chase the reconveyance. Golden Meridian says the\ntrustee's document bounced in October. The seller's loan was paid off\nSeptember 18, so this is well past the Civil Code 2941 timelines -\nfind out where it stands and tell me. Don't call the seller."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which details should the recording tracker show for the Herreras' recorded grant deed? Select ALL that apply.",
+      "options": [
+       "Property address 2318 Hollyridge Terrace",
+       "A book and page reference, which must be obtained before the entry is complete",
+       "Recording date 09/18/2026",
+       "Document number 20260684512",
+       "Document name: Grant Deed (Pratt to Herrera)",
+       "Notes/status, such as 'Confirmed; certified copy requested'"
+      ],
+      "answer": [
+       0,
+       2,
+       3,
+       4,
+       5
+      ],
+      "explanation": "The training's recording tracker lists the property address, document name, date sent, date recorded, instrument number and notes. Los Angeles County identifies recorded documents by document number, so there is no book and page reference to wait for.",
+      "slideRef": 15
+     },
+     {
+      "type": "mc",
+      "prompt": "Atty. Langford wants certified copies of the grant deed and deed of trust for the clients' binder. The title company already emailed copies stamped with the document numbers. What do you do?",
+      "options": [
+       "Order certified copies from the Los Angeles County Registrar-Recorder/County Clerk and file the conformed copies as interim proof of recording",
+       "Ask Golden Meridian to certify its stamped copies",
+       "File the title company's stamped copies as the certified copies",
+       "Ask the clients to visit the Recorder's office themselves"
+      ],
+      "answer": 0,
+      "explanation": "The title company's stamped copies are conformed copies: good proof of recording but not certified copies. Certified copies are issued only by the County Recorder, for a fee, in person, by mail or online.",
+      "slideRef": 10
+     },
+     {
+      "type": "order",
+      "prompt": "Put your follow-up on the rejected reconveyance in order.",
+      "items": [
+       "Log the rejection in the recording tracker: submitted 10/20, rejected 10/23, reason 'notary acknowledgment incomplete'",
+       "Contact Golden Meridian Title (and, through it, the trustee) to find out whether a corrected reconveyance has been re-signed and resubmitted",
+       "Record the response and the expected resubmission date in the communications log",
+       "Report the status and the payoff-to-today timeline to Atty. Langford so she can decide on next steps under Civil Code 2941",
+       "Update the tracker to 'Confirmed' with the document number once the reconveyance records"
+      ],
+      "explanation": "The training says VAs monitor rejections and coordinate corrections promptly through the title or escrow company, keep the tracker and log current, and escalate to the attorney. Atty. Langford said not to call the seller, and what to do about a late reconveyance is her decision.",
+      "slideRef": 14
+     },
+     {
+      "type": "mc",
+      "prompt": "Daniel Herrera emails to ask whether the September 18 recording means he legally owns the house, or whether he only owns it once 'everything is recorded'. Which reply fits your role?",
+      "options": [
+       "Tell him he does not own the house until the reconveyance records",
+       "Explain the race-notice recording statute to him in detail",
+       "Tell him recording is optional in California, so it doesn't matter",
+       "Confirm that the grant deed recorded on September 18 as Document No. 20260684512, tell him you will send copies, and pass his question about ownership to Atty. Langford"
+      ],
+      "answer": 3,
+      "explanation": "You can confirm facts from the file, such as the recording date and document number. Explaining what recording means legally for his ownership is legal advice, so it goes to the attorney.",
+      "slideRef": 7
+     }
+    ]
+   },
+   {
+    "id": "d5a2",
+    "title": "Closing Summary Sheet and Client Closing Package",
+    "minutes": 10,
+    "slideRefs": [
+     18,
+     29,
+     32,
+     34,
+     45,
+     46,
+     48,
+     50,
+     51,
+     53
+    ],
+    "brief": "A former VA started the Herrera Closing Summary Sheet before leaving. Check it against the file, prepare the client closing package, and handle Marisol Herrera's questions. Atty. Langford reviews the summary sheet before the purchase file is closed.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Draft Closing Summary Sheet (prepared by a former VA)",
+      "content": "CLOSING SUMMARY SHEET - DRAFT\nClient: Daniel and Marisol Herrera    File No.: LREL-26-0412\nProperty: 2318 Hollyridge Terrace, Los Angeles, CA 90041\n\nKey dates\n  Purchase agreement signed ..... 08/10/2026\n  Escrow opened ................. 08/12/2026 (Sunbridge SB-26-07741)\n  Close of escrow ............... 09/18/2026\n  Recording ..................... 09/18/2026\n\nDocument checklist\n  Deed .......................... Recorded - Warranty Deed, CA\n  Mortgage / Promissory Note .... Recorded - Doc. No. 20260684513\n  HUD-1 Settlement Statement .... Complete\n  Owner's title policy .......... Issued - Policy GMT-OP-26-55120\n  Seller's loan reconveyance .... Recorded\n  Homestead exemption ........... Filed by seller - no action\n\nStatus: READY TO CLOSE FILE"
+     },
+     {
+      "label": "Exhibit 4 - Email from Marisol Herrera",
+      "content": "From: Marisol Herrera <marisol.herrera@example.com>\nTo: Langford Real Estate Law Group\nDate: 12/02/2026\nSubject: House paperwork + tax bill\n\nHi! Could you send us everything from the closing in one place? Also,\nwe got a 'supplemental' property tax bill from the county that we\nweren't expecting, and a friend said we should file a 'homestead\nexemption'. The seller already had one, so are we covered? Thanks,\nMarisol  (323) 555-0187"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which entries on the draft summary sheet are wrong or need correcting before Atty. Langford reviews it? Select ALL that apply.",
+      "options": [
+       "'Warranty Deed, CA': the Herreras received a grant deed",
+       "'Mortgage / Promissory Note ... Recorded': what recorded was the deed of trust; the note is not recorded",
+       "'Close of escrow 09/18/2026'",
+       "'Seller's loan reconveyance ... Recorded': it was rejected and has not recorded",
+       "'Homestead exemption ... Filed by seller - no action': the new owners must file their own homeowners' exemption claim",
+       "'HUD-1 Settlement Statement': this loan closed with a Closing Disclosure and the escrow settlement statement"
+      ],
+      "answer": [
+       0,
+       1,
+       3,
+       4,
+       5
+      ],
+      "explanation": "California transfers are by grant deed, and the lender's deed of trust is what records; the note never does. The HUD-1 was replaced by the Closing Disclosure for most consumer loans in 2015. The reconveyance was rejected (Exhibit 1). New owners must file their own homeowners' exemption claim even if the seller had one. The close of escrow date is correct.",
+      "slideRef": 34
+     },
+     {
+      "type": "mc",
+      "prompt": "The draft says 'READY TO CLOSE FILE'. What is the correct status?",
+      "options": [
+       "Close it; the deed and deed of trust are recorded",
+       "Close it and note the reconveyance in the README",
+       "Archive it now and reopen it if the reconveyance records",
+       "Keep it open: correct the sheet, finish the open items (reconveyance, certified copies) and submit it to Atty. Langford for final review before the file is marked closed"
+      ],
+      "answer": 3,
+      "explanation": "The training says to prepare the Closing Summary Sheet and submit it to the supervising attorney for final review before marking the file closed. A file with an unrecorded reconveyance and missing certified copies is not complete.",
+      "slideRef": 29
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you answer Marisol's question about the 'homestead exemption' and the supplemental tax bill?",
+      "options": [
+       "Send her the County Assessor's homeowners' exemption claim information as general reference, explain that Atty. Langford will answer her questions about the tax bill and the exemption, and forward her email to the attorney",
+       "Tell her the seller's exemption carries over, so there is nothing to do",
+       "Tell her to ignore the supplemental bill because it was sent in error",
+       "File a homestead declaration for her with the Recorder"
+      ],
+      "answer": 0,
+      "explanation": "The slide's post-closing notes include instructions for the homeowners' exemption; giving her the Assessor's public claim information is administrative. Whether she qualifies and what the supplemental bill means for her are questions for the attorney, and the seller's exemption does not carry over to new owners.",
+      "slideRef": 50
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for sending the Herreras their closing package in order.",
+      "items": [
+       "Collect the recorded documents (certified or conformed copies), the owner's title policy, the Closing Disclosure and settlement statement, and the receipts",
+       "Name the PDFs consistently, for example '2026-09-18_Recorded_GrantDeed_Pratt-to-Herrera.pdf'",
+       "Draft the summary email confirming transfer, disbursement and recording, with the document numbers and attachments",
+       "Have Atty. Langford approve the email, then send it to the clients",
+       "Log the email in the communications log and save it to 05 Communications & Notes"
+      ],
+      "explanation": "The training's sequence is to prepare the package, use consistent naming, send a courteous summary email with recording numbers and attachments, and log every post-closing communication. Because Marisol also asked legal questions, the attorney approves the email before it goes out.",
+      "slideRef": 51
+     }
+    ]
+   },
+   {
+    "id": "d5a3",
+    "title": "Dispute Intake: The Okonkwo Fence and Driveway",
+    "minutes": 10,
+    "slideRefs": [
+     56,
+     60,
+     65,
+     68,
+     76,
+     77,
+     78,
+     99
+    ],
+    "brief": "Daniel Herrera called about a problem with the next-door neighbor. Atty. Langford asked you to open a dispute file, collect the documents and set up the tracker. Read the call notes, the neighbor's letter and the survey excerpt.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Call notes (Daniel Herrera)",
+      "content": "LANGFORD REAL ESTATE LAW GROUP - CALL NOTES\nTaken by: Real Estate VA   Date: 11/16/2026, 9:40 a.m.\nCaller: Daniel Herrera, (323) 555-0142\n\n- 11/09/2026: neighbor Vincent Okonkwo (2322 Hollyridge Terrace) left a\n  letter saying the Herreras' side fence is 'two feet onto my lot' and\n  must come down by 12/10/2026.\n- 11/14/2026 (Sat.): Okonkwo put three large planters across the shared\n  driveway. Herreras can't get their car into the garage.\n- Fence was built by the seller around 2009. Prelim title report listed\n  a 'reciprocal driveway easement' (exception no. 7).\n- Daniel asks: 'Can I just move the planters myself?' and 'Will title\n  insurance pay for this?'\n- Told him I would pass both questions to Atty. Langford."
+     },
+     {
+      "label": "Exhibit 6 - Excerpts: neighbor letter, easement and survey",
+      "content": "(a) Letter, V. Okonkwo to D. and M. Herrera, 11/09/2026:\n\"Your fence is about two feet over the line onto my property. Remove\nit by December 10 or I will remove it. I am also closing off my half\nof the driveway.\"\n\n(b) Reciprocal Driveway Easement, recorded 03/02/1987, Doc. No.\n87-1143320: grants to the owners of 2318 and 2322 Hollyridge Terrace\na non-exclusive easement for ingress and egress over a 10-foot strip\ncentered on the common boundary.\n\n(c) Arroyo Land Surveying - Boundary survey, 11/20/2026:\nFence encroaches 2.1 ft onto APN 5687-014-023 along 48 ft. Planters\nobserved within the recorded 10-ft easement area."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Using the training's categories, how would you enter the dispute type in the tracker?",
+      "options": [
+       "Landlord-tenant",
+       "Title/boundary dispute: fence encroachment and interference with a recorded driveway easement",
+       "Construction and development",
+       "Zoning and land use"
+      ],
+      "answer": 1,
+      "explanation": "The training lists boundary line disputes, adverse possession and easement or right-of-way conflicts as title disputes, and gives a fence over the property line and shared driveway access as examples.",
+      "slideRef": 60
+     },
+     {
+      "type": "multi",
+      "prompt": "Which documents should you collect for the new dispute file? Select ALL that apply.",
+      "options": [
+       "Okonkwo's personal bank statements",
+       "The preliminary title report and the owner's title policy, with exception no. 7",
+       "The recorded 1987 reciprocal driveway easement (Doc. No. 87-1143320) and the legal descriptions",
+       "The Arroyo boundary survey and any older surveys or plats",
+       "Okonkwo's 11/09 letter, photos of the planters and all correspondence",
+       "The purchase agreement and addenda"
+      ],
+      "answer": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "explanation": "The training lists purchase agreements and amendments, title policies and commitments, surveys, plats, easement documents and legal descriptions, and correspondence between the parties. The neighbor's bank statements have nothing to do with the dispute and would not be yours to collect.",
+      "slideRef": 78
+     },
+     {
+      "type": "mc",
+      "prompt": "Daniel asks again whether he can move the planters himself and whether title insurance will pay. What do you do?",
+      "options": [
+       "Tell him to move them because the easement is recorded",
+       "Tell him title insurance always covers fence encroachments",
+       "Call Mr. Okonkwo to ask him to remove the planters",
+       "Log the questions, tell him Atty. Langford will advise him, and send her a note with his questions, the 12/10 removal deadline in the letter and the survey results"
+      ],
+      "answer": 3,
+      "explanation": "VAs do not give legal advice. Whether he may remove the planters, and whether the owner's policy covers the claim (the easement was a listed exception, and survey matters are often excepted), are legal judgments. Contacting the opposing party is not your call either. Flag the urgent date and route the questions.",
+      "slideRef": 76
+     },
+     {
+      "type": "order",
+      "prompt": "Put the opening steps of the dispute workflow in the order the training gives.",
+      "items": [
+       "Collect the documents: purchase agreement, survey, title policy, easement, neighbor correspondence",
+       "Organize the files: /Boundary_Dispute_Herrera_2026/ with subfolders for Surveys, Correspondence, Title Docs and Court Filings",
+       "Create the tracker entry: dispute type, issue summary, key dates, Atty. Langford assigned",
+       "Prepare the summary sheet for attorney review",
+       "Monitor the deadlines and update the communications log as things happen"
+      ],
+      "explanation": "The VA workflow for a dispute is: collect documents, organize files, create the tracker entry, prepare the summary sheet, monitor deadlines and update the communications log.",
+      "slideRef": 99
+     }
+    ]
+   },
+   {
+    "id": "d5a4",
+    "title": "Complaint, Lis Pendens and the Deadline Calendar",
+    "minutes": 10,
+    "slideRefs": [
+     71,
+     85,
+     86,
+     87,
+     98
+    ],
+    "brief": "Atty. Langford filed Herrera v. Okonkwo and recorded a lis pendens. Read her email and the filing log, then calendar the deadlines and finish the lis pendens steps. Today is Thursday, December 3, 2026. Calendar every deadline for the attorney to confirm.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Email from Atty. Langford",
+      "content": "From: Rebecca Langford\nTo: Real Estate VA\nDate: 12/03/2026, 8:15 a.m.\nRe: Herrera v. Okonkwo, LASC No. 26STCV41877\n\nComplaint (quiet title to the easement, declaratory relief, injunction)\nfiled 11/30. I signed the lis pendens; you mailed it certified, return\nreceipt, to Okonkwo on 12/01 and it recorded yesterday. Okonkwo was\npersonally served with the summons and complaint yesterday too. Please:\n- make sure the recorded lis pendens gets filed with the court today,\n- calendar his response deadline and our proof-of-service deadline,\n- add the 12/10 'remove the fence' date from his letter as a flag,\n- update the master filing checklist."
+     },
+     {
+      "label": "Exhibit 8 - Filing and recording log",
+      "content": "HERRERA v. OKONKWO - FILING / RECORDING LOG\n11/30/2026 Mon  Complaint filed, LASC Stanley Mosk, No. 26STCV41877\n12/01/2026 Tue  Notice of Pendency of Action mailed certified, RRR,\n                to Vincent Okonkwo (owner of record, 2322 Hollyridge)\n12/02/2026 Wed  Lis pendens recorded, LA County Doc. No. 20260912204\n12/02/2026 Wed  Summons and complaint personally served on V. Okonkwo\n                (process server: Eastside Legal Couriers)\n12/03/2026 Thu  Proof of service of summons received from process server\n\nCourt holidays: Fri 01/01/2027 (New Year's Day). Court closed Sat/Sun."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the lis pendens steps in the order California law requires.",
+      "items": [
+       "Atty. Langford, as attorney of record, signs the notice of pendency of action",
+       "Mail a copy by registered or certified mail to the adverse party and owners of record",
+       "Record the notice with the Los Angeles County Recorder",
+       "File a copy of the recorded notice with the court immediately",
+       "Log the document number and the filing in the tracker and master filing checklist"
+      ],
+      "explanation": "Under CCP 405.21-405.23 the attorney of record signs the notice; before recording it is mailed by registered or certified mail to adverse parties and owners of record; immediately after recording, a copy is filed with the court in which the action is pending. Failure makes the notice void. Here, steps 1-3 are done and the court filing is today's task.",
+      "slideRef": 71
+     },
+     {
+      "type": "mc",
+      "prompt": "Okonkwo was personally served on Wednesday, December 2, 2026. When is his response to the complaint due?",
+      "options": [
+       "Wednesday, December 16, 2026",
+       "Friday, January 1, 2027",
+       "Monday, January 4, 2027",
+       "Monday, February 1, 2027"
+      ],
+      "answer": 2,
+      "explanation": "A defendant has 30 days after service to respond (CCP 412.20). Thirty days after December 2 is Friday, January 1, 2027, a court holiday, and the next two days are a weekend, so the deadline moves to the next court day, Monday, January 4, 2027 (CCP 12, 12a). Ten court days applies only in unlawful detainer cases.",
+      "slideRef": 71
+     },
+     {
+      "type": "multi",
+      "prompt": "Which entries belong on the Herrera deadline calendar and master filing checklist? Select ALL that apply.",
+      "options": [
+       "12/03/2026: file the recorded lis pendens with the court (due immediately)",
+       "12/31/2026: Okonkwo's answer due, 30 days after the complaint was filed",
+       "01/04/2027: Okonkwo's response to the complaint due",
+       "Proof of service of summons to be filed within 60 days after the complaint was filed (by 01/29/2027)",
+       "12/10/2026: Okonkwo's 'remove the fence' date, flagged urgent for Atty. Langford"
+      ],
+      "answer": [
+       0,
+       2,
+       3,
+       4
+      ],
+      "explanation": "The lis pendens must be filed immediately after recording. The neighbor's self-help date is an urgent flag for the attorney. The response deadline runs from service, not filing, so it is 01/04/2027. California Rules of Court 3.110(b) requires the proof of service of the summons and complaint to be filed within 60 days after the complaint is filed.",
+      "slideRef": 86
+     },
+     {
+      "type": "mc",
+      "prompt": "How should the color coding in your deadline tracker look today?",
+      "options": [
+       "12/03 lis pendens filing and the 12/10 flag marked urgent; 01/04 and 01/29 marked upcoming",
+       "All entries the same color, since the attorney decides priorities",
+       "Only court-ordered deadlines marked, so the 12/10 date is left off",
+       "01/29 marked urgent because it is the last deadline"
+      ],
+      "answer": 0,
+      "explanation": "The training suggests color-coding urgent versus upcoming dates and flagging urgent matters such as response deadlines and court dates. The lis pendens filing is due today and the neighbor's threat is a week away; the other two are weeks out.",
+      "slideRef": 86
+     }
+    ]
+   },
+   {
+    "id": "d5a5",
+    "title": "Exhibit List, Communications Log and Summary Sheet for Atty. Langford",
+    "minutes": 10,
+    "slideRefs": [
+     84,
+     89,
+     92,
+     93,
+     97,
+     100
+    ],
+    "brief": "Atty. Langford is preparing for a possible preliminary injunction hearing about the planters and wants a tidy exhibit list, a clean communications log and a one-page summary sheet. Review the draft exhibit list and the log entries before they go to her.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Draft exhibit list (unsorted)",
+      "content": "HERRERA v. OKONKWO - DRAFT EXHIBIT LIST (not yet in order)\n- Arroyo Land Surveying boundary survey, 11/20/2026\n- Reciprocal Driveway Easement, Doc. No. 87-1143320, recorded 03/02/1987\n- Grant Deed Pratt to Herrera, Doc. No. 20260684512, recorded 09/18/2026\n- Photos of planters across driveway, taken 11/14/2026\n- Letter, V. Okonkwo to the Herreras, 11/09/2026\n- 'Herrera_strategy_notes_v3.docx' (Atty. Langford's internal notes)"
+     },
+     {
+      "label": "Exhibit 10 - Communications log (excerpt)",
+      "content": "HERRERA - COMMUNICATIONS LOG\n11/16/2026 9:40a  Call in  D. Herrera   Reported fence letter and planters;\n                                       questions routed to RL. (VA)\n11/24/2026 2:05p  Call in  M. Herrera   Asked if they will win. VA told her\n                                       'the easement is recorded, so you\n                                       will definitely win.' (temp VA)\n12/02/2026 4:30p  Email in Eastside     Proof of personal service on\n                           Legal        Okonkwo, 12/02. Saved to /Court\n                                       Filings/. (VA)\n12/03/2026 10:10a Call in  Priya Raman, Says she now represents Okonkwo;\n                           Raman & Cole asks the VA to email her 'the\n                           LLP          survey and the Herreras' title\n                                       policy'. No action yet. (VA)"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Arrange the exhibits chronologically, as the training recommends for binders.",
+      "items": [
+       "Reciprocal Driveway Easement, recorded 03/02/1987",
+       "Grant Deed Pratt to Herrera, recorded 09/18/2026",
+       "Okonkwo letter, 11/09/2026",
+       "Photos of planters, 11/14/2026",
+       "Arroyo boundary survey, 11/20/2026"
+      ],
+      "explanation": "Hearing binders should be tabbed, indexed and organized chronologically. The attorney's internal strategy notes are left off the list altogether.",
+      "slideRef": 86
+     },
+     {
+      "type": "mc",
+      "prompt": "What do you do with 'Herrera_strategy_notes_v3.docx' on the draft exhibit list?",
+      "options": [
+       "Keep it as the last exhibit",
+       "Send it to opposing counsel so the list is complete",
+       "Remove it from the exhibit list, keep it in the internal file, and mention the removal to Atty. Langford",
+       "Rename it so it looks like correspondence"
+      ],
+      "answer": 2,
+      "explanation": "The attorney's internal notes are confidential work product, not evidence. Confidentiality is a core VA best practice (Bus. & Prof. Code 6068(e)); flag the removal so the attorney knows.",
+      "slideRef": 93
+     },
+     {
+      "type": "mc",
+      "prompt": "Priya Raman, who says she now represents Okonkwo, asks you to email her the survey and the Herreras' title policy. What do you do?",
+      "options": [
+       "Do not send anything; log the call and tell Atty. Langford right away, with Ms. Raman's contact details and the request",
+       "Email only the survey",
+       "Email both documents, since the survey will be an exhibit anyway",
+       "Ask Ms. Raman to send you Okonkwo's documents in exchange"
+      ],
+      "answer": 0,
+      "explanation": "Sharing client documents with the other side is a decision for the attorney, and documents go out only as directed. Log the call and flag it as urgent, because a new opposing counsel changes who the firm communicates with.",
+      "slideRef": 84
+     },
+     {
+      "type": "multi",
+      "prompt": "Which items should go on the one-page summary sheet for Atty. Langford? Select ALL that apply.",
+      "options": [
+       "Issue: fence 2.1 ft over the line along 48 ft; planters blocking the recorded 10-ft driveway easement",
+       "Case and client: Herrera v. Okonkwo, LASC No. 26STCV41877",
+       "Documents attached: easement, grant deed, survey, letter, photos, lis pendens",
+       "Your opinion on whether the Herreras will win",
+       "Missing items and next steps: reconveyance still pending; new opposing counsel's contact; confirm the hearing strategy",
+       "Key dates: served 12/02; neighbor's deadline 12/10; response due 01/04/2027; proof of service due by 01/29/2027"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       4,
+       5
+      ],
+      "explanation": "The training's summary sheet covers the issue, case or client, documents attached, key dates, documents missing and next steps for attorney review. Predicting the outcome is legal judgment. The 11/24 log entry, where a temp VA told the client she would 'definitely win', should also be flagged to Atty. Langford.",
+      "slideRef": 97
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "Escrow closed on the Herrera purchase yesterday. What is the VA's first post-closing recording task?",
+   "options": [
+    "Mail the client a thank-you card",
+    "Follow up with the title or escrow company to confirm the deed, deed of trust and any reconveyance were submitted for recording",
+    "Close the file in the case management system",
+    "Order a new survey"
+   ],
+   "answer": 1,
+   "explanation": "The training's first VA responsibility is to track the recording process by confirming with title or escrow that every required document was submitted.",
+   "slideRef": 8
+  },
+  {
+   "q": "A client asks what recording the grant deed actually did. Which statement matches California law?",
+   "options": [
+    "Recording is what transfers title from seller to buyer",
+    "Recording is done with the city clerk",
+    "Recording with the County Recorder gives constructive notice and protects the buyer's priority against later purchasers and lenders",
+    "Recording is only needed for commercial property"
+   ],
+   "answer": 2,
+   "explanation": "Title passes on delivery of the deed; recording with the County Recorder gives constructive notice and priority (Civil Code 1213-1214). The VA confirms facts; the attorney explains legal effects.",
+   "slideRef": 7
+  },
+  {
+   "q": "Which set of details confirms that a Los Angeles County recording was completed?",
+   "options": [
+    "The document number and the recording date",
+    "The escrow number only",
+    "The notary's commission number",
+    "The sales price and APN"
+   ],
+   "answer": 0,
+   "explanation": "Once a document is recorded, obtain the instrument (document) number and recording date. Los Angeles County uses document numbers rather than book and page.",
+   "slideRef": 9
+  },
+  {
+   "q": "The title company emails copies of the recorded deed stamped with the document number. Atty. Langford asked for certified copies. What are the stamped copies?",
+   "options": [
+    "Certified copies",
+    "Original recorded documents",
+    "Unrecorded drafts",
+    "Conformed copies; certified copies must be ordered from the County Recorder"
+   ],
+   "answer": 3,
+   "explanation": "A title company's stamped copy is a conformed copy. Certified copies are issued by the County Recorder.",
+   "slideRef": 10
+  },
+  {
+   "q": "A reconveyance comes back rejected because the notary acknowledgment is incomplete. What should the VA do?",
+   "options": [
+    "Mark the tracker 'Confirmed' since it was submitted",
+    "Log the rejection, coordinate a corrected document through title/escrow, and keep the tracker status 'Pending' until it records",
+    "Fix the notary certificate yourself",
+    "Ignore it, since the seller's loan was paid"
+   ],
+   "answer": 1,
+   "explanation": "Documents can be rejected for missing signatures or acknowledgments, wrong fees or formatting. VAs monitor rejections and coordinate corrections promptly.",
+   "slideRef": 14
+  },
+  {
+   "q": "Which file name best follows the training's naming convention?",
+   "options": [
+    "deed final FINAL.pdf",
+    "scan0043.pdf",
+    "2026-09-18_Recorded_GrantDeed_Pratt-to-Herrera.pdf",
+    "Herrera stuff.pdf"
+   ],
+   "answer": 2,
+   "explanation": "Consistent names include the date, document type and parties, such as 'Recorded Warranty Deed - Smith to Jones - 2025-10-05.pdf'; in California the deed would normally be a grant deed.",
+   "slideRef": 12
+  },
+  {
+   "q": "In the training's folder structure, where does the recorded deed of trust belong?",
+   "options": [
+    "01 Contract Documents",
+    "02 Title & Escrow",
+    "05 Communications & Notes",
+    "04 Recorded Instruments"
+   ],
+   "answer": 3,
+   "explanation": "04 Recorded Instruments holds the recorded deed, recorded mortgage or deed of trust, assignments, releases and satisfactions.",
+   "slideRef": 25
+  },
+  {
+   "q": "A post-closing checklist for a California purchase lists 'Mortgage / Promissory Note - Recorded'. What should it say?",
+   "options": [
+    "Deed of Trust - Recorded; the promissory note is not recorded",
+    "Promissory Note - Recorded with the Assessor",
+    "Warranty Deed - Recorded",
+    "Nothing; it is correct"
+   ],
+   "answer": 0,
+   "explanation": "California home loans are secured by a recorded deed of trust. The note stays with the lender and is never recorded.",
+   "slideRef": 34
+  },
+  {
+   "q": "A 2026 file's checklist asks for the 'HUD-1 Settlement Statement' for a standard purchase loan. What is the current document?",
+   "options": [
+    "The HUD-1, which is still required for all loans",
+    "The Closing Disclosure, with the escrow company's settlement statement",
+    "The preliminary title report",
+    "The Transfer Disclosure Statement"
+   ],
+   "answer": 1,
+   "explanation": "Since October 2015 the TRID rule has replaced the HUD-1 with the Closing Disclosure for most consumer mortgage loans; the HUD-1 survives mainly for reverse mortgages.",
+   "slideRef": 18
+  },
+  {
+   "q": "Who decides that a post-closing file can be marked closed?",
+   "options": [
+    "The VA, once the folders are uploaded",
+    "The escrow officer",
+    "The supervising attorney, after reviewing the Closing Summary Sheet",
+    "The client"
+   ],
+   "answer": 2,
+   "explanation": "Prepare the Closing Summary Sheet and submit it to the supervising attorney for final review before marking the file closed.",
+   "slideRef": 29
+  },
+  {
+   "q": "New owners ask about the property tax exemption the seller had. Which information is correct for California?",
+   "options": [
+    "The seller's homestead exemption transfers automatically",
+    "New owners must file their own homeowners' exemption claim with the County Assessor",
+    "Only the escrow officer can file it",
+    "Exemptions apply only to rental property"
+   ],
+   "answer": 1,
+   "explanation": "The homeowners' exemption ($7,000 off assessed value) must be claimed by each new owner-occupant with the Assessor (BOE-266). A California 'homestead' is a different creditor protection. Give public information and route individual questions to the attorney.",
+   "slideRef": 50
+  },
+  {
+   "q": "Which item belongs in the 'Settlement & Financials' part of the client closing package?",
+   "options": [
+    "Wire confirmations and escrow receipts",
+    "The neighbor's letter",
+    "Appliance manuals",
+    "The firm's internal strategy notes"
+   ],
+   "answer": 0,
+   "explanation": "Settlement & Financials includes the CD or settlement statement, wire confirmations and escrow receipts, tax receipts and HOA receipts or estoppel.",
+   "slideRef": 48
+  },
+  {
+   "q": "A post-closing summary email to the client should NOT include which of these?",
+   "options": [
+    "Confirmation that transfer, disbursement and recording are complete",
+    "The recording document numbers",
+    "The VA's opinion on whether the client should sue the neighbor",
+    "The relevant PDFs as attachments"
+   ],
+   "answer": 2,
+   "explanation": "The summary email confirms completion, attaches the PDFs, gives recording numbers and thanks the client. Legal opinions are for the attorney.",
+   "slideRef": 51
+  },
+  {
+   "q": "A neighbor claims the client's fence is two feet onto his lot and blocks a recorded shared driveway. Which dispute category does the training use?",
+   "options": [
+    "Construction and development",
+    "Title dispute (boundary and easement)",
+    "Landlord-tenant",
+    "HOA dispute"
+   ],
+   "answer": 1,
+   "explanation": "Title disputes include boundary line disputes, adverse possession claims, and easement or right-of-way conflicts, such as a fence over the line or a shared driveway.",
+   "slideRef": 60
+  },
+  {
+   "q": "A neighbor says he now owns the strip under the fence because he has used it for six years. Which California requirement must also be met for adverse possession?",
+   "options": [
+    "He must have asked permission",
+    "He must have recorded a lis pendens",
+    "He must have paid all property taxes on the strip during the five-year period",
+    "Nothing else; six years is enough"
+   ],
+   "answer": 2,
+   "explanation": "California adverse possession requires five years of open, continuous, hostile possession and payment of all taxes levied on the land (CCP 325). Whether a claim succeeds is for the attorney.",
+   "slideRef": 60
+  },
+  {
+   "q": "Which dispute resolution method uses a neutral third party to help the parties reach their own non-binding settlement?",
+   "options": [
+    "Arbitration",
+    "Litigation",
+    "Negotiation",
+    "Mediation"
+   ],
+   "answer": 3,
+   "explanation": "Mediation uses a neutral facilitator and is non-binding. Arbitration is decided by an arbitrator and is usually binding with limited appeal rights.",
+   "slideRef": 69
+  },
+  {
+   "q": "A defendant in a quiet title case was personally served on Monday, March 1. Ignoring holidays, about when is the response due?",
+   "options": [
+    "5 court days later",
+    "10 court days later",
+    "30 days later (March 31)",
+    "90 days later"
+   ],
+   "answer": 2,
+   "explanation": "In California civil cases the defendant generally has 30 days after service to respond (CCP 412.20). Ten court days applies to unlawful detainer cases.",
+   "slideRef": 71
+  },
+  {
+   "q": "Atty. Langford recorded a lis pendens on the neighbor's lot this morning. What filing task follows immediately?",
+   "options": [
+    "File a copy of the recorded notice with the court",
+    "Wait for the defendant's answer",
+    "Send it to the County Assessor",
+    "Nothing; recording completes the process"
+   ],
+   "answer": 0,
+   "explanation": "Under CCP 405.22, the notice is mailed to the adverse parties before recording and a copy is filed with the court immediately after recording; otherwise it is void (CCP 405.23).",
+   "slideRef": 71
+  },
+  {
+   "q": "Opposing counsel calls the VA and asks for a copy of the client's title policy. What is the correct response?",
+   "options": [
+    "Email it right away to save time",
+    "Tell her the policy is confidential forever",
+    "Read it to her over the phone",
+    "Log the call and pass the request to the supervising attorney; send nothing unless directed"
+   ],
+   "answer": 3,
+   "explanation": "VAs send documents to other parties only as directed, keep client information confidential and summarize communications for the attorney.",
+   "slideRef": 84
+  },
+  {
+   "q": "Which item should NOT appear on a dispute summary sheet prepared for the attorney?",
+   "options": [
+    "Key dates and deadlines",
+    "Documents collected and documents missing",
+    "Action items",
+    "A prediction that the client will definitely win"
+   ],
+   "answer": 3,
+   "explanation": "A summary sheet gives the issue, documents, key dates and next steps. The VA's role is administrative, tracking and preparatory, never legal advisory.",
+   "slideRef": 97
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "It is December 3, 2026. Atty. Langford asks whether the Herrera purchase file can be closed. The grant deed and deed of trust recorded on September 18, but the seller's reconveyance was rejected on October 23 and has not recorded; you have only conformed copies; and the draft Closing Summary Sheet lists a 'Warranty Deed', a recorded 'Promissory Note', a 'HUD-1' and a 'homestead exemption filed by seller'. Explain what you report and what you do before the file is closed.",
+   "modelAnswer": "I would report that the file is not ready to close and list the open items. First, the reconveyance of the seller's 2014 Westline Bank loan was rejected on October 23 for an incomplete notary acknowledgment and still has not recorded, more than ten weeks after the September 18 payoff. I would log this in the recording tracker, follow up with Golden Meridian and the trustee for a resubmission date, and leave it to Atty. Langford to decide what to do under Civil Code 2941. Second, I would order certified copies of Document Nos. 20260684512 and 20260684513 from the Los Angeles County Registrar-Recorder, because the title company's stamped copies are conformed copies, not certified copies. Third, I would correct the summary sheet: the deed is a grant deed; what recorded was the deed of trust, because the note is never recorded; the settlement documents are the Closing Disclosure and the escrow settlement statement, not a HUD-1; and the homeowners' exemption must be claimed by the Herreras themselves with the County Assessor. Then I would send the corrected sheet and the checklist to Atty. Langford and mark the file closed only after she approves.",
+   "rubric": [
+    "States the file is not ready to close and the attorney gives final approval",
+    "Identifies the rejected, unrecorded reconveyance and the follow-up through title/escrow, with legal next steps left to the attorney",
+    "Distinguishes conformed copies from certified copies ordered from the County Recorder",
+    "Corrects the summary sheet: grant deed, recorded deed of trust (not the note), Closing Disclosure instead of HUD-1, homeowners' exemption to be claimed by the new owners",
+    "Uses the tracker, the checklist and the communications log"
+   ],
+   "slideRef": 29
+  },
+  {
+   "prompt": "Marisol Herrera calls on December 3, 2026, upset: 'Mr. Okonkwo says he will tear down our fence on December 10. Can we just move his planters off the driveway? And when does he have to answer our lawsuit?' Explain how you respond to her and what you send to Atty. Langford, and list the deadlines you put on the calendar.",
+   "modelAnswer": "I would tell Marisol kindly that I understand the urgency, that I cannot give legal advice about moving the planters or what Mr. Okonkwo can do, and that I will get her questions to Atty. Langford right away. I would not predict the outcome. I would log the call in the communications log with the date, time and her questions, then send Atty. Langford an urgent note covering: the threat to remove the fence on December 10; Marisol's question about the planters; the survey showing a 2.1-foot encroachment along 48 feet with the planters inside the recorded 10-foot easement (Doc. No. 87-1143320); and that Priya Raman of Raman & Cole LLP called saying she represents Okonkwo. On the calendar I would put: filing the recorded lis pendens (Doc. No. 20260912204) with the court today, because it must be filed immediately after recording; the December 10 date as an urgent flag; Okonkwo's response due Monday, January 4, 2027 (30 days after personal service on December 2 lands on the January 1 holiday, followed by a weekend); and the proof of service of summons due by January 29, 2027, 60 days after the November 30 filing. I would ask Atty. Langford to confirm each date.",
+   "rubric": [
+    "Declines to give legal advice or predict the outcome and routes the questions to the attorney",
+    "Logs the call and flags the December 10 threat as urgent with the relevant facts (survey, easement, new opposing counsel)",
+    "Calendars the lis pendens court filing as due immediately (today)",
+    "Calculates the response deadline correctly as January 4, 2027 (30 days from service, rolled past the holiday and weekend)",
+    "Includes the proof-of-service deadline (by January 29, 2027) and asks the attorney to confirm the dates"
+   ],
+   "slideRef": 100
+  }
+ ]
+}

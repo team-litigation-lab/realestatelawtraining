@@ -33,5 +33,6 @@ for f in sorted((root / "content").glob("day*.json"), key=lambda p: int(p.stem[3
 if errors:
     sys.exit("\n".join(errors))
 out = "window.COURSE = " + json.dumps({"reviewedOn": "December 3, 2026", "days": days}, ensure_ascii=False, separators=(",", ":")) + ";\n"
+(root / "data").mkdir(exist_ok=True)
 (root / "data/course.js").write_text(out, encoding="utf-8")
 print(f"wrote data/course.js: {len(days)} days, {sum(len(d['slides']) for d in days)} slides")

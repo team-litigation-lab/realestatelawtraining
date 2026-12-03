@@ -1,0 +1,153 @@
+{
+ "day": 1,
+ "slides": [
+  {
+   "day": 1,
+   "n": 10,
+   "patches": [
+    {
+     "x": 700,
+     "y": 540,
+     "w": 960,
+     "h": 85,
+     "bg": "#da782e",
+     "style": "background:#da782e;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.012em;color:#fff;text-shadow:2px 2px 4px rgba(0,0,0,.55);font-size:54px;font-weight:700;letter-spacing:-0.01em;padding-left:15px;padding-top:6px;justify-content:center",
+     "html": "<div>GRANT DEED (CALIFORNIA)</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 26,
+   "patches": [
+    {
+     "x": 760,
+     "y": 757,
+     "w": 1050,
+     "h": 205,
+     "bg": "#3a3440",
+     "style": "background-image:url(data:image/webp;base64,UklGRjADAABXRUJQVlA4ICQDAACwHwCdASoNAmYAPp1Ook0lqC6ioZdIqdATiWlu24EqDr7uwY3PHzOdtBuXvMgJuz3AP94s4d4pXO+R1juxnke05Fqdkx6UK6uYF93krYFmJIxXezFcD+1PxSzAm9Wpr00VVR1ttZuevb8L6rahHIrsFIaVTPavsbMjBtEuZarD78LAME/97Ocv9cC+hjh2LrMnCy0uXbbkclxnoJJGnAMFXMf2nTtbWotciiYG19dnXC1PlYaneGMw30ZpfTIed4Nb/diqk56VtA309rKl68DgeAIbuJ0zoL6FAn8iMf+xRiMqlw115Kz7EpnlG3Ga9UH1HTMpOEl++ACp4/GkeEi4oI4tEcRAAP7vnVMVf4aJDlYud55PpDsBalYMXuutLD/yvBtqpYyHStL03cUHNT6ne+gpY30z6UIaLXy494pLGCTBPxVj3/4xGNkX04yJRDr1IMN3mqWrfzDZYKeRqbMKwyGs3ONHfzyfQGkZ8v/kYlyQKSCgxLieTpj41WT3xjA5qMSNARJ5F0csd85dd0ZI1pWf9erF60SODZX+NGHkOsH/P9gdPGcXkmE+sprSiPzTbSCksHtb1ltV28VEdqkEbb7fxjglCxo+8cQLCuOZ1pLmbR9o3ngNfk21WHDaxwrqQo0mzq3+C5fLrsgEiUIo2ZT1fIPvOYjXjk8Zo7It3PJB8mSd6reLNJS5iVc5WyRTBKEle16LiEV+quouTpz4CxA4PtghvsDbOfVYYAP4FK/ui+cMv2DJXJhPfnGsvyc04g66YlApUJdRnsYcC0HuUphFiTguNB4hcaKgDYAl4QnXTc/UNqE67BQeaRYN6lc9CH8i1aK0djq3Zugl07R7pF+To0WWnepZ6Ia8oNsQZjBdI/Ha6cYW2lEvE0XJepolNIcRxn1/He8Os7W47IqO504MAZUXGYnMp6TLUt8m+UXnT0cs3QnbJ2a/aICHcNkRcgAthsOYfsCXoRPeCqSE+uyTFinM01FfPOw5+kVZ37Hume/64E7tgU5n0xGSosWToAUF4qMcQHyzwgV+WehtZA3VC0uLqdG8nL56Wwx32hOZQAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.012em;color:#fff;text-shadow:2px 2px 4px rgba(0,0,0,.55);justify-content:flex-start;white-space:nowrap;font-size:50px;line-height:65px;padding:0 0 0 7px",
+     "html": "<div>If the borrower defaults, the lender usually<br>forecloses in court, unless the mortgage<br>contains a power of sale (Civ. Code 2924).</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 41,
+   "patches": [
+    {
+     "x": 785,
+     "y": 330,
+     "w": 1030,
+     "h": 105,
+     "bg": "#3a3440",
+     "style": "background-image:url(data:image/webp;base64,UklGRvQBAABXRUJQVlA4IOgBAABwEwCdASoDAjQAPp1On00luK2iIZK5+xATiWlu24EqDr7uOYXP1Qaoj4PWuYANsfwJQXUlQKVrQtWY+IhRMPndewLb8h6SbTfLp+Z8QQud+60s5ArJxOUP/lxml3oF0AwYxU2rgDVaDosOlgaLyedg0+5AXBLkcE+ys+N16y30Ltre7rSnBCUwkWHMqpdh3IqJgmnXxwfulrtZQswpldVkQPzF8AD+7rFZF2GyJJohOB4P3piw9BTt6a26z2idYdaPnvpRdDgaamlmv90DK9XRuKkrXDuV6rIGUyXm2pohU347BXBxMxRflKCBlk9YlzQ6caD8uCG9IVPomKxeHKFrQEptkDei5ou5EL9UAt8xGAjsRvFwQEEPtm/97n3g/jSApZVZfN3pAa/gGpU/LfDDk9nQt/WI3k4HVwPwgnSLHc/kkJ1YSIserF8h0POIaq1kSd5KxvmHbUnzmL64ZTCjAGJlvqDBq+sMUzu7Y5bmxzM0sH8045ChGjBBskdJFKzQrFdr6sv7XDgyYDKQ+aTbdxB1UgIIwFJbHnAq64bUAAFzvcaUiIWVNlii6ngTkvDFor3qRoOABs1whmuapqs+ZgngKUjMTh/eoGhehvP/B5cpVe+z2hwoy8DHUFhnToATiu9F6IAAAA==);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.012em;color:#fff;text-shadow:2px 2px 4px rgba(0,0,0,.55);font-size:47px;line-height:51px;padding-left:6px;padding-top:4px",
+     "html": "<div>Transfer Disclosure Statement (TDS) &ndash;<br>California&rsquo;s required form (Civ. Code 1102).</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 51,
+   "patches": [
+    {
+     "x": 890,
+     "y": 841,
+     "w": 990,
+     "h": 60,
+     "bg": "#3a3440",
+     "style": "background-image:url(data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAACwCACdASrvAR4APp1Mn02oJCoiIZVZgUATiWlu4EZKJNXoAV0bxxdn4tNVPCcVD5ZiXOqFPh6gdSqn+as/M2GLMJ7LvxqAh/OSqzCcASwA/u8vyyuqgTY3i9UOpMhOkBpqZ21ag5xJI5SaW4gr0i2uPbGI4yOWdxnVNsPXUCC+Q2erb8A4rLpQ04ksnuW0fEZk+2ahm75S4kDbC3HKq0n2jKvg6Ktd0icpfwxWWzlV6uopbSHtnwM4gzOt1H9zbM0A1U7zqldQ2TvNI+C8n2/3Z64qz0/CabAAAA==);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.012em;color:#fff;text-shadow:2px 2px 4px rgba(0,0,0,.55);justify-content:flex-start;white-space:nowrap;font-size:48px;line-height:60px;padding-left:8px",
+     "html": "<div>giving public notice of the transfer.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 76,
+   "patches": [
+    {
+     "x": 112,
+     "y": 538,
+     "w": 1168,
+     "h": 144,
+     "bg": "#3a3440",
+     "style": "background-image:url(data:image/webp;base64,UklGRl4CAABXRUJQVlA4IFICAABwGQCdASpIAkgAPp1MoU0ltCOoozHJMoATiWlu24EqDr79argXMn/6zXbJ7mTzgCjF/m6zM8A8hw6s9PvWVM0kx38srdnSj4MlXYwFtco/Y3TOjb7q5le2A6cFpuv6j6xmwjg0RLZNIxvzoHi6Pv1vEPvW71kBNZd+sfYFRuU6KCF/3pZc0DlIFv0X6Dw4ZiLmfIeLB4r9YIHv5BqotrYBHakt6a6ZiAPZPNMNzVaebPzbPLGq83g8U083H4pYve15MiHb7j2CNzr+OKlgewjYOrY+gAD+xt6SRtkZXyoYBX5bzBkX8SbhX7dnPiMdD1ZGUyXE/h6VvCtmH7RU1VB9RWOVXhActGcffRhoPZvDnYf9AJbememz5ELU+BkUzarZo+2e+VTAo2GSfKDbZiJM0zCmIFPUsaLqD8k1Wul6j7/De195LGnY6EIEFMV7B3bL30QPlTScY+lycgKdgAIrfUe2RH6ckCgs/N1jclFO4XPIEIMq7QtCmskjdEw9iAppi+bDZWKQ+x14GpD6pSMDUloMyYfFlL01d4zOCbwzWvqMsJJNwI5ADO/UAQhTqsQf6tQ61WeDM5hPrc1SEdJ47PNdE6VEBI9el1cvW0rwflxE4smai/Uo/kvA2JABJZdQc34Xz861uKUy3Bwo+TbC9LsRcixFb6D37T27g4LYArGJG5EVzEiQarXFGWXZVGTo48Q06D5TRDYGSF9QtPSKJg7kA7wVvxhFpGsmq2AW3OO2rt5D950L4w6rKAkm4vTkHV5EcYbDcuFV6UiqdZMcxAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.012em;color:#fff;text-shadow:2px 2px 4px rgba(0,0,0,.55);justify-content:flex-start;white-space:nowrap;font-size:54px;line-height:74px;padding-left:6px;padding-top:0",
+     "html": "<div>only. If unmarried, she can sell, mortgage, or<br>gift it without anyone else&rsquo;s consent.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 81,
+   "patches": [
+    {
+     "x": 105,
+     "y": 676,
+     "w": 1175,
+     "h": 180,
+     "bg": "#3a3440",
+     "style": "background-image:url(data:image/webp;base64,UklGRpACAABXRUJQVlA4IIQCAABQGwCdASpLAloAPp1MoE0lsCMrojIpSgATiWlu24EqDr7vG9w9/3GLuX/PCL8D1rsACwTMmO8wLdejgtKZCzbXpX1RH9jZAOSaU47jt5e8BLiJNxNO+7qnsjseAVfuapn7WM9+MK1MFeJOszvkZANxzmrd1cSMX8kn2KAwm002ekobTSkHG/RPbXxMgSH9zN0pP2WdRPUqTsobqx4lMFjCcJQTG1MO+1gWkq/gP6u4N3Vxqr89nG1yfvXn/leQZBIfxfGjVo7rn8AbGNsJA0SzZLAlPbjMbERk8RhBktP5BKqaQAD+8EEDhzNgjvwIw8Hurtn+q3dd0wi7X8UEUdA4sqdavwF607avAf/iBGZEwMcpgirWcWTISWJnD+mr5xksH72loqIa8Pn8Mb062xQ/Knj1LYjMKowqyRrB4IN+G/kO7qt7SiywjgEZ65kiIXgMA2Le+u7mJKwc10D47ICo7r5xkEa3L/YdIAljBh/DBWx1V3z1dP1WJwcdkpqCWdECBARfAgqNo0VF3CRFSAE3PqFqiaJXCWGTw0uLe+b4H+gbl0Mt1XurMHKt6YYn2waZMKd39aXsOSDd6ZOHc8CQAW7nEEiMzJsA1lkhLpISKCsSftVUlvWqvMT/sVG2OOLuIjrrtYtC5z6NwrQNXd76zGhUKiWUIavy8PtF+Xlsz6yFLdAra5qPgeAJj1/jJ8eFit6ujG/yqLiXarRgPYvFpsPYCSainxTwOSgDBqiacTZmXjMeW6pO3rbaggD1/8XxLoeOzpSHUmAC6C5cGDqh2m6EsUAg3tZ4YNUUEfxGjmAfsLPoE6GE2MP+9MVksVdxBAymPIpvULFgaMj6+wFj0rgAAA==);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.012em;color:#fff;text-shadow:2px 2px 4px rgba(0,0,0,.55);justify-content:flex-start;white-space:nowrap;font-size:50px;line-height:65px;padding-left:6px",
+     "html": "<div>Severance risk: Any joint tenant may sell or<br>transfer their share without consent, ending<br>survivorship for that share.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 89,
+   "patches": [
+    {
+     "x": 80,
+     "y": 695,
+     "w": 1180,
+     "h": 115,
+     "bg": "#3a3440",
+     "style": "background-image:url(data:image/webp;base64,UklGRgQCAABXRUJQVlA4IPgBAADQEgCdASpOAjkAPp1Mn00lpC2loZJKKbATiWlu08E15vq7qIVwAHUuOXdjAEumEKNFosj4FvrpDtZrNl0nrZWAYcuf77pyCHtvqZwwOgxstuAXJvXrO3fGJvEkxKo79STTPMco0+CtRyQEyhN2IZN4ly8IwxE8jQ4I7A2XT7FSZntM+RFB3cQzdFArUeCNfQNKxOcl/19Lv9lICun58AAA/u+n5iQZ1QI1Rg3oP7OSOXgHF9cuotRVaIvhHeJT2vzcsD8Bc0ulwx0YrB/ceY9YxKq9+pEzJr9yavO9WL2RW9pXt25lvfOT1Uykmpv842VEdhU+/yJxf9rJeYEmU+Dl0D52vkVhsJ0elErsYv/p4gkmHkafvGd7ADIwG1vf8A1QlWN06j34RHP9CX/gd5aEUaDbcrgkeONsF1P26T+QJkUgAHRaQ7FVcM/2ra9eHajbxsayGLGNsPHjszRNZM0XS2+Fxw8rk7Q7jCh7AFMjiMjzvlZSaHJ1M8/zcVUpfUnqYDjH8kr4Lt21ZcrfhZJMkdKtUdgv/gH0KyQ3qZFa2GxH3lEw5ypXxIXVhN0hgQAtXOimkBfZTssJ9rAUFdaq0uZWy/d3k5jwqsx+Ut141QUXT4PZqPyD/U4RBNMYzpcnSoCjh3tB0QgP8H699kpFlrxBnmJ9hAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.012em;color:#fff;text-shadow:2px 2px 4px rgba(0,0,0,.55);justify-content:flex-start;white-space:nowrap;font-size:48px;line-height:65px;padding-left:4px",
+     "html": "<div>and close at the title company. Title passes when<br>the deed is delivered; recording gives notice.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 94,
+   "patches": [
+    {
+     "x": 118,
+     "y": 397,
+     "w": 1080,
+     "h": 125,
+     "bg": "#3a3440",
+     "style": "background-image:url(data:image/webp;base64,UklGRgQCAABXRUJQVlA4IPgBAAAwFgCdASocAj4APp1Mn00lqCalojOaAQATiWlu08E16TQsbr5mLvIA3Amv/OsL3/6AD91d8bTRDY66yP5xcqfB4cpVJrDVcZ7zqjo49qyWwTl2vC3eojC7ob4I5YnzqZshwBMfLbBlrY7LyhxGvy3xVURAFpxntNS97z/wN/4/sYUSTDGNvLjT5PUzMeUsDqiAGnLJUiViK2aJt0wrQ3wVvyq7u8yzI29JLeT7r40bZW4iSldClE4kXgAA/u8MgBGmlGGMC6jVJ/Mcl2ZkHiO+6HOgS5Sdzgpcjh3KyCyNY2q9JJvi0hGE0fC0vo6M82hKfF2RmTOtszp99+GBRX4ItwS4oOxpmjnwm6iAhrojx14m12d6WSCAxWKYsziv3jin+1Y2BQhxIz/jL1renOg161ASY5HtdKqvoaFuKDbeTcu4RkHkBg4dr+ROujIs+wrNj87FvdUdcqeokuOjt1dNVKSDe5CqnVl9hzkzeJn1eZFXb8oJkVUivSihjGL70Ud7LjcFb0yPK3zrbeW0DMPNX+DjfTnT4Vm7eZaNS0tYIKh/Ii3HOe/9VlgTLOV1LKMjw6+2NFFG1oSajOOR7GgvuK5bsdcPDS+/M71aA6oJHd0bAOXhpERj3YhWZ5AN9zgzYA51Opg9wLfjk/Zy6Sfmx0g/TBngAAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.012em;color:#fff;text-shadow:2px 2px 4px rgba(0,0,0,.55);justify-content:flex-start;white-space:nowrap;font-size:46px;line-height:65px;padding-left:4px",
+     "html": "<div>Tax implications: Gifts over $19,000 (2026) need<br>IRS Form 709; CA may reassess (Prop. 19).</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 101,
+   "patches": [
+    {
+     "x": 905,
+     "y": 810,
+     "w": 620,
+     "h": 52,
+     "style": "font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.012em;color:#fff;text-shadow:2px 2px 4px rgba(0,0,0,.55);font-size:43px;padding-left:12px;padding-top:6px",
+     "html": "<div>ATTORNEYS:</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 119,
+   "patches": [
+    {
+     "x": 40,
+     "y": 712,
+     "w": 1190,
+     "h": 150,
+     "style": "font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.012em;color:#fff;text-shadow:2px 2px 4px rgba(0,0,0,.55);justify-content:flex-start;white-space:nowrap;font-size:36px;line-height:46px;padding-left:4px;color:#ffd9b8",
+     "html": "<div>In LA County, deeds are recorded with the Registrar-<br>Recorder/County Clerk. Under Civ. Code 1214, the first<br>good-faith buyer to record has priority.</div>"
+    }
+   ]
+  }
+ ]
+}
