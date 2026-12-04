@@ -260,6 +260,8 @@
       el.style.fontSize = "";
       let size = parseFloat(getComputedStyle(el).fontSize);
       while(el.scrollHeight > el.clientHeight + 1 && size > 10){ size -= 0.5; el.style.fontSize = size + "px"; }
+      el.style.zoom = ""; let z = 1;   // still too long (a 24-line statement on a small window): scale the window's content
+      while(el.scrollHeight > el.clientHeight + 1 && z > 0.6){ z -= 0.04; el.style.zoom = z; }
     });
   }
   let rz = null;

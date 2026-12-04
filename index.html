@@ -652,12 +652,12 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/re-bold.css?v=2026.12.03-flag">
 <link rel="stylesheet" href="/css/re-lab.css?v=2026.12.04b">
 <link rel="stylesheet" href="/css/re-tools.css?v=2026.12.04c">
-<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04c">   <!-- LSH Nexus design standard: the presentation layer, last -->   <!-- 🔠 big and bold: the LSH type standard -->
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04d">   <!-- LSH Nexus design standard: the presentation layer, last -->   <!-- 🔠 big and bold: the LSH type standard -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
 <script src="/js/re-practice.js?v=2026.12.03-lab"></script>
-<script src="/js/re-lab.js?v=2026.12.04b"></script>
+<script src="/js/re-lab.js?v=2026.12.04d"></script>
 <script src="/js/re-tools-data.js?v=2026.12.04c"></script>
 <script src="/js/re-tools.js?v=2026.12.04c"></script>
 <script src="/js/re-profile.js?v=2026.12.04c"></script>
@@ -1034,6 +1034,26 @@ function viewDashboard(){
     </div>`;
   }).join("")}</div>${statsBand(sc)}</div></div>`;
 }
+/* 📐 One screen, no scrolling: a panel whose content is taller than its room is scaled down (CSS zoom) until it fits,
+   never below 55%. The page itself never scrolls on a desktop; a phone keeps the normal flow. */
+const FIT_PANELS = [".ag-list", ".ag-focus", ".done-box", ".obj-wrap", ".stage-module:has(.px-box) .stage-body", ".stage-module:has(.qa-list) .stage-body", ".lsc-mine > .lsc-card", ".lsc-mine"];
+function fitOneScreen(){
+  if(window.innerWidth < 1001 || window.innerHeight < 560) return;
+  document.querySelectorAll(FIT_PANELS.join(",")).forEach((el) => {
+    el.style.zoom = "";
+    let z = 1;
+    while(el.scrollHeight > el.clientHeight + 1 && z > 0.56){ z -= 0.03; el.style.zoom = z; }
+  });
+  // and a table wider than its column (My Scorecard's sheet beside the day scores)
+  document.querySelectorAll(".lsc-mine .lsc-sec:not(.lsc-card) .lsc-wrap").forEach((el) => {
+    el.style.zoom = ""; let z = 1;
+    while(el.scrollWidth > el.clientWidth + 1 && z > 0.5){ z -= 0.03; el.style.zoom = z; }
+  });
+}
+let fitTimer = null;
+window.addEventListener("resize", () => { clearTimeout(fitTimer); fitTimer = setTimeout(fitOneScreen, 120); });
+document.addEventListener("toggle", () => setTimeout(fitOneScreen, 0), true);   // a score's details opened or closed
+document.addEventListener("click", () => setTimeout(fitOneScreen, 30));           // a Knowledge Check answer, a new question
 function closeOverlay(){ const o = document.getElementById("overlay"); if(o) o.remove(); }
 function overlay(head, body){
   closeOverlay();
@@ -1503,6 +1523,7 @@ function render(){
   if(window.RELab) RELab.after();
   if(window.REProfile && state.view === "profile") REProfile.after();
   if(window.RETools && state.view === "tools") RETools.after();
+  fitOneScreen();
   if(window.CSPresenter) CSPresenter.refresh();
   if(document.querySelector(".ld-sheet")) LNDesk.after();   // the Lien Desk, or a Net Sheet embedded in a day's step
 }

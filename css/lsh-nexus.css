@@ -64,3 +64,25 @@ html:root body .kt-tip,html:root body .rl-note{background:#FFFBEB;border-color:#
 html:root body:not(#ea-hi):not(#nx-a):not(#nx-b).lsh-logo-in-hero .topbar .brand-mark{display:block !important;height:40px !important;}
 /* Merriweather: the dossier hero and section headings, the tools' and labs' titles */
 html:root body .cp-hero h1,html:root body .cp-card h2,html:root body .kt-top h1,html:root body .kt-code h3,html:root body .rl-top h1,html:root body .rl-hero h1{font-family:'Merriweather',Georgia,serif !important;font-weight:700 !important;}
+
+/* 🏅 My Scorecard on one screen: two columns (the header, pass line and score sheet | the day scores), the page the
+   window's height under the top bar; index.html fitOneScreen scales it to fit */
+@media (min-width:1001px) and (min-height:560px){
+  #app:has(.lsc-mine){height:100vh;min-height:0;display:flex;flex-direction:column;overflow:hidden;}
+  #app:has(.lsc-mine) > main{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden;padding-top:12px !important;padding-bottom:8px !important;}
+  #app:has(.lsc-mine) > .footer-note{padding:6px 24px 8px 150px !important;margin-top:0 !important;font-size:12.5px;}
+  html:root body .lsc-page.lsc-mine{flex:1;min-height:0;overflow:hidden;display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);grid-template-rows:auto auto minmax(0,1fr);column-gap:14px;align-content:stretch;}
+  html:root body .lsc-page.lsc-mine > *:not(.lsc-card){grid-column:1;margin-top:0 !important;}
+  html:root body .lsc-page.lsc-mine > .lsc-card{grid-column:2;grid-row:1 / -1;margin-top:0 !important;min-height:0;overflow:hidden;}
+  html:root body .lsc-page.lsc-mine > *:not(.lsc-card){align-self:start;}
+  html:root body .lsc-page.lsc-mine > * + *:not(.lsc-card){margin-top:10px !important;}
+  /* the agenda, Day complete and the Knowledge Check: no inner scrollbars, they fit instead */
+  html:root body .ag-list,html:root body .ag-focus,html:root body .done-box,html:root body .stage-body,html:root body .obj-wrap{overflow:hidden !important;}
+}
+@media (min-width:1001px) and (min-height:560px){
+  html:root body .lsc-mine .lsc-sec:not(.lsc-card) .lsc-t th,html:root body .lsc-mine .lsc-sec:not(.lsc-card) .lsc-t td{font-size:12.5px !important;padding:4px 5px !important;white-space:nowrap;}
+  html:root body .lsc-mine .lsc-sec:not(.lsc-card) .lsc-t td:first-child,html:root body .lsc-mine .lsc-sec:not(.lsc-card) .lsc-t th:first-child{white-space:normal;max-width:120px;}
+  html:root body .lsc-mine .lsc-sec:not(.lsc-card) .lsc-wrap{overflow:hidden !important;}
+  html:root body .lsc-mine .lsc-key{font-size:13px !important;line-height:1.45 !important;}
+}
+html:root body:not(#re-x):not(#re-y) .px-head,html:root body:not(#re-x):not(#re-y) .px-head .mono{color:#1A2238 !important;font-weight:800 !important;opacity:1 !important;}

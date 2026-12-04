@@ -40,7 +40,7 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
     // 🛠 the Practice Lab page and every day's tool: one screen, the page never scrolls, and every window's text fits
     // (each activity's assignment, emails, documents, its first task, and that task's review once submitted)
     const noScroll = (what) => p.evaluate(() => [document.documentElement.scrollHeight - innerHeight, document.documentElement.scrollWidth - innerWidth,
-      [...document.querySelectorAll('.rl-fit,.cp-fit,.kt-page,.kt-rules')].filter((e) => e.scrollHeight > e.clientHeight + 2).length]).then(([v, h, f]) => {
+      [...document.querySelectorAll('.rl-fit,.cp-fit,.kt-page,.kt-rules,.lsc-mine > .lsc-card')].filter((e) => e.scrollHeight > e.clientHeight + 2).length]).then(([v, h, f]) => {
       const t = `${vp.width}×${vp.height} ${what}`;
       if (v > 1) fail.push(`${t}: the page scrolls ${v}px`);
       if (h > 1) fail.push(`${t}: the page scrolls sideways`);
@@ -51,6 +51,7 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
       await p.evaluate((t) => { RETools.open(t); if (t === 'recorder' || t === 'assessor' || t === 'tax') RETools.search('4410-022-015'); if (t === 'recorder') RETools.doc('4410-022-015', 0); }, id);
       await p.waitForSelector('.kt-wrap'); await noScroll(`tool ${id}`);
     }
+    await p.evaluate(() => goto('scorecard')); await p.waitForSelector('.lsc-mine'); await p.waitForTimeout(600); await noScroll('My Scorecard');
     await p.evaluate(() => goto('profile')); await p.waitForSelector('.cp-wrap');
     for (let d = 0; d < 5; d++) { await p.click(`.cp-files button >> nth=${d}`); for (let t = 0; t < 12; t++) { await p.click(`.cp-tabs button >> nth=${t}`); await noScroll(`Case Profile day ${d + 1} tab ${t + 1}`); } }
     await p.click('.nav button:has-text("Practice Lab")'); await p.waitForSelector('.rl-card');
