@@ -36,8 +36,10 @@
   }
   function after(){
     const el = document.querySelector(".cp-fit"); if(!el) return;
-    el.style.fontSize = ""; let size = parseFloat(getComputedStyle(el).fontSize);
+    el.style.fontSize = ""; el.style.zoom = ""; let size = parseFloat(getComputedStyle(el).fontSize);
     while(el.scrollHeight > el.clientHeight + 1 && size > 11){ size -= 0.5; el.style.fontSize = size + "px"; }
+    // still over at the smallest type (a wider system font): scale the card's body, as the Practice Lab does
+    let z = 1; while(el.scrollHeight > el.clientHeight + 1 && z > 0.7){ z -= 0.03; el.style.zoom = z; }
   }
   window.REProfile = { view, after, pick: (n) => { ui.day = n; ui.tab = "first"; if(state.view === "profile") render(); }, tab: (id) => { ui.tab = id; render(); } };
 })();

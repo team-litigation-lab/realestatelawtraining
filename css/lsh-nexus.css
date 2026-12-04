@@ -92,3 +92,11 @@ html:root body:not(#re-x):not(#re-y) .px-head,html:root body:not(#re-x):not(#re-
    footer) stays Plus Jakarta Sans. */
 html:root body:not(#ls-a):not(#ls-b) :is(.stage, .stage *, .stage-shell, .stage-shell *, .day-headline, .day-headline *, .rl-tool, .rl-tool *, .rl-page, .rl-page *):not(.mono):not(.kt-url):not(.rl-paper){font-family:'League Spartan','Plus Jakarta Sans',sans-serif !important;}
 html:root body:not(#ls-a):not(#ls-b) :is(.stage, .stage-shell, .rl-tool, .rl-page) :is(textarea, input, select, button){font-family:'League Spartan','Plus Jakarta Sans',sans-serif !important;}
+
+/* 🏅 the day scores card: tighter rows so the five days fit beside the sheet at 1280×720 on any system font */
+@media (min-width:1001px) and (min-height:560px){
+  html:root body .lsc-mine > .lsc-card .lsc-pt-t td,html:root body .lsc-mine > .lsc-card .lsc-pt-t th{padding:5px 8px !important;}
+  html:root body .lsc-mine > .lsc-card tr.lsc-day-why > td{padding:2px 8px 6px !important;}
+  html:root body .lsc-mine > .lsc-card .lsc-parts-d > summary{padding:5px 12px !important;}
+  html:root body .lsc-mine > .lsc-card .lsc-pt-wrap{padding:8px 10px 10px !important;}
+}
