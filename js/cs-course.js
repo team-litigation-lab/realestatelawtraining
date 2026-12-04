@@ -142,10 +142,10 @@ window.LN_COURSE = {
     {
      "id": "d1-sim",
      "kind": "practice",
-     "sim": "re1-sim",
+     "offdeck": "lab",
      "title": "Practice Lab: The Delgado File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100. Played in the 🛠 Practice Lab, not on the deck."
     },
     {
      "id": "d1-check",
@@ -154,6 +154,152 @@ window.LN_COURSE = {
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
+    },
+    {
+     "id": "d1-written",
+     "kind": "questions",
+     "title": "Written Scenarios",
+     "label": "Written Scenarios",
+     "naming": "RE_Day1_WrittenScenarios_LastName",
+     "note": "Answer each scenario as you would on the file. The automated grader checks the key concepts.",
+     "questions": [
+      {
+       "q": "Rosa Delgado asks you: 'Elena says Victor's will gives her part of the house, so does she have to sign the sale papers, and do I need probate first?' Explain how you respond to Rosa and what you send to Atty. Langford, using the rules from the training.",
+       "core": true,
+       "keys": [
+        [
+         "legal advice",
+         "can't advise",
+         "cannot advise",
+         "not able to advise",
+         "not advise",
+         "can't give advice",
+         "cannot give advice"
+        ],
+        [
+         "langford",
+         "attorney"
+        ],
+        [
+         "joint tenancy",
+         "joint tenan"
+        ],
+        [
+         "survivorship",
+         "surviving",
+         "survivor",
+         "passes to rosa",
+         "passes to the survivor"
+        ],
+        [
+         "affidavit"
+        ],
+        [
+         "certified death certificate",
+         "certified copy",
+         "certified"
+        ],
+        [
+         "march 9",
+         "2025"
+        ],
+        [
+         "will",
+         "elena"
+        ],
+        [
+         "probate"
+        ],
+        [
+         "severance",
+         "severed",
+         "sever"
+        ]
+       ],
+       "rubric": [
+        "Declines to give legal advice and routes both questions to Atty. Langford, logging them in the file",
+        "Identifies the vesting as joint tenancy from the deed and explains the right of survivorship in general terms",
+        "Notes that the affidavit of death of joint tenant with a certified death certificate is the usual way to clear title, and offers to prepare a draft for attorney review",
+        "Includes the relevant facts (death date, will, Elena's claim, no probate filed, photocopy only) and flags checking for any severance"
+       ],
+       "model": "I would tell Rosa kindly that I cannot give legal advice, that Atty. Langford will go over both questions with her at the consultation, and I would log the questions in the file. I would then send the attorney a note with the facts: the 2004 grant deed vests title in 'Victor Delgado and Rosa Delgado, husband and wife as joint tenants'; Victor died March 9, 2025; his will leaves his estate to Rosa, Tomas and Elena; Elena claims an interest; no probate has been filed; and we only have a photocopy of the death certificate. I would note the general rule from the training that joint tenancy carries a right of survivorship, so a deceased joint tenant's interest usually passes to the survivor outside the will and probate, and that title is normally cleared by recording an affidavit of death of joint tenant with a certified death certificate. I would also note that the title search should confirm no severance deed was recorded. I would ask whether to order a certified death certificate and prepare a draft affidavit for her review."
+      },
+      {
+       "q": "Write a short file-opening memo to Atty. Langford summarizing the Delgado matter after you receive the preliminary title report and Rosa's 'taking with me' list. Identify the title items and property issues she needs to address before closing.",
+       "core": true,
+       "keys": [
+        [
+         "apn",
+         "assessor"
+        ],
+        [
+         "escrow"
+        ],
+        [
+         "closing",
+         "close of escrow",
+         "coe"
+        ],
+        [
+         "joint tenancy",
+         "joint tenan"
+        ],
+        [
+         "affidavit"
+        ],
+        [
+         "reconveyance",
+         "reconvey",
+         "payoff",
+         "pay off"
+        ],
+        [
+         "judgment",
+         "abstract"
+        ],
+        [
+         "easement"
+        ],
+        [
+         "solar",
+         "fixture filing",
+         "ucc"
+        ],
+        [
+         "chandelier",
+         "dishwasher"
+        ],
+        [
+         "personal property"
+        ],
+        [
+         "writing",
+         "written",
+         "in writing"
+        ],
+        [
+         "tomas"
+        ],
+        [
+         "vacant",
+         "possession",
+         "occupan"
+        ],
+        [
+         "disclosure",
+         "tds"
+        ]
+       ],
+       "rubric": [
+        "Includes the key file facts (parties, property and APN, price, escrow and title numbers, closing date)",
+        "States the joint tenancy vesting and the need for a recorded affidavit with a certified death certificate",
+        "Lists the title exceptions correctly, including the payoff and reconveyance, the possible misidentified judgment, the easement and the solar fixture filing",
+        "Separates fixtures (chandelier, built-in dishwasher) from personal property and flags that exclusions must be in writing",
+        "Flags Tomas's occupancy against the vacant-possession term and the pending disclosures, without giving legal conclusions"
+       ],
+       "model": "Matter: Rosa Delgado, sale of 2318 Jacaranda Lane, Whittier (APN 8138-014-022) to Andre and Natalie Brooks for $985,000; escrow SVE-26-04418 at Sierra Vista Escrow, title order GMT-26-118452 at Golden Mesa; close of escrow January 8, 2027. Vesting: Victor and Rosa Delgado as joint tenants; Victor died March 9, 2025, and title requires a recorded affidavit with a certified death certificate (we have only a photocopy). Title exceptions: second-half 2026-27 taxes open; a 1951 utility easement over the rear 5 feet that will likely remain; the 2016 Harborline Bank deed of trust to be paid off and reconveyed; an abstract of judgment against 'Victor M. Delgado' that Rosa says is not her husband (his middle name was Antonio), so a statement of information is needed; and a BrightArc Solar UCC fixture filing for leased solar panels that must be addressed with the buyers and the lessor. Property issues: Rosa wants to take the wired-in chandelier and the built-in dishwasher, which are fixtures, but the agreement lists no excluded items; her washer, dryer, shed on skids and patio furniture are personal property. Tomas pays $1,400 a month to live in the ADU with no written lease, while the agreement requires vacant possession at close. Disclosures pending: TDS, NHD and lead-based paint (built 1952). Please advise on each item."
+      }
+     ]
     },
     {
      "id": "d1-handouts",
@@ -232,10 +378,10 @@ window.LN_COURSE = {
     {
      "id": "d2-sim",
      "kind": "practice",
-     "sim": "re2-sim",
+     "offdeck": "lab",
      "title": "Practice Lab: The Okonkwo File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100. Played in the 🛠 Practice Lab, not on the deck."
     },
     {
      "id": "d2-check",
@@ -244,6 +390,165 @@ window.LN_COURSE = {
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
+    },
+    {
+     "id": "d2-written",
+     "kind": "questions",
+     "title": "Written Scenarios",
+     "label": "Written Scenarios",
+     "naming": "RE_Day2_WrittenScenarios_LastName",
+     "note": "Answer each scenario as you would on the file. The automated grader checks the key concepts.",
+     "questions": [
+      {
+       "q": "Martin Okonkwo calls on December 4 and says: 'Our agent says the prelim looks fine and we should remove contingencies today. Can you confirm the title is clear?' Using the Okonkwo file, explain how you respond to Martin and what you send to Atty. Langford.",
+       "core": true,
+       "keys": [
+        [
+         "legal advice",
+         "can't confirm",
+         "cannot confirm",
+         "not able to confirm",
+         "can't advise",
+         "cannot advise",
+         "not advise"
+        ],
+        [
+         "langford",
+         "attorney"
+        ],
+        [
+         "offer to insure",
+         "offer to issue",
+         "not a guarantee",
+         "isn't a guarantee",
+         "is not a title"
+        ],
+        [
+         "deed of trust",
+         "summit crest"
+        ],
+        [
+         "hoa",
+         "assessment"
+        ],
+        [
+         "mechanic",
+         "rivera"
+        ],
+        [
+         "december 21",
+         "dec. 21",
+         "12/21"
+        ],
+        [
+         "name match",
+         "statement of information",
+         "judgment"
+        ],
+        [
+         "easement",
+         "driveway",
+         "pole line",
+         "hoa documents",
+         "resale"
+        ],
+        [
+         "december 8",
+         "dec. 8",
+         "12/8",
+         "deadline"
+        ],
+        [
+         "today",
+         "right away",
+         "immediately",
+         "promptly",
+         "urgent",
+         "same day"
+        ]
+       ],
+       "rubric": [
+        "Declines to confirm the title or advise on removing contingencies, and routes the question to Atty. Langford",
+        "Correctly describes a preliminary report as an offer to insure, not a guarantee (Ins. Code 12340.11)",
+        "Lists the specific open title items with amounts and dates (deed of trust, HOA lien, mechanics lien and December 21 date, judgment name match, trust and name variance requirements)",
+        "Mentions the easements that affect the clients' plans and/or the overdue HOA documents",
+        "Gets the message to the attorney promptly because of the December 8 deadline"
+       ],
+       "model": "I would thank Martin and explain that I cannot tell him whether the title is clear or whether to remove contingencies; that is legal advice, and Atty. Langford will discuss it with him before the December 8 deadline. I could explain in general terms that a California preliminary report is an offer to issue title insurance subject to its listed exceptions, not a guarantee of title. I would then send Atty. Langford a note right away with Martin's question, the agent's suggestion and the open items: the Summit Crest deed of trust (payoff and reconveyance), the $2,140 HOA lien, the $18,750 Rivera mechanics lien (90-day period to foreclose ends December 21), the abstract of judgment against 'Gerald Brandt' pending a Statement of Information, the trust requirements (certification of trust, death affidavit for Eleanor, the Brant/Brandt name variance), the driveway and pole line easements that affect the clients' plans, and the overdue HOA 4525 documents. I would ask how she wants to respond and whether to request an extension."
+      },
+      {
+       "q": "Write the 'Taxes, Zoning, Permits and Hazards' section of your summary memo to Atty. Langford for 2218 Hollister Terrace. Use the exhibits and the correct California rules.",
+       "core": true,
+       "keys": [
+        [
+         "tax installments",
+         "installment"
+        ],
+        [
+         "december 10",
+         "dec. 10",
+         "12/10"
+        ],
+        [
+         "prop. 13",
+         "proposition 13",
+         "prop 13",
+         "reassess"
+        ],
+        [
+         "supplemental"
+        ],
+        [
+         "homeowners' exemption",
+         "exemption"
+        ],
+        [
+         "zoning",
+         "zon"
+        ],
+        [
+         "garage"
+        ],
+        [
+         "reroof",
+         "re-roof",
+         "roof"
+        ],
+        [
+         "permit"
+        ],
+        [
+         "zone x",
+         "flood"
+        ],
+        [
+         "fire"
+        ],
+        [
+         "landslide",
+         "nhd",
+         "natural hazard"
+        ],
+        [
+         "attorney review",
+         "for atty",
+         "for the attorney",
+         "langford to review",
+         "for your review",
+         "attorney to review",
+         "questions for"
+        ]
+       ],
+       "rubric": [
+        "States the tax installment status and the December 10 delinquency date correctly",
+        "Explains Prop. 13 reassessment and supplemental bills, and that the homeowners' exemption does not transfer",
+        "Reports the zoning and the two permit gaps (garage conversion, unfinaled reroof) as facts with their source",
+        "Summarizes the hazards correctly (Zone X; fire and landslide zones from the NHD)",
+        "Stays factual, makes no legal conclusions, and ends with items for attorney review"
+       ],
+       "model": "Taxes (APN 5682-014-027): the 2026-27 total is $4,926.38 on a net assessed value of $356,202 after the $7,000 homeowners' exemption. The first installment of $2,463.19 is unpaid and becomes delinquent after December 10, 2026 (10% penalty); the second installment is unpaid and becomes delinquent after April 10, 2027. There are no prior-year defaulted taxes, and direct assessments are $566.40 a year. The sale is a change in ownership, so the property will be reassessed under Prop. 13 toward the $1,385,000 price and the buyers will receive supplemental tax bills. The seller's homeowners' exemption will not carry over; the Okonkwos would file a BOE-266 claim if they occupy the home. Zoning: R1-1, Hillside Area. Permits: no LADBS permit found for the garage conversion advertised as a 'legal studio'; the July 2026 reroof permit is issued but not finaled. Hazards: FEMA Zone X (outside the special flood hazard area); the NHD report shows a very high fire hazard severity zone and a seismic (landslide) hazard zone. For your review: how to handle the tax installment in escrow, the permit gaps and the effect of the hazards on insurance and the clients' plans."
+      }
+     ]
     },
     {
      "id": "d2-handouts",
@@ -325,10 +630,10 @@ window.LN_COURSE = {
     {
      "id": "d3-sim",
      "kind": "practice",
-     "sim": "re3-sim",
+     "offdeck": "lab",
      "title": "Practice Lab: The Okafor File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100. Played in the 🛠 Practice Lab, not on the deck."
     },
     {
      "id": "d3-check",
@@ -337,6 +642,170 @@ window.LN_COURSE = {
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
+    },
+    {
+     "id": "d3-written",
+     "kind": "questions",
+     "title": "Written Scenarios",
+     "label": "Written Scenarios",
+     "naming": "RE_Day3_WrittenScenarios_LastName",
+     "note": "Answer each scenario as you would on the file. The automated grader checks the key concepts.",
+     "questions": [
+      {
+       "q": "It is December 3, 2026. The Addendum No. 1 envelope for the Okafors contains the unapproved v2 (no $6,500 credit), Grace Okafor's email bounced, the seller has signed, and the original December 1 loan contingency date has passed. Write the email you send Atty. Langford.",
+       "core": true,
+       "keys": [
+        [
+         "v2"
+        ],
+        [
+         "v3"
+        ],
+        [
+         "bounce",
+         "mistyped",
+         "wrong email",
+         "misspelled",
+         "typo",
+         "exmaple"
+        ],
+        [
+         "december 1",
+         "dec. 1",
+         "12/1",
+         "loan contingency"
+        ],
+        [
+         "passed",
+         "expired",
+         "before",
+         "lapsed"
+        ],
+        [
+         "daniel"
+        ],
+        [
+         "langford",
+         "attorney"
+        ],
+        [
+         "no advice",
+         "not give advice",
+         "didn't give",
+         "did not give",
+         "legal advice"
+        ],
+        [
+         "void"
+        ],
+        [
+         "resend",
+         "re-send",
+         "send v3",
+         "send the correct",
+         "new envelope"
+        ],
+        [
+         "certificate"
+        ],
+        [
+         "tracker"
+        ],
+        [
+         "escrow"
+        ],
+        [
+         "lender",
+         "agent"
+        ],
+        [
+         "who has signed",
+         "signed",
+         "signature"
+        ],
+        [
+         "escrow"
+        ]
+       ],
+       "rubric": [
+        "Identifies the wrong version (v2 instead of the approved v3_FINAL) and the bounced email",
+        "Reports that the December 1 loan contingency date passed before the extension was fully signed, without giving a legal conclusion",
+        "States that Daniel's question was routed to the attorney and no advice was given",
+        "Proposes the corrective steps (void, resend v3_FINAL, verify certificate, update tracker, notify escrow, lender and agents) subject to the attorney's approval",
+        "Includes the key facts: dates, who has signed, and escrow's request"
+       ],
+       "model": "Subject: Okafor - Addendum No. 1 envelope problems and December 1 loan deadline. Atty. Langford, I reviewed the envelope status this morning. Three problems: (1) the envelope sent on November 30 contains Okafor_RPA_Add01_v2.pdf, which does not include the $6,500 roof credit; your approved version is v3_FINAL; (2) Grace's email was mistyped (exmaple.com), so she never received it; (3) the routing let the seller sign before Grace. Daniel signed November 30 and Ms. Pell signed as trustee December 1. Because the extension is not fully signed, the original loan contingency date of December 1 has passed. Daniel asked yesterday whether they are 'still protected'; I told him you would answer him today and gave no advice. Dana Kim at escrow is waiting for the addendum. With your approval I will void this envelope and send v3_FINAL to all three signers with Grace's corrected email and a fixed signing order, then log the certificate, update the tracker to December 8 and December 18 and notify escrow, the lender and both agents. Please let me know how you want to respond to Daniel and to the seller's agent."
+      },
+      {
+       "q": "Grace Okafor emails you: 'Our friend's lease says the deposit comes back in 15 days and we can give a 7-day notice if Marcus pays late. Can we just use it as is and collect two months' deposit?' Explain how you respond to Grace and what you send to Atty. Langford.",
+       "core": true,
+       "keys": [
+        [
+         "legal advice",
+         "can't advise",
+         "cannot advise",
+         "not advise",
+         "can't approve",
+         "cannot approve"
+        ],
+        [
+         "langford",
+         "attorney"
+        ],
+        [
+         "21 days",
+         "21-day",
+         "twenty-one"
+        ],
+        [
+         "3-day",
+         "three-day",
+         "3 day",
+         "three day"
+        ],
+        [
+         "one month",
+         "one-month",
+         "1 month",
+         "two months",
+         "two-month",
+         "cap"
+        ],
+        [
+         "small landlord",
+         "small-landlord",
+         "exception"
+        ],
+        [
+         "florida",
+         "12-hour",
+         "12 hour",
+         "oral",
+         "24-hour",
+         "24 hour",
+         "entry"
+        ],
+        [
+         "confidential",
+         "privacy",
+         "private",
+         "not share",
+         "did not send",
+         "didn't send",
+         "won't send",
+         "will not send"
+        ]
+       ],
+       "rubric": [
+        "Declines to give legal advice or approve the lease, and routes Grace's question to the attorney",
+        "Flags the 15-day return (California 21 days) and the 7-day notice (California 3-day notice)",
+        "Flags the two-month deposit against the one-month cap and leaves the small-landlord exception to the attorney",
+        "Mentions other conflicts such as Florida governing law or the 12-hour oral entry notice",
+        "Keeps the clients' financial information confidential"
+       ],
+       "model": "I would thank Grace and explain that I cannot give legal advice or approve lease terms, but that I have already flagged the draft for Atty. Langford, who will review it and tell her what to change before Marcus signs. I would not tell her the lease is fine or that the deposit is allowed. To the attorney I would send a list of the provisions that conflict with the California rules covered in the training: Florida governing law; a 15-day deposit return (California requires 21 days with an itemized statement under Civil Code 1950.5); a 7-day cure/vacate notice (California uses a 3-day notice to pay rent or quit); entry on 12 hours' oral notice; and a $6,800 deposit, which is two months' rent. I would note the general one-month cap and that the Okafors may own only two properties, so she can decide whether the small-landlord exception applies. I would also mention that the tenant's agent asked for the Okafors' loan approval and purchase price, which I did not send."
+      }
+     ]
     },
     {
      "id": "d3-handouts",
@@ -415,10 +884,10 @@ window.LN_COURSE = {
     {
      "id": "d4-sim",
      "kind": "practice",
-     "sim": "re4-sim",
+     "offdeck": "lab",
      "title": "Practice Lab: The Whitcombe File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100. Played in the 🛠 Practice Lab, not on the deck."
     },
     {
      "id": "d4-check",
@@ -427,6 +896,163 @@ window.LN_COURSE = {
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
+    },
+    {
+     "id": "d4-written",
+     "kind": "questions",
+     "title": "Written Scenarios",
+     "label": "Written Scenarios",
+     "naming": "RE_Day4_WrittenScenarios_LastName",
+     "note": "Answer each scenario as you would on the file. The automated grader checks the key concepts.",
+     "questions": [
+      {
+       "q": "Using the Whitcombe file, explain how you handle Tomas Whitcombe's request that the firm's notary sign him over a video call, and his question about which FIRPTA box to tick. Say what you tell Tomas and what you send to Atty. Langford.",
+       "core": true,
+       "keys": [
+        [
+         "legal advice",
+         "can't advise",
+         "cannot advise",
+         "not advise",
+         "tax advice"
+        ],
+        [
+         "langford",
+         "attorney"
+        ],
+        [
+         "remote",
+         "video"
+        ],
+        [
+         "acknowledgment",
+         "acknowledg",
+         "notariz"
+        ],
+        [
+         "record"
+        ],
+        [
+         "consulate",
+         "consul"
+        ],
+        [
+         "apostille",
+         "foreign notary",
+         "uk notary"
+        ],
+        [
+         "out-of-state",
+         "another state",
+         "other state",
+         "a state that allows",
+         "remote notary commissioned"
+        ],
+        [
+         "power of attorney",
+         "poa"
+        ],
+        [
+         "green card",
+         "permanent resident"
+        ],
+        [
+         "perjury",
+         "certification"
+        ],
+        [
+         "escrow"
+        ],
+        [
+         "593",
+         "california withholding",
+         "ftb",
+         "3 1/3",
+         "3.33"
+        ]
+       ],
+       "rubric": [
+        "Declines to advise Tomas on the FIRPTA box or his tax status and routes both questions to the attorney",
+        "States that a California notary cannot notarize remotely yet and that the deed must be acknowledged to record",
+        "Lists acceptable alternatives for the attorney and title to approve (embassy or consulate, foreign notary with apostille, out-of-state remote notary, approved power of attorney)",
+        "Explains why the FIRPTA certification is a concern (green card surrendered, lives abroad, certification under penalty of perjury) and that escrow must know before closing",
+        "Mentions California withholding (Form 593) or that withholding may apply even under $1 million"
+       ],
+       "model": "I would thank Tomas and tell him I cannot give him legal or tax advice or tell him which box to tick, and that I will pass both questions to Atty. Langford right away. I would not book a video notarization: California notaries cannot yet perform remote online notarization, and a deed must be acknowledged before it can be recorded. To Atty. Langford I would send the facts and the options to put to Larkspur Title: signing before a U.S. embassy or consular officer in London, a UK notary with an apostille, a remote notary commissioned in a state that allows it, or a power of attorney, which title must approve before use. On FIRPTA, I would tell her that Tomas is a British citizen who says he gave up his green card in 2024 and lives in London, so his non-foreign certification may be wrong. A foreign seller's share can be subject to withholding even on a sale under $1 million, and escrow, as qualified substitute, must know before the December 15 closing. I would also flag that California Form 593 must be completed by both sellers."
+      },
+      {
+       "q": "On December 14 an email that looks like it is from Eleanor Whitcombe asks escrow to wire the sellers' proceeds to a new bank account. Describe the steps you take, and explain how you check the recording log the next day after closing.",
+       "core": true,
+       "keys": [
+        [
+         "red flag",
+         "new account",
+         "new bank",
+         "urgent",
+         "spoof",
+         "domain",
+         "changed",
+         "different"
+        ],
+        [
+         "verify",
+         "verif",
+         "call"
+        ],
+        [
+         "number from the file",
+         "known number",
+         "number on file",
+         "escrow instructions",
+         "not the number in the email",
+         "independently"
+        ],
+        [
+         "langford",
+         "attorney"
+        ],
+        [
+         "preserve",
+         "save the email",
+         "keep the email",
+         "forward"
+        ],
+        [
+         "recording log",
+         "recorded"
+        ],
+        [
+         "deed of trust"
+        ],
+        [
+         "pcor",
+         "transfer tax",
+         "documentary"
+        ],
+        [
+         "apn"
+        ],
+        [
+         "reconveyance",
+         "reconvey"
+        ],
+        [
+         "title policies",
+         "title polic",
+         "owner's policy",
+         "lender's policy"
+        ]
+       ],
+       "rubric": [
+        "Identifies at least three red flags in the email",
+        "Does not act on the email and verifies by calling numbers from the file and the signed escrow instructions, not the number in the email",
+        "Reports to the attorney and preserves the email; escrow keeps the original verified instructions",
+        "Checks the recording log: grant deed recorded before the deed of trust, taxes and PCOR, document numbers",
+        "Flags the APN mismatch and tracks the pending reconveyances and title policies"
+       ],
+       "model": "I would not reply, click any link or pass the new instructions to escrow. The email has red flags: a different address from the one in our file, the escrow officer copied at a look-alike domain, a last-minute urgent change, a request not to call, a new phone number and an account in a different name. I would call Eleanor at (818) 555-0142, the number verified at intake, and Gloria Benavides at (818) 555-0170 from the signed escrow instructions, so escrow keeps the 12/10 instructions to Golden Bay Bank. I would report to Atty. Langford in writing and keep the email. On December 15 I would check the recording log: the grant deed recorded first (Doc No. 20261418820) with the county and City of Los Angeles transfer taxes and the PCOR, then the deed of trust. I would flag right away that the deed of trust shows APN 2263-014-078 instead of 2263-014-087. I would also track the Pacific Crest and Silverline reconveyances and the title policies, and send recorded copies to the clients."
+      }
+     ]
     },
     {
      "id": "d4-handouts",
@@ -493,10 +1119,10 @@ window.LN_COURSE = {
     {
      "id": "d5-sim",
      "kind": "practice",
-     "sim": "re5-sim",
+     "offdeck": "lab",
      "title": "Practice Lab: The Herrera File",
      "label": "Practice Lab",
-     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100."
+     "note": "Five activities on one client file at Langford Real Estate Law Group, about 10 minutes each, scored out of 100. Played in the 🛠 Practice Lab, not on the deck."
     },
     {
      "id": "d5-check",
@@ -505,6 +1131,160 @@ window.LN_COURSE = {
      "title": "Knowledge Check",
      "label": "Knowledge Check",
      "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."
+    },
+    {
+     "id": "d5-written",
+     "kind": "questions",
+     "title": "Written Scenarios",
+     "label": "Written Scenarios",
+     "naming": "RE_Day5_WrittenScenarios_LastName",
+     "note": "Answer each scenario as you would on the file. The automated grader checks the key concepts.",
+     "questions": [
+      {
+       "q": "It is December 3, 2026. Atty. Langford asks whether the Herrera purchase file can be closed. The grant deed and deed of trust recorded on September 18, but the seller's reconveyance was rejected on October 23 and has not recorded; you have only conformed copies; and the draft Closing Summary Sheet lists a 'Warranty Deed', a recorded 'Promissory Note', a 'HUD-1' and a 'homestead exemption filed by seller'. Explain what you report and what you do before the file is closed.",
+       "core": true,
+       "keys": [
+        [
+         "not ready",
+         "cannot be closed",
+         "can't be closed",
+         "not be closed",
+         "not close",
+         "shouldn't close"
+        ],
+        [
+         "langford",
+         "attorney"
+        ],
+        [
+         "reconveyance",
+         "reconvey"
+        ],
+        [
+         "rejected",
+         "reject"
+        ],
+        [
+         "title",
+         "escrow"
+        ],
+        [
+         "conformed"
+        ],
+        [
+         "certified"
+        ],
+        [
+         "recorder"
+        ],
+        [
+         "grant deed"
+        ],
+        [
+         "deed of trust"
+        ],
+        [
+         "closing disclosure"
+        ],
+        [
+         "homeowners' exemption",
+         "exemption"
+        ],
+        [
+         "tracker"
+        ],
+        [
+         "checklist"
+        ],
+        [
+         "communications log",
+         "log"
+        ]
+       ],
+       "rubric": [
+        "States the file is not ready to close and the attorney gives final approval",
+        "Identifies the rejected, unrecorded reconveyance and the follow-up through title/escrow, with legal next steps left to the attorney",
+        "Distinguishes conformed copies from certified copies ordered from the County Recorder",
+        "Corrects the summary sheet: grant deed, recorded deed of trust (not the note), Closing Disclosure instead of HUD-1, homeowners' exemption to be claimed by the new owners",
+        "Uses the tracker, the checklist and the communications log"
+       ],
+       "model": "I would report that the file is not ready to close and list the open items. First, the reconveyance of the seller's 2014 Westline Bank loan was rejected on October 23 for an incomplete notary acknowledgment and still has not recorded, more than ten weeks after the September 18 payoff. I would log this in the recording tracker, follow up with Golden Meridian and the trustee for a resubmission date, and leave it to Atty. Langford to decide what to do under Civil Code 2941. Second, I would order certified copies of Document Nos. 20260684512 and 20260684513 from the Los Angeles County Registrar-Recorder, because the title company's stamped copies are conformed copies, not certified copies. Third, I would correct the summary sheet: the deed is a grant deed; what recorded was the deed of trust, because the note is never recorded; the settlement documents are the Closing Disclosure and the escrow settlement statement, not a HUD-1; and the homeowners' exemption must be claimed by the Herreras themselves with the County Assessor. Then I would send the corrected sheet and the checklist to Atty. Langford and mark the file closed only after she approves."
+      },
+      {
+       "q": "Marisol Herrera calls on December 3, 2026, upset: 'Mr. Ashcombe says he will tear down our fence on December 10. Can we just move his planters off the driveway? And when does he have to answer our lawsuit?' Explain how you respond to her and what you send to Atty. Langford, and list the deadlines you put on the calendar.",
+       "core": true,
+       "keys": [
+        [
+         "legal advice",
+         "can't advise",
+         "cannot advise",
+         "not advise",
+         "predict"
+        ],
+        [
+         "langford",
+         "attorney"
+        ],
+        [
+         "communications log",
+         "log"
+        ],
+        [
+         "december 10",
+         "dec. 10",
+         "12/10"
+        ],
+        [
+         "urgent",
+         "immediately",
+         "right away"
+        ],
+        [
+         "survey",
+         "easement",
+         "opposing counsel"
+        ],
+        [
+         "lis pendens"
+        ],
+        [
+         "today",
+         "immediately",
+         "right away"
+        ],
+        [
+         "january 4",
+         "jan. 4",
+         "1/4/2027",
+         "01/04"
+        ],
+        [
+         "30 days",
+         "thirty days"
+        ],
+        [
+         "proof of service",
+         "proof-of-service"
+        ],
+        [
+         "january 29",
+         "jan. 29",
+         "1/29"
+        ],
+        [
+         "confirm"
+        ]
+       ],
+       "rubric": [
+        "Declines to give legal advice or predict the outcome and routes the questions to the attorney",
+        "Logs the call and flags the December 10 threat as urgent with the relevant facts (survey, easement, new opposing counsel)",
+        "Calendars the lis pendens court filing as due immediately (today)",
+        "Calculates the response deadline correctly as January 4, 2027 (30 days from service, rolled past the holiday and weekend)",
+        "Includes the proof-of-service deadline (by January 29, 2027) and asks the attorney to confirm the dates"
+       ],
+       "model": "I would tell Marisol kindly that I understand the urgency, that I cannot give legal advice about moving the planters or what Mr. Ashcombe can do, and that I will get her questions to Atty. Langford right away. I would not predict the outcome. I would log the call in the communications log with the date, time and her questions, then send Atty. Langford an urgent note covering: the threat to remove the fence on December 10; Marisol's question about the planters; the survey showing a 2.1-foot encroachment along 48 feet with the planters inside the recorded 10-foot easement (Doc. No. 87-1143320); and that Priya Raman of Raman & Cole LLP called saying she represents Ashcombe. On the calendar I would put: filing the recorded lis pendens (Doc. No. 20260912204) with the court today, because it must be filed immediately after recording; the December 10 date as an urgent flag; Ashcombe's response due Monday, January 4, 2027 (30 days after personal service on December 2 lands on the January 1 holiday, followed by a weekend); and the proof of service of summons due by January 29, 2027, 60 days after the November 30 filing. I would ask Atty. Langford to confirm each date."
+      }
+     ]
     },
     {
      "id": "d5-handouts",

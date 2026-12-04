@@ -1894,7 +1894,80 @@
     "Explains why the FIRPTA certification is a concern (green card surrendered, lives abroad, certification under penalty of perjury) and that escrow must know before closing",
     "Mentions California withholding (Form 593) or that withholding may apply even under $1 million"
    ],
-   "slideRef": 123
+   "slideRef": 123,
+   "keys": [
+    [
+     [
+      "legal advice",
+      "can't advise",
+      "cannot advise",
+      "not advise",
+      "tax advice"
+     ],
+     [
+      "langford",
+      "attorney"
+     ]
+    ],
+    [
+     [
+      "remote",
+      "video"
+     ],
+     [
+      "acknowledgment",
+      "acknowledg",
+      "notariz"
+     ],
+     [
+      "record"
+     ]
+    ],
+    [
+     [
+      "consulate",
+      "consul"
+     ],
+     [
+      "apostille",
+      "foreign notary",
+      "uk notary"
+     ],
+     [
+      "out-of-state",
+      "another state",
+      "other state",
+      "a state that allows",
+      "remote notary commissioned"
+     ],
+     [
+      "power of attorney",
+      "poa"
+     ]
+    ],
+    [
+     [
+      "green card",
+      "permanent resident"
+     ],
+     [
+      "perjury",
+      "certification"
+     ],
+     [
+      "escrow"
+     ]
+    ],
+    [
+     [
+      "593",
+      "california withholding",
+      "ftb",
+      "3 1/3",
+      "3.33"
+     ]
+    ]
+   ]
   },
   {
    "prompt": "On December 14 an email that looks like it is from Eleanor Whitcombe asks escrow to wire the sellers' proceeds to a new bank account. Describe the steps you take, and explain how you check the recording log the next day after closing.",
@@ -1906,7 +1979,77 @@
     "Checks the recording log: grant deed recorded before the deed of trust, taxes and PCOR, document numbers",
     "Flags the APN mismatch and tracks the pending reconveyances and title policies"
    ],
-   "slideRef": 134
+   "slideRef": 134,
+   "keys": [
+    [
+     [
+      "red flag",
+      "new account",
+      "new bank",
+      "urgent",
+      "spoof",
+      "domain",
+      "changed",
+      "different"
+     ]
+    ],
+    [
+     [
+      "verify",
+      "verif",
+      "call"
+     ],
+     [
+      "number from the file",
+      "known number",
+      "number on file",
+      "escrow instructions",
+      "not the number in the email",
+      "independently"
+     ]
+    ],
+    [
+     [
+      "langford",
+      "attorney"
+     ],
+     [
+      "preserve",
+      "save the email",
+      "keep the email",
+      "forward"
+     ]
+    ],
+    [
+     [
+      "recording log",
+      "recorded"
+     ],
+     [
+      "deed of trust"
+     ],
+     [
+      "pcor",
+      "transfer tax",
+      "documentary"
+     ]
+    ],
+    [
+     [
+      "apn"
+     ],
+     [
+      "reconveyance",
+      "reconvey"
+     ],
+     [
+      "title policies",
+      "title polic",
+      "owner's policy",
+      "lender's policy"
+     ]
+    ]
+   ]
   }
  ]
 }

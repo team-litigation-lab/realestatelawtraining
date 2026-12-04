@@ -2,7 +2,7 @@
 
 Real Estate Law Training (5 days), on the standard LSH course engine: the Family Law / Closing Specialist build, in the CM and EA / PA format. Trainees sign in once on the LSH Training Portal (program `REAL ESTATE LAW`) and open the course from there.
 
-The flow is Day cards → the day's **Before you start** objectives page → the day's steps, one at a time. Each slide of the deck is a step, followed by the Practice Lab, the Knowledge Check and the Handouts. The course also has 🧰 Know Your Tools, Presenter view with speaker's notes, the 🏅 Scorecard (the standard EA / PA `js/lsh-scorecard.js`) and Admin in the EA / PA sections.
+The flow is Day cards → the day's **Before you start** objectives page → the day's steps, one at a time. Each slide of the deck is a step, followed by the Knowledge Check, the Written Scenarios and the Handouts. The Practice Lab is not on the deck: it has its own 🛠 Practice Lab page, as in the EA / PA and CM courses. The course also has 🧰 Know Your Tools, Presenter view with speaker's notes, the 🏅 Scorecard (the standard EA / PA `js/lsh-scorecard.js`) and Admin in the EA / PA sections.
 
 | Day | Title | Slides | Practice Lab | Legal updates |
 |---|---|---|---|---|
@@ -13,6 +13,11 @@ The flow is Day cards → the day's **Before you start** objectives page → the
 | 5 | Post-Closing Tasks & Real Estate Disputes | 102 | The Herrera File | 9 |
 
 - **Practice Lab:** each day has 5 activities on one client file at the fictional Langford Real Estate Law Group (Los Angeles), supervised by Atty. Rebecca Langford. Each activity takes about 10 minutes and mixes single-choice, select-all and ordering tasks. It is scored out of 100.
+- **🏅 Automated graders** (every graded piece feeds the Scorecard, pass mark 80):
+  - Practice Lab: each task is graded on submit (single choice right/wrong; select-all: right picks minus wrong picks; ordering: share of steps in place). Activity = average of its tasks; lab = average of its five activities.
+  - Knowledge Check: 20 questions, scored out of 100 (`js/cs-practice.js`).
+  - Written Scenarios (`dN-written`, from `takeaways` in `content/dayN.json`): the key-concept grader in `index.html` (`gradeAnswer`). Each rubric line has key concepts, each a group of words or phrases (any one counts), set in the takeaway's `keys` (one entry per rubric line). If a takeaway has no `keys`, `tools/build_platform.py` derives them from the rubric and the model answer automatically. An answer under 25 words earns at most half. After checking, the trainee can open the model answer and rubric.
+- **🛠 Practice Lab page** (`js/re-lab.js`, `css/re-lab.css`): one card per day (Open Tool). The tool is a simulated desk: ✉ Mail & Case File (Atty. Langford's assignment, the file's emails and documents, the client file) beside the 📝 Work Order (one task at a time, submitted once, with the attorney's review). It fits one screen with no scrolling; long documents are set smaller until they fit. All five activities done: the lab score goes to the Scorecard (`progress.practice[dN-sim]`) and the day's module is marked done. A day is complete once its steps and its Practice Lab are done.
 - **Knowledge Check:** each day has 20 questions, with feedback on every answer, scored out of 100. The pass mark is 80 on every graded piece.
 - **Legal review (as of December 3, 2026, California and federal law):** slides that were outdated or wrong are corrected **in the original deck design**; only the wording changed. A corrected slide carries an **✎ Updated** badge in the deck that opens what changed and why, with its sources; the presenter sees it in the speaker's notes. Re-check the sources before each new cohort.
 - **Look:** EA / PA dashboard (`css/lsh-eapa.css`), CM gold brand, and `css/re-bold.css`, the big-and-bold type standard on the dashboard, Objectives, Practice Lab, Knowledge Check and Scorecard.

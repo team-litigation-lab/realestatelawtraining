@@ -649,11 +649,13 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/cs-elite.css?v=2026.11.27b">
 <link rel="stylesheet" href="/css/cs-player.css?v=2026.11.27i">
 <link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
-<link rel="stylesheet" href="/css/re-bold.css?v=2026.12.03-flag">   <!-- 🔠 big and bold: the LSH type standard -->
+<link rel="stylesheet" href="/css/re-bold.css?v=2026.12.03-flag">
+<link rel="stylesheet" href="/css/re-lab.css?v=2026.12.04a">   <!-- 🔠 big and bold: the LSH type standard -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
-<script src="/js/re-practice.js?v=2026.12.03a"></script>
+<script src="/js/re-practice.js?v=2026.12.03-lab"></script>
+<script src="/js/re-lab.js?v=2026.12.04a"></script>
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
@@ -850,8 +852,9 @@ const LINKED = (m) => m.kind === "deck" || m.kind === "video";
 const slidesOf = (t) => t.slides ? ` <span>slides ${esc(t.slides)}</span>` : "";
 // A day's steps, as the CM course plays a day: the Training Agenda, each module, then Day complete.
 function stepsOf(d){
+  // a module marked offdeck (the Practice Lab, js/re-lab.js) is played on its own page, not as a step of the day
   return [{ type: "agenda", title: "Training Agenda" }]
-    .concat(d.modules.flatMap((m, j) => {
+    .concat(d.modules.filter((m) => !m.offdeck).flatMap((m, j) => {
       const mm = Object.assign({ day: d.day }, m), deck = m.kind === "slides" ? deckOf(m) : null;
       // a lesson deck is embedded one slide per step: Next moves slide by slide, and Step n of N counts every slide
       if(deck) return deck.slides.map((sl, k) => ({ type: "module", module: mm, n: j + 1, slide: k, last: k === deck.slides.length - 1,
@@ -886,6 +889,7 @@ function topbar(){
   const nav = [];
   if(state.isAdmin || state.traineeId){
     nav.push(`<button class="${state.view === "dashboard" ? "active" : ""}" onclick="goto('dashboard')">📚 Dashboard</button>`);
+    if(window.RELab && window.RE_LAB) nav.push(`<button class="${state.view === "lab" || state.view === "labtool" ? "active" : ""}" onclick="goto('lab')">🛠 Practice Lab</button>`);
     if(HAS_DESK()) nav.push(`<button class="${state.view === "desk" ? "active" : ""}" onclick="goto('desk')">🗂 Lien Desk</button>`);
     nav.push(state.isAdmin ? `<button class="${state.view === "scorecards" ? "active" : ""}" onclick="CSScore.openAdmin()">🏅 Scorecards</button>` : `<button class="${state.view === "scorecard" ? "active" : ""}" onclick="goto('scorecard')">🏅 Scorecard</button>`);
     if(state.isAdmin) nav.push(`<button class="${state.view === "admin" ? "active" : ""}" onclick="goto('admin')">🛡 Admin</button>`);
@@ -960,8 +964,10 @@ function dashBanner(){
 // recorded class at the foot), then the stats band (progress, scores and My Score Card) under the cards.
 function openModule(day, id){
   const d = dayByNum(day); if(!d) return;
-  const i = d.modules.findIndex((m) => m.id === id); if(i < 0) return;
-  state.dayNum = day; state.step = i + 1; goto("player");
+  const mod = d.modules.find((m) => m.id === id); if(!mod) return;
+  if(mod.offdeck) return RELab.open(day);
+  const i = stepsOf(d).findIndex((st) => st.type === "module" && st.module.id === id);
+  state.dayNum = day; state.step = Math.max(0, i); goto("player");
 }
 function footModule(d){ return d.modules.find((m) => m.kind === "video") || d.modules.find((m) => m.kind === "practice"); }
 function dayStatusLine(d, st, sc){
@@ -1101,8 +1107,8 @@ function agendaHtml(d){
   const tag = (m) => /check/i.test(m.title) ? "Assessment" : /simulation/i.test(m.title + " " + (m.label || "")) ? "Simulation" : AGENDA_TAG[m.kind] || "Activity";
   const rows = d.modules.map((m, k) => {
     const t = tag(m), assess = t === "Assessment";
-    return `<button type="button" class="ag-row" onclick="stepTo(${first(m)})"><span class="ag-n">${String(k + 1).padStart(2, "0")}</span>
-      <span class="ag-t">${esc(m.title)}</span><span class="ag-tag${assess ? " ag-tag-a" : ""}">${esc(t)}</span></button>`;
+    return `<button type="button" class="ag-row" onclick="${m.offdeck ? `RELab.open(${d.day})` : `stepTo(${first(m)})`}"><span class="ag-n">${String(k + 1).padStart(2, "0")}</span>
+      <span class="ag-t">${esc(m.title)}</span><span class="ag-tag${assess ? " ag-tag-a" : ""}">${esc(m.offdeck ? "🛠 Practice Lab ↗" : t)}</span></button>`;
   }).join("");
   const objective = d.objective || d.objectives[0].replace(/\.?$/, ".");
   const short = (h) => h.split(/:\s|\s\(|,\s|\s&\s(?=\w+\s\w)/)[0].replace(/^(Tutorial Video|Recorded Demo|Recorded Session|Simulation|Practice Session):\s*/i, "");
@@ -1141,10 +1147,10 @@ function viewPlayer(){
     body = `<div class="done-box">
       <div class="done-icon">${state.isAdmin || all ? "🎉" : "🧭"}</div>
       <h2>${state.isAdmin ? "End of the day's steps" : all ? `Day ${d.day} is complete` : "Almost there"}</h2>
-      <p>${state.isAdmin ? "Trainees reach this step after every module; their day is recorded as complete here." : all ? "Every module is done and your progress is saved to your account." : "Go through every module first: a module counts as done once you move on from it with Next."}</p>
+      <p>${state.isAdmin ? "Trainees reach this step after every module; their day is recorded as complete here." : all ? "Every module is done and your progress is saved to your account." : d.modules.some((m) => m.offdeck && !moduleDone(Object.assign({ day: d.day }, m))) ? "One more piece: the day's Practice Lab, on its own page. Finish its five activities and the day is complete." : "Go through every module first: a module counts as done once you move on from it with Next."}</p>
       ${d.modules.length > 4 ? `<p class="done-count">${state.isAdmin ? d.modules.length + " modules" : `${dayCount(d)} of ${d.modules.length} modules done`}</p>` : `<ul class="outline">${d.modules.map((m, j) => `<li>${!state.isAdmin && moduleDone(Object.assign({ day: d.day }, m)) ? "✅" : KIND[m.kind].icon} <b>Module ${j + 1}: ${esc(modLabel(m))}</b></li>`).join("")}</ul>`}
       ${d.wrapUp ? `<div class="wrap-box"><h3>${esc(d.wrapUp.h)}</h3><p>${esc(d.wrapUp.p)}</p><ol>${d.wrapUp.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>${d.wrapUp.note ? `<p class="wrap-note">📅 ${esc(d.wrapUp.note)}</p>` : ""}</div>` : ""}
-      <div class="done-actions"><button class="btn btn-ghost" onclick="goto('dashboard')">Back to the Dashboard</button>${next ? `<button class="btn btn-primary" onclick="goto('day',${next.day})">Day ${next.day} →</button>` : ""}</div>
+      <div class="done-actions"><button class="btn btn-ghost" onclick="goto('dashboard')">Back to the Dashboard</button>${d.modules.some((m) => m.offdeck) ? `<button class="btn btn-orange" onclick="RELab.open(${d.day})">🛠 Practice Lab</button>` : ""}${next ? `<button class="btn btn-primary" onclick="goto('day',${next.day})">Day ${next.day} →</button>` : ""}</div>
     </div>`;
   }
   return `<div class="player">
@@ -1292,7 +1298,13 @@ function qaFeedback(m, j){
   const g = ((state.progress || {}).answerGrades || {})[m.id]; if(!g || state.isAdmin) return "";
   const q = m.questions[j], r = gradeAnswer(q, answersOf(m.id)[j]);
   const miss = (q.keys || []).filter((_, k) => !r.hit[k]).map((grp) => grp[0]);
-  return `<div class="qa-fb ${r.covered === r.total && r.words >= 25 ? "ok" : ""}">${r.covered}/${r.total} key concepts${r.words < 25 ? " · add more detail (25 words or more)" : ""}${miss.length ? ` · think about: ${esc(miss.join(", "))}` : ""}</div>`;
+  return `<div class="qa-fb ${r.covered === r.total && r.words >= 25 ? "ok" : ""}">${r.covered}/${r.total} key concepts${r.words < 25 ? " · add more detail (25 words or more)" : ""}${miss.length ? ` · think about: ${esc(miss.join(", "))}` : ""}${q.model ? ` <button type="button" class="btn btn-sm btn-ghost qa-model-btn" onclick="showModel('${m.id}',${j})">📖 Model answer &amp; rubric</button>` : ""}</div>`;
+}
+// once an answer is checked: the model answer and the rubric the grader's key concepts come from
+function showModel(id, j){
+  const m = moduleById(id), q = m && m.questions[j]; if(!q) return;
+  overlay(`<div class="mh-day">Day ${m.day} · ${esc(m.title)} · Scenario ${j + 1}</div><div class="mh-title">Model answer &amp; rubric</div>`,
+    `<p class="qa-model">${esc(q.model)}</p><h4>What the grader looks for</h4><ol class="topic-list">${(q.rubric || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`);
 }
 function answersText(m, a){ return m.questions.map((q, j) => `${j + 1}. ${q.q}\n${(a[j] || "").trim() || "(no answer yet)"}`).join("\n\n"); }
 function copyText(t){ try{ navigator.clipboard.writeText(t).then(() => toast("Copied."), () => toast("Couldn't copy. Select the text and copy it.")); }catch(e){ toast("Couldn't copy. Select the text and copy it."); } }
@@ -1474,9 +1486,12 @@ function render(){
   else if(state.view === "desk") main = LNDesk.view();
   else if(state.view === "scorecards" && state.isAdmin) main = CSScore.adminView();
   else if(state.view === "scorecard" && !state.isAdmin) main = CSScore.view();
+  else if(state.view === "lab" && window.RELab) main = RELab.list();
+  else if(state.view === "labtool" && window.RELab) main = RELab.tool();
   else { state.view = "dashboard"; main = viewDashboard(); }
-  app.innerHTML = (state.view === "pendingApproval" ? "" : topbar()) + `<main class="${state.view === "desk" ? "main-wide" : state.view === "player" || state.view === "day" ? "main-player" : state.view === "dashboard" ? "main-dash" : ""}">${main}</main>` + footer();
+  app.innerHTML = (state.view === "pendingApproval" ? "" : topbar()) + `<main class="${state.view === "lab" || state.view === "labtool" ? "main-lab main-" + state.view :state.view === "desk" ? "main-wide" : state.view === "player" || state.view === "day" ? "main-player" : state.view === "dashboard" ? "main-dash" : ""}">${main}</main>` + footer();
   fitDayIntro();
+  if(window.RELab) RELab.after();
   if(window.CSPresenter) CSPresenter.refresh();
   if(document.querySelector(".ld-sheet")) LNDesk.after();   // the Lien Desk, or a Net Sheet embedded in a day's step
 }

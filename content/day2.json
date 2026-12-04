@@ -1652,7 +1652,82 @@
     "Mentions the easements that affect the clients' plans and/or the overdue HOA documents",
     "Gets the message to the attorney promptly because of the December 8 deadline"
    ],
-   "slideRef": 30
+   "slideRef": 30,
+   "keys": [
+    [
+     [
+      "legal advice",
+      "can't confirm",
+      "cannot confirm",
+      "not able to confirm",
+      "can't advise",
+      "cannot advise",
+      "not advise"
+     ],
+     [
+      "langford",
+      "attorney"
+     ]
+    ],
+    [
+     [
+      "offer to insure",
+      "offer to issue",
+      "not a guarantee",
+      "isn't a guarantee",
+      "is not a title"
+     ]
+    ],
+    [
+     [
+      "deed of trust",
+      "summit crest"
+     ],
+     [
+      "hoa",
+      "assessment"
+     ],
+     [
+      "mechanic",
+      "rivera"
+     ],
+     [
+      "december 21",
+      "dec. 21",
+      "12/21"
+     ],
+     [
+      "name match",
+      "statement of information",
+      "judgment"
+     ]
+    ],
+    [
+     [
+      "easement",
+      "driveway",
+      "pole line",
+      "hoa documents",
+      "resale"
+     ]
+    ],
+    [
+     [
+      "december 8",
+      "dec. 8",
+      "12/8",
+      "deadline"
+     ],
+     [
+      "today",
+      "right away",
+      "immediately",
+      "promptly",
+      "urgent",
+      "same day"
+     ]
+    ]
+   ]
   },
   {
    "prompt": "Write the 'Taxes, Zoning, Permits and Hazards' section of your summary memo to Atty. Langford for 2218 Hollister Terrace. Use the exhibits and the correct California rules.",
@@ -1664,7 +1739,77 @@
     "Summarizes the hazards correctly (Zone X; fire and landslide zones from the NHD)",
     "Stays factual, makes no legal conclusions, and ends with items for attorney review"
    ],
-   "slideRef": 77
+   "slideRef": 77,
+   "keys": [
+    [
+     [
+      "tax installments",
+      "installment"
+     ],
+     [
+      "december 10",
+      "dec. 10",
+      "12/10"
+     ]
+    ],
+    [
+     [
+      "prop. 13",
+      "proposition 13",
+      "prop 13",
+      "reassess"
+     ],
+     [
+      "supplemental"
+     ],
+     [
+      "homeowners' exemption",
+      "exemption"
+     ]
+    ],
+    [
+     [
+      "zoning",
+      "zon"
+     ],
+     [
+      "garage"
+     ],
+     [
+      "reroof",
+      "re-roof",
+      "roof"
+     ],
+     [
+      "permit"
+     ]
+    ],
+    [
+     [
+      "zone x",
+      "flood"
+     ],
+     [
+      "fire"
+     ],
+     [
+      "landslide",
+      "nhd",
+      "natural hazard"
+     ]
+    ],
+    [
+     [
+      "attorney review",
+      "for atty",
+      "for the attorney",
+      "langford to review",
+      "for your review",
+      "attorney to review",
+      "questions for"
+     ]
+    ]
+   ]
   }
  ]
 }

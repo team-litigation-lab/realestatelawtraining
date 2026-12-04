@@ -105,10 +105,13 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
           await p.fill('.qa-list li:nth-child(1) textarea', `Answer from ${tag}`);
           assert.match(await p.textContent('.qa-count'), /^1\//);
           // 🏅 the automated grader: key concepts covered, with what to think about
-          await p.fill('.qa-list li:nth-child(2) textarea', 'A statutory lien is created by law and must be repaid first; a contractual lien comes from the plan contract; a medical provider lien or letter of protection is the provider waiting to be paid from the settlement, so each has a different legal priority and reimbursement right.');
+          // the model answer covers every key concept; a one-line answer gets hints on what it missed
+          const mid = (await p.getAttribute('.qa-list li:nth-child(2) textarea', 'oninput')).match(/'([^']+)'/)[1];
+          await p.fill('.qa-list li:nth-child(2) textarea', await p.evaluate((id) => moduleById(id).questions[1].model, mid));
           await p.click('button:has-text("Check my answers")');
           await p.waitForSelector('.qa-grade');
-          assert.match(await p.textContent('.qa-list li:nth-child(2) .qa-fb'), /5\/5 key concepts/);
+          assert.match(await p.textContent('.qa-list li:nth-child(2) .qa-fb'), /^(\d+)\/\1 key concepts/, what + ': the model answer covers every key concept');
+          await p.click('.qa-list li:nth-child(2) .qa-model-btn'); await p.waitForSelector('#overlay .qa-model'); await p.click('#overlay .overlay-foot .btn');
           assert.match(await p.textContent('.qa-list li:nth-child(1) .qa-fb'), /think about/);
         }
         await noSideScroll(p, what);
@@ -116,15 +119,31 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
       await p.click('.next-btn');
       await p.waitForSelector('.stage-done');
       assert.doesNotMatch(await p.textContent('.stage-banner'), /&amp;|&lt;|&gt;|&#39;|&quot;/, `day ${day}: the wrap-up banner shows its title once escaped`);
-      // Days 3 and 5 have a Case Activity: clicking past it doesn't finish the case, so the day isn't complete yet
-      // (.github/scripts/desk.cjs plays the case itself). Days 1, 2 and 4 complete on their steps alone.
-      const hasLab = false;   // no Case Activity in this course: every day completes on its steps
-      assert.match(await p.textContent('.done-box h2'), hasLab ? /Almost there/ : new RegExp(`Day ${day} is complete`));
+      // The day's Practice Lab is off the deck (🛠 Practice Lab, js/re-lab.js): the steps alone leave the day "Almost there",
+      // and Day complete offers the lab. Playing its five activities completes the day.
+      assert.match(await p.textContent('.done-box h2'), /Almost there/, `day ${day}: waits for its Practice Lab`);
       assert.equal(await p.locator('.wrap-box').count(), 0, 'no role-request instructions');
       assert.equal(await p.locator('.trainer-notes').count(), 0, 'a trainee never sees trainer notes');
-      await p.click('.next-btn');   // Finish → the dashboard
+      await p.click('.done-actions button:has-text("Practice Lab")');
+      await p.waitForSelector('.rl-tool');
+      assert.match(await p.textContent('.rl-kick'), new RegExp(`Day ${day}`));
+      for (let act = 0; act < 5; act++) {
+        assert.match(await p.textContent('.rl-meta'), new RegExp(`Activity ${act + 1} of 5`));
+        for (let tab = 0; tab < await p.locator('.rl-tab').count(); tab++) await p.locator('.rl-tab').nth(tab).click();   // every email and document opens
+        await noSideScroll(p, `${tag} day ${day} lab activity ${act + 1}`);
+        for (let guard = 0; guard < 8 && !(await p.locator('.rl-report').count()); guard++) {
+          if (await p.locator('.rl-opt').count()) await p.locator('.rl-opt').first().click();
+          await p.click('.rl-actions button:has-text("Submit")');
+          await p.waitForSelector('.rl-fb');
+          await p.click('.rl-actions .btn-primary');
+        }
+        assert.match(await p.textContent('.rl-big'), /^\d+%$/, `day ${day} activity ${act + 1}: scored`);
+        if (act < 4) await p.click('.rl-actions button:has-text("Next activity")');
+      }
+      assert.match(await p.textContent('.rl-labscore'), /Lab score/, `day ${day}: the lab is scored once all five are in`);
+      await p.evaluate(() => goto('dashboard'));
       await p.waitForSelector('.day-card');
-      assert.equal(await p.locator(`#day-${day}.mc-done`).count(), hasLab ? 0 : 1, `day ${day} ${hasLab ? 'waits for its case activity' : 'shows as completed'}`);
+      assert.equal(await p.locator(`#day-${day}.mc-done`).count(), 1, `day ${day} shows as completed once its Practice Lab is done`);
     }
     // The Slide Map jumps to a step.
     await p.click('#day-1 .module-start-btn'); await p.waitForSelector('.obj-list li');

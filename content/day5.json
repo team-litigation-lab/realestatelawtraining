@@ -1602,7 +1602,75 @@
     "Corrects the summary sheet: grant deed, recorded deed of trust (not the note), Closing Disclosure instead of HUD-1, homeowners' exemption to be claimed by the new owners",
     "Uses the tracker, the checklist and the communications log"
    ],
-   "slideRef": 29
+   "slideRef": 29,
+   "keys": [
+    [
+     [
+      "not ready",
+      "cannot be closed",
+      "can't be closed",
+      "not be closed",
+      "not close",
+      "shouldn't close"
+     ],
+     [
+      "langford",
+      "attorney"
+     ]
+    ],
+    [
+     [
+      "reconveyance",
+      "reconvey"
+     ],
+     [
+      "rejected",
+      "reject"
+     ],
+     [
+      "title",
+      "escrow"
+     ]
+    ],
+    [
+     [
+      "conformed"
+     ],
+     [
+      "certified"
+     ],
+     [
+      "recorder"
+     ]
+    ],
+    [
+     [
+      "grant deed"
+     ],
+     [
+      "deed of trust"
+     ],
+     [
+      "closing disclosure"
+     ],
+     [
+      "homeowners' exemption",
+      "exemption"
+     ]
+    ],
+    [
+     [
+      "tracker"
+     ],
+     [
+      "checklist"
+     ],
+     [
+      "communications log",
+      "log"
+     ]
+    ]
+   ]
   },
   {
    "prompt": "Marisol Herrera calls on December 3, 2026, upset: 'Mr. Ashcombe says he will tear down our fence on December 10. Can we just move his planters off the driveway? And when does he have to answer our lawsuit?' Explain how you respond to her and what you send to Atty. Langford, and list the deadlines you put on the calendar.",
@@ -1614,7 +1682,79 @@
     "Calculates the response deadline correctly as January 4, 2027 (30 days from service, rolled past the holiday and weekend)",
     "Includes the proof-of-service deadline (by January 29, 2027) and asks the attorney to confirm the dates"
    ],
-   "slideRef": 100
+   "slideRef": 100,
+   "keys": [
+    [
+     [
+      "legal advice",
+      "can't advise",
+      "cannot advise",
+      "not advise",
+      "predict"
+     ],
+     [
+      "langford",
+      "attorney"
+     ]
+    ],
+    [
+     [
+      "communications log",
+      "log"
+     ],
+     [
+      "december 10",
+      "dec. 10",
+      "12/10"
+     ],
+     [
+      "urgent",
+      "immediately",
+      "right away"
+     ],
+     [
+      "survey",
+      "easement",
+      "opposing counsel"
+     ]
+    ],
+    [
+     [
+      "lis pendens"
+     ],
+     [
+      "today",
+      "immediately",
+      "right away"
+     ]
+    ],
+    [
+     [
+      "january 4",
+      "jan. 4",
+      "1/4/2027",
+      "01/04"
+     ],
+     [
+      "30 days",
+      "thirty days"
+     ]
+    ],
+    [
+     [
+      "proof of service",
+      "proof-of-service"
+     ],
+     [
+      "january 29",
+      "jan. 29",
+      "1/29"
+     ],
+     [
+      "confirm"
+     ]
+    ]
+   ]
   }
  ]
 }

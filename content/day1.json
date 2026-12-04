@@ -1752,7 +1752,65 @@
     "Notes that the affidavit of death of joint tenant with a certified death certificate is the usual way to clear title, and offers to prepare a draft for attorney review",
     "Includes the relevant facts (death date, will, Elena's claim, no probate filed, photocopy only) and flags checking for any severance"
    ],
-   "slideRef": 79
+   "slideRef": 79,
+   "keys": [
+    [
+     [
+      "legal advice",
+      "can't advise",
+      "cannot advise",
+      "not able to advise",
+      "not advise",
+      "can't give advice",
+      "cannot give advice"
+     ],
+     [
+      "langford",
+      "attorney"
+     ]
+    ],
+    [
+     [
+      "joint tenancy",
+      "joint tenan"
+     ],
+     [
+      "survivorship",
+      "surviving",
+      "survivor",
+      "passes to rosa",
+      "passes to the survivor"
+     ]
+    ],
+    [
+     [
+      "affidavit"
+     ],
+     [
+      "certified death certificate",
+      "certified copy",
+      "certified"
+     ]
+    ],
+    [
+     [
+      "march 9",
+      "2025"
+     ],
+     [
+      "will",
+      "elena"
+     ],
+     [
+      "probate"
+     ],
+     [
+      "severance",
+      "severed",
+      "sever"
+     ]
+    ]
+   ]
   },
   {
    "prompt": "Write a short file-opening memo to Atty. Langford summarizing the Delgado matter after you receive the preliminary title report and Rosa's 'taking with me' list. Identify the title items and property issues she needs to address before closing.",
@@ -1764,7 +1822,80 @@
     "Separates fixtures (chandelier, built-in dishwasher) from personal property and flags that exclusions must be in writing",
     "Flags Tomas's occupancy against the vacant-possession term and the pending disclosures, without giving legal conclusions"
    ],
-   "slideRef": 124
+   "slideRef": 124,
+   "keys": [
+    [
+     [
+      "apn",
+      "assessor"
+     ],
+     [
+      "escrow"
+     ],
+     [
+      "closing",
+      "close of escrow",
+      "coe"
+     ]
+    ],
+    [
+     [
+      "joint tenancy",
+      "joint tenan"
+     ],
+     [
+      "affidavit"
+     ]
+    ],
+    [
+     [
+      "reconveyance",
+      "reconvey",
+      "payoff",
+      "pay off"
+     ],
+     [
+      "judgment",
+      "abstract"
+     ],
+     [
+      "easement"
+     ],
+     [
+      "solar",
+      "fixture filing",
+      "ucc"
+     ]
+    ],
+    [
+     [
+      "chandelier",
+      "dishwasher"
+     ],
+     [
+      "personal property"
+     ],
+     [
+      "writing",
+      "written",
+      "in writing"
+     ]
+    ],
+    [
+     [
+      "tomas"
+     ],
+     [
+      "vacant",
+      "possession",
+      "occupan"
+     ],
+     [
+      "disclosure",
+      "tds"
+     ]
+    ]
+   ]
   }
  ]
 }

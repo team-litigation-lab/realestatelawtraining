@@ -1768,7 +1768,90 @@
     "Proposes the corrective steps (void, resend v3_FINAL, verify certificate, update tracker, notify escrow, lender and agents) subject to the attorney's approval",
     "Includes the key facts: dates, who has signed, and escrow's request"
    ],
-   "slideRef": 110
+   "slideRef": 110,
+   "keys": [
+    [
+     [
+      "v2"
+     ],
+     [
+      "v3"
+     ],
+     [
+      "bounce",
+      "mistyped",
+      "wrong email",
+      "misspelled",
+      "typo",
+      "exmaple"
+     ]
+    ],
+    [
+     [
+      "december 1",
+      "dec. 1",
+      "12/1",
+      "loan contingency"
+     ],
+     [
+      "passed",
+      "expired",
+      "before",
+      "lapsed"
+     ]
+    ],
+    [
+     [
+      "daniel"
+     ],
+     [
+      "langford",
+      "attorney"
+     ],
+     [
+      "no advice",
+      "not give advice",
+      "didn't give",
+      "did not give",
+      "legal advice"
+     ]
+    ],
+    [
+     [
+      "void"
+     ],
+     [
+      "resend",
+      "re-send",
+      "send v3",
+      "send the correct",
+      "new envelope"
+     ],
+     [
+      "certificate"
+     ],
+     [
+      "tracker"
+     ],
+     [
+      "escrow"
+     ],
+     [
+      "lender",
+      "agent"
+     ]
+    ],
+    [
+     [
+      "who has signed",
+      "signed",
+      "signature"
+     ],
+     [
+      "escrow"
+     ]
+    ]
+   ]
   },
   {
    "prompt": "Grace Okafor emails you: 'Our friend's lease says the deposit comes back in 15 days and we can give a 7-day notice if Marcus pays late. Can we just use it as is and collect two months' deposit?' Explain how you respond to Grace and what you send to Atty. Langford.",
@@ -1780,7 +1863,74 @@
     "Mentions other conflicts such as Florida governing law or the 12-hour oral entry notice",
     "Keeps the clients' financial information confidential"
    ],
-   "slideRef": 45
+   "slideRef": 45,
+   "keys": [
+    [
+     [
+      "legal advice",
+      "can't advise",
+      "cannot advise",
+      "not advise",
+      "can't approve",
+      "cannot approve"
+     ],
+     [
+      "langford",
+      "attorney"
+     ]
+    ],
+    [
+     [
+      "21 days",
+      "21-day",
+      "twenty-one"
+     ],
+     [
+      "3-day",
+      "three-day",
+      "3 day",
+      "three day"
+     ]
+    ],
+    [
+     [
+      "one month",
+      "one-month",
+      "1 month",
+      "two months",
+      "two-month",
+      "cap"
+     ],
+     [
+      "small landlord",
+      "small-landlord",
+      "exception"
+     ]
+    ],
+    [
+     [
+      "florida",
+      "12-hour",
+      "12 hour",
+      "oral",
+      "24-hour",
+      "24 hour",
+      "entry"
+     ]
+    ],
+    [
+     [
+      "confidential",
+      "privacy",
+      "private",
+      "not share",
+      "did not send",
+      "didn't send",
+      "won't send",
+      "will not send"
+     ]
+    ]
+   ]
   }
  ]
 }

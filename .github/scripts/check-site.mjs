@@ -53,7 +53,21 @@ for (const d of LN_COURSE.days) {
     if (ids.has(m.id)) fail.push(`js/cs-course.js: module id ${m.id} repeats`);
     ids.add(m.id);
     if (!['practice', 'slides', 'deck', 'video', 'files', 'questions', 'guide', 'lab', 'videos', 'tools', 'netsheet'].includes(m.kind)) fail.push(`js/cs-course.js: ${m.id} kind must be practice, slides, deck, video, files, questions, guide, lab, videos, tools or netsheet`);
-    if (m.kind === 'practice' && !(CS_PRACTICE || {})[m.sim]) fail.push(`js/cs-course.js: ${m.id} names sim "${m.sim}", which isn't in js/cs-practice.js`);
+    if (m.kind === 'practice' && !m.offdeck && !(CS_PRACTICE || {})[m.sim]) fail.push(`js/cs-course.js: ${m.id} names sim "${m.sim}", which isn't in js/cs-practice.js`);
+    if (m.offdeck === 'lab') {   // the day's Practice Lab, off the deck (js/re-lab.js): five activities, every task answerable
+      const L = (ctx.window.RE_LAB || {})[String(d.day)];
+      if (!L || L.module !== m.id || (L.activities || []).length !== 5) fail.push(`js/re-practice.js: RE_LAB[${d.day}] must be Day ${d.day}'s lab for ${m.id}, with five activities`);
+      else for (const a of L.activities) {
+        if (!a.brief || !(a.exhibits || []).length || !(a.tasks || []).length) fail.push(`RE_LAB ${a.id}: needs a brief, exhibits and tasks`);
+        for (const t of a.tasks || []) {
+          const n = (t.options || []).length;
+          if (t.type === 'mc' && !(Number.isInteger(t.answer) && t.answer >= 0 && t.answer < n)) fail.push(`RE_LAB ${a.id}: "${t.prompt}" has no valid answer`);
+          if (t.type === 'multi' && !(Array.isArray(t.answer) && t.answer.length && t.answer.every((i) => i >= 0 && i < n))) fail.push(`RE_LAB ${a.id}: "${t.prompt}" has no valid answers`);
+          if (t.type === 'order' && !((t.items || []).length > 2)) fail.push(`RE_LAB ${a.id}: "${t.prompt}" needs at least 3 items`);
+          if (!['mc', 'multi', 'order'].includes(t.type) || !t.explanation) fail.push(`RE_LAB ${a.id}: "${t.prompt}" needs a known type and an explanation`);
+        }
+      }
+    }
     if (m.kind === 'slides') { const dk = (CS_DECKS || {})[m.deck]; if (!dk || !dk.slides.length) fail.push(`js/cs-course.js: ${m.id} names deck "${m.deck}", which isn't in js/cs-decks.js`); else for (const sl of dk.slides) if (!fs.existsSync(path.join(ROOT, sl.img.replace(/^\//, '')))) fail.push(`js/cs-decks.js: ${m.deck} slide ${sl.n}: ${sl.img} doesn't exist`); }
     if (m.kind === 'netsheet' && !['initial', 'final'].includes(m.stage)) fail.push(`js/cs-course.js: ${m.id} (netsheet) needs stage "initial" or "final"`);
     if (m.kind === 'tools' && (!Array.isArray(m.items) || m.items.some((t) => !t.name || !t.what))) fail.push(`js/cs-course.js: ${m.id} needs items, each a name and what it does`);
