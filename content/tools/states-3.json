@@ -1,0 +1,325 @@
+[
+ {
+  "code": "ND",
+  "name": "North Dakota",
+  "closing": "Title companies and abstracters typically handle residential closings; attorneys are not required but often give title opinions on abstracts.",
+  "deed": "Warranty deeds are standard; special warranty and quitclaim deeds are also used. The deed must be acknowledged before a notary to be recorded.",
+  "recording": "Deeds are recorded with the county Recorder. E-recording is available in most counties, and a statement of full consideration is generally filed with the deed.",
+  "transferTax": "None at state level; North Dakota has no deed or real estate transfer tax.",
+  "propertyTax": "Local assessors value property and the county treasurer collects; taxes become due January 1 and may be paid in halves (March 1 and October 15), with a discount for early payment in full. Owner-occupants may receive the primary residence credit, and the homestead credit helps qualifying seniors and disabled owners.",
+  "disclosure": "No comprehensive mandatory statewide seller disclosure form; brokers commonly use a voluntary property disclosure, and sellers may not conceal known material defects. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "Deposit generally capped at one month's rent (higher limits apply for pets and certain tenants); return within 30 days after the tenancy ends. A 3-day notice of intent to evict is required before filing for nonpayment.",
+  "notary": "Yes; North Dakota notaries may perform remote online notarizations.",
+  "foreclosure": "Judicial foreclosure.",
+  "community": false,
+  "statutes": {
+   "label": "North Dakota Century Code",
+   "url": "https://www.ndlegis.gov"
+  },
+  "verify": "Property tax installment dates and current primary residence credit amount."
+ },
+ {
+  "code": "OH",
+  "name": "Ohio",
+  "closing": "Title agencies and escrow companies usually conduct residential closings; attorneys are not required.",
+  "deed": "General warranty deeds and limited warranty deeds are most common; quitclaim and fiduciary deeds are also used. Deeds must be signed and acknowledged; witnesses are no longer required.",
+  "recording": "Deeds are first presented to the County Auditor for transfer (with the DTE 100 statement of value) and then recorded by the County Recorder. Many counties accept e-recording, and recorders apply strict formatting rules.",
+  "transferTax": "Real property conveyance fee: a mandatory state portion of $1 per $1,000 plus a county permissive fee of up to $3 per $1,000; the seller customarily pays.",
+  "propertyTax": "The County Auditor assesses and the County Treasurer collects, usually in two semiannual installments. The homestead exemption is available to qualifying seniors and disabled owners, and owner-occupants receive an owner-occupancy credit.",
+  "disclosure": "Mandatory Residential Property Disclosure Form under R.C. 5302.30 for most one-to-four-unit residential sales. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap on deposits; return within 30 days after termination and delivery of possession. A 3-day notice to leave the premises is required before filing for nonpayment.",
+  "notary": "Yes; Ohio notaries with an online notarization authorization may perform remote online notarizations.",
+  "foreclosure": "Judicial foreclosure.",
+  "community": false,
+  "statutes": {
+   "label": "Ohio Revised Code",
+   "url": "https://codes.ohio.gov"
+  },
+  "verify": ""
+ },
+ {
+  "code": "OK",
+  "name": "Oklahoma",
+  "closing": "Title companies (often with abstract companies) usually close residential sales; attorneys sometimes handle closings and title examinations.",
+  "deed": "General warranty deeds are standard; special warranty and quitclaim deeds are also used. The deed must be acknowledged to be recorded.",
+  "recording": "Deeds are recorded with the County Clerk. E-recording is available in many counties, and documentary stamps must be affixed or paid at recording.",
+  "transferTax": "State documentary stamp tax of $0.75 per $500 of consideration ($1.50 per $1,000); the seller customarily pays.",
+  "propertyTax": "The county assessor values property and the county treasurer collects; bills issue in the fall and may be paid in full by December 31 or in two halves. The main exemption is the homestead exemption, with an additional exemption for qualifying low-income owners.",
+  "disclosure": "Residential Property Condition Disclosure Act (60 O.S. 831 et seq.) requires a disclosure statement or, where the seller has never occupied the property, a disclaimer statement. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; return within 45 days after termination if the tenant makes written demand within six months. A 5-day notice to pay or quit is required before filing for nonpayment.",
+  "notary": "Yes; Oklahoma notaries may register to perform remote online notarizations.",
+  "foreclosure": "Both: judicial is typical; nonjudicial power of sale is available but the homeowner may elect judicial foreclosure.",
+  "community": false,
+  "statutes": {
+   "label": "Oklahoma Statutes",
+   "url": "https://www.oklegislature.gov"
+  },
+  "verify": ""
+ },
+ {
+  "code": "OR",
+  "name": "Oregon",
+  "closing": "Escrow companies (usually affiliated with title companies) conduct residential closings; attorneys are not required.",
+  "deed": "Statutory warranty deeds are most common; special warranty, bargain and sale, and quitclaim deeds are also used. Deeds must include the ORS 93.040 land use statement and a true consideration statement.",
+  "recording": "Deeds are recorded with the County Clerk. E-recording is widely available, and deeds must meet first-page format rules and show the tax-statement mailing address.",
+  "transferTax": "No state transfer tax; the Oregon Constitution bars new local transfer taxes, but Washington County keeps a pre-existing tax of $1 per $1,000.",
+  "propertyTax": "The county assessor values property and the county tax collector collects; bills are mailed in October, with the first trimester due November 15 and a discount for paying in full. There is no general homestead exemption; veterans' exemptions and senior/disabled deferrals are available.",
+  "disclosure": "Seller's property disclosure statement under ORS 105.464 is required unless an exemption applies; the buyer has a revocation right after delivery. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; return within 31 days after termination with an itemized accounting. A written nonpayment termination notice (currently 10 days if served on day 8, or 13 days if served on day 5) plus the required rental-assistance notice must precede filing.",
+  "notary": "Yes; Oregon notaries may perform remote notarial acts after notifying the Secretary of State.",
+  "foreclosure": "Both: trust deeds are usually foreclosed nonjudicially; mortgages are foreclosed judicially.",
+  "community": false,
+  "statutes": {
+   "label": "Oregon Revised Statutes",
+   "url": "https://www.oregonlegislature.gov/bills_laws"
+  },
+  "verify": "Current nonpayment notice periods after 2023 amendments to ORS 90.394."
+ },
+ {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "closing": "Title insurance agents and settlement companies usually conduct residential closings; attorneys are not required but are sometimes involved.",
+  "deed": "Special warranty deeds are most common; general warranty and quitclaim deeds are also used. Deeds must be acknowledged and typically show the grantee's address certificate.",
+  "recording": "Deeds are recorded with the county Recorder of Deeds. E-recording is available in most counties; a Realty Transfer Tax Statement of Value (REV-183) is required when full consideration is not shown or an exemption is claimed.",
+  "transferTax": "State realty transfer tax is 1%, plus local tax usually 1% (much higher in Philadelphia and Pittsburgh); buyer and seller customarily split it.",
+  "propertyTax": "County, municipal and school district taxes are billed separately and collected by local tax collectors, with discount, face and penalty periods. The main relief is the homestead and farmstead exclusion.",
+  "disclosure": "Mandatory Seller Property Disclosure Statement under the Real Estate Seller Disclosure Law (68 Pa.C.S. 7301 et seq.) for most residential sales. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "Deposit capped at two months' rent in the first year and one month's rent after that; return within 30 days after termination. A 10-day notice to quit is required for nonpayment unless the lease waives it.",
+  "notary": "Yes; Pennsylvania notaries may perform remote notarizations using approved communication technology.",
+  "foreclosure": "Judicial foreclosure.",
+  "community": false,
+  "statutes": {
+   "label": "Pennsylvania Consolidated and Unconsolidated Statutes",
+   "url": "https://www.palegis.us"
+  },
+  "verify": "Current Philadelphia and Pittsburgh local transfer tax rates."
+ },
+ {
+  "code": "RI",
+  "name": "Rhode Island",
+  "closing": "Attorneys commonly conduct residential closings, often working with title companies.",
+  "deed": "Warranty deeds and quitclaim deeds (statutory forms) are commonly used. Deeds must be acknowledged to be recorded.",
+  "recording": "Land evidence records are kept by each city or town (Recorder of Deeds or town clerk), not the county. E-recording is available in many municipalities.",
+  "transferTax": "Realty conveyance tax of $2.30 per $500 ($4.60 per $1,000), with an additional tax on residential value above $800,000; the seller customarily pays.",
+  "propertyTax": "Each city or town assessor values property and the municipal tax collector collects, usually quarterly or in full. Homestead exemptions are set by each municipality.",
+  "disclosure": "Mandatory seller disclosure under the Real Estate Sales Disclosure statute (R.I. Gen. Laws 5-20.8). Lead hazard, private well and similar notices also apply.",
+  "landlord": "Deposit capped at one month's rent; return within 20 days after termination. A 5-day demand notice for nonpayment is required once rent is 15 days late.",
+  "notary": "Yes; Rhode Island notaries may perform remote online notarizations under the state's notary law.",
+  "foreclosure": "Both: nonjudicial power-of-sale foreclosure is most common; judicial foreclosure is available.",
+  "community": false,
+  "statutes": {
+   "label": "General Laws of Rhode Island",
+   "url": "https://www.rilegislature.gov"
+  },
+  "verify": "Conveyance tax threshold above $800,000; RON authorization."
+ },
+ {
+  "code": "SC",
+  "name": "South Carolina",
+  "closing": "Attorneys must conduct or supervise residential real estate closings in South Carolina.",
+  "deed": "General warranty deeds are most common; limited warranty and quitclaim deeds are also used. Deeds require two witnesses plus an acknowledgment or witness affidavit (probate) to be recorded.",
+  "recording": "Deeds are recorded with the county Register of Deeds (Clerk of Court or RMC in some counties). E-recording is available in many counties, and an affidavit of consideration must accompany the deed.",
+  "transferTax": "Deed recording fee of $3.70 per $1,000 ($1.30 state plus $0.55 county per $500); the seller customarily pays.",
+  "propertyTax": "The county assessor values property and the county treasurer collects; taxes are generally due January 15. Owner-occupants should apply for the 4% legal residence assessment ratio; a homestead exemption is available to seniors and disabled owners.",
+  "disclosure": "Mandatory Residential Property Condition Disclosure Statement under S.C. Code 27-50-10 et seq. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; return within 30 days after termination. A 5-day written notice for nonpayment is required unless the lease contains it.",
+  "notary": "Not generally; South Carolina's Electronic Notary Public Act allows in-person electronic notarization, but no permanent RON authority exists for SC notaries.",
+  "foreclosure": "Judicial foreclosure.",
+  "community": false,
+  "statutes": {
+   "label": "South Carolina Code of Laws",
+   "url": "https://www.scstatehouse.gov/code/statmast.php"
+  },
+  "verify": "Whether South Carolina has since enacted RON authority."
+ },
+ {
+  "code": "SD",
+  "name": "South Dakota",
+  "closing": "Title companies usually conduct residential closings; attorneys are not required.",
+  "deed": "Warranty deeds are standard; quitclaim deeds are also used. Deeds must be acknowledged and show who prepared them.",
+  "recording": "Deeds are recorded with the county Register of Deeds, accompanied by a certificate of real estate value. E-recording is available in many counties.",
+  "transferTax": "State transfer fee of $0.50 per $500 ($1 per $1,000); the seller customarily pays.",
+  "propertyTax": "The county director of equalization assesses and the county treasurer collects; taxes are payable in halves by April 30 and October 31. Owner-occupied homes receive owner-occupied classification; senior and disabled assessment freezes are available.",
+  "disclosure": "Mandatory seller property condition disclosure statement under SDCL 43-4-38 et seq. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "Deposit generally capped at one month's rent unless special conditions exist; return within two weeks (itemized accounting within 45 days). A 3-day notice to quit is required before filing for nonpayment.",
+  "notary": "Yes; South Dakota notaries may perform online notarizations.",
+  "foreclosure": "Both: judicial is typical; nonjudicial power of sale is available.",
+  "community": false,
+  "statutes": {
+   "label": "South Dakota Codified Laws",
+   "url": "https://sdlegislature.gov/Statutes"
+  },
+  "verify": "RON authorization."
+ },
+ {
+  "code": "TN",
+  "name": "Tennessee",
+  "closing": "Title companies and attorneys both conduct residential closings.",
+  "deed": "General warranty deeds are standard; special warranty and quitclaim deeds are also used. Deeds must show the preparer's name and address and the name of the person responsible for taxes.",
+  "recording": "Deeds are recorded with the county Register of Deeds with an oath of consideration. E-recording is available in many counties.",
+  "transferTax": "Recordation tax of $0.37 per $100 of consideration ($3.70 per $1,000); the buyer customarily pays. A separate tax applies to recorded mortgages.",
+  "propertyTax": "The county assessor of property values property and the county trustee collects; taxes are due from October 1 and delinquent after the end of February. There is no general homestead exemption; tax relief and freeze programs help seniors, disabled owners and veterans.",
+  "disclosure": "Tennessee Residential Property Disclosure Act (T.C.A. 66-5-201 et seq.) requires a disclosure statement, or in some cases a disclaimer. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; in counties under the URLTA, deposits must be returned within 30 days after termination. URLTA counties require a 14-day notice for nonpayment; other counties follow the lease and general law.",
+  "notary": "Yes; Tennessee notaries may register as online notaries.",
+  "foreclosure": "Both: nonjudicial power-of-sale foreclosure is most common.",
+  "community": false,
+  "statutes": {
+   "label": "Tennessee Code Annotated",
+   "url": "https://www.capitol.tn.gov"
+  },
+  "verify": "URLTA county deposit return and notice rules."
+ },
+ {
+  "code": "TX",
+  "name": "Texas",
+  "closing": "Title companies usually conduct residential closings; attorneys are not required.",
+  "deed": "General warranty deeds and special warranty deeds are standard; quitclaim deeds are disfavored. Deeds must be acknowledged to be recorded.",
+  "recording": "Deeds are recorded with the County Clerk. E-recording is widely available.",
+  "transferTax": "None; Texas has no state or local real estate transfer tax.",
+  "propertyTax": "Appraisal districts value property and the county tax assessor-collector (or another taxing unit) collects; bills arrive in the fall and are due by January 31. The main exemption is the residence homestead exemption.",
+  "disclosure": "Mandatory seller's disclosure notice under Tex. Prop. Code 5.008 for most single-family sales. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; return within 30 days after surrender once the tenant gives a forwarding address. A 3-day notice to vacate is required for nonpayment unless the lease sets a different period.",
+  "notary": "Yes; Texas notaries may commission as online notaries.",
+  "foreclosure": "Both: nonjudicial is most common; home equity loans require a court order.",
+  "community": true,
+  "statutes": {
+   "label": "Texas Constitution and Statutes",
+   "url": "https://statutes.capitol.texas.gov"
+  },
+  "verify": ""
+ },
+ {
+  "code": "UT",
+  "name": "Utah",
+  "closing": "Title companies usually conduct residential closings; attorneys are not required.",
+  "deed": "Warranty deeds are standard; special warranty and quitclaim deeds are also used. A water rights addendum is filed with deeds when water rights transfer.",
+  "recording": "Deeds are recorded with the County Recorder. E-recording is widely available.",
+  "transferTax": "None at state level; Utah has no real estate transfer tax.",
+  "propertyTax": "The county assessor values property and the county treasurer collects; taxes are due November 30. The main exemption is the primary residential exemption (45% of fair market value).",
+  "disclosure": "No mandatory statutory disclosure form; the standard Seller's Property Condition Disclosure form is customarily used, and sellers must disclose known material defects. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; return within 30 days after termination. A 3-day pay or quit notice is required before filing for nonpayment.",
+  "notary": "Yes; Utah notaries may become remote notaries.",
+  "foreclosure": "Both: nonjudicial trust deed foreclosure is most common.",
+  "community": false,
+  "statutes": {
+   "label": "Utah Code",
+   "url": "https://le.utah.gov"
+  },
+  "verify": ""
+ },
+ {
+  "code": "VT",
+  "name": "Vermont",
+  "closing": "Attorneys usually conduct residential closings.",
+  "deed": "Warranty deeds are standard; quitclaim deeds are also used. Deeds must be acknowledged to be recorded.",
+  "recording": "Deeds are recorded in the land records kept by the town (or city) clerk. A property transfer tax return and Act 250 disclosure must accompany the deed.",
+  "transferTax": "Property transfer tax paid by the buyer: generally 1.25% plus a 0.22% clean water surcharge, with a lower 0.5% rate on the first $200,000 of a principal residence and further reductions for assisted purchases.",
+  "propertyTax": "Town listers or assessors value property and the town treasurer or collector collects, with schedules set by each town. Owner-occupants must file a homestead declaration, and income-based property tax credits are available.",
+  "disclosure": "No mandatory statewide seller disclosure form; sellers must not misrepresent or conceal known defects. Notices on private water and septic systems are commonly provided, and federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; return within 14 days after the tenant vacates. A 14-day notice is required before filing for nonpayment.",
+  "notary": "Yes; Vermont notaries may perform remote notarial acts under Secretary of State rules.",
+  "foreclosure": "Both: judicial is most common; nonjudicial power of sale is allowed in some cases.",
+  "community": false,
+  "statutes": {
+   "label": "Vermont Statutes Online",
+   "url": "https://legislature.vermont.gov/statutes/"
+  },
+  "verify": "Current property transfer tax tiers; RON details."
+ },
+ {
+  "code": "VA",
+  "name": "Virginia",
+  "closing": "Settlement agents (title companies or attorneys) conduct residential closings; the buyer may choose the settlement agent.",
+  "deed": "General warranty deeds and special warranty deeds are standard; deeds of bargain and sale and quitclaim deeds are also used. The first page must state the preparer and the tax map reference.",
+  "recording": "Deeds are recorded with the clerk of the circuit court. E-recording is available in most jurisdictions, and a cover sheet is required.",
+  "transferTax": "Grantor tax of $1 per $1,000, paid by the seller, plus state recordation tax of $2.50 per $1,000 and local recordation tax of up to one-third of the state rate, paid by the buyer. A regional congestion relief fee applies in parts of Northern Virginia.",
+  "propertyTax": "The local assessor or commissioner of the revenue values property and the local treasurer collects; due dates vary by locality. There is no general homestead exemption; relief programs cover seniors, disabled owners and disabled veterans.",
+  "disclosure": "Virginia Residential Property Disclosure Act (Va. Code 55.1-700 et seq.) requires a buyer-beware disclosure statement rather than a defects report. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "Deposit capped at two months' rent; return within 45 days after termination. A 5-day pay or quit notice is required before filing for nonpayment.",
+  "notary": "Yes; Virginia was the first state to authorize remote online notarization.",
+  "foreclosure": "Both: nonjudicial trustee's sale is most common.",
+  "community": false,
+  "statutes": {
+   "label": "Code of Virginia",
+   "url": "https://law.lis.virginia.gov"
+  },
+  "verify": "Northern Virginia regional fees."
+ },
+ {
+  "code": "WA",
+  "name": "Washington",
+  "closing": "Escrow companies and limited practice officers usually conduct residential closings; attorneys are not required.",
+  "deed": "Statutory warranty deeds are standard; bargain and sale and quitclaim deeds are also used. Deeds must be acknowledged and include the legal description and the parcel number.",
+  "recording": "Deeds are recorded with the County Auditor (County Recorder in some counties). A REET affidavit must be filed with the county treasurer, and e-recording is widely available.",
+  "transferTax": "Graduated state REET for 2026: 1.1% up to $525,000; 1.28% to $1,525,000; 2.75% to $3,025,000; and 3% above. Thresholds adjust in 2027. Local REET is usually 0.25%-0.5% on top, and the seller customarily pays.",
+  "propertyTax": "The county assessor values property and the county treasurer collects; first-half taxes are due April 30 and second-half taxes October 31. The main exemption is the senior citizen and disabled person exemption.",
+  "disclosure": "Mandatory seller disclosure statement (Form 17) under RCW 64.06. The buyer has a rescission right after delivery, and federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; return within 30 days after termination with a full and specific statement. A 14-day pay or vacate notice in the statutory form is required for nonpayment.",
+  "notary": "Yes; Washington notaries may obtain an electronic records endorsement to perform remote notarizations.",
+  "foreclosure": "Both: nonjudicial deed of trust foreclosure is most common.",
+  "community": true,
+  "statutes": {
+   "label": "Revised Code of Washington",
+   "url": "https://app.leg.wa.gov/rcw/"
+  },
+  "verify": "2027 REET threshold changes."
+ },
+ {
+  "code": "WV",
+  "name": "West Virginia",
+  "closing": "Attorneys usually conduct residential closings and certify title, often with title insurance.",
+  "deed": "General warranty and special warranty deeds are standard; quitclaim deeds are also used. Deeds must include the preparer statement, and the grantor must declare the consideration.",
+  "recording": "Deeds are recorded with the County Clerk, with a declaration of consideration or value. E-recording is available in many counties.",
+  "transferTax": "State excise tax of $1.10 per $500 plus county excise tax of up to $0.55 per $500 (about $3.30 per $1,000 in total); the seller customarily pays.",
+  "propertyTax": "The county assessor values property and the county sheriff collects, in two installments due September 1 and March 1. A homestead exemption is available to seniors and disabled owners.",
+  "disclosure": "No mandatory statewide seller disclosure form; sellers must disclose known latent defects that the buyer cannot discover. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; return within 60 days after termination, or within 45 days if a new tenant moves in. No statutory pre-filing notice is required for nonpayment, so check the lease.",
+  "notary": "Yes; West Virginia notaries may perform remote online notarizations.",
+  "foreclosure": "Nonjudicial trustee's sale is standard.",
+  "community": false,
+  "statutes": {
+   "label": "West Virginia Code",
+   "url": "https://code.wvlegislature.gov"
+  },
+  "verify": "Nonpayment pre-filing notice rule; county excise rate."
+ },
+ {
+  "code": "WI",
+  "name": "Wisconsin",
+  "closing": "Title companies usually conduct residential closings; attorneys are not required.",
+  "deed": "Warranty deeds are standard; special warranty and quitclaim deeds are also used. Deeds must be acknowledged and show the drafter's name.",
+  "recording": "Deeds are recorded with the county Register of Deeds. An electronic real estate transfer return (eRETR) receipt must accompany each conveyance, and e-recording is widely available.",
+  "transferTax": "Real estate transfer fee of $3 per $1,000 (0.3%); the seller customarily pays.",
+  "propertyTax": "The municipal assessor values property and the municipal or county treasurer collects; taxes are due by January 31 or in installments. There is no general homestead exemption; the lottery and gaming credit applies to primary residences.",
+  "disclosure": "Mandatory Real Estate Condition Report under Wis. Stat. ch. 709 for one-to-four-unit dwellings. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; return within 21 days after the tenancy ends. A 5-day pay or vacate notice is required for most tenancies, and longer notices apply in some cases.",
+  "notary": "Yes; Wisconsin notaries may register to perform remote notarizations.",
+  "foreclosure": "Judicial foreclosure is standard.",
+  "community": true,
+  "statutes": {
+   "label": "Wisconsin Statutes",
+   "url": "https://docs.legis.wisconsin.gov/statutes"
+  },
+  "verify": ""
+ },
+ {
+  "code": "WY",
+  "name": "Wyoming",
+  "closing": "Title companies usually conduct residential closings; attorneys are not required.",
+  "deed": "Warranty deeds are standard; special warranty and quitclaim deeds are also used. Deeds must be acknowledged to be recorded.",
+  "recording": "Deeds are recorded with the County Clerk, with a statement of consideration that stays confidential. E-recording is available in many counties.",
+  "transferTax": "None at state level; Wyoming has no real estate transfer tax.",
+  "propertyTax": "The county assessor values property and the county treasurer collects; taxes are payable in halves by November 10 and May 10. There is no general homestead exemption; a veterans' exemption and property tax relief programs are available.",
+  "disclosure": "Caveat emptor with no mandatory statewide seller disclosure form; sellers may not misrepresent or conceal known defects. Federal lead-based paint disclosure applies to pre-1978 homes.",
+  "landlord": "No statutory cap; return within 30 days after termination, or 15 days after receiving the forwarding address if later. A 3-day notice to quit is required before filing for nonpayment.",
+  "notary": "Yes; Wyoming notaries may perform remote notarizations.",
+  "foreclosure": "Both: nonjudicial power-of-sale foreclosure is most common.",
+  "community": false,
+  "statutes": {
+   "label": "Wyoming Statutes",
+   "url": "https://wyoleg.gov"
+  },
+  "verify": ""
+ }
+]

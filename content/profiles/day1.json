@@ -1,0 +1,483 @@
+{
+ "day": 1,
+ "caseTitle": "Delgado — Sale of 2318 Jacaranda Lane, Whittier",
+ "subtitle": "Residential Sale · Seller Representation · Los Angeles County · File No. LREL-26-1187",
+ "posture": "Escrow is open, but title still names a co-owner who died in 2025, and closing is set for January 8, 2027.",
+ "emblem": "🏡",
+ "tabs": [
+  {
+   "id": "first",
+   "label": "Read This First",
+   "heading": "Your Client for Day 1",
+   "blocks": [
+    {
+     "p": "You are the real estate legal assistant (VA) at **Langford Real Estate Law Group** in Los Angeles. Today is **December 3, 2026**. Our client is **Rosa Delgado**, 68, a widow selling the Whittier home she bought with her late husband Victor in 2004. She retained the firm on December 1 to review the sale and clear title issues. **Atty. Rebecca Langford** (she/her) supervises the file."
+    },
+    {
+     "list": [
+      "Open and organize the file; log every call, email and status update",
+      "Read the vesting deed and the preliminary title report, and flag what you find",
+      "Track the transaction documents, closing and recording",
+      "**You never give legal advice.** Every legal judgment goes to Atty. Langford"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snapshot",
+   "label": "Case Snapshot",
+   "heading": "The Delgado Matter at a Glance",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Client",
+       "Rosa Delgado (seller), widow of Victor Delgado (died March 9, 2025)"
+      ],
+      [
+       "Property",
+       "2318 Jacaranda Lane, Whittier, CA 90601 · APN 8138-014-022"
+      ],
+      [
+       "Buyers",
+       "Andre and Natalie Brooks"
+      ],
+      [
+       "Price",
+       "$985,000 · offer accepted November 30, 2026"
+      ],
+      [
+       "Escrow",
+       "Sierra Vista Escrow, Inc. · No. SVE-26-04418"
+      ],
+      [
+       "Title",
+       "Golden Mesa Title Company · Order No. GMT-26-118452"
+      ],
+      [
+       "Close of escrow",
+       "**January 8, 2027**"
+      ]
+     ]
+    },
+    {
+     "p": "The firm represents **Rosa only**. The Brooks are on the other side of the deal."
+    }
+   ]
+  },
+  {
+   "id": "deadlines",
+   "label": "Non-Negotiables & Deadlines",
+   "heading": "Dates That Drive the File",
+   "blocks": [
+    {
+     "p": "Escrow is open and the file is running toward a **January 8, 2027** close. Calendar every date below and every follow-up it creates."
+    },
+    {
+     "table": {
+      "head": [
+       "Date",
+       "Item"
+      ],
+      "rows": [
+       [
+        "11/30/2026",
+        "Rosa accepts the Brooks' $985,000 offer"
+       ],
+       [
+        "12/01/2026",
+        "Rosa retains the firm; Atty. Langford asks for the file to be opened **that day** and a consultation booked **this week**"
+       ],
+       [
+        "12/02/2026",
+        "Buyers' $29,550 deposit received by escrow (due within 3 business days)"
+       ],
+       [
+        "17 days after acceptance",
+        "Buyers' inspection and loan contingencies (per the purchase agreement)"
+       ],
+       [
+        "01/08/2027",
+        "Close of escrow; property to be **delivered vacant**"
+       ],
+       [
+        "04/10/2027",
+        "2nd installment of 2026-27 taxes ($4,812.40) delinquent after this date"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "complex",
+   "label": "Why This Case Is Complex",
+   "heading": "Why This Case Is Complex",
+   "blocks": [
+    {
+     "p": "On paper this is a simple sale. In practice several issues meet in one file, and each is a legal judgment for **Atty. Langford**, not for you."
+    },
+    {
+     "list": [
+      "**Title still names Victor.** He died March 9, 2025, and Rosa has only a photocopy of his death certificate.",
+      "**Family claims.** Victor's will splits his estate among Rosa, Tomas and Elena; Elena says she owns part of the house and must sign.",
+      "**A judgment in a similar name.** The prelim lists an abstract of judgment against 'Victor M. Delgado'; Rosa says Victor's middle name was Antonio.",
+      "**Occupancy.** Tomas lives in the ADU and pays $1,400 a month with nothing in writing; the contract calls for delivery vacant.",
+      "**Items Rosa wants to keep.** Some are wired in or built in, and the agreement lists no excluded items.",
+      "**Leased solar.** A BrightArc Solar UCC fixture filing covers the rooftop system."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parties",
+   "label": "Parties & Counsel Directory",
+   "heading": "Parties & Counsel Directory",
+   "blocks": [
+    {
+     "p": "Speak with each party only within your role. Legal questions from anyone go to **Atty. Langford**."
+    },
+    {
+     "table": {
+      "head": [
+       "Role",
+       "Name",
+       "Contact / Notes"
+      ],
+      "rows": [
+       [
+        "Client (seller)",
+        "Rosa Delgado",
+        "(562) 555-0173 · rosa.delgado@example.com"
+       ],
+       [
+        "Supervising attorney",
+        "Atty. Rebecca Langford (she/her)",
+        "Langford Real Estate Law Group · rlangford@example.com"
+       ],
+       [
+        "Buyers",
+        "Andre and Natalie Brooks",
+        "Not our clients; they use their own agent or attorney"
+       ],
+       [
+        "Escrow officer",
+        "Dana Whitley",
+        "Sierra Vista Escrow, Inc. · SVE-26-04418"
+       ],
+       [
+        "Title company",
+        "Golden Mesa Title Company",
+        "Order No. GMT-26-118452"
+       ],
+       [
+        "Listing agent",
+        "Lynn Paik",
+        "Westridge Realty"
+       ],
+       [
+        "Lenders",
+        "Harborline Bank, N.A. · Crestline Home Loans",
+        "Rosa's existing loan · buyers' new $788,000 loan"
+       ],
+       [
+        "Family",
+        "Tomas Delgado (son) · Elena (daughter)",
+        "Tomas lives in the ADU; Elena claims an interest under Victor's will"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "instructions",
+   "label": "Standing Case Instructions",
+   "heading": "Standing Instructions from Atty. Langford",
+   "blocks": [
+    {
+     "p": "These come from Atty. Langford's emails. Follow them every time."
+    },
+    {
+     "list": [
+      "**Do not answer Rosa's probate or quitclaim questions.** Tell her Atty. Langford will go over them at the consultation, and log both questions in the file.",
+      "Gather the vesting deed, a **certified** copy of Victor's death certificate, the preliminary title report, the purchase agreement and counters, and the current Harborline payoff statement.",
+      "Set up the usual folders and send her a summary of what the file has and what is missing.",
+      "Book Rosa's consultation with Atty. Langford this week.",
+      "If the Brooks or their agent call with legal questions, refer them to their own agent or attorney: **we represent Rosa**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "facts",
+   "label": "Property & Title Facts",
+   "heading": "The Property and the Vesting Deed",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Address",
+       "2318 Jacaranda Lane, Whittier, CA 90601"
+      ],
+      [
+       "APN",
+       "8138-014-022"
+      ],
+      [
+       "Legal description",
+       "Lot 14 of Tract No. 15521, Book 341, Pages 18 to 20 of Maps"
+      ],
+      [
+       "Improvements",
+       "Single-family home built 1952; detached ADU built 2021"
+      ],
+      [
+       "Vesting deed",
+       "Grant deed from Harold J. and June A. Whitcomb, recorded 06/18/2004, Instr. No. 20041553207"
+      ],
+      [
+       "Grantees",
+       "Victor Delgado and Rosa Delgado, husband and wife"
+      ],
+      [
+       "Form of ownership",
+       "Read it word for word from the deed (Exhibit 3) and the prelim's 'Vested in' line"
+      ]
+     ]
+    },
+    {
+     "p": "Rosa recalls 'I think both our names are on it.' **Always record the recorded vesting language exactly**, never the client's memory of it."
+    }
+   ]
+  },
+  {
+   "id": "timeline",
+   "label": "Transaction Timeline",
+   "heading": "How the Deal Has Moved So Far",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Date",
+       "Event"
+      ],
+      "rows": [
+       [
+        "06/18/2004",
+        "Grant deed to Victor and Rosa recorded (Instr. No. 20041553207)"
+       ],
+       [
+        "08/22/2016",
+        "Harborline Bank deed of trust ($310,000) recorded"
+       ],
+       [
+        "03/09/2025",
+        "Victor Delgado dies"
+       ],
+       [
+        "11/28/2026",
+        "Golden Mesa preliminary report dated (7:30 a.m.)"
+       ],
+       [
+        "11/30/2026",
+        "Rosa accepts the Brooks' $985,000 offer"
+       ],
+       [
+        "12/01/2026",
+        "Rosa retains the firm; intake taken; Atty. Langford's file-opening email"
+       ],
+       [
+        "12/02/2026",
+        "Buyers' deposit received; Rosa's 'taking with me' list; escrow officer's email"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Next milestone: close of escrow on **January 8, 2027**. Activity 5 jumps ahead to January 2027; its exhibits show how closing and recording played out."
+    }
+   ]
+  },
+  {
+   "id": "escrow",
+   "label": "Escrow, Title & Financing",
+   "heading": "Escrow, Title and Financing",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Escrow",
+       "Sierra Vista Escrow, Inc. · No. SVE-26-04418 · officer Dana Whitley"
+      ],
+      [
+       "Title",
+       "Golden Mesa Title Company · Order No. GMT-26-118452 · prelim dated 11/28/2026"
+      ],
+      [
+       "Buyers' deposit",
+       "$29,550, received by escrow 12/02/2026"
+      ],
+      [
+       "Buyers' financing",
+       "New $788,000 loan, Crestline Home Loans; 17-day loan contingency"
+      ],
+      [
+       "Seller's loan",
+       "Harborline Bank, N.A. deed of trust; Rosa still makes the payments"
+      ],
+      [
+       "Conveyance",
+       "Seller to convey by grant deed"
+      ],
+      [
+       "Buyers' policy",
+       "CLTA/ALTA homeowner's policy of title insurance"
+      ]
+     ]
+    },
+    {
+     "p": "Escrow is still waiting on **seller disclosures** and has asked about someone living in the back unit. Neither is yours to resolve; both go to **Atty. Langford**."
+    }
+   ]
+  },
+  {
+   "id": "liens",
+   "label": "Liens, Encumbrances & Money",
+   "heading": "What the Preliminary Report Shows",
+   "blocks": [
+    {
+     "p": "Golden Mesa's exceptions, recorded exactly. Whether and how each is cleared is for **Atty. Langford** and the title company."
+    },
+    {
+     "table": {
+      "head": [
+       "#",
+       "Exception",
+       "Details"
+      ],
+      "rows": [
+       [
+        "1",
+        "Taxes 2026-27",
+        "1st installment $4,812.40 PAID; 2nd $4,812.40 OPEN (delinquent after 04/10/2027)"
+       ],
+       [
+        "2",
+        "Public utility easement",
+        "Poles and wires, rear 5 feet; recorded 03/02/1951, Book 35612, Page 88"
+       ],
+       [
+        "3",
+        "Deed of trust",
+        "$310,000 to Harborline Bank, N.A.; recorded 08/22/2016, Instr. No. 20161004417"
+       ],
+       [
+        "4",
+        "Abstract of judgment",
+        "$14,250 against 'Victor M. Delgado', Pacific Crest Collections LLC; recorded 05/07/2019"
+       ],
+       [
+        "5",
+        "UCC fixture filing",
+        "BrightArc Solar Leasing LLC; rooftop solar system; recorded 09/12/2022"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "documents",
+   "label": "Key Documents & Evidence",
+   "heading": "Key Documents in the File",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Exhibit",
+       "What it is",
+       "Why it matters"
+      ],
+      "rows": [
+       [
+        "1",
+        "Intake notes, 12/01/2026",
+        "Contacts, sale, escrow, loan and occupancy; Rosa's two questions"
+       ],
+       [
+        "2",
+        "Atty. Langford's email, 12/01/2026",
+        "Document request list and standing instructions"
+       ],
+       [
+        "3-4",
+        "2004 grant deed; Rosa's statement",
+        "Vesting language; Victor's will, Elena's claim, photocopy death certificate"
+       ],
+       [
+        "5-6",
+        "Preliminary report; Rosa's 'taking with me' list",
+        "Five exceptions; items Rosa plans to remove"
+       ],
+       [
+        "7-8",
+        "Purchase agreement summary; escrow officer's email",
+        "Key terms; disclosures pending; back-unit question"
+       ],
+       [
+        "9-10",
+        "Closing email (01/04/2027); recording log",
+        "How the January 2027 closing and recording unfold"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Keep every document; nothing leaves the file except under the **firm's retention policy**."
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "label": "Quick Reference: Do's and Don'ts",
+   "heading": "Quick Reference: Do's and Don'ts",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Do",
+       "Don't"
+      ],
+      "rows": [
+       [
+        "Tell Rosa Atty. Langford will answer her legal questions, and log each question",
+        "Answer probate, quitclaim, will or ownership questions yourself"
+       ],
+       [
+        "Copy names, vesting and instrument numbers exactly as recorded",
+        "Rely on the client's memory of how title is held"
+       ],
+       [
+        "Flag every title exception and occupancy issue for Atty. Langford",
+        "Remove, dismiss or promise payment of any title item"
+       ],
+       [
+        "Refer the Brooks and their agent to their own agent or attorney",
+        "Advise the buyers; the firm represents Rosa only"
+       ],
+       [
+        "Gather facts: payment records, notices, certified copies",
+        "Tell family members or occupants what they must do"
+       ],
+       [
+        "Keep the communication log current with every call, email and recording",
+        "Discard documents on your own"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

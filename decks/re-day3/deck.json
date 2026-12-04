@@ -70,11 +70,6 @@
    125,
    130,
    "Common Issues & How to Prevent Them"
-  ],
-  [
-   131,
-   131,
-   "Wrap-up"
   ]
  ],
  "sources": [
@@ -597,10 +592,6 @@
   {
    "src": "re-day3",
    "n": 130
-  },
-  {
-   "src": "re-day3",
-   "n": 131
   }
  ],
  "titles": [
@@ -733,8 +724,7 @@
   "Common Drafting Issues (6-10)",
   "Contract Management Mistakes in Real Estate Practice",
   "Role of the Legal Assistant",
-  "Practical Tools",
-  "Thank You"
+  "Practical Tools"
  ],
  "handouts": {
   "re-day3": "/handouts/re-day3.pdf"

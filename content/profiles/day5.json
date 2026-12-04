@@ -1,0 +1,474 @@
+{
+ "day": 5,
+ "caseTitle": "Herrera — Purchase of 2318 Glenhaven Drive and Herrera v. Ashcombe",
+ "subtitle": "Post-Closing & Boundary / Easement Dispute · Buyer Representation · Los Angeles County Superior Court · File No. LREL-26-0412",
+ "posture": "Closed on paper, not in fact: a stalled reconveyance, a blocked driveway and a lawsuit on file.",
+ "emblem": "🚧",
+ "tabs": [
+  {
+   "id": "first",
+   "label": "Read This First",
+   "heading": "Your Client for Day 5",
+   "blocks": [
+    {
+     "p": "You are the real estate legal assistant / VA at **Langford Real Estate Law Group** in Los Angeles, working for **Atty. Rebecca Langford** (she/her). Your clients are **Daniel and Marisol Herrera**, who bought 2318 Glenhaven Drive in Eagle Rock on September 18, 2026. Today is **Thursday, December 3, 2026**."
+    },
+    {
+     "list": [
+      "Track 1: **finish the post-closing file** (recording tracker, certified copies, reconveyance, closing package).",
+      "Track 2: **support Herrera v. Ashcombe**, the neighbor dispute (deadlines, exhibit list, communications log, summary sheet).",
+      "**You never give the Herreras legal advice.** Every legal judgment goes to Atty. Langford.",
+      "Every deadline you calendar is for Atty. Langford to confirm."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snapshot",
+   "label": "Case Snapshot",
+   "heading": "The Herrera File at a Glance",
+   "blocks": [
+    {
+     "p": "A closed purchase with **one loose end**, now joined by **active litigation** against the next-door neighbor."
+    },
+    {
+     "kv": [
+      [
+       "Clients",
+       "Daniel and Marisol Herrera, buyers and now owners"
+      ],
+      [
+       "Property",
+       "2318 Glenhaven Drive, Los Angeles, CA 90041 (Eagle Rock), APN 5687-014-022"
+      ],
+      [
+       "Purchase",
+       "From Gerald Pratt for $1,285,000; $1,028,000 loan from Pacific Harbor Home Loans"
+      ],
+      [
+       "Closing",
+       "Escrow closed and deed and deed of trust recorded Friday, 09/18/2026"
+      ],
+      [
+       "Open post-closing item",
+       "Reconveyance of the seller's old loan has not recorded"
+      ],
+      [
+       "Dispute",
+       "Herrera v. Ashcombe, LASC Case No. 26STCV41877 (quiet title to the easement, declaratory relief, injunction)"
+      ],
+      [
+       "Opposing party",
+       "Vincent Ashcombe, 2322 Glenhaven Drive"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deadlines",
+   "label": "Non-Negotiables & Deadlines",
+   "heading": "Dates That Drive the File",
+   "blocks": [
+    {
+     "p": "Calendar every date for **Atty. Langford to confirm**. Court deadlines are counted under the Code of Civil Procedure and Rules of Court; the court is **closed Saturdays, Sundays and Friday, 01/01/2027 (New Year's Day)**."
+    },
+    {
+     "table": {
+      "head": [
+       "Trigger / Date",
+       "Item",
+       "Note"
+      ],
+      "rows": [
+       [
+        "Lis pendens recorded 12/02",
+        "Copy of the recorded notice to be filed with the court",
+        "Atty. Langford asked for this today, 12/03"
+       ],
+       [
+        "Thu 12/10/2026",
+        "Ashcombe's letter: 'remove the fence' or he will",
+        "Self-help threat; flag for Atty. Langford"
+       ],
+       [
+        "Personal service 12/02",
+        "Ashcombe's response to the complaint",
+        "Calculate; attorney confirms"
+       ],
+       [
+        "Complaint filed 11/30",
+        "Filing of proof of service of summons",
+        "Calculate; attorney confirms"
+       ],
+       [
+        "Payoff 09/18",
+        "Seller's loan reconveyance",
+        "Past the Civil Code 2941 timelines (per Atty. Langford)"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "complex",
+   "label": "Why This Case Is Complex",
+   "heading": "Two Files, One Client",
+   "blocks": [
+    {
+     "p": "The purchase file and the dispute overlap: the **easement, title policy and grant deed** from closing are now evidence."
+    },
+    {
+     "list": [
+      "The purchase file cannot close while the **seller's reconveyance** is unrecorded and certified copies are not in hand.",
+      "A former VA's **draft Closing Summary Sheet** says 'READY TO CLOSE FILE' and must be checked line by line.",
+      "The neighbor threatens self-help by **12/10** and has blocked the shared driveway with planters.",
+      "Both clients are asking legal questions (planters, title insurance, ownership, homestead, a supplemental tax bill).",
+      "A lawyer, **Priya Raman of Raman & Cole LLP**, called 12/03 saying she now represents Ashcombe.",
+      "The communications log has an 11/24 temp-VA entry Atty. Langford needs to see."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parties",
+   "label": "Parties & Counsel Directory",
+   "heading": "Who's Who on the Herrera File",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Role",
+       "Name",
+       "Contact / Notes"
+      ],
+      "rows": [
+       [
+        "Client",
+        "Daniel Herrera",
+        "(323) 555-0142"
+       ],
+       [
+        "Client",
+        "Marisol Herrera",
+        "marisol.herrera@example.com; (323) 555-0187"
+       ],
+       [
+        "Supervising attorney",
+        "Atty. Rebecca Langford (she/her)",
+        "Attorney of record; signed the lis pendens"
+       ],
+       [
+        "Defendant / neighbor",
+        "Vincent Ashcombe",
+        "2322 Glenhaven Drive (APN 5687-014-023)"
+       ],
+       [
+        "Opposing counsel (reported)",
+        "Priya Raman, Raman & Cole LLP",
+        "Called 12/03/2026, 10:10 a.m.; logged, no action yet"
+       ],
+       [
+        "Title / trustee",
+        "Golden Meridian Title (Order GMT-2609-3318); Crestline Trustee Services",
+        "Title handles recording; Crestline is trustee on the seller's old loan"
+       ],
+       [
+        "Others",
+        "Gerald Pratt (seller); Arroyo Land Surveying; Eastside Legal Couriers",
+        "Do not call the seller (Atty. Langford)"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "instructions",
+   "label": "Standing Case Instructions",
+   "heading": "Atty. Langford's Rules for This File",
+   "blocks": [
+    {
+     "p": "From Atty. Langford's emails and the firm's VA practices. They hold until she changes them."
+    },
+    {
+     "list": [
+      "**Don't call the seller.** Reconveyance follow-up runs through Golden Meridian Title.",
+      "You track and follow up; **what a rejection or late reconveyance means legally is her decision**.",
+      "She reviews the Closing Summary Sheet **before the purchase file is closed**.",
+      "Confirm facts from the file (dates, document numbers); route every legal question to her.",
+      "Do not contact the opposing party, and send documents outside the firm only as she directs.",
+      "Keep **client confidentiality** (Bus. & Prof. Code 6068(e)).",
+      "Log every call and email in the communications log, with date, time and who handled it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "facts",
+   "label": "Property & Title Facts",
+   "heading": "The Lot, the Fence and the Driveway",
+   "blocks": [
+    {
+     "p": "The dispute turns on **recorded documents and the survey**. Quote them exactly; never paraphrase them as conclusions."
+    },
+    {
+     "kv": [
+      [
+       "Property",
+       "2318 Glenhaven Drive, Los Angeles, CA 90041, APN 5687-014-022"
+      ],
+      [
+       "Neighbor's lot",
+       "2322 Glenhaven Drive, APN 5687-014-023 (Vincent Ashcombe)"
+      ],
+      [
+       "Easement",
+       "Reciprocal Driveway Easement recorded 03/02/1987, Doc. No. 87-1143320: non-exclusive ingress and egress over a 10-ft strip centered on the common boundary (prelim exception no. 7)"
+      ],
+      [
+       "Survey",
+       "Arroyo Land Surveying, 11/20/2026: fence encroaches 2.1 ft onto APN 5687-014-023 along 48 ft; planters within the 10-ft easement area"
+      ],
+      [
+       "Fence",
+       "Built by the seller around 2009"
+      ],
+      [
+       "Driveway",
+       "Three planters placed 11/14/2026; the Herreras cannot reach their garage"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "timeline",
+   "label": "Transaction Timeline",
+   "heading": "From Purchase to Lawsuit",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Date",
+       "Event"
+      ],
+      "rows": [
+       [
+        "08/10 & 08/12/2026",
+        "Purchase agreement signed; escrow opened (Sunbridge SB-26-07741)"
+       ],
+       [
+        "09/18/2026",
+        "Close of escrow; grant deed and deed of trust record; seller's loan paid off"
+       ],
+       [
+        "10/20 & 10/23",
+        "Reconveyance submitted; rejected (no notary seal), returned to Crestline"
+       ],
+       [
+        "11/09 – 11/16",
+        "Ashcombe letter; planters across driveway (11/14); Daniel's call (11/16)"
+       ],
+       [
+        "11/20 & 11/24",
+        "Arroyo boundary survey; Marisol's call (temp VA)"
+       ],
+       [
+        "11/30 – 12/02",
+        "Complaint filed; lis pendens mailed certified (12/01), recorded and Ashcombe personally served (12/02)"
+       ],
+       [
+        "12/03/2026",
+        "Proof of service received; Priya Raman calls; today"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "escrow",
+   "label": "Escrow, Title & Financing",
+   "heading": "The Closed Purchase",
+   "blocks": [
+    {
+     "p": "Escrow is closed, but the **post-closing file stays open** until Atty. Langford signs off."
+    },
+    {
+     "kv": [
+      [
+       "Escrow",
+       "Sunbridge Escrow, Inc., No. SB-26-07741; closed 09/18/2026"
+      ],
+      [
+       "Title",
+       "Golden Meridian Title Company, Order No. GMT-2609-3318"
+      ],
+      [
+       "Owner's policy",
+       "Policy GMT-OP-26-55120 (per the draft summary sheet)"
+      ],
+      [
+       "Financing",
+       "$1,028,000 from Pacific Harbor Home Loans; deed of trust Doc. No. 20260684513"
+      ],
+      [
+       "Grant deed",
+       "Pratt to Herrera, Doc. No. 20260684512, recorded 09/18/2026"
+      ],
+      [
+       "Copies",
+       "Title emailed copies stamped with document numbers on 09/22/2026; certified copies for the clients' binder still to be obtained"
+      ],
+      [
+       "Firm file no.",
+       "LREL-26-0412"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "liens",
+   "label": "Liens, Encumbrances & Money",
+   "heading": "What Sits on the Record",
+   "blocks": [
+    {
+     "p": "Report status with **document numbers and dates**; do not characterize what an item means for the Herreras' rights."
+    },
+    {
+     "table": {
+      "head": [
+       "Item",
+       "Detail",
+       "Status"
+      ],
+      "rows": [
+       [
+        "Seller's 2014 Westline Bank deed of trust",
+        "Doc. No. 20140822119; paid off through escrow 09/18/2026",
+        "Reconveyance rejected 10/23; not recorded"
+       ],
+       [
+        "Herreras' deed of trust",
+        "$1,028,000, Pacific Harbor Home Loans",
+        "Recorded 09/18/2026"
+       ],
+       [
+        "Reciprocal driveway easement",
+        "Doc. No. 87-1143320 (1987)",
+        "Exception no. 7 on the prelim"
+       ],
+       [
+        "Lis pendens",
+        "LA County Doc. No. 20260912204",
+        "Recorded 12/02/2026"
+       ],
+       [
+        "Fence encroachment",
+        "2.1 ft along 48 ft onto the neighbor's lot",
+        "Disputed; in litigation"
+       ],
+       [
+        "Supplemental property tax bill",
+        "Received by the Herreras (Marisol's 12/02 email)",
+        "Question routed to Atty. Langford"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "documents",
+   "label": "Key Documents & Evidence",
+   "heading": "What's in the File",
+   "blocks": [
+    {
+     "p": "Dispute folder: **/Boundary_Dispute_Herrera_2026/** with Surveys, Correspondence, Title Docs and Court Filings. Client emails are saved to **05 Communications & Notes**."
+    },
+    {
+     "table": {
+      "head": [
+       "Document",
+       "Notes"
+      ],
+      "rows": [
+       [
+        "Golden Meridian recording report",
+        "Recording status for all three closing documents"
+       ],
+       [
+        "Draft Closing Summary Sheet (former VA)",
+        "Unverified; check every line"
+       ],
+       [
+        "Purchase agreement, prelim and owner's policy",
+        "Collected for the dispute file"
+       ],
+       [
+        "Easement, grant deed and legal descriptions",
+        "Recorded documents"
+       ],
+       [
+        "Arroyo survey; planter photos (11/14)",
+        "Physical evidence"
+       ],
+       [
+        "Ashcombe letter (11/09) and all correspondence",
+        "Includes the 12/10 threat"
+       ],
+       [
+        "Complaint, lis pendens, proof of service",
+        "Court Filings; filing log kept current"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "label": "Quick Reference: Do's and Don'ts",
+   "heading": "Do's and Don'ts on the Herrera File",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Do",
+       "Don't"
+      ],
+      "rows": [
+       [
+        "Confirm recording dates and document numbers from the file",
+        "Tell a client what recording or the lawsuit means for his rights"
+       ],
+       [
+        "Log every call and email with date, time and handler",
+        "Predict the outcome of Herrera v. Ashcombe"
+       ],
+       [
+        "Flag urgent dates to Atty. Langford the day you see them",
+        "Contact Ashcombe or the seller yourself"
+       ],
+       [
+        "Chase the reconveyance through Golden Meridian",
+        "Mark the purchase file closed without her review"
+       ],
+       [
+        "Calculate court deadlines and send them for confirmation",
+        "Answer the planter or title-insurance question yourself"
+       ],
+       [
+        "Keep the dispute folder organized by category",
+        "Rely on a predecessor's draft without checking it"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

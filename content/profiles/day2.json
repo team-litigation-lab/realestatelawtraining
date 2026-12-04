@@ -1,0 +1,500 @@
+{
+ "day": 2,
+ "caseTitle": "Okonkwo — Purchase of 2218 Hollister Terrace, Eagle Rock",
+ "subtitle": "Residential Purchase · Buyer Representation · Los Angeles County · File No. LREL-26-1142",
+ "posture": "Due diligence against the clock: summary due December 4, contingency removal December 8.",
+ "emblem": "🔍",
+ "tabs": [
+  {
+   "id": "first",
+   "label": "Read This First",
+   "heading": "Your Clients for Day 2",
+   "blocks": [
+    {
+     "p": "You are the real estate legal assistant at **Langford Real Estate Law Group**. Today is **December 3, 2026**. Our clients are **Adaeze and Martin Okonkwo**, first-time buyers purchasing their principal residence at 2218 Hollister Terrace in Eagle Rock. **Atty. Rebecca Langford** (she/her) represents them and supervises your work."
+    },
+    {
+     "list": [
+      "Order, track and file the title and due diligence records",
+      "Review Schedule B, the chain of title, taxes, zoning, permits, hazards and HOA records",
+      "Flag issues and track every deadline",
+      "Prepare a **factual** summary memo for Atty. Langford, due **December 4**",
+      "**You never give legal advice** or say whether the title is acceptable"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snapshot",
+   "label": "Case Snapshot",
+   "heading": "The Okonkwo Matter at a Glance",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Clients",
+       "Adaeze and Martin Okonkwo (buyers)"
+      ],
+      [
+       "Property",
+       "2218 Hollister Terrace, Los Angeles, CA 90041 (Eagle Rock) · APN 5682-014-027"
+      ],
+      [
+       "Seller",
+       "Gerald T. Brandt, who says he is successor trustee of the Brandt Family Trust"
+      ],
+      [
+       "Price / loan",
+       "$1,385,000 · $1,108,000 from Harborline Home Loans"
+      ],
+      [
+       "Escrow",
+       "Golden Poppy Escrow, Inc. · No. GP-26-04418"
+      ],
+      [
+       "Title",
+       "Pacific Meridian Title Company · Order No. PMT-2611-08352"
+      ],
+      [
+       "Key dates",
+       "Contingency removal **12/08/2026** · close of escrow **01/08/2027**"
+      ]
+     ]
+    },
+    {
+     "p": "The home is a 1964 single-family house in the small **Hollister Terrace HOA**."
+    }
+   ]
+  },
+  {
+   "id": "deadlines",
+   "label": "Non-Negotiables & Deadlines",
+   "heading": "The Clock on This File",
+   "blocks": [
+    {
+     "p": "Atty. Langford must advise the Okonkwos **before** they remove contingencies, so your summary has to reach her first."
+    },
+    {
+     "table": {
+      "head": [
+       "Date",
+       "Item"
+      ],
+      "rows": [
+       [
+        "11/30/2026",
+        "HOA Civil Code 4525 documents expected (requested 11/20); **not received**"
+       ],
+       [
+        "12/04/2026",
+        "**Your summary due to Atty. Langford**"
+       ],
+       [
+        "12/08/2026",
+        "Buyers' investigation, title and HOA document contingency removal"
+       ],
+       [
+        "12/10/2026",
+        "1st installment of 2026-27 property taxes delinquent after this date"
+       ],
+       [
+        "12/21/2026",
+        "90 days after recording of the Rivera mechanics lien (Civ. Code 8460)"
+       ],
+       [
+        "01/08/2027",
+        "Scheduled close of escrow"
+       ],
+       [
+        "02/01/2027",
+        "First installment of the $3,600 HOA special assessment"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "complex",
+   "label": "Why This Case Is Complex",
+   "heading": "Why This Case Is Complex",
+   "blocks": [
+    {
+     "p": "The Okonkwos see an accepted offer and a vesting page that says 'Clear'. The file shows more, and every item below is for **Atty. Langford** to evaluate."
+    },
+    {
+     "list": [
+      "**A trust seller.** Title stands in Harold and Eleanor M. Brandt as trustees; Gerald says he is the successor trustee. The chain of title and title's requirements show what still must be proven.",
+      "**Money items on Schedule B**, including a bank loan, an HOA delinquency and a roofer's mechanics lien.",
+      "**A judgment against 'Gerald Brandt'** that title calls a name match only.",
+      "**Recorded easements** near where the clients plan a locked gate and a backyard studio.",
+      "**Permits.** The listing advertises a 'legal studio'; compare it with LADBS.",
+      "**Hazard zones, an HOA special assessment** and overdue HOA documents."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parties",
+   "label": "Parties & Counsel Directory",
+   "heading": "Parties & Counsel Directory",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Role",
+       "Name",
+       "Contact / Notes"
+      ],
+      "rows": [
+       [
+        "Clients (buyers)",
+        "Adaeze and Martin Okonkwo",
+        "Martin: m.okonkwo@example.com"
+       ],
+       [
+        "Supervising attorney",
+        "Atty. Rebecca Langford (she/her)",
+        "rlangford@example.com"
+       ],
+       [
+        "Seller",
+        "Gerald T. Brandt",
+        "Says he is successor trustee, Brandt Family Trust; not our client"
+       ],
+       [
+        "Escrow officer",
+        "Teresa Lam",
+        "Golden Poppy Escrow, Inc. · GP-26-04418"
+       ],
+       [
+        "Title officer",
+        "Dana Whitlock",
+        "Pacific Meridian Title · dwhitlock@example.com · (213) 555-0187"
+       ],
+       [
+        "HOA manager",
+        "Lorena Ruiz",
+        "Crestview Community Management · lruiz@example.com"
+       ],
+       [
+        "Buyers' lender",
+        "Harborline Home Loans",
+        "$1,108,000 loan"
+       ],
+       [
+        "Seller's agent",
+        "Not named in the file",
+        "HOA resale documents are ordered through the seller's agent"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "instructions",
+   "label": "Standing Case Instructions",
+   "heading": "Standing Instructions from Atty. Langford",
+   "blocks": [
+    {
+     "list": [
+      "**Log everything**: each request with the dates requested, expected and received, and every follow-up.",
+      "Order the prelim from Pacific Meridian with copies of all recorded exceptions, the tract map and the vesting deed.",
+      "Order the HOA resale documents through the seller's agent and **track them**.",
+      "Get the prelim and your summary to Atty. Langford **no later than December 4**.",
+      "Name files **ClientName_PropertyAddress_DocumentType_Date.pdf**.",
+      "Your memo states facts, sources, amounts and dates. **No legal conclusions** on marketability, lien validity or contingency removal.",
+      "You manage the paperwork; you do not contact creditors or reassure the clients about any title item."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "facts",
+   "label": "Property & Title Facts",
+   "heading": "The Property and How Title Is Held",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Address",
+       "2218 Hollister Terrace, Los Angeles, CA 90041 (Eagle Rock)"
+      ],
+      [
+       "APN",
+       "5682-014-027"
+      ],
+      [
+       "Legal description",
+       "Lot 27, Tract No. 14562; tract map MB 312/18-20"
+      ],
+      [
+       "Improvements",
+       "1964 dwelling and 2-car garage; listing says garage 'converted 2017'"
+      ],
+      [
+       "Vesting (prelim)",
+       "Harold Brandt and Eleanor M. Brandt, Trustees of the Brandt Family Trust dated April 2, 2009"
+      ],
+      [
+       "Zoning (ZIMAS)",
+       "R1-1 one-family residential · Hillside Area"
+      ],
+      [
+       "Title requirements",
+       "Listed at the foot of the chain of title (Exhibit 5)"
+      ]
+     ]
+    },
+    {
+     "p": "Martin plans a **locked driveway gate**, a **10x12 backyard studio** and a **6-foot front fence**. Compare every plan with the recorded easements and CC&Rs."
+    }
+   ]
+  },
+  {
+   "id": "timeline",
+   "label": "Transaction Timeline",
+   "heading": "How the Deal Has Moved So Far",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Date",
+       "Event"
+      ],
+      "rows": [
+       [
+        "11/18/2026",
+        "Offer of $1,385,000 accepted; escrow opens at Golden Poppy"
+       ],
+       [
+        "11/19/2026",
+        "Atty. Langford's instructions; prelim, tract map and vesting deed ordered"
+       ],
+       [
+        "11/20/2026",
+        "Prelim dated (7:30 a.m.); HOA documents and NHD report requested"
+       ],
+       [
+        "11/23/2026",
+        "LADBS permit history and 2026-27 tax bill pulled"
+       ],
+       [
+        "11/24-25/2026",
+        "Prelim package received (11/24); NHD report and title officer's notes (11/25)"
+       ],
+       [
+        "12/01/2026",
+        "Martin emails his plans and asks whether title is 'fine'"
+       ],
+       [
+        "12/02/2026",
+        "HOA manager: delinquency, special assessment, 4525 package pending the seller's fee"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Coming up: your summary on **December 4**, contingency removal on **December 8**, close of escrow on **January 8, 2027**."
+    }
+   ]
+  },
+  {
+   "id": "escrow",
+   "label": "Escrow, Title & Financing",
+   "heading": "Escrow, Title and Financing",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Escrow",
+       "Golden Poppy Escrow, Inc. · No. GP-26-04418 · officer Teresa Lam"
+      ],
+      [
+       "Title",
+       "Pacific Meridian Title · Order No. PMT-2611-08352 · officer Dana Whitlock"
+      ],
+      [
+       "Prelim",
+       "Dated November 20, 2026, 7:30 a.m.; received 11/24"
+      ],
+      [
+       "Buyers' loan",
+       "$1,108,000 from Harborline Home Loans"
+      ],
+      [
+       "Seller's loan of record",
+       "Summit Crest Bank, N.A. deed of trust (Schedule B item 6)"
+      ],
+      [
+       "Title officer's notes (11/25)",
+       "Escrow orders the Summit Crest payoff demand; a full reconveyance is required; items 7 and 8 paid, released or bonded; item 9 needs the seller's Statement of Information"
+      ]
+     ]
+    },
+    {
+     "p": "Copy escrow on title correspondence and keep both officers' notes in the title file."
+    }
+   ]
+  },
+  {
+   "id": "liens",
+   "label": "Liens, Encumbrances & Money",
+   "heading": "Schedule B at a Glance",
+   "blocks": [
+    {
+     "p": "Record each exception exactly. You **do not decide** whether any lien is valid."
+    },
+    {
+     "table": {
+      "head": [
+       "Item",
+       "Exception",
+       "Amount / Recording"
+      ],
+      "rows": [
+       [
+        "1-2",
+        "2026-27 taxes; supplemental taxes",
+        "$2,463.19 per installment, both OPEN; supplemental if any"
+       ],
+       [
+        "3",
+        "Pole line easement, rear 5 ft",
+        "Pacific Light and Power; 05/03/1948, Inst. 1948-1873"
+       ],
+       [
+        "4",
+        "CC&Rs and assessment lien",
+        "Hollister Terrace HOA; 06/09/1988, Inst. 88-912304"
+       ],
+       [
+        "5",
+        "Shared driveway easement, westerly 6 ft",
+        "Owners of Lot 26; 08/14/1972, Inst. 72-1148833"
+       ],
+       [
+        "6",
+        "Deed of trust, Summit Crest Bank",
+        "$410,000; 06/14/2013, Inst. 20130881275"
+       ],
+       [
+        "7",
+        "HOA notice of delinquent assessment",
+        "$2,140; 08/19/2026, Inst. 20260634512"
+       ],
+       [
+        "8",
+        "Mechanics lien, Rivera Roofing & Gutters",
+        "$18,750; 09/22/2026, Inst. 20260711046"
+       ],
+       [
+        "9",
+        "Abstract of judgment v. 'Gerald Brandt'",
+        "$11,420, Crestline Auto Finance; 02/09/2021, Inst. 20210218840"
+       ],
+       [
+        "10",
+        "Survey exception",
+        "Matters a correct ALTA/NSPS survey would disclose"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "documents",
+   "label": "Key Documents & Evidence",
+   "heading": "Key Documents in the File",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Exhibit",
+       "What it is",
+       "Why it matters"
+      ],
+      "rows": [
+       [
+        "1-2",
+        "Atty. Langford's 11/19 email; tracking log",
+        "What to order; what arrived and when; current file names"
+       ],
+       [
+        "3-4",
+        "Prelim Schedule B; title officer's email",
+        "Ten exceptions; title's conditions for items 6-9"
+       ],
+       [
+        "5-6",
+        "Chain of title; Martin's email",
+        "Recorded history from 1987; the clients' plans and question"
+       ],
+       [
+        "7-8",
+        "Tax bill; ZIMAS, LADBS and NHD notes",
+        "Tax status, zoning, permits and hazards"
+       ],
+       [
+        "9",
+        "HOA manager's email",
+        "Dues, delinquency, special assessment, 4525 package"
+       ],
+       [
+        "10-11",
+        "Colleague's draft memo; key dates",
+        "A first attempt to rework; the deadline list"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Still outstanding: the **HOA Civil Code 4525 package** (requested 11/20)."
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "label": "Quick Reference: Do's and Don'ts",
+   "heading": "Quick Reference: Do's and Don'ts",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Do",
+       "Don't"
+      ],
+      "rows": [
+       [
+        "Follow up on late items the same day and note it in the log",
+        "Let a missed delivery date pass without telling Atty. Langford"
+       ],
+       [
+        "Explain in general terms what a document is if the clients ask",
+        "Tell the clients the title is 'clear' or that they can remove contingencies"
+       ],
+       [
+        "Report amounts, instrument numbers, dates and sources",
+        "Call a lien invalid or a judgment 'not the seller's'"
+       ],
+       [
+        "Route payoff and Statement of Information requests through escrow and title",
+        "Contact creditors, lienholders or the HOA board yourself"
+       ],
+       [
+        "Report permit and hazard findings as facts, with the printouts",
+        "Declare work illegal or report anyone to the city"
+       ],
+       [
+        "Use the firm's file-naming convention",
+        "Leave files named 'prelim.pdf' or 'scan0042.pdf'"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

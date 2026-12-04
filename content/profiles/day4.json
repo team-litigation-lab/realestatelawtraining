@@ -1,0 +1,496 @@
+{
+ "day": 4,
+ "caseTitle": "Whitcombe — Sale of 4521 Hazeltine Avenue, Unit 12",
+ "subtitle": "Residential Condominium Sale · Seller Representation · Los Angeles County · File No. LREL-26-0517",
+ "posture": "Twelve days to close: one seller in London, an old credit line of record, and wires to guard.",
+ "emblem": "🏢",
+ "tabs": [
+  {
+   "id": "first",
+   "label": "Read This First",
+   "heading": "Your Client for Day 4",
+   "blocks": [
+    {
+     "p": "You are the real estate legal assistant at **Langford Real Estate Law Group** in Los Angeles, working for **Atty. Rebecca Langford** (she/her). The firm represents the sellers, **Eleanor and Tomas Whitcombe**, in the sale of their Sherman Oaks condominium. Today is **Thursday, December 3, 2026**, and close of escrow is **Tuesday, December 15, 2026**."
+    },
+    {
+     "list": [
+      "Your job: track open items, check the settlement figures, HOA statement and title report, prepare the signing appointments, watch the wires and keep the recording log.",
+      "**You never give legal or tax advice.** Every judgment call goes to Atty. Langford.",
+      "Nothing on the signing schedule is confirmed with anyone until Atty. Langford approves it.",
+      "Every figure you see this week is an estimate until escrow says otherwise."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snapshot",
+   "label": "Case Snapshot",
+   "heading": "The Whitcombe File at a Glance",
+   "blocks": [
+    {
+     "p": "A seller-side condominium sale in a homeowners association community, with **one seller living abroad** and two old loans of record."
+    },
+    {
+     "kv": [
+      [
+       "Clients (sellers)",
+       "Eleanor Whitcombe (U.S. citizen, lives in the unit) and Tomas Whitcombe (British citizen, in London since 2023), wife and husband"
+      ],
+      [
+       "Buyers",
+       "Lena Ortiz and Marcus Ortiz"
+      ],
+      [
+       "Property",
+       "4521 Hazeltine Avenue, Unit 12, Sherman Oaks, CA 91423 (City of Los Angeles), APN 2263-014-087"
+      ],
+      [
+       "Price / buyers' loan",
+       "$985,000 / $788,000 from Westgate Home Lending"
+      ],
+      [
+       "Escrow",
+       "Crescent Escrow Services, No. 26-4417-GB (officer Gloria Benavides)"
+      ],
+      [
+       "Title",
+       "Larkspur Title Company, Order No. HTC-2611-0729"
+      ],
+      [
+       "Close of escrow",
+       "Tuesday, December 15, 2026"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deadlines",
+   "label": "Non-Negotiables & Deadlines",
+   "heading": "Dates That Drive the File",
+   "blocks": [
+    {
+     "p": "The buyers must **receive the Closing Disclosure at least three business days before they sign the note**. Any change in how or when Westgate delivers the CD goes to **Atty. Langford the same day**."
+    },
+    {
+     "table": {
+      "head": [
+       "Date",
+       "Item",
+       "Status"
+      ],
+      "rows": [
+       [
+        "Fri 12/04",
+        "Buyers' loan contingency removal due",
+        "Per escrow status sheet of 12/02"
+       ],
+       [
+        "Tue 12/08",
+        "Westgate plans to email the buyers' CD",
+        "Planned; watch for changes"
+       ],
+       [
+        "Thu 12/10, 2:00 p.m.",
+        "Eleanor signs at the firm (notary Rafael Ibarra)",
+        "Draft; not approved"
+       ],
+       [
+        "Fri 12/11, 10:00 a.m.",
+        "Buyers sign loan documents at Crescent, Encino",
+        "Draft; not approved"
+       ],
+       [
+        "Tue 12/15",
+        "Close of escrow; proration date",
+        "Set"
+       ],
+       [
+        "Fri 12/18",
+        "Pacific Crest payoff good-through date",
+        "$61.07 per day after"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "complex",
+   "label": "Why This Case Is Complex",
+   "heading": "What Makes the Whitcombe Sale Tricky",
+   "blocks": [
+    {
+     "p": "The price and parties are simple. The **people, paperwork and timing** are not."
+    },
+    {
+     "list": [
+      "**Tomas is in London until mid-January.** His signing method is still TBD, and title must accept how he signs.",
+      "Tomas says he surrendered his U.S. green card in 2024, yet ticked the non-foreign box on the FIRPTA form. His status is a **legal and tax question for Atty. Langford**.",
+      "Addendum No. 1 (the $3,500 repair credit) is signed by the buyers and Eleanor, but **not by Tomas**.",
+      "An old **Silverline Credit Union** line of credit is still of record on the preliminary report.",
+      "The HOA statement shows a special assessment, an unpaid fine and pending litigation.",
+      "The CD, loan signing and closing sit only days apart."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parties",
+   "label": "Parties & Counsel Directory",
+   "heading": "Who's Who on the Whitcombe File",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Role",
+       "Name",
+       "Contact / Notes"
+      ],
+      "rows": [
+       [
+        "Client (seller)",
+        "Eleanor Whitcombe",
+        "eleanor.whitcombe@example.com; mobile (818) 555-0142 (verified at intake)"
+       ],
+       [
+        "Client (seller)",
+        "Tomas Whitcombe",
+        "tomas.whitcombe@example.com; +44 20 5550 0187 (London)"
+       ],
+       [
+        "Supervising attorney",
+        "Atty. Rebecca Langford (she/her)",
+        "Langford Real Estate Law Group; approves schedules, decides all judgment calls"
+       ],
+       [
+        "Escrow officer",
+        "Gloria Benavides, Crescent Escrow Services",
+        "gbenavides@crescentescrow.example.com; direct (818) 555-0170 (from the signed escrow instructions)"
+       ],
+       [
+        "Title",
+        "Larkspur Title Company",
+        "Order No. HTC-2611-0729; prelim, recording, policies"
+       ],
+       [
+        "Buyers / lender",
+        "Lena and Marcus Ortiz; Westgate Home Lending",
+        "Buyers' broker: Northpoint Homes. Listing broker: Ridgeview Realty"
+       ],
+       [
+        "HOA / notary",
+        "Hazeltine Court OA (Karen Liu, Summit Community Management); Rafael Ibarra",
+        "Ibarra: mobile notary, California commission"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "instructions",
+   "label": "Standing Case Instructions",
+   "heading": "Atty. Langford's Rules for This File",
+   "blocks": [
+    {
+     "p": "These come from Atty. Langford's emails and the file. They apply every day until she changes them."
+    },
+    {
+     "list": [
+      "**Do not confirm any appointment with the parties until Atty. Langford approves the schedule.**",
+      "Do not tell the clients the settlement statement is final.",
+      "Allocation questions under the purchase agreement are **hers to decide**; you report facts and dates.",
+      "No legal or tax advice to either seller. Anything about Tomas's FIRPTA status goes to Atty. Langford.",
+      "**Never change wire instructions on the strength of an email.** Verify only through contact details already in the file.",
+      "Title requires Statements of Information from both sellers, and its prior approval of any document signed under a power of attorney.",
+      "Log every document delivery and every recording."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "facts",
+   "label": "Property & Title Facts",
+   "heading": "The Unit and How Title Is Held",
+   "blocks": [
+    {
+     "p": "Names, the APN and the legal description must **match across every document** you touch: deed, deed of trust, title report and statement."
+    },
+    {
+     "kv": [
+      [
+       "Address",
+       "4521 Hazeltine Avenue, Unit 12, Sherman Oaks, CA 91423"
+      ],
+      [
+       "APN",
+       "2263-014-087"
+      ],
+      [
+       "Legal description",
+       "Unit 12 of Tract 33106 (see Exhibit A to the deed)"
+      ],
+      [
+       "Vesting",
+       "Eleanor Whitcombe and Tomas Whitcombe, wife and husband as community property with right of survivorship"
+      ],
+      [
+       "Community",
+       "Hazeltine Court, a homeowners association; CC&Rs recorded 04/02/1987, Instrument 87-512044"
+      ],
+      [
+       "Other exception",
+       "Easement for public utilities in favor of the City of Los Angeles"
+      ],
+      [
+       "Occupancy",
+       "Eleanor lives in the unit; Tomas has lived in London since 2023"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "timeline",
+   "label": "Transaction Timeline",
+   "heading": "How We Got Here",
+   "blocks": [
+    {
+     "p": "Past events from the file. Upcoming dates are on the **Non-Negotiables & Deadlines** tab."
+    },
+    {
+     "table": {
+      "head": [
+       "Date",
+       "Event"
+      ],
+      "rows": [
+       [
+        "10/21/2026",
+        "Purchase agreement accepted ($985,000; COE 12/15/2026)"
+       ],
+       [
+        "10/28/2026",
+        "Preliminary report dated (Order HTC-2611-0729)"
+       ],
+       [
+        "11/10/2026",
+        "Buyers' inspection contingency removed"
+       ],
+       [
+        "11/12 & 11/15",
+        "HOA documents (Civ. Code 4525) delivered; buyers approved"
+       ],
+       [
+        "11/20/2026",
+        "Appraisal at $990,000, contingency removed; HOA statement issued"
+       ],
+       [
+        "11/30 & 12/01",
+        "Silverline demand requested; Pacific Crest demand received"
+       ],
+       [
+        "12/02/2026",
+        "Escrow status sheet and seller's estimated statement; Atty. Langford asks for the closing timeline; Tomas emails about signing"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "escrow",
+   "label": "Escrow, Title & Financing",
+   "heading": "The Money Path and the Paper Path",
+   "blocks": [
+    {
+     "p": "Escrow follows the **signed** instructions only. Sale proceeds go only where the sellers' signed, verified instructions say."
+    },
+    {
+     "kv": [
+      [
+       "Escrow",
+       "Crescent Escrow Services, No. 26-4417-GB; buyers sign at the Encino office"
+      ],
+      [
+       "Title",
+       "Larkspur Title Company, Order HTC-2611-0729; recording requested by title"
+      ],
+      [
+       "Buyers' financing",
+       "$788,000 from Westgate Home Lending; Westgate prepares the buyers' Closing Disclosure"
+      ],
+      [
+       "Prorations",
+       "Taxes and HOA dues prorated as of COE on a 30-day month basis (purchase agreement)"
+      ],
+      [
+       "Transfer taxes",
+       "County $1,083.50; City of Los Angeles $4,432.50 (on full value)"
+      ],
+      [
+       "Seller's statement",
+       "Estimated statement prepared 12/02/2026; must be checked before Eleanor approves it"
+      ],
+      [
+       "Withholding",
+       "FIRPTA (C.A.R. Form AS) and FTB Form 593 forms pending from both sellers"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "liens",
+   "label": "Liens, Encumbrances & Money",
+   "heading": "What Sits Against the Unit",
+   "blocks": [
+    {
+     "p": "Who pays an item depends on the contract and **Atty. Langford's decision**, not on its due date or a client's say-so."
+    },
+    {
+     "table": {
+      "head": [
+       "Item",
+       "Amount",
+       "Status"
+      ],
+      "rows": [
+       [
+        "Exc. 7: Pacific Crest Bank deed of trust (rec. 05/22/2018, Instr. 20180511427; Loan 0081-552210)",
+        "Secures $425,000; payoff $415,263.73 to 12/18",
+        "Demand received 12/01; verify at (888) 555-0114"
+       ],
+       [
+        "Exc. 8: Silverline CU revolving line (rec. 03/14/2019, Instr. 20190218865)",
+        "Secures $75,000",
+        "Demand requested 11/30; not received"
+       ],
+       [
+        "Exc. 1: 2026-27 county taxes",
+        "$11,880 total",
+        "1st inst. $5,940 paid; 2nd due 02/01/2027"
+       ],
+       [
+        "HOA dues",
+        "$485/month",
+        "Current, paid through 12/31/2026"
+       ],
+       [
+        "HOA special assessment (roof)",
+        "$1,800",
+        "Approved 10/14/2026; due 01/01/2027"
+       ],
+       [
+        "HOA fine (patio enclosure)",
+        "$250",
+        "Unpaid"
+       ],
+       [
+        "HOA transfer / document fees",
+        "$250 / $100",
+        "Per HOA statement"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "documents",
+   "label": "Key Documents & Evidence",
+   "heading": "What's in the File",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Document",
+       "Date",
+       "Notes"
+      ],
+      "rows": [
+       [
+        "Purchase agreement (paras. 3, 10) and listing agreement",
+        "10/21/2026",
+        "Price, COE, broker compensation, proration method"
+       ],
+       [
+        "Addendum No. 1",
+        "—",
+        "$3,500 credit to buyers in lieu of repairs; Tomas has not signed"
+       ],
+       [
+        "Escrow status sheet and seller's estimated statement",
+        "12/02/2026",
+        "From Crescent; estimate only"
+       ],
+       [
+        "Pacific Crest Bank payoff demand",
+        "Received 12/01",
+        "Good through 12/18; wire only to page-2 account"
+       ],
+       [
+        "HOA statement (Civ. Code 4525/4528)",
+        "11/20/2026",
+        "Certified by Karen Liu, Community Manager"
+       ],
+       [
+        "Preliminary report",
+        "As of 10/28/2026",
+        "Exceptions 1, 5-8; title notes"
+       ],
+       [
+        "Draft signing schedule; draft grant deed; Tomas's email",
+        "12/02/2026",
+        "Drafts only; check every name and number"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "label": "Quick Reference: Do's and Don'ts",
+   "heading": "Do's and Don'ts on the Whitcombe File",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Do",
+       "Don't"
+      ],
+      "rows": [
+       [
+        "Check every name, APN and figure against the vesting, contracts and demands",
+        "Assume a draft from escrow or title is correct"
+       ],
+       [
+        "Send Atty. Langford facts with dates and document references",
+        "Decide who pays an assessment or how a contract applies"
+       ],
+       [
+        "Route Tomas's signing and FIRPTA questions to Atty. Langford",
+        "Tell a seller which box to tick or how to sign"
+       ],
+       [
+        "Verify any payment change by calling numbers already in the file",
+        "Act on wire instructions received by email"
+       ],
+       [
+        "Wait for Atty. Langford's approval before confirming appointments",
+        "Book or confirm a signing on your own"
+       ],
+       [
+        "Log every delivery, recording and open item",
+        "Tell the clients the net figure is final"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

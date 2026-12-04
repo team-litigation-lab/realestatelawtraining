@@ -48,7 +48,7 @@
   ],
   [
    101,
-   102,
+   101,
    "Wrap-up"
   ]
  ],
@@ -456,10 +456,6 @@
   {
    "src": "re-day5",
    "n": 101
-  },
-  {
-   "src": "re-day5",
-   "n": 102
   }
  ],
  "titles": [
@@ -563,8 +559,7 @@
   "VA Checklist",
   "VA Workflow for a Dispute (Steps 1-3)",
   "VA Workflow for a Dispute (Steps 4-6)",
-  "Key Takeaways",
-  "Thank You"
+  "Key Takeaways"
  ],
  "handouts": {
   "re-day5": "/handouts/re-day5.pdf"

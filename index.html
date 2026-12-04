@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=League+Spartan:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=League+Spartan:wght@700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Merriweather:wght@700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* The base tokens and building blocks are the CM course's (Case-Management-Training/index.html), so the two
    programs look the same; the classes keep their names there (.topbar, .card, .module-card, .page-hero). */
@@ -650,12 +650,17 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/cs-player.css?v=2026.11.27i">
 <link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
 <link rel="stylesheet" href="/css/re-bold.css?v=2026.12.03-flag">
-<link rel="stylesheet" href="/css/re-lab.css?v=2026.12.04a">   <!-- 🔠 big and bold: the LSH type standard -->
+<link rel="stylesheet" href="/css/re-lab.css?v=2026.12.04b">
+<link rel="stylesheet" href="/css/re-tools.css?v=2026.12.04c">
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04c">   <!-- LSH Nexus design standard: the presentation layer, last -->   <!-- 🔠 big and bold: the LSH type standard -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
 <script src="/js/re-practice.js?v=2026.12.03-lab"></script>
-<script src="/js/re-lab.js?v=2026.12.04a"></script>
+<script src="/js/re-lab.js?v=2026.12.04b"></script>
+<script src="/js/re-tools-data.js?v=2026.12.04c"></script>
+<script src="/js/re-tools.js?v=2026.12.04c"></script>
+<script src="/js/re-profile.js?v=2026.12.04c"></script>
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
@@ -889,6 +894,8 @@ function topbar(){
   const nav = [];
   if(state.isAdmin || state.traineeId){
     nav.push(`<button class="${state.view === "dashboard" ? "active" : ""}" onclick="goto('dashboard')">📚 Dashboard</button>`);
+    if(window.REProfile && window.RE_PROFILES) nav.push(`<button class="${state.view === "profile" ? "active" : ""}" onclick="goto('profile')">📁 Case Profile</button>`);
+    if(window.RETools) nav.push(`<button class="${state.view === "tools" ? "active" : ""}" onclick="goto('tools')">🧰 Tools</button>`);
     if(window.RELab && window.RE_LAB) nav.push(`<button class="${state.view === "lab" || state.view === "labtool" ? "active" : ""}" onclick="goto('lab')">🛠 Practice Lab</button>`);
     if(HAS_DESK()) nav.push(`<button class="${state.view === "desk" ? "active" : ""}" onclick="goto('desk')">🗂 Lien Desk</button>`);
     nav.push(state.isAdmin ? `<button class="${state.view === "scorecards" ? "active" : ""}" onclick="CSScore.openAdmin()">🏅 Scorecards</button>` : `<button class="${state.view === "scorecard" ? "active" : ""}" onclick="goto('scorecard')">🏅 Scorecard</button>`);
@@ -1011,7 +1018,7 @@ function statsBand(sc){
 function viewDashboard(){
   const sc = state.isAdmin ? null : CSScore.compute(state.trainee, state.progress);
   // the EA / PA Track's Day cards: the day kicker, the day's title in a pill, the icon, a navy START band, then ☰ Topics | 🧪 Practice
-  return dashBanner() + ktBanner() + `<div class="dash-layout"><div class="dash-main"><div class="module-grid day-grid" style="--days:${COURSE.days.length}">${COURSE.days.map((d) => {
+  return dashBanner() + (window.RETools ? RETools.bar() : ktBanner()) + `<div class="dash-layout"><div class="dash-main"><div class="module-grid day-grid" style="--days:${COURSE.days.length}">${COURSE.days.map((d) => {
     const st = state.isAdmin ? "new" : dayStatus(d), line = dayStatusLine(d, st, sc);
     const lab = d.modules.find((m) => m.kind === "practice" && !/knowledge check/i.test(m.title)) || d.modules.find((m) => m.kind === "files");
     return `<div class="module-card day-card mc-clean mc-open mc-${st}" id="day-${d.day}">
@@ -1487,11 +1494,15 @@ function render(){
   else if(state.view === "scorecards" && state.isAdmin) main = CSScore.adminView();
   else if(state.view === "scorecard" && !state.isAdmin) main = CSScore.view();
   else if(state.view === "lab" && window.RELab) main = RELab.list();
+  else if(state.view === "tools" && window.RETools) main = RETools.view();
+  else if(state.view === "profile" && window.REProfile) main = REProfile.view();
   else if(state.view === "labtool" && window.RELab) main = RELab.tool();
   else { state.view = "dashboard"; main = viewDashboard(); }
-  app.innerHTML = (state.view === "pendingApproval" ? "" : topbar()) + `<main class="${state.view === "lab" || state.view === "labtool" ? "main-lab main-" + state.view :state.view === "desk" ? "main-wide" : state.view === "player" || state.view === "day" ? "main-player" : state.view === "dashboard" ? "main-dash" : ""}">${main}</main>` + footer();
+  app.innerHTML = (state.view === "pendingApproval" ? "" : topbar()) + `<main class="${state.view === "tools" ? "main-tools" : state.view === "profile" ? "main-profile" : state.view === "lab" || state.view === "labtool" ? "main-lab main-" + state.view :state.view === "desk" ? "main-wide" : state.view === "player" || state.view === "day" ? "main-player" : state.view === "dashboard" ? "main-dash" : ""}">${main}</main>` + footer();
   fitDayIntro();
   if(window.RELab) RELab.after();
+  if(window.REProfile && state.view === "profile") REProfile.after();
+  if(window.RETools && state.view === "tools") RETools.after();
   if(window.CSPresenter) CSPresenter.refresh();
   if(document.querySelector(".ld-sheet")) LNDesk.after();   // the Lien Desk, or a Net Sheet embedded in a day's step
 }

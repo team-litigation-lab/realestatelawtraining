@@ -1,0 +1,66 @@
+/* ============================================================
+   LSH Nexus design standard: the presentation layer only (colors, type,
+   radii, the shell). No route, handler, key or link changes here.
+   Navy #1A2238 / #1E2742 · slate #253052 / #2B3654 · gold gradient
+   #E8B84B→#D49A2A · LSH burnt orange #D97724 · canvas #F4F6F9 under a
+   low-opacity flag watermark · Plus Jakarta Sans for UI and reading copy,
+   Merriweather for hero, Knowledge Check and dossier headings.
+   Loaded last, so it wins over lsh-eapa.css and re-bold.css.
+   ============================================================ */
+:root:root{
+  --navy:#1A2238 !important; --navy-deep:#1A2238 !important; --navy-soft:#253052 !important;
+  --orange:#D97724 !important; --orange-deep:#B45309 !important; --orange-soft:#FDE68A !important;
+  --gold:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%) !important; --gold-hover:linear-gradient(135deg,#F0C764 0%,#DCA437 100%) !important;
+  --gold-ink:#1A2238 !important; --btn-gold:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%) !important; --btn-gold-ink:#1A2238 !important;
+  --bg:#F4F6F9 !important; --paper:#FFFFFF !important; --ink:#1A2238 !important; --ink-soft:#334155 !important; --line:#E2E8F0 !important;
+  --g-navy:linear-gradient(135deg,#1A2238 0%,#1E2742 60%,#253052 100%) !important;
+  --font-ui:'Plus Jakarta Sans','Inter',system-ui,sans-serif !important;
+}
+html:root body{font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background-color:#F4F6F9;}
+/* the canvas: the flag as a ~14% watermark under a cool off-white veil */
+html:root body:not(#re-x):not(#re-y):not(#re-z)::before{opacity:.14 !important;filter:saturate(.55);}
+html:root body h1,html:root body h2,html:root body h3,html:root body h4{font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;}
+.mono,.step-count,.kt-url,.rl-meta,.mh-day{font-variant-numeric:tabular-nums;}
+
+/* the top bar: 56px navy, the monogram top-left, gold uppercase track title, the pill dock on the right */
+html:root body .topbar{background:#1A2238 !important;background-image:none !important;box-shadow:0 2px 14px rgba(26,34,56,.25) !important;}
+html:root body .topbar-inner{min-height:56px;}
+html:root body .brand-text b{color:#E8B84B !important;font-size:13px !important;letter-spacing:.08em !important;font-weight:800 !important;-webkit-text-fill-color:#E8B84B !important;background:none !important;}
+html:root body .brand-logo{height:36px !important;width:auto !important;}
+html:root body .topbar .nav{background:rgba(255,255,255,.06) !important;border-radius:10px !important;padding:4px !important;border:1px solid rgba(255,255,255,.12) !important;}
+html:root body .topbar .nav button,html:root body .topbar .nav a{border-radius:9999px !important;font-size:13px !important;font-weight:700 !important;color:#fff !important;}
+html:root body .topbar .nav button.active{background:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%) !important;color:#1A2238 !important;border-color:#E5A93B !important;}
+
+/* primary CTAs: the gold gradient */
+html:root body .btn-primary,html:root body .next-btn,html:root body .rl-actions .btn-primary{background:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%) !important;color:#1A2238 !important;border-color:#E5A93B !important;}
+html:root body .btn-navy,html:root body .rl-card .rl-open{background:#1A2238 !important;color:#fff !important;}
+
+/* the dashboard hero: navy with a warm amber glow on the right, Merriweather title */
+html:root body .dash-hero,html:root body .rl-hero{background:#1A2238 !important;background-image:radial-gradient(120% 160% at 100% 50%,rgba(232,184,75,.22),transparent 55%) !important;border-radius:14px !important;}
+html:root body .dash-hero h1,html:root body .rl-hero h1,html:root body .rl-top h1{font-family:'Merriweather',Georgia,serif !important;font-weight:700 !important;}
+
+/* cards: 12px radius, 1.5px slate border, a gold top line */
+html:root body .day-card{border-radius:12px !important;border:1.5px solid #E2E8F0 !important;box-shadow:0 4px 20px rgba(26,34,56,.06) !important;}
+html:root body .day-card .module-head{border-top:3px solid #E8B84B;}
+
+/* the lesson stage: Merriweather-free slide header with the 60×3 gold bar */
+html:root body .stage .stage-title{font-family:'Plus Jakarta Sans','Inter',sans-serif !important;font-weight:800 !important;color:#1A2238 !important;}
+html:root body .stage .stage-title::after{content:"";display:block;width:60px;height:3px;background:#E8B84B;margin:6px auto 0;border-radius:2px;}
+html:root body .stage-module:has(.px-box) .stage-title,html:root body .stage-module:has(.qa-list) .stage-title{font-family:'Merriweather',Georgia,serif !important;font-weight:700 !important;}
+
+/* the bottom dock: a light pill bar, gold Next */
+html:root body .player-bar{background:#F8FAFC !important;border:1px solid #E2E8F0 !important;border-radius:12px !important;}
+
+/* callouts */
+html:root body .kt-tip,html:root body .rl-note{background:#FFFBEB;border-color:#FDE68A;}
+
+/* Practice Lab tokens */
+.rl-top,.rl-head{background:#1A2238 !important;background-image:radial-gradient(120% 160% at 100% 50%,rgba(232,184,75,.18),transparent 55%) !important;}
+.rl-head.rl-orange{background:#253052 !important;}
+.rl-kick{border-color:#E8B84B !important;color:#E8B84B !important;}
+.rl-pill.on{background:#1A2238 !important;}
+.rl-pill.on span,.rl-on{background:#E8B84B !important;color:#1A2238 !important;}
+/* the monogram stays top-left on every view, the dashboard included */
+html:root body:not(#ea-hi):not(#nx-a):not(#nx-b).lsh-logo-in-hero .topbar .brand-mark{display:block !important;height:40px !important;}
+/* Merriweather: the dossier hero and section headings, the tools' and labs' titles */
+html:root body .cp-hero h1,html:root body .cp-card h2,html:root body .kt-top h1,html:root body .kt-code h3,html:root body .rl-top h1,html:root body .rl-hero h1{font-family:'Merriweather',Georgia,serif !important;font-weight:700 !important;}

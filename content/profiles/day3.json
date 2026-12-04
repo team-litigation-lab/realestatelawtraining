@@ -1,0 +1,471 @@
+{
+ "day": 3,
+ "caseTitle": "Okafor — Purchase of 1547 Hollyridge Terrace, Los Angeles",
+ "subtitle": "Residential Purchase & Lease Review · Buyer Representation · Los Angeles County · File No. LREL-26-1129",
+ "posture": "Escrow is waiting on Addendum No. 1, and the e-signature envelope is still incomplete.",
+ "emblem": "✍️",
+ "tabs": [
+  {
+   "id": "first",
+   "label": "Read This First",
+   "heading": "Your Clients for Day 3",
+   "blocks": [
+    {
+     "p": "You are the real estate legal assistant at **Langford Real Estate Law Group**. Today is **Thursday, December 3, 2026**. Our clients are **Daniel and Grace Okafor**, buyers of 1547 Hollyridge Terrace in Los Angeles, who also plan to rent out their condo from January 1, 2027. **Atty. Rebecca Langford** (she/her) supervises the file."
+    },
+    {
+     "list": [
+      "Keep the contract file accurate and complete",
+      "Track every contingency and closing deadline",
+      "Prepare Addendum No. 1 and route it for e-signature",
+      "Review the draft condo lease and flag issues",
+      "**Protect the clients' information** and never give legal advice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snapshot",
+   "label": "Case Snapshot",
+   "heading": "The Okafor Matter at a Glance",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Clients",
+       "Daniel Okafor and Grace N. Okafor (buyers)"
+      ],
+      [
+       "Property",
+       "1547 Hollyridge Terrace, Los Angeles, CA 90027 · APN 5589-014-022"
+      ],
+      [
+       "Seller",
+       "Marjorie A. Pell, Trustee of the Pell Family Trust"
+      ],
+      [
+       "Price / deposit / loan",
+       "$1,285,000 · $38,550 · $1,028,000 (Harborline Home Loans)"
+      ],
+      [
+       "Acceptance",
+       "**Friday, November 6, 2026** (C.A.R. RPA, subject to Seller Counter Offer No. 1)"
+      ],
+      [
+       "Escrow / title",
+       "Brightwater Escrow BW-26-11873 · Crestline Title CT-4471209"
+      ],
+      [
+       "Side matter",
+       "Lease of 880 S. Barrington Ave., Unit 304, from 01/01/2027"
+      ]
+     ]
+    },
+    {
+     "p": "The firm represents **the Okafors only**. The seller, her agent and the proposed tenant are on other sides."
+    }
+   ]
+  },
+  {
+   "id": "deadlines",
+   "label": "Non-Negotiables & Deadlines",
+   "heading": "Contract Deadlines and Where They Stand",
+   "blocks": [
+    {
+     "p": "Count exactly as the RPA says: **calendar days** after Acceptance unless stated as business days; a last day on a weekend or **legal holiday** moves to the next business day. **Wednesday, November 11, 2026 (Veterans Day)** is a legal holiday."
+    },
+    {
+     "table": {
+      "head": [
+       "RPA term",
+       "Time period",
+       "Status"
+      ],
+      "rows": [
+       [
+        "Initial deposit",
+        "3 business days",
+        "$38,550 received by wire 11/10"
+       ],
+       [
+        "Seller disclosures (TDS, SPQ, NHD)",
+        "7 Days",
+        "Delivered 11/12"
+       ],
+       [
+        "Investigation and appraisal",
+        "17 Days",
+        "Removal signed 11/20"
+       ],
+       [
+        "Loan contingency",
+        "25 Days",
+        "Open; Addendum No. 1 would extend it to **12/08/2026**"
+       ],
+       [
+        "Close of escrow",
+        "35 Days",
+        "Addendum No. 1 would extend it to **12/18/2026**"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "complex",
+   "label": "Why This Case Is Complex",
+   "heading": "Why This Case Is Complex",
+   "blocks": [
+    {
+     "p": "Three workstreams run at once, and a small error in any of them can cost the clients. The legal effect of any problem is **Atty. Langford's** call."
+    },
+    {
+     "list": [
+      "**A trust seller.** Title is vested in Marjorie A. Pell as trustee, and title requires a certification of trust; check her signing capacity on every document.",
+      "**The contract file check.** The signed RPA must match the prelim on parties, property identifiers and attached counter offers.",
+      "**Tight deadlines.** Business days, calendar days and a mid-November holiday all affect the count.",
+      "**Addendum No. 1** went through three versions in one day, with three signers and escrow waiting.",
+      "**A second property.** An out-of-state lease template for the condo, and a tenant's agent asking about the clients' finances."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parties",
+   "label": "Parties & Counsel Directory",
+   "heading": "Parties & Counsel Directory",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Role",
+       "Name",
+       "Contact / Notes"
+      ],
+      "rows": [
+       [
+        "Clients (buyers)",
+        "Daniel and Grace N. Okafor",
+        "daniel.okafor@example.com · grace.okafor@example.com"
+       ],
+       [
+        "Supervising attorney",
+        "Atty. Rebecca Langford (she/her)",
+        "Approves drafts; answers every legal question"
+       ],
+       [
+        "Seller",
+        "Marjorie A. Pell, Trustee",
+        "Signs as trustee; not our client"
+       ],
+       [
+        "Agents",
+        "Tessa Whitcomb (seller) · Luis Navarro (buyers)",
+        "Arroyo Crest Realty · Sunfield Homes Realty"
+       ],
+       [
+        "Escrow officer",
+        "Dana Kim",
+        "Brightwater Escrow, Inc. · BW-26-11873"
+       ],
+       [
+        "Title / lender",
+        "Crestline Title Company · Harborline Home Loans",
+        "Order CT-4471209 · $1,028,000 loan"
+       ],
+       [
+        "Lease side",
+        "Marcus Bell (proposed tenant) · Renee Cho (his agent)",
+        "Westside Leasing Group; not our clients"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "instructions",
+   "label": "Standing Case Instructions",
+   "heading": "Standing Instructions from Atty. Langford",
+   "blocks": [
+    {
+     "list": [
+      "**Do not contact the seller's side about corrections** until Atty. Langford has reviewed your list of discrepancies.",
+      "Ask escrow for the certification of trust **only when she directs**.",
+      "Draft Addendum No. 1 from the firm's template (counterparts and e-signature clause included). **Nothing else changes**, and the **seller signs as trustee**.",
+      "Only the **attorney-approved version** goes out for signature; record every version in the version log.",
+      "Send the fully signed addendum to escrow as soon as it is complete.",
+      "On the lease, send her a list of provisions to look at. **Do not mark up the legal terms yourself.**",
+      "Report delays and problems at once; **never predict an outcome** for the clients."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "facts",
+   "label": "Property & Title Facts",
+   "heading": "The Property, the Title and the Condo",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Purchase property",
+       "1547 Hollyridge Terrace, Los Angeles, CA 90027 · single-family home"
+      ],
+      [
+       "APN (prelim)",
+       "5589-014-022"
+      ],
+      [
+       "Legal description",
+       "Lot 22 of Tract No. 8712, Book 112, Pages 41 to 43 of Maps"
+      ],
+      [
+       "Vesting (prelim 11/13/2026)",
+       "Marjorie A. Pell, Trustee of the Pell Family Trust dated March 14, 2009"
+      ],
+      [
+       "Title requirement 4",
+       "Certification of Trust (Prob. Code 18100.5) executed by the trustee"
+      ],
+      [
+       "Condo",
+       "880 S. Barrington Ave., Unit 304, Los Angeles, CA 90049, owned by Daniel and Grace in their own names"
+      ],
+      [
+       "Proposed lease",
+       "Marcus Bell · 12 months from 01/01/2027 · $3,400 a month"
+      ]
+     ]
+    },
+    {
+     "p": "After closing, the condo will be one of **two properties** the Okafors own."
+    }
+   ]
+  },
+  {
+   "id": "timeline",
+   "label": "Transaction Timeline",
+   "heading": "How the Deal Has Moved So Far",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Date",
+       "Event"
+      ],
+      "rows": [
+       [
+        "11/06/2026",
+        "Offer accepted (Friday)"
+       ],
+       [
+        "11/09/2026",
+        "Contract summary sheet prepared"
+       ],
+       [
+        "11/10-12/2026",
+        "Deposit received by wire (11/10); seller disclosures delivered (11/12)"
+       ],
+       [
+        "11/13-16/2026",
+        "Crestline prelim dated (11/13); Atty. Langford asks for the RPA-prelim comparison (11/16)"
+       ],
+       [
+        "11/20/2026",
+        "Investigation and appraisal contingency removal signed"
+       ],
+       [
+        "11/30/2026",
+        "Seller agrees to extension and $6,500 roof credit; Addendum No. 1 drafted; envelope sent 5:02 p.m."
+       ],
+       [
+        "12/01-03/2026",
+        "Seller signs (12/01); escrow and Daniel follow up (12/02); envelope still incomplete (12/03)"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Coming up: loan documents ready for signing **next week**; the condo lease would start **January 1, 2027**."
+    }
+   ]
+  },
+  {
+   "id": "escrow",
+   "label": "Escrow, Title & Financing",
+   "heading": "Escrow, Title and Financing",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Escrow",
+       "Brightwater Escrow, Inc. · No. BW-26-11873 · officer Dana Kim"
+      ],
+      [
+       "Title",
+       "Crestline Title Company · Order No. CT-4471209 · prelim dated 11/13/2026"
+      ],
+      [
+       "Deposit",
+       "$38,550 (3%), received by wire 11/10/2026"
+      ],
+      [
+       "Loan",
+       "$1,028,000 (80%), Harborline Home Loans; appraisal review delayed"
+      ],
+      [
+       "Loan contingency",
+       "Open (per escrow, 11/23)"
+      ],
+      [
+       "Loan documents",
+       "Including the deed of trust; ready for the buyers to sign next week (per escrow)"
+      ]
+     ]
+    },
+    {
+     "p": "Escrow wants Addendum No. 1 **as soon as it is fully signed**. How and where the loan documents are signed is arranged through escrow under **Atty. Langford's** direction."
+    }
+   ]
+  },
+  {
+   "id": "liens",
+   "label": "Liens, Encumbrances & Money",
+   "heading": "The Money in This File",
+   "blocks": [
+    {
+     "p": "The prelim excerpt in the file covers vesting and the trust requirement. Track every money term exactly as the documents state it."
+    },
+    {
+     "table": {
+      "head": [
+       "Item",
+       "Amount",
+       "Source"
+      ],
+      "rows": [
+       [
+        "Purchase price",
+        "$1,285,000",
+        "RPA"
+       ],
+       [
+        "Initial deposit",
+        "$38,550 (3%)",
+        "RPA; escrow receipt 11/10"
+       ],
+       [
+        "New loan",
+        "$1,028,000 (80%)",
+        "RPA; Harborline Home Loans"
+       ],
+       [
+        "Roof repair credit to buyers at closing",
+        "$6,500",
+        "Atty. Langford's 11/30 email (instead of seller repairs)"
+       ],
+       [
+        "Condo rent",
+        "$3,400 a month, due on the 1st",
+        "Draft lease, section 3"
+       ],
+       [
+        "Condo security deposit",
+        "$6,800",
+        "Draft lease, section 4"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "documents",
+   "label": "Key Documents & Evidence",
+   "heading": "Key Documents in the File",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Document",
+       "Notes"
+      ],
+      "rows": [
+       [
+        "RPA (10 pp.), Agency Disclosure, Buyer Representation Agreement",
+        "Signed contract package"
+       ],
+       [
+        "Seller Counter Offer No. 1",
+        "Referenced on RPA p. 1; see the contract summary sheet"
+       ],
+       [
+        "Crestline preliminary report",
+        "Order CT-4471209, dated 11/13/2026"
+       ],
+       [
+        "Addendum No. 1 drafts and version log",
+        "Okafor_RPA_Add01 v1 to v3, all dated 11/30/2026"
+       ],
+       [
+        "E-signature envelope status report",
+        "12/03/2026, 8:30 a.m.; status SENT (incomplete)"
+       ],
+       [
+        "Draft Barrington lease",
+        "From an out-of-state template a friend supplied"
+       ],
+       [
+        "Certificate of completion and execution log",
+        "To be checked once the addendum is fully signed"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dos",
+   "label": "Quick Reference: Do's and Don'ts",
+   "heading": "Quick Reference: Do's and Don'ts",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Do",
+       "Don't"
+      ],
+      "rows": [
+       [
+        "Compare each signed document with the prelim and list discrepancies for Atty. Langford",
+        "Correct a signed contract yourself"
+       ],
+       [
+        "Check signer names, emails, document version and routing order before sending",
+        "Let anyone sign for another party without written authority"
+       ],
+       [
+        "Report a passed or at-risk deadline to Atty. Langford at once",
+        "Tell the clients whether they are 'still protected'"
+       ],
+       [
+        "Keep Social Security and bank numbers out of shared trackers",
+        "Share the clients' loan or price details with the tenant's side"
+       ],
+       [
+        "Flag lease provisions for attorney review",
+        "Rewrite the lease's legal terms"
+       ],
+       [
+        "Notify escrow, the lender and both agents once the addendum is fully executed",
+        "Tell escrow a document is signed before every signer has signed"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

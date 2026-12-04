@@ -1688,18 +1688,6 @@ window.CS_DECKS = {
     "from": "Real Estate Law Training · Day 1, slide 126",
     "handout": "/handouts/re-day1.pdf",
     "notes": "VA's Role in Client Intake: Key takeaway for VAs: the intake process is where organization and attention to detail make the biggest impact. VAs act as the first point of structure - setting up the file correctly, ensuring complete documentation, and keeping everyone on the same page."
-   },
-   {
-    "n": 127,
-    "img": "/decks/re-day1/127.webp",
-    "title": "Thank You!",
-    "section": "Wrap-up",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help logo over a dusk photo of a suburban house."
-    ],
-    "from": "Real Estate Law Training · Day 1, slide 127",
-    "handout": "/handouts/re-day1.pdf",
-    "notes": "Wrap-up: Closing slide: 'Thank You!' with the Legal Support Help logo over a dusk photo of a suburban house."
    }
   ]
  },
@@ -3073,18 +3061,6 @@ window.CS_DECKS = {
     "from": "Real Estate Law Training · Day 2, slide 100",
     "handout": "/handouts/re-day2.pdf",
     "notes": "Key takeaways: creating clear property summaries allows attorneys to focus on legal analysis rather than administrative sorting. A structured and reliable property research process reduces risks and improves transaction efficiency."
-   },
-   {
-    "n": 101,
-    "img": "/decks/re-day2/101.webp",
-    "title": "Thank You",
-    "section": "Wrap-up",
-    "text": [
-     "Closing slide: 'Thank You' with the Legal Support Help logo over a dim photo of a suburban house."
-    ],
-    "from": "Real Estate Law Training · Day 2, slide 101",
-    "handout": "/handouts/re-day2.pdf",
-    "notes": "Wrap-up: Closing slide: 'Thank You' with the Legal Support Help logo over a dim photo of a suburban house."
    }
   ]
  },
@@ -4802,18 +4778,6 @@ window.CS_DECKS = {
     "from": "Real Estate Law Training · Day 3, slide 130",
     "handout": "/handouts/re-day3.pdf",
     "notes": "Common Issues & How to Prevent Them: Practical tools. Recommended trackers and templates: 1. Contract Review Checklist - verify completeness and accuracy before attorney review. 2. Key Dates Tracker - monitor inspection, financing, and closing deadlines. 3. Exhibit Index Sheet - confirm all exhibits and addenda are attached. 4. Contract Version Log - record all edits and revisions. 5. Post-Closing Compliance Tracker - ensure final documents are properly recorded and filed."
-   },
-   {
-    "n": 131,
-    "img": "/decks/re-day3/131.webp",
-    "title": "Thank You",
-    "section": "Wrap-up",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help logo over a photo of a suburban house."
-    ],
-    "from": "Real Estate Law Training · Day 3, slide 131",
-    "handout": "/handouts/re-day3.pdf",
-    "notes": "Wrap-up: Closing slide: 'Thank You!' with the Legal Support Help logo over a photo of a suburban house."
    }
   ]
  },
@@ -6731,18 +6695,6 @@ window.CS_DECKS = {
     "from": "Real Estate Law Training · Day 4, slide 145",
     "handout": "/handouts/re-day4.pdf",
     "notes": "Post-Closing Filing & Recording: VA Best Practices: Maintain a Recording Log tracking: date of submission; method (eRecording / Mail / Drop-off); fees paid; confirmation number; recorded document reference. Keep a checklist to ensure nothing is missed before filing. Confirm that the original recorded documents are returned to the proper party (attorney, title company, or lender)."
-   },
-   {
-    "n": 146,
-    "img": "/decks/re-day4/146.webp",
-    "title": "Thank You",
-    "section": "Wrap-up",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help (LSH) logo over a photo of a suburban home."
-    ],
-    "from": "Real Estate Law Training · Day 4, slide 146",
-    "handout": "/handouts/re-day4.pdf",
-    "notes": "Wrap-up: Closing slide: 'Thank You!' with the Legal Support Help (LSH) logo over a photo of a suburban home."
    }
   ]
  },
@@ -8112,18 +8064,6 @@ window.CS_DECKS = {
     "from": "Real Estate Law Training · Day 5, slide 101",
     "handout": "/handouts/re-day5.pdf",
     "notes": "Wrap-up: Key Takeaways: VAs support dispute resolution by being organized, proactive, and detail-oriented. Your role is administrative, tracking, and preparatory, never legal advisory. Consistent file management, trackers, and communication logs can streamline dispute handling and prevent costly delays. Mastering dispute management enhances your value as a Real Estate Legal VA."
-   },
-   {
-    "n": 102,
-    "img": "/decks/re-day5/102.webp",
-    "title": "Thank You",
-    "section": "Wrap-up",
-    "text": [
-     "Closing slide: 'Thank You' with the Legal Support Help logo over the house photo."
-    ],
-    "from": "Real Estate Law Training · Day 5, slide 102",
-    "handout": "/handouts/re-day5.pdf",
-    "notes": "Wrap-up: Closing slide: 'Thank You' with the Legal Support Help logo over the house photo."
    }
   ]
  }

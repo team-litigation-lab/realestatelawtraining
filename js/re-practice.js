@@ -3758,7 +3758,7 @@ window.RE_LAB = {
      {
       "label": "Exhibit 1 - Seller's estimated settlement statement",
       "kind": "doc",
-      "content": "CRESCENT ESCROW SERVICES, INC. - SELLER'S ESTIMATED STATEMENT\nEscrow No. 26-4417-GB   Proration date: 12/15/2026   Prepared 12/02/2026\n\nCREDITS TO SELLER\nSales price ............................................ $985,000.00\nCounty taxes 12/16-12/31 (1st inst. 2026-27 paid) ......... $528.00\nHOA dues 12/16-12/31 (December paid) .................... $258.67\nTOTAL CREDITS .......................................... $985,786.67\n\nDEBITS TO SELLER\nRepair credit to buyers (Addendum No. 1) ............... $3,500.00\nPayoff - Pacific Crest Bank (to 12/18) ............... $415,263.73\nPayoff - Silverline Credit Union ..... DEMAND PENDING        $0.00\nCommission - Ridgeview Realty (2.5%) .................. $24,625.00\nCommission - Northpoint Homes (3.0%) .................. $29,550.00\nCounty documentary transfer tax ........................ $1,083.50\nCity of Los Angeles transfer tax ....................... $4,432.50\nOwner's title policy (Harborline) ...................... $2,280.00\nEscrow fee (seller 1/2) ................................ $1,450.00\nHOA transfer and document fees ........................... $350.00\nNatural hazard disclosure report .......................... $99.00\nFTB Form 593 withholding ........ exemption forms pending   $0.00\nTOTAL DEBITS ........................................... $482,633.73\n\nESTIMATED NET TO SELLER ................................ $503,152.94"
+      "content": "CRESCENT ESCROW SERVICES, INC. - SELLER'S ESTIMATED STATEMENT\nEscrow No. 26-4417-GB   Proration date: 12/15/2026   Prepared 12/02/2026\n\nCREDITS TO SELLER\nSales price ............................................ $985,000.00\nCounty taxes 12/16-12/31 (1st inst. 2026-27 paid) ......... $528.00\nHOA dues 12/16-12/31 (December paid) .................... $258.67\nTOTAL CREDITS .......................................... $985,786.67\n\nDEBITS TO SELLER\nRepair credit to buyers (Addendum No. 1) ............... $3,500.00\nPayoff - Pacific Crest Bank (to 12/18) ............... $415,263.73\nPayoff - Silverline Credit Union ..... DEMAND PENDING        $0.00\nCommission - Ridgeview Realty (2.5%) .................. $24,625.00\nCommission - Northpoint Homes (3.0%) .................. $29,550.00\nCounty documentary transfer tax ........................ $1,083.50\nCity of Los Angeles transfer tax ....................... $4,432.50\nOwner's title policy (Larkspur) ...................... $2,280.00\nEscrow fee (seller 1/2) ................................ $1,450.00\nHOA transfer and document fees ........................... $350.00\nNatural hazard disclosure report .......................... $99.00\nFTB Form 593 withholding ........ exemption forms pending   $0.00\nTOTAL DEBITS ........................................... $482,633.73\n\nESTIMATED NET TO SELLER ................................ $503,152.94"
      },
      {
       "label": "Exhibit 2 - Contract excerpts",
@@ -3834,7 +3834,7 @@ window.RE_LAB = {
     "id": "d4a3",
     "title": "HOA Statement, Tax Proration and the Preliminary Report",
     "minutes": 10,
-    "brief": "The HOA's statement and Harborline's preliminary report are in. Atty. Langford asked for a short summary of anything that affects the closing figures or title. Read both, then answer. Allocation questions under the purchase agreement are hers to decide.",
+    "brief": "The HOA's statement and Larkspur's preliminary report are in. Atty. Langford asked for a short summary of anything that affects the closing figures or title. Read both, then answer. Allocation questions under the purchase agreement are hers to decide.",
     "slides": [
      74,
      77,
@@ -3852,7 +3852,7 @@ window.RE_LAB = {
      {
       "label": "Exhibit 2 - Preliminary report excerpt (Larkspur Title)",
       "kind": "doc",
-      "content": "HARBORLINE TITLE COMPANY - PRELIMINARY REPORT\nOrder No. HTC-2611-0729   Dated as of 10/28/2026, 7:30 a.m.\nVested in: Eleanor Whitcombe and Tomas Whitcombe, wife and husband as community property with right of survivorship\n\nExceptions:\n1. General and special county taxes, fiscal year 2026-2027: total $11,880.00\n   1st installment $5,940.00 PAID; 2nd installment $5,940.00 OPEN (due 02/01/2027)\n5. Covenants, conditions and restrictions recorded 04/02/1987, Instrument 87-512044\n6. Easement for public utilities in favor of the City of Los Angeles\n7. Deed of Trust to secure $425,000; Trustor: Eleanor Whitcombe and Tomas Whitcombe; Beneficiary: Pacific Crest Bank; recorded 05/22/2018, Instrument 20180511427\n8. Deed of Trust (revolving line of credit) to secure $75,000; Beneficiary: Silverline Credit Union; recorded 03/14/2019, Instrument 20190218865\nNotes: The Company requires Statements of Information from both sellers. Any document signed under a power of attorney requires the Company's prior approval."
+      "content": "LARKSPUR TITLE COMPANY - PRELIMINARY REPORT\nOrder No. HTC-2611-0729   Dated as of 10/28/2026, 7:30 a.m.\nVested in: Eleanor Whitcombe and Tomas Whitcombe, wife and husband as community property with right of survivorship\n\nExceptions:\n1. General and special county taxes, fiscal year 2026-2027: total $11,880.00\n   1st installment $5,940.00 PAID; 2nd installment $5,940.00 OPEN (due 02/01/2027)\n5. Covenants, conditions and restrictions recorded 04/02/1987, Instrument 87-512044\n6. Easement for public utilities in favor of the City of Los Angeles\n7. Deed of Trust to secure $425,000; Trustor: Eleanor Whitcombe and Tomas Whitcombe; Beneficiary: Pacific Crest Bank; recorded 05/22/2018, Instrument 20180511427\n8. Deed of Trust (revolving line of credit) to secure $75,000; Beneficiary: Silverline Credit Union; recorded 03/14/2019, Instrument 20190218865\nNotes: The Company requires Statements of Information from both sellers. Any document signed under a power of attorney requires the Company's prior approval."
      }
     ],
     "tasks": [
@@ -3953,7 +3953,7 @@ window.RE_LAB = {
       "explanation": "California notaries cannot yet perform remote online notarization; the SB 696 system is not operative. A deed must be acknowledged to be recorded, and the title company must accept the signing method. The VA collects the options for the attorney and title. No one may sign for Tomas without an approved power of attorney.",
       "options": [
        "Book Rafael Ibarra for a video session, since remote signing is common now",
-       "Tell Tomas you will check with Atty. Langford; send her the options to put to Harborline (a U.S. embassy or consulate officer, a UK notary with an apostille, or a remote notary commissioned in a state that allows it), and wait for title's approval",
+       "Tell Tomas you will check with Atty. Langford; send her the options to put to Larkspur (a U.S. embassy or consulate officer, a UK notary with an apostille, or a remote notary commissioned in a state that allows it), and wait for title's approval",
        "Have Eleanor sign Tomas's name, since they are married",
        "Have Tomas sign, scan and email the deed without a notary"
       ],
@@ -3979,7 +3979,7 @@ window.RE_LAB = {
        "Correct 'THOMAS' to 'TOMAS' so the grantor names match the vesting",
        "Arrange two witnesses to sign the deed",
        "Remind the notary that the deed needs a California acknowledgment and each signer's thumbprint in the notary journal",
-       "Get Harborline's approval of how Tomas will sign before Eleanor's 12/10 appointment",
+       "Get Larkspur's approval of how Tomas will sign before Eleanor's 12/10 appointment",
        "Ask each seller to bring current government-issued photo ID",
        "Change the transfer tax to the county amount only, because city tax is not shown on deeds"
       ],
@@ -4008,7 +4008,7 @@ window.RE_LAB = {
     "id": "d4a5",
     "title": "Wire-Fraud Check, Disbursement and the Recording Log",
     "minutes": 10,
-    "brief": "It is closing week. On Monday afternoon, December 14, an email arrives about the sellers' proceeds. On December 15 Harborline sends its recording log. Check both and decide on the next steps. Never change wire instructions on the strength of an email.",
+    "brief": "It is closing week. On Monday afternoon, December 14, an email arrives about the sellers' proceeds. On December 15 Larkspur sends its recording log. Check both and decide on the next steps. Never change wire instructions on the strength of an email.",
     "slides": [
      10,
      134,
@@ -4073,7 +4073,7 @@ window.RE_LAB = {
       "explanation": "All required funds must be in escrow before recording. The grant deed records before the deed of trust so the lender's lien attaches after the buyers take title. Escrow disburses once recording is confirmed, checked against the final statement, and the VA keeps the log and delivers the documents.",
       "items": [
        "Escrow confirms the buyers' cash to close and Westgate's loan funds are on deposit",
-       "Harborline records the grant deed and then the buyers' deed of trust",
+       "Larkspur records the grant deed and then the buyers' deed of trust",
        "The recorder's document numbers are confirmed to escrow",
        "Escrow pays the payoffs, commissions, transfer taxes and fees and wires the proceeds per the verified 12/10 instructions",
        "You update the recording log and send recorded copies to the clients and Atty. Langford"
@@ -4084,7 +4084,7 @@ window.RE_LAB = {
       "prompt": "In the recording log, the buyers' deed of trust shows APN 2263-014-078, but the property's APN is 2263-014-087. What do you do?",
       "explanation": "Parcel numbers and legal descriptions must match across the deed, deed of trust and title report. A recorded document cannot be edited by hand, and whether a correction or re-recording is needed is a decision for title and the attorney, so the VA reports it promptly with the details from the log.",
       "options": [
-       "Report it to Atty. Langford and Harborline right away, with the document number, so title can decide whether a correction is needed",
+       "Report it to Atty. Langford and Larkspur right away, with the document number, so title can decide whether a correction is needed",
        "Nothing; the APN does not matter once a document records",
        "Ask the recorder's office to change the number on the recorded document",
        "Write the correct APN on the firm's copy and close the file"
@@ -4388,7 +4388,7 @@ window.RE_LAB = {
      {
       "label": "Exhibit 8 - Filing and recording log",
       "kind": "doc",
-      "content": "HERRERA v. OKONKWO - FILING / RECORDING LOG\n11/30/2026 Mon  Complaint filed, LASC Stanley Mosk, No. 26STCV41877\n12/01/2026 Tue  Notice of Pendency of Action mailed certified, RRR,\n                to Vincent Ashcombe (owner of record, 2322 Glenhaven)\n12/02/2026 Wed  Lis pendens recorded, LA County Doc. No. 20260912204\n12/02/2026 Wed  Summons and complaint personally served on V. Ashcombe\n                (process server: Eastside Legal Couriers)\n12/03/2026 Thu  Proof of service of summons received from process server\n\nCourt holidays: Fri 01/01/2027 (New Year's Day). Court closed Sat/Sun."
+      "content": "HERRERA v. ASHCOMBE - FILING / RECORDING LOG\n11/30/2026 Mon  Complaint filed, LASC Stanley Mosk, No. 26STCV41877\n12/01/2026 Tue  Notice of Pendency of Action mailed certified, RRR,\n                to Vincent Ashcombe (owner of record, 2322 Glenhaven)\n12/02/2026 Wed  Lis pendens recorded, LA County Doc. No. 20260912204\n12/02/2026 Wed  Summons and complaint personally served on V. Ashcombe\n                (process server: Eastside Legal Couriers)\n12/03/2026 Thu  Proof of service of summons received from process server\n\nCourt holidays: Fri 01/01/2027 (New Year's Day). Court closed Sat/Sun."
      }
     ],
     "tasks": [
@@ -4465,7 +4465,7 @@ window.RE_LAB = {
      {
       "label": "Exhibit 9 - Draft exhibit list (unsorted)",
       "kind": "doc",
-      "content": "HERRERA v. OKONKWO - DRAFT EXHIBIT LIST (not yet in order)\n- Arroyo Land Surveying boundary survey, 11/20/2026\n- Reciprocal Driveway Easement, Doc. No. 87-1143320, recorded 03/02/1987\n- Grant Deed Pratt to Herrera, Doc. No. 20260684512, recorded 09/18/2026\n- Photos of planters across driveway, taken 11/14/2026\n- Letter, V. Ashcombe to the Herreras, 11/09/2026\n- 'Herrera_strategy_notes_v3.docx' (Atty. Langford's internal notes)"
+      "content": "HERRERA v. ASHCOMBE - DRAFT EXHIBIT LIST (not yet in order)\n- Arroyo Land Surveying boundary survey, 11/20/2026\n- Reciprocal Driveway Easement, Doc. No. 87-1143320, recorded 03/02/1987\n- Grant Deed Pratt to Herrera, Doc. No. 20260684512, recorded 09/18/2026\n- Photos of planters across driveway, taken 11/14/2026\n- Letter, V. Ashcombe to the Herreras, 11/09/2026\n- 'Herrera_strategy_notes_v3.docx' (Atty. Langford's internal notes)"
      },
      {
       "label": "Exhibit 10 - Communications log (excerpt)",

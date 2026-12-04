@@ -145,6 +145,23 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
       await p.waitForSelector('.day-card');
       assert.equal(await p.locator(`#day-${day}.mc-done`).count(), 1, `day ${day} shows as completed once its Practice Lab is done`);
     }
+    // 🧰 Know Your Tools: the bar above the day cards opens the simulators; a state changes the rules shown
+    assert.equal(await p.locator('.kt-bar-tools button').count(), 7, 'the Know Your Tools bar lists the seven tools');
+    if(await p.locator('.mobile-menu-btn').isVisible()) await p.evaluate(() => RETools.open('recorder')); else await p.click('.kt-bar-tools button:has-text("Recorder")');
+    await p.waitForSelector('.kt-wrap');
+    await p.click('.kt-try button >> nth=0'); await p.waitForSelector('.kt-click');
+    await p.click('.kt-click >> nth=0'); await p.waitForSelector('.kt-doc');
+    await p.selectOption('.kt-state select', 'TX');
+    assert.match(await p.textContent('.kt-rh'), /Texas/, 'choosing a state shows its mandates');
+    await p.selectOption('.kt-state select', 'CA');
+    await noSideScroll(p, `${tag} tools`);
+    // 📁 the Case Profile: five dossiers, twelve tabs each
+    await p.evaluate(() => goto('profile')); await p.waitForSelector('.cp-wrap');
+    assert.equal(await p.locator('.cp-tabs button').count(), 12, 'twelve dossier tabs');
+    assert.equal(await p.locator('.cp-files button').count(), 5, 'one dossier per day');
+    await p.click('.cp-tabs button >> nth=11'); assert.match(await p.textContent('.cp-card h2'), /\S/);
+    await noSideScroll(p, `${tag} case profile`);
+    await p.evaluate(() => goto('dashboard')); await p.waitForSelector('.day-card');
     // The Slide Map jumps to a step.
     await p.click('#day-1 .module-start-btn'); await p.waitForSelector('.obj-list li');
     await p.click('.stage-bar .btn-primary'); await p.waitForSelector('.stage');
@@ -190,7 +207,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   // 🖥 Presenter view: the trainer's notes and the speaker's notes, in a second window that follows the lesson.
   const [pv] = await Promise.all([a.context().waitForEvent('page'), a.click('.pb-pres')]);
   await pv.waitForSelector('#pv-side .notes');
-  await a.click('.next-btn'); await a.click('.next-btn'); await pv.waitForTimeout(300);   // past 🧰 Know Your Tools to the first slide
+  await a.click('.next-btn'); await pv.waitForTimeout(300);   // from the agenda to the first slide (Know Your Tools is on the dashboard, not the deck)
   assert.equal(await pv.locator('.slide img').count(), 1, 'Presenter view shows the slide that is up');
   assert.ok((await pv.textContent('.notes')).length > 20, 'Presenter view shows the speaker\'s notes');
   const before = await pv.textContent('#pv-count'); await pv.click('#pv-next'); await pv.waitForTimeout(300);

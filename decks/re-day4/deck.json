@@ -65,11 +65,6 @@
    139,
    145,
    "Post-Closing Filing & Recording"
-  ],
-  [
-   146,
-   146,
-   "Wrap-up"
   ]
  ],
  "sources": [
@@ -652,10 +647,6 @@
   {
    "src": "re-day4",
    "n": 145
-  },
-  {
-   "src": "re-day4",
-   "n": 146
   }
  ],
  "titles": [
@@ -803,8 +794,7 @@
   "Recording Procedures: Submit Recordable Documents",
   "Recording Procedures: Confirm Recording Fees",
   "Recording: Quality Control Points",
-  "Recording: VA Best Practices",
-  "Thank You"
+  "Recording: VA Best Practices"
  ],
  "handouts": {
   "re-day4": "/handouts/re-day4.pdf"

@@ -70,11 +70,6 @@
    120,
    126,
    "VA's Role in Client Intake"
-  ],
-  [
-   127,
-   127,
-   "Wrap-up"
   ]
  ],
  "sources": [
@@ -581,10 +576,6 @@
   {
    "src": "re-day1",
    "n": 126
-  },
-  {
-   "src": "re-day1",
-   "n": 127
   }
  ],
  "titles": [
@@ -713,8 +704,7 @@
   "VA's Role in Client Intake: 2. Collecting Preliminary Documents",
   "VA's Role in Client Intake: 3. Creating an Organized Intake File",
   "VA's Role in Client Intake: 4. Scheduling & Communication",
-  "Key Takeaway for VAs",
-  "Thank You!"
+  "Key Takeaway for VAs"
  ],
  "handouts": {
   "re-day1": "/handouts/re-day1.pdf"

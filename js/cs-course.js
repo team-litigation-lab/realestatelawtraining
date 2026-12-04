@@ -77,67 +77,11 @@ window.LN_COURSE = {
    ],
    "modules": [
     {
-     "id": "d1-tools",
-     "kind": "tools",
-     "title": "Know Your Tools",
-     "label": "Know Your Tools",
-     "note": "Every tool the real estate legal assistant uses. Open each one now, and keep them to hand every day.",
-     "items": [
-      {
-       "icon": "🗂",
-       "name": "The Client File (case management)",
-       "what": "The firm's file of record for each matter: the parties, the property, the escrow and title numbers, the deadline calendar, documents, notes and the communications log.",
-       "how": "Every day. Each Practice Lab hands you a Langford Real Estate Law Group client file to work from."
-      },
-      {
-       "icon": "🏛",
-       "name": "LA County Registrar-Recorder/County Clerk",
-       "what": "Where deeds, deeds of trust, reconveyances and liens are recorded, with the recording fees, cover-sheet rules and the grantor-grantee index.",
-       "how": "Days 1, 2, 4 and 5. Check the current fees and requirements before you send anything for recording.",
-       "link": "https://www.lavote.gov/home/records/real-estate-records"
-      },
-      {
-       "icon": "🗺",
-       "name": "LA County Assessor Portal",
-       "what": "Parcel (APN) look-up: the owner of record, the assessed value, the parcel map and the property's characteristics.",
-       "how": "Days 1 and 2. Confirm the APN and the owner of record on every new file.",
-       "link": "https://portal.assessor.lacounty.gov/"
-      },
-      {
-       "icon": "💵",
-       "name": "LA County Treasurer and Tax Collector",
-       "what": "Secured property tax bills, installments and delinquencies for each parcel.",
-       "how": "Days 2 and 4. Pull the current tax status for due diligence and the closing statement.",
-       "link": "https://ttc.lacounty.gov/"
-      },
-      {
-       "icon": "📘",
-       "name": "California Civil Code",
-       "what": "The statutes behind property, deeds, recording, seller disclosures, leases and escrow.",
-       "how": "Days 1 to 5. Look up the section a slide cites; Atty. Langford applies it to the client.",
-       "link": "https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=CIV"
-      },
-      {
-       "icon": "✍",
-       "name": "E-signature platform (DocuSign)",
-       "what": "Sends contracts, addenda and disclosures for electronic signature, with an audit trail of who signed and when.",
-       "how": "Days 3 and 4. Prepare envelopes for attorney review; never sign or send without approval."
-      },
-      {
-       "icon": "🧾",
-       "name": "IRS FIRPTA guidance",
-       "what": "The federal withholding rules when a seller is a foreign person, and the forms the closing needs.",
-       "how": "Day 4. Flag any seller who may be a foreign person to Atty. Langford before closing.",
-       "link": "https://www.irs.gov/individuals/international-taxpayers/firpta-withholding"
-      }
-     ]
-    },
-    {
      "id": "d1-deck",
      "kind": "slides",
      "deck": "re-day1",
      "title": "Real Estate Law Training · Day 1",
-     "slides": 127
+     "slides": 126
     },
     {
      "id": "d1-sim",
@@ -300,19 +244,6 @@ window.LN_COURSE = {
        "model": "Matter: Rosa Delgado, sale of 2318 Jacaranda Lane, Whittier (APN 8138-014-022) to Andre and Natalie Brooks for $985,000; escrow SVE-26-04418 at Sierra Vista Escrow, title order GMT-26-118452 at Golden Mesa; close of escrow January 8, 2027. Vesting: Victor and Rosa Delgado as joint tenants; Victor died March 9, 2025, and title requires a recorded affidavit with a certified death certificate (we have only a photocopy). Title exceptions: second-half 2026-27 taxes open; a 1951 utility easement over the rear 5 feet that will likely remain; the 2016 Harborline Bank deed of trust to be paid off and reconveyed; an abstract of judgment against 'Victor M. Delgado' that Rosa says is not her husband (his middle name was Antonio), so a statement of information is needed; and a BrightArc Solar UCC fixture filing for leased solar panels that must be addressed with the buyers and the lessor. Property issues: Rosa wants to take the wired-in chandelier and the built-in dishwasher, which are fixtures, but the agreement lists no excluded items; her washer, dryer, shed on skids and patio furniture are personal property. Tomas pays $1,400 a month to live in the ADU with no written lease, while the agreement requires vacant possession at close. Disclosures pending: TDS, NHD and lead-based paint (built 1952). Please advise on each item."
       }
      ]
-    },
-    {
-     "id": "d1-handouts",
-     "kind": "files",
-     "title": "Handouts",
-     "label": "Handouts",
-     "note": "The full deck, to keep and read after the session.",
-     "items": [
-      {
-       "title": "Real Estate Law Training · Day 1",
-       "link": "/handouts/re-day1.pdf"
-      }
-     ]
     }
    ]
   },
@@ -373,7 +304,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "re-day2",
      "title": "Real Estate Law Training · Day 2",
-     "slides": 101
+     "slides": 100
     },
     {
      "id": "d2-sim",
@@ -549,19 +480,6 @@ window.LN_COURSE = {
        "model": "Taxes (APN 5682-014-027): the 2026-27 total is $4,926.38 on a net assessed value of $356,202 after the $7,000 homeowners' exemption. The first installment of $2,463.19 is unpaid and becomes delinquent after December 10, 2026 (10% penalty); the second installment is unpaid and becomes delinquent after April 10, 2027. There are no prior-year defaulted taxes, and direct assessments are $566.40 a year. The sale is a change in ownership, so the property will be reassessed under Prop. 13 toward the $1,385,000 price and the buyers will receive supplemental tax bills. The seller's homeowners' exemption will not carry over; the Okonkwos would file a BOE-266 claim if they occupy the home. Zoning: R1-1, Hillside Area. Permits: no LADBS permit found for the garage conversion advertised as a 'legal studio'; the July 2026 reroof permit is issued but not finaled. Hazards: FEMA Zone X (outside the special flood hazard area); the NHD report shows a very high fire hazard severity zone and a seismic (landslide) hazard zone. For your review: how to handle the tax installment in escrow, the permit gaps and the effect of the hazards on insurance and the clients' plans."
       }
      ]
-    },
-    {
-     "id": "d2-handouts",
-     "kind": "files",
-     "title": "Handouts",
-     "label": "Handouts",
-     "note": "The full deck, to keep and read after the session.",
-     "items": [
-      {
-       "title": "Real Estate Law Training · Day 2",
-       "link": "/handouts/re-day2.pdf"
-      }
-     ]
     }
    ]
   },
@@ -625,7 +543,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "re-day3",
      "title": "Real Estate Law Training · Day 3",
-     "slides": 131
+     "slides": 130
     },
     {
      "id": "d3-sim",
@@ -806,19 +724,6 @@ window.LN_COURSE = {
        "model": "I would thank Grace and explain that I cannot give legal advice or approve lease terms, but that I have already flagged the draft for Atty. Langford, who will review it and tell her what to change before Marcus signs. I would not tell her the lease is fine or that the deposit is allowed. To the attorney I would send a list of the provisions that conflict with the California rules covered in the training: Florida governing law; a 15-day deposit return (California requires 21 days with an itemized statement under Civil Code 1950.5); a 7-day cure/vacate notice (California uses a 3-day notice to pay rent or quit); entry on 12 hours' oral notice; and a $6,800 deposit, which is two months' rent. I would note the general one-month cap and that the Okafors may own only two properties, so she can decide whether the small-landlord exception applies. I would also mention that the tenant's agent asked for the Okafors' loan approval and purchase price, which I did not send."
       }
      ]
-    },
-    {
-     "id": "d3-handouts",
-     "kind": "files",
-     "title": "Handouts",
-     "label": "Handouts",
-     "note": "The full deck, to keep and read after the session.",
-     "items": [
-      {
-       "title": "Real Estate Law Training · Day 3",
-       "link": "/handouts/re-day3.pdf"
-      }
-     ]
     }
    ]
   },
@@ -879,7 +784,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "re-day4",
      "title": "Real Estate Law Training · Day 4",
-     "slides": 146
+     "slides": 145
     },
     {
      "id": "d4-sim",
@@ -1053,19 +958,6 @@ window.LN_COURSE = {
        "model": "I would not reply, click any link or pass the new instructions to escrow. The email has red flags: a different address from the one in our file, the escrow officer copied at a look-alike domain, a last-minute urgent change, a request not to call, a new phone number and an account in a different name. I would call Eleanor at (818) 555-0142, the number verified at intake, and Gloria Benavides at (818) 555-0170 from the signed escrow instructions, so escrow keeps the 12/10 instructions to Golden Bay Bank. I would report to Atty. Langford in writing and keep the email. On December 15 I would check the recording log: the grant deed recorded first (Doc No. 20261418820) with the county and City of Los Angeles transfer taxes and the PCOR, then the deed of trust. I would flag right away that the deed of trust shows APN 2263-014-078 instead of 2263-014-087. I would also track the Pacific Crest and Silverline reconveyances and the title policies, and send recorded copies to the clients."
       }
      ]
-    },
-    {
-     "id": "d4-handouts",
-     "kind": "files",
-     "title": "Handouts",
-     "label": "Handouts",
-     "note": "The full deck, to keep and read after the session.",
-     "items": [
-      {
-       "title": "Real Estate Law Training · Day 4",
-       "link": "/handouts/re-day4.pdf"
-      }
-     ]
     }
    ]
   },
@@ -1114,7 +1006,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "re-day5",
      "title": "Real Estate Law Training · Day 5",
-     "slides": 102
+     "slides": 101
     },
     {
      "id": "d5-sim",
@@ -1283,19 +1175,6 @@ window.LN_COURSE = {
         "Includes the proof-of-service deadline (by January 29, 2027) and asks the attorney to confirm the dates"
        ],
        "model": "I would tell Marisol kindly that I understand the urgency, that I cannot give legal advice about moving the planters or what Mr. Ashcombe can do, and that I will get her questions to Atty. Langford right away. I would not predict the outcome. I would log the call in the communications log with the date, time and her questions, then send Atty. Langford an urgent note covering: the threat to remove the fence on December 10; Marisol's question about the planters; the survey showing a 2.1-foot encroachment along 48 feet with the planters inside the recorded 10-foot easement (Doc. No. 87-1143320); and that Priya Raman of Raman & Cole LLP called saying she represents Ashcombe. On the calendar I would put: filing the recorded lis pendens (Doc. No. 20260912204) with the court today, because it must be filed immediately after recording; the December 10 date as an urgent flag; Ashcombe's response due Monday, January 4, 2027 (30 days after personal service on December 2 lands on the January 1 holiday, followed by a weekend); and the proof of service of summons due by January 29, 2027, 60 days after the November 30 filing. I would ask Atty. Langford to confirm each date."
-      }
-     ]
-    },
-    {
-     "id": "d5-handouts",
-     "kind": "files",
-     "title": "Handouts",
-     "label": "Handouts",
-     "note": "The full deck, to keep and read after the session.",
-     "items": [
-      {
-       "title": "Real Estate Law Training · Day 5",
-       "link": "/handouts/re-day5.pdf"
       }
      ]
     }

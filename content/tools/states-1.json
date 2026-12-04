@@ -1,0 +1,325 @@
+[
+ {
+  "code": "AL",
+  "name": "Alabama",
+  "closing": "Residential closings are handled by real estate attorneys or title companies; Alabama does not require an attorney at closing.",
+  "deed": "General or statutory warranty deeds are typical. The deed must be acknowledged before a notary and show who prepared it (\"This instrument prepared by\").",
+  "recording": "Deeds are recorded with the county Judge of Probate. E-recording is available in many counties. If the deed does not state the purchase price, a Real Estate Sales Validation Form (RT-1) must be filed with it.",
+  "transferTax": "State deed tax of $0.50 per $500 of value ($1 per $1,000). A separate mortgage recording tax of $0.15 per $100 applies to mortgages. Who pays is negotiable, but the buyer often pays.",
+  "propertyTax": "Property is assessed and taxes collected by the county revenue commissioner or tax assessor and tax collector. Taxes are due October 1 and become delinquent after December 31. Owner-occupants can claim the homestead exemption.",
+  "disclosure": "Caveat emptor state with no statutory seller disclosure form. Sellers must not commit fraud, and the federal lead-based paint disclosure applies to pre-1978 housing.",
+  "landlord": "Security deposit is capped at one month's rent, with limited extras for pets or alterations. It must be returned within 60 days after the tenant moves out. Landlord gives a 7-day notice for nonpayment before filing an eviction.",
+  "notary": "Alabama notaries may perform remote notarization by live audio-video under Ala. Code § 36-20-73.1, but it uses a hybrid, wet-ink-on-paper model rather than full electronic RON.",
+  "foreclosure": "Mostly nonjudicial, under the power of sale in the mortgage, with a statutory right of redemption after the sale; judicial foreclosure is also available.",
+  "community": false,
+  "statutes": {
+   "label": "Code of Alabama 1975",
+   "url": "https://alison.legislature.state.al.us/code-of-alabama"
+  },
+  "verify": "Remote notarization details and any 2026 changes to deed-execution rules."
+ },
+ {
+  "code": "AK",
+  "name": "Alaska",
+  "closing": "Title and escrow companies usually close residential sales; Alaska does not require an attorney at closing.",
+  "deed": "Warranty deeds are standard, and quitclaim deeds are also used. Deeds must be acknowledged before a notary.",
+  "recording": "Deeds are recorded in the proper recording district through the State Recorder's Office (Department of Natural Resources), not county offices. E-recording is available. Documents must meet state format rules, including a return address and the recording district name.",
+  "transferTax": "None at the state level.",
+  "propertyTax": "Property is assessed and taxed by boroughs and cities; there is no state property tax, and due dates vary by municipality. A mandatory exemption on the first $150,000 of value applies to seniors 65+ and disabled veterans.",
+  "disclosure": "Mandatory Residential Real Property Transfer Disclosure Statement (AS 34.70) for transfers of 1-4 unit residential property, delivered before the buyer makes a written offer.",
+  "landlord": "Security deposit is capped at two months' rent unless monthly rent exceeds $2,000. It must be returned within 14 days if the tenant gave proper notice, or 30 days if not. Landlord gives a 7-day notice for nonpayment.",
+  "notary": "Remote online notarization by Alaska notaries is authorized under the state's notary law, as amended in 2021.",
+  "foreclosure": "Mostly nonjudicial under deeds of trust; judicial foreclosure is also available.",
+  "community": false,
+  "statutes": {
+   "label": "Alaska Statutes",
+   "url": "https://www.akleg.gov/basis/statutes.asp"
+  },
+  "verify": "Alaska is an opt-in community property state (a written agreement or trust is required); confirm this boolean treatment fits the simulator."
+ },
+ {
+  "code": "AZ",
+  "name": "Arizona",
+  "closing": "Escrow and title companies close residential sales; an attorney is not required.",
+  "deed": "Warranty and special warranty deeds are common, and beneficiary deeds are available for transfer on death. Deeds must be acknowledged before a notary.",
+  "recording": "Deeds are recorded with the County Recorder, and e-recording is widely available. An Affidavit of Property Value must accompany most deeds. Documents must meet the state's format and margin rules.",
+  "transferTax": "None at the state level. Arizona's constitution prohibits new real estate transfer taxes, and recorders charge only a flat affidavit/recording fee.",
+  "propertyTax": "Property is assessed by the County Assessor and taxes collected by the County Treasurer. Taxes are paid in two halves, due October 1 and March 1 (delinquent Nov 1 and May 1). Owner-occupied homes are classified as primary residences and get a lower assessment ratio; there is no general homestead exemption.",
+  "disclosure": "No mandatory statutory seller form; the Seller's Property Disclosure Statement (SPDS) is standard in practice. Sellers must disclose known material defects. An Affidavit of Disclosure is required for some unimproved land in unincorporated areas.",
+  "landlord": "Security deposit is capped at 1.5 months' rent. It must be returned within 14 business days after move-out. Landlord gives a 5-day notice for nonpayment.",
+  "notary": "Remote online notarization by Arizona notaries holding a remote online notary commission has been authorized since 2020.",
+  "foreclosure": "Mostly nonjudicial (trustee's sale) under deeds of trust; judicial foreclosure is used for mortgages.",
+  "community": true,
+  "statutes": {
+   "label": "Arizona Revised Statutes",
+   "url": "https://www.azleg.gov/arstitle/"
+  },
+  "verify": ""
+ },
+ {
+  "code": "AR",
+  "name": "Arkansas",
+  "closing": "Title companies usually close residential sales; an attorney is not required.",
+  "deed": "Warranty deeds are standard. Deeds must be acknowledged and show the preparer's name and address.",
+  "recording": "Deeds are recorded with the county Circuit Clerk, who serves as ex officio recorder, and e-recording is available in many counties. Proof of transfer tax payment (stamps or an affidavit of compliance) is required to record.",
+  "transferTax": "Real property transfer tax of $3.30 per $1,000 of consideration. By statute the grantee is liable, but buyer and seller often split it by contract.",
+  "propertyTax": "Property is assessed by the County Assessor and taxes collected by the County Collector. Taxes are paid in arrears and are due by October 15 of the following year. Owner-occupants get the Homestead Property Tax Credit.",
+  "disclosure": "No statutory mandatory seller disclosure form; Realtor association disclosure forms are commonly used. Sellers must not conceal known defects, and the federal lead-based paint disclosure applies.",
+  "landlord": "Security deposit is capped at two months' rent for covered landlords. It must be returned within 60 days. Landlord gives a 3-day notice to quit for nonpayment before an unlawful detainer filing.",
+  "notary": "Remote online notarization by Arkansas electronic notaries is authorized under state law.",
+  "foreclosure": "Both: judicial foreclosure and nonjudicial foreclosure under the Statutory Foreclosure Act for mortgages and deeds of trust with a power of sale.",
+  "community": false,
+  "statutes": {
+   "label": "Arkansas Code of 1987 Annotated",
+   "url": "https://arkleg.state.ar.us/"
+  },
+  "verify": "Whether the deposit cap applies only to landlords with six or more units; nonpayment notice practice (3-day unlawful detainer vs. 10-day failure-to-vacate)."
+ },
+ {
+  "code": "CA",
+  "name": "California",
+  "closing": "Escrow companies (mainly in Southern California) or title companies (mainly in Northern California) close residential sales; an attorney is not required.",
+  "deed": "Grant deeds are standard for sales, and quitclaim deeds are used for non-sale transfers. Deeds must be notarized and show the documentary transfer tax declaration on their face.",
+  "recording": "Deeds are recorded with the County Recorder (the Assessor-Recorder or Clerk-Recorder in some counties), and e-recording is widely available. A Preliminary Change of Ownership Report (PCOR) must accompany the deed or a fee is added. Documents must meet state format rules, including a blank space at the top of the first page.",
+  "transferTax": "No state transfer tax. The county documentary transfer tax is $1.10 per $1,000, and many cities add their own tax (e.g., San Francisco, Oakland, and Los Angeles's Measure ULA on high-value sales). The seller customarily pays the county tax, though local custom varies.",
+  "propertyTax": "Property is assessed by the County Assessor (Prop 13 base-year values) and taxes collected by the County Treasurer-Tax Collector. Taxes are paid in two installments, due Nov 1 and Feb 1 (delinquent after Dec 10 and Apr 10). Owner-occupants can claim the Homeowners' Exemption ($7,000 of assessed value).",
+  "disclosure": "Mandatory Real Estate Transfer Disclosure Statement (Civ. Code § 1102 et seq.) plus a Natural Hazard Disclosure Statement. Other required notices include lead-based paint, the Megan's Law database notice, and earthquake/smoke detector items.",
+  "landlord": "Since July 1, 2024 (AB 12), security deposits are capped at one month's rent; qualifying small landlords may charge up to two months. The deposit must be returned within 21 days. Landlord serves a 3-day notice to pay or quit, excluding weekends and court holidays.",
+  "notary": "Not yet: SB 696 (2023) authorizes online notarization by California notaries, but it cannot begin until the Secretary of State certifies its system is ready, no later than January 1, 2030.",
+  "foreclosure": "Mostly nonjudicial (trustee's sale) under deeds of trust; judicial foreclosure is available but rarely used.",
+  "community": true,
+  "statutes": {
+   "label": "California Codes",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+  },
+  "verify": "Whether the Secretary of State has launched RON in 2026 (AB 1977 amended the program)."
+ },
+ {
+  "code": "CO",
+  "name": "Colorado",
+  "closing": "Title companies usually close residential sales, using contract forms approved by the Real Estate Commission; an attorney is not required.",
+  "deed": "General and special warranty deeds are common, and Colorado uses statutory deed forms. Deeds must be acknowledged before a notary.",
+  "recording": "Deeds are recorded with the County Clerk and Recorder, and e-recording is widely available. A Real Property Transfer Declaration (TD-1000) must accompany deeds when the consideration is over $500.",
+  "transferTax": "No state transfer tax; a small state documentary fee of $0.01 per $100 is collected at recording. Some home-rule municipalities (e.g., mountain resort towns) impose their own real estate transfer taxes.",
+  "propertyTax": "Property is assessed by the County Assessor and taxes collected by the County Treasurer, in arrears. Taxes can be paid in full by April 30 or in halves due by the end of February and June 15. Seniors and disabled veterans can claim the Senior Homestead Exemption.",
+  "disclosure": "No single statutory seller form, but the Commission-approved Seller's Property Disclosure is standard. Statutes require specific disclosures, such as the source of potable water, special taxing districts, and known methamphetamine contamination.",
+  "landlord": "Since January 1, 2026 (HB25-1249), security deposits are capped at one month's rent. The deposit must be returned within 30 days, or up to 60 days if the lease says so. Landlord gives a 10-day notice for nonpayment.",
+  "notary": "Remote notarization by Colorado notaries registered with the Secretary of State is authorized.",
+  "foreclosure": "Nonjudicial foreclosure through the county Public Trustee for deeds of trust, with a court order under C.R.C.P. 120; judicial foreclosure is also available.",
+  "community": false,
+  "statutes": {
+   "label": "Colorado Revised Statutes",
+   "url": "https://leg.colorado.gov/colorado-revised-statutes"
+  },
+  "verify": "Final enrolled terms of HB25-1249 (one-month deposit cap and 30-day return deadline)."
+ },
+ {
+  "code": "CT",
+  "name": "Connecticut",
+  "closing": "Attorneys customarily close residential sales and represent buyers, sellers, and lenders, although a statewide attorney requirement is not codified.",
+  "deed": "Warranty deeds and quitclaim deeds (statutory forms) are common. Deeds must be signed before two witnesses and acknowledged.",
+  "recording": "Deeds are recorded on the land records with the Town Clerk of the town where the property lies. Many towns accept e-recording. A Real Estate Conveyance Tax Return (form OP-236) must be filed with the deed.",
+  "transferTax": "State conveyance tax on residential property is 0.75% up to $800,000, 1.25% of the portion from $800,000 to $2.5 million, and 2.25% above $2.5 million. The municipal conveyance tax is generally 0.25%, higher in some towns. The seller customarily pays.",
+  "propertyTax": "Property is assessed by the town assessor (grand list date Oct 1) and taxes collected by the town tax collector. Bills are usually due in July and January installments, varying by town. There is no general homestead exemption; elderly, disabled, and veteran relief programs apply.",
+  "disclosure": "Mandatory Residential Property Condition Disclosure Report (CGS § 20-327b). If it is not provided, the seller credits the buyer at closing. Lead-based paint and other statutory notices also apply.",
+  "landlord": "Security deposit is capped at two months' rent, or one month for tenants 62 or older. It must be returned within 21 days. After a 9-day grace period, the landlord serves a notice to quit (at least 3 days) before filing a summary process action.",
+  "notary": "Remote notarization by Connecticut notaries has been authorized since October 1, 2023 (Public Act 23-28), but real estate closing documents are excluded.",
+  "foreclosure": "Judicial, using mortgages; strict foreclosure is the usual method and foreclosure by sale is also available.",
+  "community": false,
+  "statutes": {
+   "label": "General Statutes of Connecticut",
+   "url": "https://www.cga.ct.gov/current/pub/titles.htm"
+  },
+  "verify": "Current scope of CT remote notarization exclusions for real estate documents; nonpayment notice timing."
+ },
+ {
+  "code": "DE",
+  "name": "Delaware",
+  "closing": "A Delaware attorney must conduct or supervise residential real estate closings (Delaware Supreme Court practice).",
+  "deed": "Deeds of general or special warranty are common, and deeds must be acknowledged. Delaware deeds traditionally recite consideration and the tax parcel number.",
+  "recording": "Deeds are recorded with the county Recorder of Deeds (New Castle, Kent, or Sussex), and e-recording is available. A realty transfer tax affidavit or return must be filed with the deed.",
+  "transferTax": "Realty transfer tax of up to 4% total: 2.5% state plus up to 1.5% county or municipal. Buyer and seller customarily split it equally. A partial exemption is available for first-time homebuyers.",
+  "propertyTax": "Property is assessed and taxed by the county, which also collects school taxes; some municipalities bill separately. Due dates vary by county, and bills are commonly due in the fall. Seniors can claim the Senior School Property Tax Credit.",
+  "disclosure": "Mandatory Seller's Disclosure of Real Property Condition Report (Title 6, Chapter 25, Subchapter VII), delivered before a binding agreement.",
+  "landlord": "Security deposit is capped at one month's rent for leases of one year or longer (no cap for furnished or month-to-month units). It must be returned within 20 days. Landlord gives a 5-day notice for nonpayment.",
+  "notary": "Remote online notarization by registered Delaware notaries has been permanently authorized since August 1, 2023 (SB 262, RULONA).",
+  "foreclosure": "Judicial (mortgages; scire facias sur mortgage action).",
+  "community": false,
+  "statutes": {
+   "label": "Delaware Code",
+   "url": "https://delcode.delaware.gov/"
+  },
+  "verify": "County property tax due dates after the 2025 statewide reassessment."
+ },
+ {
+  "code": "DC",
+  "name": "District of Columbia",
+  "closing": "Title companies and settlement attorneys close residential sales; an attorney is not required, but attorney-run title firms are common.",
+  "deed": "Special warranty deeds are commonly used for sales, and deeds must be acknowledged.",
+  "recording": "Deeds are recorded with the Recorder of Deeds (Office of Tax and Revenue), and e-recording is available. A combined recordation/transfer tax return (Form FP-7/C) must be filed with each deed.",
+  "transferTax": "DC deed recordation tax and transfer tax are each 1.1% for residential sales under $400,000 and 1.45% at $400,000 or more. By custom the buyer pays recordation tax and the seller pays transfer tax. First-time homebuyers may qualify for a reduced recordation tax rate.",
+  "propertyTax": "The Office of Tax and Revenue assesses and collects property tax. Taxes are paid in two halves, due March 31 and September 15. Owner-occupants can claim the Homestead Deduction, and seniors and disabled owners get additional relief.",
+  "disclosure": "Mandatory Seller's Disclosure Statement under D.C. Code § 42-1301 et seq. The Tenant Opportunity to Purchase Act (TOPA) notices apply to tenant-occupied property.",
+  "landlord": "Security deposit is capped at one month's rent. It must be returned within 45 days. The landlord must give a 30-day past-due rent notice before filing for nonpayment.",
+  "notary": "Remote notarization is authorized by the DC Revised Uniform Law on Notarial Acts (as amended in 2022), with implementation through Office of Notary Commissions and Authentications rules.",
+  "foreclosure": "Both: nonjudicial (deeds of trust) and judicial, with mandatory mediation for owner-occupied residential foreclosures.",
+  "community": false,
+  "statutes": {
+   "label": "Code of the District of Columbia",
+   "url": "https://code.dccouncil.gov/"
+  },
+  "verify": "Whether ONCA has fully implemented remote notarization; the exact 30-day pre-filing notice rule for nonpayment."
+ },
+ {
+  "code": "FL",
+  "name": "Florida",
+  "closing": "Title companies and real estate attorneys close residential sales; an attorney is not required.",
+  "deed": "Warranty and special warranty deeds are common. Deeds require two subscribing witnesses (with names and post office addresses) plus notarization, and must show the preparer's name and address.",
+  "recording": "Deeds are recorded with the Clerk of the Circuit Court (County Comptroller in some counties), and e-recording is widely available. Documents must meet Florida format rules, including a 3-inch top margin on the first page and the parcel ID number.",
+  "transferTax": "Documentary stamp tax on deeds is $0.70 per $100 ($0.60 in Miami-Dade, plus a surtax on non-single-family transfers). Notes and mortgages pay $0.35 per $100 in stamps plus a 0.2% nonrecurring intangible tax. By custom the seller pays deed stamps in most counties.",
+  "propertyTax": "The County Property Appraiser assesses and the County Tax Collector collects. Bills issue around November 1, with discounts for early payment; taxes are delinquent after March 31. Owners can claim the Homestead Exemption, protected by the Save Our Homes assessment cap.",
+  "disclosure": "Johnson v. Davis requires sellers to disclose known material defects; there is no mandatory form. Statutory notices include radon, HOA/condo disclosures, property tax, and (since Oct 1, 2025) a flood disclosure for residential sales.",
+  "landlord": "No statutory cap on the security deposit. It must be returned within 15 days, or the landlord must send a claim notice within 30 days. Landlord gives a 3-day notice for nonpayment, excluding weekends and legal holidays.",
+  "notary": "Remote online notarization by registered Florida online notaries has been authorized since 2020.",
+  "foreclosure": "Judicial (mortgages).",
+  "community": false,
+  "statutes": {
+   "label": "Florida Statutes",
+   "url": "https://www.leg.state.fl.us/statutes/"
+  },
+  "verify": "Flood disclosure form scope and effective date (s. 689.302)."
+ },
+ {
+  "code": "GA",
+  "name": "Georgia",
+  "closing": "A Georgia-licensed attorney must conduct residential closings (State Bar UPL opinions and case law); title companies cannot close without one.",
+  "deed": "Limited (special) and general warranty deeds are common. Deeds must be attested by an unofficial witness and a notary (two witnesses, one of them the notary).",
+  "recording": "Deeds are recorded with the Clerk of Superior Court in the county, and statewide e-filing is available through the GSCCCA. A PT-61 Real Estate Transfer Tax Declaration must be filed electronically before recording.",
+  "transferTax": "State transfer tax of $1 per $1,000 of value, customarily paid by the seller. A separate intangible recording tax of $1.50 per $500 applies to long-term notes secured by real estate, typically paid by the borrower.",
+  "propertyTax": "The county Board of Tax Assessors values property and the county Tax Commissioner collects. Due dates vary by county and are commonly in the fall. Owner-occupants can claim the Homestead Exemption, plus a statewide floating homestead exemption since 2025 unless the jurisdiction opted out.",
+  "disclosure": "Modified caveat emptor: no mandatory statutory seller form. Sellers may not conceal known latent defects, and the GAR Seller's Property Disclosure Statement is common.",
+  "landlord": "Since July 1, 2024 (Safe at Home Act), security deposits are capped at two months' rent. The deposit must be returned within one month. Landlord must give a 3-day written demand to pay or vacate before filing a dispossessory action.",
+  "notary": "Georgia notaries are not authorized to perform remote online notarization as of late 2026; Georgia recognizes valid out-of-state RON.",
+  "foreclosure": "Nonjudicial, under the power of sale in a security deed.",
+  "community": false,
+  "statutes": {
+   "label": "Official Code of Georgia Annotated (O.C.G.A.)",
+   "url": "https://www.legis.ga.gov/"
+  },
+  "verify": "Status of 2025-26 RON legislation (HB 289/HB 961); the legislature site links to the O.C.G.A. rather than hosting it."
+ },
+ {
+  "code": "HI",
+  "name": "Hawaii",
+  "closing": "Escrow companies close residential sales; an attorney is not required.",
+  "deed": "Warranty deeds are common, and limited warranty deeds are used by some sellers. Deeds must be acknowledged before a notary.",
+  "recording": "Deeds are recorded with the state Bureau of Conveyances, either in the Regular System or with the Land Court Registration System. E-recording is available. A conveyance tax certificate (Form P-64A, or P-64B for exemptions) must be filed with the deed.",
+  "transferTax": "State conveyance tax on a tiered scale based on price and whether the buyer will occupy the property. The seller customarily pays.",
+  "propertyTax": "Property is assessed and taxed by the four counties (Honolulu, Maui, Hawaii, Kauai). Taxes are generally paid in two installments, due around August 20 and February 20. Owner-occupants can claim the Home Exemption.",
+  "disclosure": "Mandatory seller's real property disclosure statement (HRS Chapter 508D), delivered to the buyer before closing with a rescission period after receipt.",
+  "landlord": "Security deposit is capped at one month's rent. It must be returned within 14 days. Landlord gives a 5-day notice for nonpayment.",
+  "notary": "Remote online notarization by Hawaii notaries commissioned as remote online notaries by the Attorney General is authorized (HRS Chapter 456).",
+  "foreclosure": "Both: judicial is predominant, and nonjudicial (power of sale) is available but less used for owner-occupied homes.",
+  "community": false,
+  "statutes": {
+   "label": "Hawaii Revised Statutes",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/"
+  },
+  "verify": "Current conveyance tax rate tiers; nonpayment notice period (5 days vs. temporary longer periods)."
+ },
+ {
+  "code": "ID",
+  "name": "Idaho",
+  "closing": "Title and escrow companies close residential sales; an attorney is not required.",
+  "deed": "Warranty deeds are standard; Idaho also uses corporation and quitclaim deeds. Deeds must be acknowledged and include the grantee's mailing address.",
+  "recording": "Deeds are recorded with the County Recorder, and e-recording is available in many counties. Idaho is a non-disclosure state, so the sales price is not required to be reported.",
+  "transferTax": "None at the state level.",
+  "propertyTax": "Property is assessed by the County Assessor and taxes collected by the County Treasurer. Taxes are paid in halves, due December 20 and June 20. Owner-occupants can claim the Homeowner's Exemption.",
+  "disclosure": "Mandatory property condition disclosure form under the Idaho Property Condition Disclosure Act (Idaho Code Title 55, Chapter 25).",
+  "landlord": "No statutory cap on the security deposit. It must be returned within 21 days, or up to 30 days if agreed in writing. Landlord gives a 3-day notice for nonpayment.",
+  "notary": "Remote online notarization by Idaho notaries with an electronic/remote endorsement is authorized.",
+  "foreclosure": "Mostly nonjudicial under deeds of trust; judicial foreclosure is used for mortgages.",
+  "community": true,
+  "statutes": {
+   "label": "Idaho Statutes",
+   "url": "https://legislature.idaho.gov/statutesrules/idstat/"
+  },
+  "verify": ""
+ },
+ {
+  "code": "IL",
+  "name": "Illinois",
+  "closing": "Attorneys customarily represent both buyer and seller, especially in the Chicago area, while title companies conduct the closing. An attorney is not strictly required.",
+  "deed": "Warranty deeds, special warranty deeds, and trustee's deeds (land trusts) are common. Deeds must be acknowledged and show the preparer and the mail-to/tax-bill information.",
+  "recording": "Deeds are recorded with the County Recorder; in Cook County, the County Clerk's Recordings Division handles recording. E-recording is available in many counties. A PTAX-203 transfer declaration (MyDec) must be filed with the deed.",
+  "transferTax": "State tax of $0.50 per $500 ($1 per $1,000) and county tax of $0.25 per $500, customarily paid by the seller. Chicago and some other home-rule municipalities add their own transfer taxes, with Chicago's mostly paid by the buyer.",
+  "propertyTax": "Property is assessed by township or county assessors (the Cook County Assessor in Cook) and taxes collected by the County Treasurer. Taxes are paid in arrears, usually in two installments. Owner-occupants can claim the General Homestead Exemption, plus senior exemptions.",
+  "disclosure": "Mandatory Residential Real Property Disclosure Report under the Residential Real Property Disclosure Act. A radon disclosure (Radon Awareness Act) and the federal lead disclosure also apply.",
+  "landlord": "No statewide cap on the security deposit; Chicago's RLTO adds local rules. Under state law, the deposit is returned within 30 days if there are no deductions, or within 45 days with an itemized statement of deductions, for buildings with five or more units. Landlord gives a 5-day notice for nonpayment.",
+  "notary": "Remote notarization by Illinois notaries is authorized (5 ILCS 312/6-102.5), and electronic notarization requires a separate electronic notary commission under Secretary of State rules.",
+  "foreclosure": "Judicial (mortgages, under the Illinois Mortgage Foreclosure Law).",
+  "community": false,
+  "statutes": {
+   "label": "Illinois Compiled Statutes",
+   "url": "https://www.ilga.gov/legislation/ILCS/Chapters"
+  },
+  "verify": "Statutes URL path after the ILGA site redesign."
+ },
+ {
+  "code": "IN",
+  "name": "Indiana",
+  "closing": "Title companies usually close residential sales; an attorney is not required.",
+  "deed": "Warranty deeds are standard. Deeds must be acknowledged, include a preparer statement, and include an affirmation that Social Security numbers have been redacted.",
+  "recording": "Deeds are recorded with the County Recorder after the County Auditor endorses them as \"duly entered for taxation.\" A Sales Disclosure Form (State Form 46021) is filed with the auditor. E-recording is available in many counties.",
+  "transferTax": "None at the state level; only the Sales Disclosure Form fee is charged.",
+  "propertyTax": "Property is assessed by the County Assessor and taxes collected by the County Treasurer, in arrears. Taxes are paid in two installments, due May 10 and November 10. Owner-occupants can claim the homestead standard deduction, which 2025 legislation restructures.",
+  "disclosure": "Mandatory Seller's Residential Real Estate Sales Disclosure form (IC 32-21-5) for 1-4 unit residential sales, delivered before an offer is accepted.",
+  "landlord": "No statutory cap on the security deposit. It must be returned within 45 days. Landlord gives a 10-day notice for nonpayment.",
+  "notary": "Remote notarization by Indiana notaries with a remote notary endorsement is authorized.",
+  "foreclosure": "Judicial (mortgages).",
+  "community": false,
+  "statutes": {
+   "label": "Indiana Code",
+   "url": "https://iga.in.gov/laws/"
+  },
+  "verify": "Homestead deduction changes under 2025 SEA 1."
+ },
+ {
+  "code": "IA",
+  "name": "Iowa",
+  "closing": "Attorneys and closing or title agents handle residential sales, and title is typically supported by an attorney title opinion with Iowa Title Guaranty certificates (private title insurance is restricted). An attorney is not required at closing.",
+  "deed": "Warranty deeds are standard. Deeds must be acknowledged and show the preparer, return-to, and taxpayer information on the first page.",
+  "recording": "Deeds are recorded with the County Recorder, and statewide e-recording is available through the Iowa County Recorders' portal. A Declaration of Value must be filed with most deeds.",
+  "transferTax": "Real estate transfer tax of $0.80 per $500 of consideration over the first $500. The seller customarily pays.",
+  "propertyTax": "Property is assessed by city or county assessors and taxes collected by the County Treasurer. Taxes are paid in arrears in two halves, due in September and March. Owner-occupants can claim the Homestead Tax Credit, and seniors get an added exemption.",
+  "disclosure": "Mandatory Residential Property Seller Disclosure Statement (Iowa Code Chapter 558A).",
+  "landlord": "Security deposit is capped at two months' rent. It must be returned within 30 days after the tenancy ends and the tenant provides a forwarding address. Landlord gives a 3-day notice for nonpayment.",
+  "notary": "Remote online notarization by Iowa notaries registered for electronic/remote notarization is authorized.",
+  "foreclosure": "Mostly judicial; a voluntary nonjudicial procedure exists but is rarely used.",
+  "community": false,
+  "statutes": {
+   "label": "Iowa Code",
+   "url": "https://www.legis.iowa.gov/law/iowaCode"
+  },
+  "verify": "Whether the groundwater hazard statement is still required with deeds."
+ },
+ {
+  "code": "KS",
+  "name": "Kansas",
+  "closing": "Title companies usually close residential sales; an attorney is not required.",
+  "deed": "Warranty deeds are standard, and Kansas uses statutory deed forms. Deeds must be acknowledged before a notary.",
+  "recording": "Deeds are recorded with the county Register of Deeds, and e-recording is available in many counties. A Real Estate Sales Validation Questionnaire must accompany most deeds.",
+  "transferTax": "None at the state level; the former mortgage registration tax was phased out by 2019.",
+  "propertyTax": "Property is appraised by the County Appraiser and taxes collected by the County Treasurer. Taxes are paid in halves, due December 20 and May 10. Residential property gets a partial exemption from the statewide school levy, and the Homestead Refund program is available to eligible owners.",
+  "disclosure": "No mandatory statutory seller disclosure form; a modified caveat emptor applies. The Kansas Realtors seller's disclosure form is customary.",
+  "landlord": "Security deposit is capped at one month's rent unfurnished or 1.5 months furnished, with extras allowed for pets. It must be returned within 30 days after the tenancy ends. Landlord gives a 3-day notice for nonpayment.",
+  "notary": "Remote online notarization by Kansas notaries registered for electronic/remote notarization is authorized.",
+  "foreclosure": "Judicial (mortgages).",
+  "community": false,
+  "statutes": {
+   "label": "Kansas Statutes Annotated",
+   "url": "https://www.ksrevisor.gov/ksa.html"
+  },
+  "verify": "Current amount of the school levy residential exemption."
+ }
+]
