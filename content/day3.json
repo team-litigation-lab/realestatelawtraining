@@ -1,0 +1,1936 @@
+{
+ "day": 3,
+ "title": "Drafting & Managing Real Estate Contracts",
+ "subtitle": "How a real estate legal assistant prepares, tracks and protects contracts: the main contract types and their clauses, the elements of a valid contract, step-by-step drafting, contract management and tracking, e-signature and execution, amendments, addenda and extensions, confidentiality and compliance, and the common drafting and management mistakes to prevent.",
+ "objective": "Identify the key components and legal requirements of real estate contracts; assist in preparing and editing purchase, lease and listing agreements; manage contract versions, signatures and deadlines; coordinate with clients, brokers and title companies for execution and updates; and maintain organized contract files and document security.",
+ "learningOutcomes": [
+  "Identify the main types of real estate contracts and the standard clauses in purchase, listing, lease, option and assignment agreements",
+  "Explain the elements of a valid contract, including California's rule that contracts to sell real property must be in writing",
+  "Prepare and proofread a contract draft from an attorney-approved form, with contingencies, exhibits and addenda in place",
+  "Build and maintain a key dates tracker, version log and execution log for a live transaction",
+  "Prepare an addendum or extension and route it for e-signature, confirming authority, signing order and the audit trail",
+  "Protect client confidentiality and escalate discrepancies and legal questions to the supervising attorney"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 4,
+   "summary": "The deck opens with the Day 3 title, the 'Drafting & Managing Real Estate Contracts' title slide, the objectives and the training agenda.",
+   "keyPoints": [
+    "Objectives: identify key components and legal requirements of real estate contracts; help prepare and edit purchase, lease and listing agreements; manage versions, signatures and deadlines.",
+    "The legal assistant coordinates with clients, brokers and title companies for execution and updates, and keeps contract files organized and secure.",
+    "Agenda: Understanding Real Estate Contracts; Core Elements of a Valid Contract; Drafting and Editing; Contract Management & Tracking; E-Signature & Execution; Amendments, Addenda & Extensions; Confidentiality and Compliance; Common Issues."
+   ]
+  },
+  {
+   "title": "Introduction: Understanding Real Estate Contracts",
+   "start": 5,
+   "end": 8,
+   "summary": "A real estate contract is a legally binding agreement for the sale, purchase or lease of property. It names the parties and sets out the property, price, payment terms, contingencies and closing dates. The five main types are purchase, listing, lease, option and assignment agreements.",
+   "keyPoints": [
+    "A contract states the parties, property description, price, payment terms, contingencies and closing date, and once executed it binds each party to perform.",
+    "The usual parties are buyers, sellers, brokers, attorneys and lenders.",
+    "Accuracy matters: errors can cause delays, disputes or an unenforceable contract.",
+    "Purchase agreements transfer ownership; listing agreements authorize a broker to sell; leases set rental terms; options give a right to buy later; assignments transfer contract rights."
+   ]
+  },
+  {
+   "title": "Sample Purchase Agreement",
+   "start": 9,
+   "end": 25,
+   "summary": "A walk through a sample residential purchase agreement (a Florida deal): parties and property, price and deposit, financing, closing and possession, inspection period, title, prorations, disclosures, default, risk of loss, brokerage, governing law, signatures and exhibits.",
+   "keyPoints": [
+    "Identify the parties exactly and describe the property by address and full legal description.",
+    "Price terms set the deposit, who holds it (escrow/title) and when it is due, and how the balance is paid.",
+    "Contingencies (financing, inspection, title) give the buyer time-limited rights to cancel; each has a deadline to track.",
+    "Default clauses: a seller's remedy is often liquidated damages (the deposit); in California, for a 1-4 unit home the buyer will occupy, the amount kept is capped at 3% of the price and the clause must be separately initialed.",
+    "The samples use Florida, Texas and South Carolina law; California deals use C.A.R. forms, a grant deed and a documentary transfer tax."
+   ]
+  },
+  {
+   "title": "Sample Listing Agreement",
+   "start": 26,
+   "end": 41,
+   "summary": "A sample exclusive right to sell listing agreement (a Texas listing): parties, property, price and financing terms, broker's and seller's duties, commission and term, cooperating brokers, agency disclosure, disclosures, termination, fair housing, governing law and MLS data.",
+   "keyPoints": [
+    "An exclusive right to sell listing pays the broker if the property sells during the term, or within a set period afterwards to a buyer the broker introduced.",
+    "The broker markets the property and presents all offers; the seller discloses known defects, allows access and pays the commission.",
+    "Commissions are not set by law and are negotiable; since January 1, 2025 California requires a written buyer-broker representation agreement.",
+    "Dual agency requires the written consent of both parties.",
+    "Fair housing: federal law protects seven classes; California adds many more (Gov. Code 12955)."
+   ]
+  },
+  {
+   "title": "Sample Residential Lease",
+   "start": 42,
+   "end": 56,
+   "summary": "A sample residential lease (a Florida lease): parties and premises, term, rent, security deposit, use and occupancy, utilities, maintenance, rules, entry, default, holdover, insurance, governing law, signatures, attachments and a move-in checklist.",
+   "keyPoints": [
+    "A lease states the premises, term, rent, due date and late fee, deposit, occupants, utilities and repair duties.",
+    "California: most security deposits are capped at one month's rent, and the landlord must return the deposit with an itemized statement within 21 days after the tenant moves out (Civ. Code 1950.5).",
+    "California requires a 3-day notice to pay rent or quit (or to cure or quit) before an unlawful detainer, not a 7-day notice.",
+    "Entry normally needs reasonable written notice (24 hours is presumed reasonable in California), except in emergencies.",
+    "A move-in condition checklist supports later deposit deductions."
+   ]
+  },
+  {
+   "title": "Sample Option to Purchase",
+   "start": 57,
+   "end": 70,
+   "summary": "A sample option to purchase (a Florida option): the optionor grants the optionee an exclusive, irrevocable right to buy at a set price for a set period in exchange for option consideration.",
+   "keyPoints": [
+    "The option consideration buys the right; it is usually non-refundable if the option is not exercised.",
+    "The option period and the method of exercise (written notice by a set date and time) must be tracked exactly.",
+    "On exercise the parties sign a purchase agreement and close within the agreed time.",
+    "The option may limit assignment to affiliates or require the optionor's consent."
+   ]
+  },
+  {
+   "title": "Sample Assignment Agreement",
+   "start": 71,
+   "end": 85,
+   "summary": "A sample assignment of a purchase contract (a South Carolina deal): the assignor transfers its rights under the underlying contract to the assignee, who assumes the obligations, for an assignment fee and with the seller's consent where required.",
+   "keyPoints": [
+    "The assignee takes the assignor's rights, including deposits and inspection rights, and assumes its duties from the assignment date.",
+    "Check whether the underlying contract requires the seller's written consent to assign.",
+    "The assignor warrants the contract is in force and has not already been assigned.",
+    "Attach the original agreement, the seller's consent and proof of deposit as exhibits."
+   ]
+  },
+  {
+   "title": "Core Elements of a Valid Contract",
+   "start": 86,
+   "end": 94,
+   "summary": "A valid contract needs mutual consent (offer and acceptance), consideration, a lawful purpose and competent parties. The legal assistant supports enforceability by verifying signatures, confirming dates and amounts, tracking deadlines and keeping organized files.",
+   "keyPoints": [
+    "Offer and acceptance must match; a counteroffer replaces the original offer.",
+    "Consideration is the value exchanged; it can be money, a property trade or assumption of debt.",
+    "The purpose must be lawful; parties must be adults of sound mind, free from duress; entity signers need proof of authority.",
+    "In California, a contract to sell real property or a lease longer than one year must be in writing and signed by the party to be bound (Civ. Code 1624).",
+    "VA role: verify every signature and initial, check dates, price, deposits and contingencies for consistency, track deadlines and keep labeled versions."
+   ]
+  },
+  {
+   "title": "Drafting and Editing Real Estate Contracts",
+   "start": 95,
+   "end": 98,
+   "summary": "A six-step drafting process: start from an attorney-approved or state form, insert key details, include contingencies, review for accuracy, attach addenda, and prepare for execution, with the attorney as final reviewer.",
+   "keyPoints": [
+    "Start from a state-specific or attorney-approved form (C.A.R. forms in California).",
+    "Insert names, address, legal description, price, deposit and closing date exactly.",
+    "Include financing, inspection, appraisal and title contingencies, and attach required disclosures and addenda.",
+    "Proofread spelling, figures and consistency; the attorney reviews before anything is sent for signature."
+   ]
+  },
+  {
+   "title": "Contract Management & Tracking",
+   "start": 99,
+   "end": 105,
+   "summary": "Contract management keeps every contract properly drafted, reviewed, executed, stored and monitored across six phases, using trackers, contract management systems, secure cloud storage and manual aids.",
+   "keyPoints": [
+    "Six phases: intake and drafting; review and negotiation; execution; tracking and compliance; storage and retrieval; renewal and termination.",
+    "Track redlines and keep a negotiation log; verify full signature before circulating.",
+    "Set calendar alerts 60-90 days before renewal or termination deadlines.",
+    "Tracker fields: title, parties, effective date, expiration/renewal, status, attorney assigned and notes."
+   ]
+  },
+  {
+   "title": "E-Signature & Execution Procedures",
+   "start": 106,
+   "end": 110,
+   "summary": "Electronic signatures are routine for real estate contracts. The legal assistant verifies signer authority and contact details, sets signing order, confirms the audit trail and logs each executed document.",
+   "keyPoints": [
+    "Verify signatory authority for trusts, LLCs and agents under powers of attorney.",
+    "Check signer names and email addresses, test new templates, and set signing order when sequence matters.",
+    "Confirm the certificate of completion shows time stamps and IP addresses, and that every party receives the executed copy.",
+    "E-signatures are valid for contracts (Civ. Code 1633.7; federal E-SIGN Act), but deeds and other documents to be recorded still need a notary acknowledgment."
+   ]
+  },
+  {
+   "title": "Managing Amendments, Addenda & Extensions",
+   "start": 111,
+   "end": 118,
+   "summary": "Changes to a signed contract are made in writing by a numbered addendum or amendment signed by all parties, then logged in the tracker and communicated to everyone in the transaction.",
+   "keyPoints": [
+    "Draft an addendum that identifies the original agreement, states the change and confirms all other terms remain in effect.",
+    "Use consistent numbering and names (Addendum #1, #2...).",
+    "Allow counterparts and electronic signatures; obtain every party's signature.",
+    "Update the contract tracker and notify escrow, title, lender and brokers of new dates."
+   ]
+  },
+  {
+   "title": "Confidentiality and Compliance",
+   "start": 119,
+   "end": 124,
+   "summary": "Client information is shared only with the transaction team, redacted in training files, stored and disposed of under privacy and retention rules, sent through secure channels and protected as a core professional duty.",
+   "keyPoints": [
+    "Release information only to authorized parties, and confirm third-party authorization first.",
+    "Redact names, addresses, IDs, account data and signatures before reusing documents.",
+    "Follow privacy and retention rules (in California, the CCPA as amended by the CPRA, where it applies).",
+    "Use encrypted, password-protected portals; never send sensitive data through unsecured links.",
+    "California lawyers and their staff must keep client secrets (Bus. & Prof. Code 6068(e)); report any breach to the attorney at once."
+   ]
+  },
+  {
+   "title": "Common Issues & How to Prevent Them",
+   "start": 125,
+   "end": 130,
+   "summary": "Ten common drafting issues and five contract-management mistakes, with the legal assistant's prevention role and recommended trackers and templates.",
+   "keyPoints": [
+    "Drafting issues: incomplete legal description, wrong party names or authority, missing contingencies, unclear deadlines, missing exhibits.",
+    "More issues: old versions signed, deposit miscommunication, missing signatures or initials, vague repair terms, missed renewals.",
+    "Management mistakes: poor organization, no communication log, wrong signing order, ignored post-closing deliverables, no status updates.",
+    "Tools: contract review checklist, key dates tracker, exhibit index, version log and post-closing compliance tracker."
+   ]
+  },
+  {
+   "title": "Wrap-up",
+   "start": 131,
+   "end": 131,
+   "summary": "Closing slide.",
+   "keyPoints": [
+    "Thank you slide with the Legal Support Help logo.",
+    "Review the glossary and complete the Practice Lab and Knowledge Check.",
+    "Every legal judgment stays with the supervising attorney."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Purchase Agreement",
+   "definition": "The contract in which a seller agrees to sell and a buyer agrees to buy real property on stated terms. In California, the C.A.R. Residential Purchase Agreement (RPA) is the usual form."
+  },
+  {
+   "term": "Listing Agreement",
+   "definition": "A contract in which a seller authorizes a broker to market the property. An exclusive right to sell listing pays the broker whoever finds the buyer during the term."
+  },
+  {
+   "term": "Buyer Representation Agreement",
+   "definition": "A written agreement between a buyer and the buyer's broker. Since January 1, 2025, California requires one no later than when the buyer's offer is signed (Civ. Code 1670.50)."
+  },
+  {
+   "term": "Option to Purchase",
+   "definition": "A contract giving the optionee the exclusive right, but not the duty, to buy a property at a set price within a set period, in exchange for option consideration."
+  },
+  {
+   "term": "Assignment",
+   "definition": "The transfer of a party's rights under a contract to another person (the assignee), who usually also assumes the assignor's obligations."
+  },
+  {
+   "term": "Contingency",
+   "definition": "A condition, such as loan approval, appraisal, inspection or title review, that must be satisfied or removed by a deadline; until then the buyer may usually cancel under the contract."
+  },
+  {
+   "term": "Earnest Money Deposit",
+   "definition": "The buyer's good-faith deposit, held by escrow and credited to the price at closing."
+  },
+  {
+   "term": "Liquidated Damages",
+   "definition": "An agreed amount the seller keeps if the buyer defaults. For a California 1-4 unit home the buyer intends to occupy, a retained deposit over 3% of the price is presumed invalid, and the clause must be separately initialed (Civ. Code 1675-1678)."
+  },
+  {
+   "term": "Consideration",
+   "definition": "The value each party gives under a contract, such as money, property or the assumption of a debt."
+  },
+  {
+   "term": "Statute of Frauds",
+   "definition": "The rule that certain contracts must be in writing and signed by the party to be bound. In California it covers sales of real property and leases longer than one year (Civ. Code 1624)."
+  },
+  {
+   "term": "Addendum",
+   "definition": "A document added to a contract to add or change terms. It identifies the original agreement and must be signed by all parties."
+  },
+  {
+   "term": "Amendment",
+   "definition": "A written change to the terms of an existing contract, signed by all parties."
+  },
+  {
+   "term": "Extension",
+   "definition": "An agreed change that moves a deadline, such as a contingency or the close of escrow, to a later date."
+  },
+  {
+   "term": "Counterparts",
+   "definition": "Separate signed copies of the same document that together form one agreement."
+  },
+  {
+   "term": "Electronic Signature",
+   "definition": "A signature in electronic form that is legally effective under California's Uniform Electronic Transactions Act (Civ. Code 1633.7) and the federal E-SIGN Act."
+  },
+  {
+   "term": "Audit Trail (Certificate of Completion)",
+   "definition": "The e-signature platform's record of who signed, when, from which email and IP address, and in what order."
+  },
+  {
+   "term": "Version Control",
+   "definition": "A system of naming and logging drafts (for example v1, v2, v3_FINAL) so that only the approved version is signed."
+  },
+  {
+   "term": "Security Deposit (California)",
+   "definition": "Money a landlord holds against unpaid rent and damage; most are capped at one month's rent and must be returned with an itemized statement within 21 days after move-out (Civ. Code 1950.5)."
+  },
+  {
+   "term": "Certification of Trust",
+   "definition": "A trustee's signed statement confirming the trust exists and the trustee's powers, given instead of the full trust document (Prob. Code 18100.5)."
+  },
+  {
+   "term": "Grant Deed",
+   "definition": "The deed most often used to transfer California real property; it must be notarized before it can be recorded."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Real Estate Law - Training Day 3",
+   "text": "Title slide: 'Day 3, Real Estate Law' with the Legal Support Help logo, an image of a hand drawing house outlines over a rising market chart, and a gavel resting on an open law book."
+  },
+  {
+   "n": 2,
+   "title": "Drafting & Managing Real Estate Contracts",
+   "text": "Section title: 'Drafting & Managing Real Estate Contracts', shown over a suburban house and a glass office tower."
+  },
+  {
+   "n": 3,
+   "title": "Objectives",
+   "text": "Objectives. To be able to: identify key components and legal requirements of real estate contracts; assist in preparing and editing purchase, lease, and listing agreements; manage contract versions, signatures, and deadlines; coordinate with clients, brokers, and title companies for execution and updates; maintain organized contract files and ensure document security."
+  },
+  {
+   "n": 4,
+   "title": "Training Agenda",
+   "text": "Training Agenda: 01 Introduction: Understanding Real Estate Contracts; 02 Core Elements of a Valid Contract; 03 Drafting and Editing Real Estate Contracts; 04 Contract Management & Tracking; 05 E-Signature & Execution Procedures; 06 Managing Amendments, Addenda & Extensions; 07 Confidentiality and Compliance; 08 Common Issues & How to Prevent Them."
+  },
+  {
+   "n": 5,
+   "title": "01 Introduction: Understanding Real Estate Contracts",
+   "text": "Section divider 01: 'Introduction: Understanding Real Estate Contracts', with a photo of a contract being signed beside a model house and a set of keys."
+  },
+  {
+   "n": 6,
+   "title": "Understanding Real Estate Contracts",
+   "text": "Definition: A legally binding agreement detailing the sale, purchase, or lease of property, including parties, property description, price, payment terms, contingencies, and closing dates. Once executed, it ensures each party fulfills obligations and provides legal protection and dispute resolution."
+  },
+  {
+   "n": 7,
+   "title": "Understanding Real Estate Contracts",
+   "text": "Parties involved: Buyer; Seller; Brokers; Attorneys; Lenders. Importance of accuracy: errors can cause delays, disputes, or contract voidance."
+  },
+  {
+   "n": 8,
+   "title": "Understanding Real Estate Contracts: Key Types",
+   "text": "Key Types of Real Estate Contracts (table). Purchase Agreement: transfers ownership; Buyer, Seller. Listing Agreement: authorizes agent to sell; Seller, Broker. Lease Agreement: outlines rental terms; Landlord, Tenant. Option to Purchase: gives right to buy later; Buyer, Seller. Assignment Agreement: transfers contract rights; Assignor, Assignee."
+  },
+  {
+   "n": 9,
+   "title": "Sample Purchase Agreement",
+   "text": "Sample Purchase Agreement: an image of a blank purchase agreement template with highlighted placeholders such as [INSERT STATE], [INSERT DATE], [INSERT SELLER DETAILS], [INSERT BUYER DETAILS], [INSERT PROPERTY DETAILS] and [INSERT AMOUNT], with sections for Background, Sale and Purchase Price, payment method and payment schedule. Added note (California): these samples use Florida, Texas and South Carolina law; the firm's California deals use C.A.R. forms and a grant deed."
+  },
+  {
+   "n": 10,
+   "title": "Sample Purchase Agreement: 1. Parties and Property",
+   "text": "1. Parties and Property. This Residential Purchase Agreement ('Agreement') is made and entered into on July 10, 2025, by and between: Seller: Robert and Patricia Coleman, Address: 9825 Laurel Oak Drive, Orlando, Florida 32832; and Buyer: Hannah Lewis, Address: 714 Pine Hollow Court, Orlando, Florida 32828."
+  },
+  {
+   "n": 11,
+   "title": "Sample Purchase Agreement: 1. Parties and Property",
+   "text": "1. Parties and Property. Seller agrees to sell and Buyer agrees to purchase the property described below under the terms set forth herein. Property Address: 9825 Laurel Oak Drive, Orlando, Florida 32832. Legal Description: Lot 14, Block B, Laurel Oak Estates, according to the plat thereof recorded in Plat Book 85, Page 233, Public Records of Orange County, Florida."
+  },
+  {
+   "n": 12,
+   "title": "Sample Purchase Agreement: 2. Purchase Price and Terms",
+   "text": "2. Purchase Price and Terms. The total purchase price ('Purchase Price') shall be $585,000.00, payable as follows (table). Earnest Money Deposit: $10,000.00; held by Sunshine Title Agency within 3 business days of acceptance. Balance of Purchase Price: $575,000.00; due at closing by certified funds or wire transfer."
+  },
+  {
+   "n": 13,
+   "title": "Sample Purchase Agreement: 3. Financing",
+   "text": "3. Financing. This sale [ ] is [X] is not contingent upon Buyer obtaining financing. If applicable, Buyer shall apply for a Conventional Loan in the amount of $400,000.00 within 5 days of the Effective Date. Buyer shall provide proof of pre-approval with this offer. If Buyer fails to obtain financing within 30 days, Seller may terminate this Agreement and retain the deposit as liquidated damages."
+  },
+  {
+   "n": 14,
+   "title": "Sample Purchase Agreement: 4. Closing Date and Possession",
+   "text": "4. Closing Date and Possession. The closing of this transaction ('Closing') shall occur on or before August 30, 2025, at: Title Company: Sunshine Title Agency, Address: 3200 E. Colonial Drive, Orlando, FL 32803. Possession of the Property shall be delivered to Buyer upon completion of Closing and disbursement of funds."
+  },
+  {
+   "n": 15,
+   "title": "Sample Purchase Agreement: 5. Inspection Period",
+   "text": "5. Inspection Period. Buyer shall have 10 calendar days from the Effective Date ('Inspection Period') to conduct any inspections, including: home inspection; termite/pest inspection; radon or environmental testing. If Buyer determines that the Property is unsatisfactory for any reason, Buyer may cancel this Agreement within the Inspection Period and receive a full refund of the deposit."
+  },
+  {
+   "n": 16,
+   "title": "Sample Purchase Agreement: 6. Title and Survey",
+   "text": "6. Title and Survey. Seller shall provide Buyer with a marketable title and a commitment for title insurance issued by Sunshine Title Agency. Buyer may, at Buyer's expense, obtain a survey of the Property prior to Closing. Any title defects must be reported to Seller within 5 days of receipt of title commitment."
+  },
+  {
+   "n": 17,
+   "title": "Sample Purchase Agreement: 7. Prorations and Closing Costs",
+   "text": "7. Prorations and Closing Costs. Real estate taxes, HOA dues, and utilities shall be prorated as of the date of Closing. Seller shall pay for the owner's title insurance policy and documentary stamp taxes on the deed. Buyer shall pay for the recording of the deed, title search, lender's policy, and loan costs (if any)."
+  },
+  {
+   "n": 18,
+   "title": "Sample Purchase Agreement: 8. Disclosures",
+   "text": "8. Disclosures. Seller affirms that the following disclosures have been provided to Buyer: Seller's Property Disclosure Form; Lead-Based Paint Disclosure (property built in 2002; not applicable); HOA Disclosure Addendum. Buyer acknowledges receipt of said disclosures prior to execution of this Agreement."
+  },
+  {
+   "n": 19,
+   "title": "Sample Purchase Agreement: 9. Default and Remedies",
+   "text": "9. Default and Remedies. If Buyer fails to perform, Seller may retain the Earnest Money Deposit as liquidated damages. If Seller fails to perform, Buyer may seek specific performance or terminate and recover the deposit. Added note (California): for a 1-4 unit home the buyer will live in, the seller may keep no more than 3% of the price, and the clause must be separately initialed (Civ. Code 1675)."
+  },
+  {
+   "n": 20,
+   "title": "Sample Purchase Agreement: 10. Risk of Loss",
+   "text": "10. Risk of Loss. If the Property is damaged or destroyed before Closing, Seller shall promptly notify Buyer. Buyer may terminate this Agreement and recover the deposit, or elect to proceed with the purchase and accept any insurance proceeds."
+  },
+  {
+   "n": 21,
+   "title": "Sample Purchase Agreement: 11. Brokerage Disclosure",
+   "text": "11. Brokerage Disclosure. Listing Broker: Magnolia Realty Group, License #BK0652781. Buyer's Broker: Central Florida Homes, Inc., License #BK0783562. Brokers are acting as Transaction Brokers and will share a 6% total commission (3% each) upon closing."
+  },
+  {
+   "n": 22,
+   "title": "Sample Purchase Agreement: 12-13. Governing Law; Entire Agreement",
+   "text": "12. Governing Law. This Agreement shall be governed by and construed under the laws of the State of Florida. 13. Entire Agreement. This document constitutes the entire agreement between the Parties. Any amendments must be in writing and signed by both Buyer and Seller."
+  },
+  {
+   "n": 23,
+   "title": "Sample Purchase Agreement: 14. Signatures",
+   "text": "14. Signatures. Seller(s): signature lines for Robert Coleman and Patricia Coleman, each dated July 10, 2025. Buyer: Hannah Lewis, dated July 10, 2025. Broker Acknowledgment: Sarah Jenkins, Magnolia Realty Group, and Brian Alvarez, Central Florida Homes, Inc., each dated July 10, 2025."
+  },
+  {
+   "n": 24,
+   "title": "Sample Purchase Agreement: Exhibit A - Earnest Money Receipt",
+   "text": "Exhibit A - Earnest Money Receipt. I acknowledge receipt of $10,000.00 Earnest Money from Buyer, to be held in escrow under the terms of this Agreement. Signature line dated July 11, 2025: Sunshine Title Agency, Escrow Agent."
+  },
+  {
+   "n": 25,
+   "title": "Sample Purchase Agreement: Exhibit B - Property Condition Summary",
+   "text": "Exhibit B - Property Condition Summary (table: Feature; Condition; Notes). Roof: Good; replaced in 2018. HVAC: Excellent; serviced April 2025. Plumbing: Good; no known issues. Electrical: Good; 200-amp panel. Pool: Fair; needs resurfacing."
+  },
+  {
+   "n": 26,
+   "title": "Sample Listing Agreement: 1. Parties",
+   "text": "1. Parties. This Exclusive Right to Sell Listing Agreement ('Agreement') is made on March 15, 2025, between: Seller: Michael and Angela Thompson ('Seller'), Address: 7824 Willow Bend Drive, Austin, Texas 78736; and Broker: Lone Star Realty Group, LLC, a licensed real estate brokerage in the State of Texas ('Broker'). Agent: Sarah J. Reynolds, Texas Real Estate License No. 598743."
+  },
+  {
+   "n": 27,
+   "title": "Sample Listing Agreement: 2. Property Description",
+   "text": "2. Property Description. The property that is the subject of this Agreement is located at: Street Address: 7824 Willow Bend Drive, Austin, Texas 78736. Legal Description: Lot 14, Block D, Willow Creek Subdivision, Section Two, according to the map or plat thereof recorded in Volume 45, Page 127, Plat Records of Travis County, Texas."
+  },
+  {
+   "n": 28,
+   "title": "Sample Listing Agreement: 3. Listing Price and Terms",
+   "text": "3. Listing Price and Terms. The Seller agrees to list the property for sale at a price of $725,000.00, or such other price as the Seller may authorize Broker to advertise in writing. Acceptable Financing Terms: [X] Cash [X] Conventional [ ] FHA [ ] VA [ ] Other: ____."
+  },
+  {
+   "n": 29,
+   "title": "Sample Listing Agreement: 4. Broker's Duties",
+   "text": "4. Broker's Duties. Broker agrees to: a. Use reasonable efforts to market the property, including MLS listing, signage, online advertising, and open houses. b. Present all written offers to the Seller promptly. c. Assist Seller in negotiating the sale terms and preparing necessary documents. d. Maintain communication with cooperating brokers and prospective buyers."
+  },
+  {
+   "n": 30,
+   "title": "Sample Listing Agreement: 5. Seller's Duties",
+   "text": "5. Seller's Duties. Seller agrees to: a. Provide accurate property information and disclose all known defects in writing. b. Allow the Broker reasonable access to the property for showings and inspections. c. Refer all purchase inquiries to the Broker. d. Pay Broker's commission as provided herein."
+  },
+  {
+   "n": 31,
+   "title": "Sample Listing Agreement: 6. Commission",
+   "text": "6. Commission. Seller will pay the Broker a 6% commission at closing. Commission is earned if the property sells, transfers, or exchanges during the agreement or within 90 days to a buyer introduced by the Broker."
+  },
+  {
+   "n": 32,
+   "title": "Sample Listing Agreement: 7. Term of Agreement",
+   "text": "7. Term of Agreement. This Agreement commences on March 15, 2025, and expires at midnight on September 15, 2025, unless extended in writing by both parties."
+  },
+  {
+   "n": 33,
+   "title": "Sample Listing Agreement: 8. Cooperating Brokers",
+   "text": "8. Cooperating Brokers. Broker may cooperate with other licensed brokers. If another broker procures the buyer, the commission shall be shared as follows: Buyer's Broker Compensation: 3% of the total sales price. Added note: commissions are not set by law and are fully negotiable. Since 2025, California requires a written buyer-broker agreement (Civ. Code 1670.50)."
+  },
+  {
+   "n": 34,
+   "title": "Sample Listing Agreement: 9. Agency Disclosure",
+   "text": "9. Agency Disclosure. [X] Broker represents Seller only. [ ] Broker represents Buyer only. [ ] Dual Agency (requires written consent from both parties)."
+  },
+  {
+   "n": 35,
+   "title": "Sample Listing Agreement: 10. Disclosures and Addenda",
+   "text": "10. Disclosures and Addenda. The Seller acknowledges receipt of the following disclosures: Seller's Property Disclosure Notice; Lead-Based Paint Disclosure (property built in 1990 - not applicable); MLS Input Data Sheet; Wire Fraud Warning Notice."
+  },
+  {
+   "n": 36,
+   "title": "Sample Listing Agreement: 11. Termination",
+   "text": "11. Termination. This Agreement may be terminated: by mutual written consent of both parties; upon sale of the property and full payment of the commission; by either party for material breach, upon written notice."
+  },
+  {
+   "n": 37,
+   "title": "Sample Listing Agreement: 12. Equal Housing Opportunity",
+   "text": "12. Equal Housing Opportunity. Broker will comply with all applicable fair housing laws and will not discriminate on the basis of race, color, religion, sex, handicap, familial status, or national origin. Added note: federal law now says 'disability.' California (Gov. Code 12955) protects more classes, including ancestry, marital status, sexual orientation, gender identity, age, veteran status and source of income."
+  },
+  {
+   "n": 38,
+   "title": "Sample Listing Agreement: 13. Governing Law",
+   "text": "13. Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of Texas."
+  },
+  {
+   "n": 39,
+   "title": "Sample Listing Agreement: 14. Entire Agreement",
+   "text": "14. Entire Agreement. This document constitutes the entire agreement between the parties and supersedes all prior discussions or representations. No modification shall be binding unless in writing and signed by both parties."
+  },
+  {
+   "n": 40,
+   "title": "Sample Listing Agreement: 15. Signatures",
+   "text": "15. Signatures. Seller(s): signature lines for Michael Thompson and Angela Thompson, each dated March 15, 2025. Broker: Lone Star Realty Group, LLC, dated March 15, 2025. Agent: Sarah J. Reynolds, License #598743, dated March 15, 2025."
+  },
+  {
+   "n": 41,
+   "title": "Sample Listing Agreement: Attachment A - MLS Listing Input Summary",
+   "text": "Attachment A - MLS Listing Input Summary. Property Type: Single-Family Residential. Year Built: 1990. Living Area: 2,840 sq. ft. Lot Size: 0.25 acre. Bedrooms: 4; Bathrooms: 3. Remarks: Beautifully maintained home in the Willow Creek community featuring open concept layout, updated kitchen, and large backyard."
+  },
+  {
+   "n": 42,
+   "title": "Residential Lease Agreement: 1. Parties and Premises",
+   "text": "1. Parties and Premises. This Residential Lease Agreement ('Agreement') is made and entered into on April 1, 2025, by and between: Landlord: Horizon Property Management, LLC, Address: 2450 Maple Ridge Road, Tampa, Florida 33607; and Tenant: Daniel Rivera ('Tenant'), Address: 2450 Maple Ridge Road, Unit #B, Tampa, Florida 33607. The Landlord hereby leases to Tenant the residential premises located at: Premises: 2450 Maple Ridge Road, Unit #B, Tampa, Florida 33607 ('the Premises')."
+  },
+  {
+   "n": 43,
+   "title": "Residential Lease Agreement: 2. Term",
+   "text": "2. Term. The lease shall begin on May 1, 2025, and end on April 30, 2026 ('Lease Term'), unless terminated earlier in accordance with this Agreement."
+  },
+  {
+   "n": 44,
+   "title": "Residential Lease Agreement: 3. Rent",
+   "text": "3. Rent. Tenant agrees to pay Landlord a monthly rent of $1,800.00, due on the 1st day of each month. Payment Method: Rent shall be paid by check, electronic transfer, or other method approved by Landlord to: Horizon Property Management, LLC - Rent Payments Department, 2450 Maple Ridge Road, Tampa, FL 33607. Late Fee: If rent is not received by the 5th day of the month, Tenant shall pay a late fee of $75.00."
+  },
+  {
+   "n": 45,
+   "title": "Residential Lease Agreement: 4. Security Deposit",
+   "text": "4. Security Deposit. Tenant shall pay a security deposit of $1,800.00 upon execution of this Lease. The deposit will be held by Landlord as security for damages, unpaid rent, or other defaults. The deposit shall be returned to Tenant within 15 days after lease termination, less any lawful deductions. Added note (California): return the deposit with an itemized statement within 21 days of move-out; most deposits are capped at one month's rent (Civ. Code 1950.5)."
+  },
+  {
+   "n": 46,
+   "title": "Residential Lease Agreement: 5. Use and Occupancy",
+   "text": "5. Use and Occupancy. The Premises shall be used exclusively for residential purposes by Tenant and the following occupants: Emily Rivera (spouse); Lucas Rivera (minor child). Tenant shall not sublet, assign, or permit other occupants without written consent from Landlord."
+  },
+  {
+   "n": 47,
+   "title": "Residential Lease Agreement: 6. Utilities",
+   "text": "6. Utilities. Tenant is responsible for the following utilities and services: [X] Electricity [X] Water [X] Internet [ ] Trash [ ] Gas. Landlord shall provide: [X] Lawn maintenance [X] Garbage removal [X] Pest control (quarterly service)."
+  },
+  {
+   "n": 48,
+   "title": "Residential Lease Agreement: 7. Maintenance and Repairs",
+   "text": "7. Maintenance and Repairs. Tenant must keep the premises clean, report needed repairs, and is liable for damage from misuse. Landlord handles major structural, plumbing, and electrical repairs. Tenant may not alter the property without written approval."
+  },
+  {
+   "n": 49,
+   "title": "Residential Lease Agreement: 8. Rules and Regulations",
+   "text": "8. Rules and Regulations. Tenant agrees to comply with all HOA and property management rules, including: no smoking inside the unit; no loud noise between 10:00 p.m. and 7:00 a.m.; no pets without written authorization (pet addendum required)."
+  },
+  {
+   "n": 50,
+   "title": "Residential Lease Agreement: 9. Entry and Inspection",
+   "text": "9. Entry and Inspection. Landlord may enter the Premises upon 24-hour notice for inspection, repairs, or to show to prospective tenants or buyers. In emergencies, Landlord may enter without prior notice."
+  },
+  {
+   "n": 51,
+   "title": "Residential Lease Agreement: 10. Default and Remedies",
+   "text": "10. Default and Remedies. If Tenant fails to pay rent or breaches the lease, Landlord may serve a 3-day notice to pay or quit, terminate the lease if uncorrected, and recover unpaid rent and damages per law. (Revised: the original slide said 'issue a 7-day cure/vacate notice'.)"
+  },
+  {
+   "n": 52,
+   "title": "Residential Lease Agreement: 11. Renewal and Holdover",
+   "text": "11. Renewal and Holdover. If Tenant remains in possession after the lease term without a written renewal, tenancy shall convert to month-to-month at 120% of the last monthly rent."
+  },
+  {
+   "n": 53,
+   "title": "Residential Lease Agreement: 12. Insurance",
+   "text": "12. Insurance. Tenant is encouraged to obtain renter's insurance to protect personal belongings. Landlord's insurance does not cover Tenant's personal property."
+  },
+  {
+   "n": 54,
+   "title": "Residential Lease Agreement: 13-14. Governing Law; Entire Agreement",
+   "text": "13. Governing Law. This Agreement shall be governed by and construed under the laws of the State of Florida. 14. Entire Agreement. This Lease contains the entire agreement between Landlord and Tenant. No oral statements or prior understandings shall have effect unless written and signed by both parties."
+  },
+  {
+   "n": 55,
+   "title": "Residential Lease Agreement: 15. Signatures; Attachments and Addenda",
+   "text": "15. Signatures. Landlord: Horizon Property Management, LLC, by Jessica Morgan, Property Manager, dated April 1, 2025. Tenant: Daniel Rivera, dated April 1, 2025. Attachments and Addenda. The following are incorporated by reference: Move-In/Move-Out Condition Checklist; Pet Addendum (if applicable); HOA Rules and Regulations; Lead-Based Paint Disclosure (if applicable)."
+  },
+  {
+   "n": 56,
+   "title": "Residential Lease Agreement: Move-In Condition Checklist",
+   "text": "Move-In Condition Checklist (excerpt; table: Item; Condition at Move-In; Notes). Walls: Good; freshly painted. Flooring: Good; hardwood floors, no scratches. Appliances: Excellent; refrigerator, oven, washer/dryer. Bathroom Fixtures: Good; minor water stain under sink. Windows: Good; all screens intact."
+  },
+  {
+   "n": 57,
+   "title": "Sample Option to Purchase: 1. Parties",
+   "text": "1. Parties. This Option to Purchase Real Estate Agreement ('Agreement') is made and entered into on June 1, 2025, by and between: Optionor (Seller): Thomas J. Bennett, Address: 1185 Meadowbrook Lane, Orlando, Florida 32835; and Optionee (Buyer): Bright Horizon Investments, LLC, Address: 5100 West Colonial Drive, Suite 300, Orlando, Florida 32808. Optionor and Optionee may collectively be referred to as the 'Parties.'"
+  },
+  {
+   "n": 58,
+   "title": "Sample Option to Purchase: 2. Property Description",
+   "text": "2. Property Description. The real property subject to this Option ('Property') is located at: Address: 1185 Meadowbrook Lane, Orlando, Florida 32835. Legal Description: Lot 9, Block 3, Meadowbrook Estates, according to the plat thereof recorded in Plat Book 72, Page 145, Public Records of Orange County, Florida."
+  },
+  {
+   "n": 59,
+   "title": "Sample Option to Purchase: 3. Grant of Option",
+   "text": "3. Grant of Option. In consideration of the payment of Five Thousand Dollars ($5,000.00) ('Option Consideration'), receipt of which is hereby acknowledged, Optionor grants to Optionee the exclusive and irrevocable right and option to purchase the Property under the terms and conditions set forth herein."
+  },
+  {
+   "n": 60,
+   "title": "Sample Option to Purchase: 4. Option Period",
+   "text": "4. Option Period. The Option is valid from June 1, 2025, to 5:00 p.m. on November 30, 2025. If not exercised by then, it terminates and the Option Consideration is non-refundable, unless Section 10 states otherwise."
+  },
+  {
+   "n": 61,
+   "title": "Sample Option to Purchase: 5. Purchase Price",
+   "text": "5. Purchase Price. If the Option is exercised, the total purchase price for the Property shall be $450,000.00, payable as follows: Earnest Money Deposit: $10,000.00 (credited toward purchase price at closing); Balance Due at Closing: $440,000.00 by certified funds or wire transfer."
+  },
+  {
+   "n": 62,
+   "title": "Sample Option to Purchase: 6. Exercise of Option",
+   "text": "6. Exercise of Option. Optionee may exercise the Option by giving written notice to Optionor by November 30, 2025. Upon notice, the Parties will execute a Purchase and Sale Agreement (Exhibit A), with closing within 45 days unless mutually extended."
+  },
+  {
+   "n": 63,
+   "title": "Sample Option to Purchase: 7. Apportionments and Costs",
+   "text": "7. Apportionments and Costs. At closing: property taxes, association fees, and utilities shall be prorated as of the date of closing; Seller shall pay for owner's title insurance premium and documentary stamp tax on the deed; Buyer shall pay for recording fees, survey, and lender's title insurance (if applicable)."
+  },
+  {
+   "n": 64,
+   "title": "Sample Option to Purchase: 8. Assignment",
+   "text": "8. Assignment. Optionee may assign this Option to an affiliated entity upon written notice to Optionor. Any other assignment requires Optionor's prior written consent."
+  },
+  {
+   "n": 65,
+   "title": "Sample Option to Purchase: 9. Default and Termination",
+   "text": "9. Default and Termination. If the Option is not exercised within the period, rights terminate and Option Consideration is forfeited. If Optionor defaults after exercise, Optionee may seek specific performance or recover the Option Consideration and costs."
+  },
+  {
+   "n": 66,
+   "title": "Sample Option to Purchase: 10. Representations and Warranties",
+   "text": "10. Representations and Warranties. Optionor warrants lawful ownership and authority to convey, with no unrecorded leases or encumbrances. Optionee has inspected and accepts the property as-is, subject to the Purchase Agreement."
+  },
+  {
+   "n": 67,
+   "title": "Sample Option to Purchase: 11-12. Governing Law; Entire Agreement",
+   "text": "11. Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of Florida. 12. Entire Agreement. This Agreement constitutes the entire understanding between the Parties and supersedes all prior negotiations. Any amendment must be in writing and signed by both Parties."
+  },
+  {
+   "n": 68,
+   "title": "Sample Option to Purchase: 13. Signatures",
+   "text": "13. Signatures. Optionor (Seller): Thomas J. Bennett, dated June 1, 2025. Optionee (Buyer): Bright Horizon Investments, LLC, by Maria Lopez, Managing Member, dated June 1, 2025."
+  },
+  {
+   "n": 69,
+   "title": "Sample Option to Purchase: Exhibit A - Summary of Purchase Terms",
+   "text": "Exhibit A - Summary of Purchase Terms (to be attached upon Option exercise; table: Item; Description). Purchase Price: $450,000. Earnest Money Deposit: $10,000. Closing Date: within 45 days after Option exercise. Title Company: Sunshine Title Agency. Deed Type: General Warranty Deed. Inspection Period: 10 business days. Prorations: taxes, utilities, HOA fees. Closing Costs: split per Section 8."
+  },
+  {
+   "n": 70,
+   "title": "Sample Option to Purchase: Exhibit B - Receipt for Option Consideration",
+   "text": "Exhibit B - Receipt for Option Consideration. I hereby acknowledge receipt of the sum of $5,000.00 from Bright Horizon Investments, LLC as Option Consideration for this Agreement. Signature line dated June 1, 2025: Thomas J. Bennett."
+  },
+  {
+   "n": 71,
+   "title": "Sample Assignment Agreement: 1. Parties",
+   "text": "1. Parties. This Assignment Agreement ('Agreement') is made and entered into on August 1, 2025, by and between: Assignor: Harborview Holdings, LLC, Address: 214 Oceanfront Avenue, Charleston, South Carolina 29401; and Assignee: Palmetto Property Group, Inc., Address: 600 Meeting Street, Suite 250, Charleston, South Carolina 29403. Assignor and Assignee may be referred to individually as a 'Party' or collectively as the 'Parties.'"
+  },
+  {
+   "n": 72,
+   "title": "Sample Assignment Agreement: 2. Background",
+   "text": "2. Background. A. Assignor, party to the July 15, 2025 Purchase and Sale Agreement with Seaside Realty for 245 Seaview Drive, Charleston, SC, wishes to assign all rights and interests in the contract to Assignee, who agrees to accept the assignment."
+  },
+  {
+   "n": 73,
+   "title": "Sample Assignment Agreement: 3. Assignment",
+   "text": "3. Assignment. Assignor hereby assigns, transfers, and conveys to Assignee all of Assignor's rights, title, and interest in and to the Underlying Contract, including any deposits, inspection rights, and contractual benefits, subject to the obligations therein."
+  },
+  {
+   "n": 74,
+   "title": "Sample Assignment Agreement: 4. Assumption by Assignee",
+   "text": "4. Assumption by Assignee. Assignee hereby accepts and assumes all duties, obligations, and liabilities of Assignor under the Underlying Contract as of the date of this Agreement. Assignee agrees to perform all covenants required under the Underlying Contract to be performed by Assignor after the date hereof."
+  },
+  {
+   "n": 75,
+   "title": "Sample Assignment Agreement: 5. Consideration",
+   "text": "5. Consideration. As consideration for this assignment, Assignee agrees to pay Assignor the total sum of Twenty Thousand Dollars ($20,000.00) ('Assignment Fee'), payable as follows: $5,000.00 due upon execution of this Agreement; and $15,000.00 due at closing of the Underlying Contract."
+  },
+  {
+   "n": 76,
+   "title": "Sample Assignment Agreement: 6. Representations and Warranties of Assignor",
+   "text": "6. Representations and Warranties of Assignor. Assignor represents and warrants that: a. The Underlying Contract is in full force and effect. b. Assignor has not previously assigned or encumbered its interest in the Underlying Contract. c. Assignor has the full right, power, and authority to assign its rights and interests therein."
+  },
+  {
+   "n": 77,
+   "title": "Sample Assignment Agreement: 7. Consent of Original Contracting Party",
+   "text": "7. Consent of Original Contracting Party. If required by the terms of the Underlying Contract, Assignor shall obtain written consent from Seaside Realty Development, LLC to this assignment prior to closing."
+  },
+  {
+   "n": 78,
+   "title": "Sample Assignment Agreement: 8. Indemnification",
+   "text": "8. Indemnification. Each Party agrees to indemnify and hold the other harmless from and against any loss, liability, or claim arising from its own breach or failure to perform obligations under this Agreement."
+  },
+  {
+   "n": 79,
+   "title": "Sample Assignment Agreement: 9. Closing and Delivery of Documents",
+   "text": "9. Closing and Delivery of Documents. The assignment is effective August 1, 2025, upon payment of the Assignment Fee and Seller's consent (if required). At closing, Assignor will deliver all original documents and deposits to Assignee."
+  },
+  {
+   "n": 80,
+   "title": "Sample Assignment Agreement: 10. Governing Law",
+   "text": "10. Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of South Carolina."
+  },
+  {
+   "n": 81,
+   "title": "Sample Assignment Agreement: 11. Entire Agreement",
+   "text": "11. Entire Agreement. This document constitutes the entire agreement between the Parties with respect to the subject matter hereof and supersedes all prior understandings or agreements. Any modification or amendment must be in writing and signed by both Parties."
+  },
+  {
+   "n": 82,
+   "title": "Sample Assignment Agreement: 12. Signatures",
+   "text": "12. Signatures. Assignor: Harborview Holdings, LLC, by James M. Carter, Managing Member, dated August 1, 2025. Assignee: Palmetto Property Group, Inc., by Olivia R. Daniels, President, dated August 1, 2025."
+  },
+  {
+   "n": 83,
+   "title": "Sample Assignment Agreement: Outline (1 of 2)",
+   "text": "Assignment Agreement outline (table: Section; Description / Sample Content). Title: Assignment Agreement. Date: [Insert Effective Date]. Assignor (Original Buyer): [Full Legal Name, Address, Contact Information]. Assignee (New Buyer): [Full Legal Name, Address, Contact Information]. Original Agreement: [Identify the underlying contract, e.g., 'Real Estate Purchase and Sale Agreement dated [Date] between Assignor and Seller.']. Property Description: [Street Address, Legal Description, or Parcel Number]. Purpose of Assignment: Assignor transfers its rights, title, and interest in the Original Agreement to Assignee."
+  },
+  {
+   "n": 84,
+   "title": "Sample Assignment Agreement: Outline (2 of 2)",
+   "text": "Assignment Agreement outline, continued (table: Section; Description / Sample Content). Consideration: Assignee to pay Assignor $[Amount] as assignment fee. Assumption of Obligations: Assignee assumes all duties, liabilities, and obligations of Assignor under the Original Agreement from the Effective Date. Seller's Consent (if required): agreement contingent upon Seller's written consent if the Original Agreement prohibits assignment without approval. Representations & Warranties: Assignor has full authority to assign; Original Agreement is valid and enforceable; no prior assignments or encumbrances exist. Indemnification: Assignor covers obligations before Effective Date; Assignee covers obligations after Effective Date. Closing of Assignment: assignment to be completed by [Closing Date]; Assignor delivers all related documents, deposits, and correspondence. Governing Law: State of [Insert State]. Execution: executed in counterparts; electronic signatures acceptable. Exhibits Attached: Exhibit A: Copy of Original Agreement; Exhibit B: Seller's Consent; Exhibit C: Proof of Deposit (if applicable)."
+  },
+  {
+   "n": 85,
+   "title": "Sample Assignment Agreement: Exhibit B - Consent of Seller",
+   "text": "Exhibit B - Consent of Seller (If Required). I, the undersigned authorized representative of Seaside Realty Development, LLC, hereby consent to the assignment of the Purchase and Sale Agreement dated July 15, 2025, from Harborview Holdings, LLC to Palmetto Property Group, Inc. Signature line dated August 1, 2025: Seaside Realty Development, LLC, by Jonathan Lee, Managing Partner."
+  },
+  {
+   "n": 86,
+   "title": "02 Core Elements of a Valid Contract",
+   "text": "Section divider 02: 'Core Elements of a Valid Contract', with a close-up photo of a contract and a pen."
+  },
+  {
+   "n": 87,
+   "title": "Core Elements: 1. Offer and Acceptance",
+   "text": "1. Offer and Acceptance - Mutual Consent. A valid contract requires a clear offer and unambiguous acceptance on the same terms. Counteroffers replace the original offer, and signatures with dates confirm enforceability. Added note (California): a contract to sell real property, or a lease over one year, must be in writing and signed by the party to be bound (Civ. Code 1624)."
+  },
+  {
+   "n": 88,
+   "title": "Core Elements: 2. Consideration",
+   "text": "2. Consideration - Exchange of Value. Consideration is the value exchanged, usually money, for the property. Without it, the contract is unenforceable, and it may include non-monetary exchanges like property trades or debt assumption."
+  },
+  {
+   "n": 89,
+   "title": "Core Elements: 3. Legal Purpose",
+   "text": "3. Legal Purpose - Compliance with Law and Zoning. A contract must have a lawful purpose to be valid. The transaction must follow real estate laws, zoning, and land-use regulations. Illegal agreements are void, and compliance checks (permits, disclosures) are essential."
+  },
+  {
+   "n": 90,
+   "title": "Core Elements: 4. Competent Parties",
+   "text": "4. Competent Parties - Legally Capable Individuals or Entities. All parties must be of legal age, sound mind, and free from duress. For entities, the signer must have authority, confirmed via resolutions, trust certificates, or powers of attorney."
+  },
+  {
+   "n": 91,
+   "title": "VA Role in Contract Management: 1. Verify Signatures",
+   "text": "Virtual Assistant (VA) Role in Contract Management. 1. Verify all required signatures are obtained: verify all required signatures and dates, including initials on amendments, and track completion via e-signature platforms, ensuring all parties receive final copies."
+  },
+  {
+   "n": 92,
+   "title": "VA Role in Contract Management: 2. Confirm Dates and Amounts",
+   "text": "Virtual Assistant (VA) Role in Contract Management. 2. Confirm contract dates and amounts: ensure dates, purchase price, deposits, and financing terms are consistent, and verify contingencies (financing, inspection, appraisal, title) are clear and time-bound."
+  },
+  {
+   "n": 93,
+   "title": "VA Role in Contract Management: 3. Track Deadlines",
+   "text": "Virtual Assistant (VA) Role in Contract Management. 3. Track deadlines for inspections, loan approvals, and closing: track key deadlines, send reminders, coordinate with title and lenders to meet closing requirements, and promptly report delays or missing items."
+  },
+  {
+   "n": 94,
+   "title": "VA Role in Contract Management: 4. Organized Files",
+   "text": "Virtual Assistant (VA) Role in Contract Management. 4. Maintain organized contract files: save and label all contract versions and addenda using a clear naming convention, ensuring secure, confidential storage for easy retrieval."
+  },
+  {
+   "n": 95,
+   "title": "03 Drafting and Editing Real Estate Contracts",
+   "text": "Section divider 03: 'Drafting and Editing Real Estate Contracts', with a photo of a hand signing a document beside a model house."
+  },
+  {
+   "n": 96,
+   "title": "Drafting Step-by-Step: Template and Key Details",
+   "text": "Step-by-step process. 1. Start with a template or attorney-approved form: use state-specific or broker-approved forms (e.g., FAR/BAR for Florida, CAR for California). 2. Insert key details: buyer/seller names, property address, legal description, purchase price, earnest money, closing date."
+  },
+  {
+   "n": 97,
+   "title": "Drafting Step-by-Step: Contingencies and Accuracy",
+   "text": "Step-by-step process. 3. Include contingencies: financing, inspection, appraisal, title review. 4. Review for accuracy: check spelling, figures, and document consistency."
+  },
+  {
+   "n": 98,
+   "title": "Drafting Step-by-Step: Addenda and Execution",
+   "text": "Step-by-step process. 5. Attach addenda: HOA disclosures, lead-based paint forms, property condition reports. 6. Prepare for execution: confirm signatories, send via e-sign platform (e.g., DocuSign, Adobe Sign). VA Tip: always keep the attorney or supervising broker as the final reviewer before execution."
+  },
+  {
+   "n": 99,
+   "title": "04 Contract Management & Tracking",
+   "text": "Section divider 04: 'Contract Management & Tracking', with a photo of a person taking notes beside a laptop."
+  },
+  {
+   "n": 100,
+   "title": "Contract Management: Purpose",
+   "text": "Purpose: to ensure all contracts - such as purchase agreements, leases, service contracts, and vendor agreements - are properly drafted, reviewed, executed, stored, and monitored throughout their lifecycle."
+  },
+  {
+   "n": 101,
+   "title": "Key Phases of Contract Management (1-3)",
+   "text": "Key phases of contract management (table: Phase; Description; Legal Assistant Tasks). 1. Intake & Drafting: collect relevant client and counterparty information; prepare initial contract draft or template. Tasks: gather party details and deal terms; use approved firm templates; flag missing or unclear terms for attorney review. 2. Review & Negotiation: ensure contract terms comply with law and the client's goals; coordinate attorney and client review. Tasks: track version changes ('redlines'); maintain a negotiation log; distribute updated drafts for review. 3. Execution: manage final signatures and official contract approval. Tasks: prepare signature pages; coordinate with signatories for timely execution; verify full signature completion before circulation."
+  },
+  {
+   "n": 102,
+   "title": "Key Phases of Contract Management (4-6)",
+   "text": "Key phases of contract management, continued (table). 4. Tracking & Compliance: monitor key dates, deliverables, and obligations. Tasks: record effective and expiration dates; track renewal or termination deadlines; log performance milestones and payments. 5. Storage & Retrieval: maintain centralized and secure recordkeeping. Tasks: save final executed copies in designated digital folders; ensure consistent naming conventions; index documents in a contract management system or spreadsheet. 6. Renewal & Termination: assist in reminders and follow-up for renewals, amendments, or terminations. Tasks: set calendar alerts 60-90 days before deadlines; prepare summary reports for attorney/client review; archive expired contracts."
+  },
+  {
+   "n": 103,
+   "title": "Contract Tracking Tools, Methods & Digital Tools",
+   "text": "Contract tracking tools, methods and digital tools: Spreadsheets / Trackers: Excel or Google Sheets (with filters for expiration, renewal, and status). Contract Management Systems: e.g., Clio Manage, Airtable, Notion, or ContractWorks. Cloud Storage: organized folders on OneDrive, SharePoint, or Dropbox with restricted access."
+  },
+  {
+   "n": 104,
+   "title": "Manual Aids",
+   "text": "Manual aids: Contract Summary Sheets; Renewal Reminder Calendar; Version Control Log."
+  },
+  {
+   "n": 105,
+   "title": "Sample Tracker Fields",
+   "text": "Sample tracker fields (table: Field; Description). Contract Title: name or purpose of agreement. Parties: client and counterparty names. Effective Date: start date of contract. Expiration / Renewal Date: end or renewal trigger. Status: Draft / Under Review / Executed / Expired. Attorney Assigned: responsible attorney or reviewer. Notes: obligations, deliverables, or follow-ups."
+  },
+  {
+   "n": 106,
+   "title": "05 E-Signature & Execution Procedures",
+   "text": "Section divider 05: 'E-Signature & Execution Procedures', with a photo of a sales contract being signed on a tablet."
+  },
+  {
+   "n": 107,
+   "title": "E-Signature: Key Practices and Tools",
+   "text": "Key practices: verify signatory authority (trusts, LLCs, POAs); ensure initials and dates on every page if required; confirm receipt of fully executed copies by all parties; store executed versions in both client file and shared team folder. Tools commonly used: DocuSign; Adobe Sign; PandaDoc; Dotloop."
+  },
+  {
+   "n": 108,
+   "title": "Tools Commonly Used for E-Signatures",
+   "text": "Tools commonly used for e-signatures (table: Platform; Primary Features; Typical Use). DocuSign: secure cloud-based signing, audit trail, encryption; widely used for real estate and legal contracts. Adobe Sign: integration with Adobe Acrobat, form automation; ideal for firms using PDF workflows. PandaDoc: built-in templates, approval workflows; client-facing proposals and contracts. Dotloop: transaction coordination, document sharing; common among real estate agents and brokers."
+  },
+  {
+   "n": 109,
+   "title": "Sample: Execution Tracking Log",
+   "text": "Sample Execution Tracking Log (table: Document; Signer(s); Signature Method; Date Executed; Verified By; File Stored At). Purchase Agreement: Buyer & Seller; DocuSign; 08/30/2025; J. Santos, VA; Client Folder / Shared Drive. HOA Addendum: Buyer; Adobe Sign; 08/31/2025; M. Lee, VA; Client Folder / Shared Drive. Wire Instructions: Seller; Manual (wet ink); 09/01/2025; J. Santos, VA; Title Company Record."
+  },
+  {
+   "n": 110,
+   "title": "Practical Tip for VAs",
+   "text": "Practical tip for VAs. Before sending any document for signature: double-check correct signer names and email addresses; test send to yourself first when creating a new template; add signing order if sequence matters (e.g., attorney review before client); verify that time stamps and IP addresses appear in the signature certificate (audit trail)."
+  },
+  {
+   "n": 111,
+   "title": "06 Managing Amendments, Addenda & Extensions",
+   "text": "Section divider 06: 'Managing Amendments, Addenda & Extensions', with a photo of an assistant with a headset taking notes."
+  },
+  {
+   "n": 112,
+   "title": "Managing Amendments, Addenda & Extensions",
+   "text": "When changes occur: draft an addendum stating the change, use consistent naming, obtain all signatures, and update the contract tracker while notifying stakeholders."
+  },
+  {
+   "n": 113,
+   "title": "Amendments: Practical Example",
+   "text": "Practical example (table: Situation; Required Action; Result). Buyer needs more time for financing approval: draft 'Addendum #1 - Closing Date Extension'; closing date extended from Sept 10 to Sept 20, 2025. Seller agrees to credit buyer for repairs: draft 'Addendum #2 - Seller Credit for Repairs'; $2,500 credit applied at closing. Price renegotiated after inspection: draft 'Amendment #3 - Price Adjustment'; purchase price reduced from $400,000 to $395,000."
+  },
+  {
+   "n": 114,
+   "title": "Sample Addendum: Heading and Recitals",
+   "text": "Sample Addendum. Addendum #1 - Closing Date Extension (to Purchase and Sale Agreement dated August 1, 2025). This Addendum ('Addendum #1') is made on September 5, 2025, by and between: Seller: Seaside Realty Development, LLC; Buyer: Palmetto Property Group, Inc. WHEREAS, the parties entered into a Purchase and Sale Agreement dated August 1, 2025, for the property located at 245 Seaview Drive, Charleston, South Carolina 29412 (the 'Property'); and"
+  },
+  {
+   "n": 115,
+   "title": "Sample Addendum: Operative Terms",
+   "text": "Sample Addendum. WHEREAS, the parties desire to extend the closing date of the Agreement; NOW, THEREFORE, the parties agree as follows: 1. Closing Date Extension: the closing date set forth in Section 4 of the Agreement is hereby extended from September 10, 2025, to September 20, 2025. 2. Effect of Addendum: except as expressly modified herein, all terms and conditions of the original Agreement shall remain in full force and effect."
+  },
+  {
+   "n": 116,
+   "title": "Sample Addendum: Counterparts & E-Signature",
+   "text": "Sample Addendum. WHEREAS, the parties desire to extend the closing date of the Agreement; NOW, THEREFORE, the parties agree as follows: 3. Counterparts & E-Signature: this Addendum may be executed in counterparts and by electronic means (DocuSign or Adobe Sign), each of which shall be deemed an original. Added note: e-signatures are valid for the contract (Civ. Code 1633.7), but a deed or deed of trust to be recorded still needs a notary acknowledgment."
+  },
+  {
+   "n": 117,
+   "title": "Sample Addendum: Signatures",
+   "text": "Sample Addendum. Signatures. Seller: Seaside Realty Development, LLC, by Jonathan Lee, Managing Partner, dated September 5, 2025. Buyer: Palmetto Property Group, Inc., by Olivia R. Daniels, President, dated September 5, 2025."
+  },
+  {
+   "n": 118,
+   "title": "Sample Addendum: Contract Tracker Entry",
+   "text": "Example contract tracker entry (table: Document Type; Title; Date Executed; Parties; Notes; Stored Location). Addendum #1; Closing Date Extension; Sept 5, 2025; Buyer & Seller; closing extended to Sept 20; Client Folder / Shared Drive."
+  },
+  {
+   "n": 119,
+   "title": "07 Confidentiality and Compliance",
+   "text": "Section divider 07: 'Confidentiality and Compliance', with a photo of stacked file binders secured with a padlock."
+  },
+  {
+   "n": 120,
+   "title": "Best Practices: 1. Do Not Share Client Information",
+   "text": "Best practices. 1. Do not share client information outside the transaction team: communicate only with authorized parties, never share client details publicly, verify third-party authorization before releasing information, and maintain confidentiality even after closing."
+  },
+  {
+   "n": 121,
+   "title": "Best Practices: 2. Redact Personal Identifiers",
+   "text": "Best practices. 2. Redact personal identifiers on training or sample files: before using client documents for training, remove all personal details (names, addresses, IDs, account info, signatures) and replace with placeholders like [REDACTED] to protect privacy and ensure compliance."
+  },
+  {
+   "n": 122,
+   "title": "Best Practices: 3. Data Privacy and Recordkeeping",
+   "text": "Best practices. 3. Follow data privacy and recordkeeping laws (GDPR, state privacy acts): follow privacy laws (CCPA/CPRA, GDPR) and record retention rules. Maintain compliant storage policies, and securely dispose of records through shredding or digital deletion. (Revised: the original slide listed 'GDPR, CCPA, FPPA'.)"
+  },
+  {
+   "n": 123,
+   "title": "Best Practices: 4. Secure File-Sharing",
+   "text": "Best practices. 4. Use secure file-sharing methods with password protection: use encrypted, password-protected platforms (e.g., secure portals, restricted cloud drives, encrypted email). Never send sensitive data via unsecured links, and ensure third-party tools meet confidentiality standards."
+  },
+  {
+   "n": 124,
+   "title": "Best Practices: 5. Professional Responsibility",
+   "text": "Best practices. 5. Maintain professional responsibility: treat all client information as privileged, report any data breaches immediately, stay updated on privacy and cybersecurity rules, and uphold confidentiality as a core professional duty."
+  },
+  {
+   "n": 125,
+   "title": "08 Common Issues & How to Prevent Them",
+   "text": "Section divider 08: 'Common Issues & How to Prevent Them', with a photo of an assistant with a headset taking notes."
+  },
+  {
+   "n": 126,
+   "title": "Common Drafting Issues (1-5)",
+   "text": "Common drafting issues (table: Issue; Example; Why It's a Problem; Prevention Tips). 1. Incomplete property description: using only a street address instead of full legal description; may cause title or ownership disputes; verify legal description with title commitment or deed, and attach the correct exhibit (e.g., 'Exhibit A - Legal Description'). 2. Incorrect party names or authority: signing as 'ABC Realty' instead of 'ABC Realty, LLC'; invalid or unenforceable agreement if wrong entity signs; confirm legal entity names with Secretary of State records and verify signatory authority (corporate officer, managing member, trustee). 3. Missing contingency clauses: omitting financing or inspection contingency; buyer may lose deposit if unable to close; use firm-approved templates with standard contingencies and confirm with attorney before deleting standard clauses. 4. Unclear deadlines or key dates: ambiguous closing date ('on or before July') or missing time zones; creates confusion and potential breach disputes; create a Contract Date Tracker and verify all date-dependent obligations (earnest money, inspection, loan approval). 5. Unattached exhibits or addenda: references to 'Exhibit B' or 'Addendum A' not actually included; incomplete contract or misunderstanding of terms; confirm all attachments are present and properly labeled before execution, and save all documents as a single compiled PDF for the final record."
+  },
+  {
+   "n": 127,
+   "title": "Common Drafting Issues (6-10)",
+   "text": "Common drafting issues, continued (table). 6. Failure to update after revisions: old version signed instead of revised version; parties bound to outdated or incorrect terms; use version control naming (e.g., 'PSA_v3_Final') and double-check the final version before signature. 7. Earnest money & escrow miscommunication: deposit not received or deposited late; breach of contract or loss of buyer's rights; track deposit deadlines and request proof of deposit confirmation from escrow. 8. Signatures missing or misplaced: one party forgets to sign a page or initial changes; contract unenforceable; review all pages before finalizing and use digital signature tools (DocuSign, Adobe Sign). 9. Ambiguous repair or inspection terms: 'Seller to repair before closing' without scope or timeline; leads to post-closing disputes; clarify responsibilities in writing and maintain a 'Repair Tracker' or Inspection Addendum summary. 10. Failure to calendar renewals or terminations: lease renewal missed or contract auto-renews unintentionally; missed client opportunities or extended liabilities; maintain Contract Calendar Alerts for key dates and provide renewal reminders 60-90 days in advance."
+  },
+  {
+   "n": 128,
+   "title": "Contract Management Mistakes in Real Estate Practice",
+   "text": "Contract management mistakes in real estate practice (table: Management Error; Impact; Prevention Strategy). Poor document organization: missing key contract terms or attachments; implement a logical folder structure (01 Contract, 02 Escrow, 03 Closing Docs, etc.). Lack of communication log: missed instructions or verbal agreements not recorded; maintain a communication tracker for all correspondence. Failure to verify execution order: wrong party signs first, causing delays; prepare a signature routing checklist. Ignoring post-closing deliverables: recorded deed or final policy not sent to client; use a post-closing checklist and task tracker. Missing status updates: attorney unaware of contract progress; weekly progress summary or dashboard update."
+  },
+  {
+   "n": 129,
+   "title": "Role of the Legal Assistant",
+   "text": "Role of the legal assistant. Legal assistants play a preventive and quality-control role in contract management: prepare and proofread drafts using approved templates; track contract timelines and contingencies; communicate with escrow, title, and opposing parties to ensure deliverables are met; maintain well-organized digital files for audit and retrieval; report discrepancies immediately to the supervising attorney."
+  },
+  {
+   "n": 130,
+   "title": "Practical Tools",
+   "text": "Practical tools. Recommended trackers and templates: 1. Contract Review Checklist - verify completeness and accuracy before attorney review. 2. Key Dates Tracker - monitor inspection, financing, and closing deadlines. 3. Exhibit Index Sheet - confirm all exhibits and addenda are attached. 4. Contract Version Log - record all edits and revisions. 5. Post-Closing Compliance Tracker - ensure final documents are properly recorded and filed."
+  },
+  {
+   "n": 131,
+   "title": "Thank You",
+   "text": "Closing slide: 'Thank You!' with the Legal Support Help logo over a photo of a suburban house."
+  }
+ ],
+ "updates": [
+  {
+   "slides": [
+    9
+   ],
+   "kind": "Clarification",
+   "title": "The sample contracts follow Florida, Texas and South Carolina law",
+   "text": "The sample agreements in this deck are governed by Florida, Texas and South Carolina law. Langford's California transactions use California forms (usually the C.A.R. Residential Purchase Agreement), convey title by grant deed rather than a 'general warranty deed', and pay a county and city documentary transfer tax instead of Florida's 'documentary stamp tax'. Use the samples to learn the structure of each clause, not the state-specific rules.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1092 (form of grant deed)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1092"
+    },
+    {
+     "label": "Cal. Revenue & Taxation Code 11911 (documentary transfer tax)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911"
+    }
+   ]
+  },
+  {
+   "slides": [
+    19
+   ],
+   "kind": "Clarification",
+   "title": "California limits liquidated damages on a home the buyer will occupy",
+   "text": "For a residential property of one to four units that the buyer intends to occupy, a liquidated damages clause is valid only if it is separately signed or initialed by both parties, and an amount actually paid that is no more than 3% of the purchase price is presumed valid; any excess must be returned unless the seller proves it is reasonable.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1675 (residential liquidated damages)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1675"
+    },
+    {
+     "label": "Cal. Civil Code 1677 (separate initials, type size)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1677"
+    }
+   ]
+  },
+  {
+   "slides": [
+    33
+   ],
+   "kind": "Clarification",
+   "title": "Commissions are negotiable and California requires buyer-broker agreements",
+   "text": "Broker commissions are not set by law and are negotiable; a listing broker's offer of compensation to a buyer's broker is a matter of agreement. Since January 1, 2025, a California buyer's broker must have a written buyer representation agreement, stating the compensation, services, and an expiration date no more than three months out, no later than when the buyer signs an offer (Civ. Code 1670.50).",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1670.50 (buyer representation agreements)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1670.50"
+    },
+    {
+     "label": "DRE licensee advisory on buyer representation (Nov. 14, 2024)",
+     "url": "https://www.dre.ca.gov/Licensees/Advisory_2024_11_14_Changes_to_Buyer_Representation.html"
+    }
+   ]
+  },
+  {
+   "slides": [
+    37
+   ],
+   "kind": "Clarification",
+   "title": "California protects more classes than the federal Fair Housing Act",
+   "text": "The federal Fair Housing Act protects race, color, religion, sex, disability (the statute's older word is 'handicap'), familial status and national origin. California's Fair Employment and Housing Act also protects ancestry, marital status, sexual orientation, gender identity and expression, age, source of income, military or veteran status, genetic information, citizenship, immigration status and primary language, among others. Listing and lease forms used in California should not suggest the federal list is complete.",
+   "sources": [
+    {
+     "label": "Cal. Government Code 12955 (housing discrimination)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=12955"
+    },
+    {
+     "label": "HUD: Fair Housing Act overview",
+     "url": "https://www.hud.gov/program_offices/fair_housing_equal_opp/fair_housing_act_overview"
+    }
+   ]
+  },
+  {
+   "slides": [
+    45
+   ],
+   "kind": "Clarification",
+   "title": "California security deposits: 21 days to return, one month's rent cap",
+   "text": "Under Civil Code 1950.5, a California landlord must return the deposit, with an itemized statement of any deductions, within 21 days after the tenant moves out (not 15 days, as in the Florida sample). Since July 1, 2024 (AB 12), a deposit generally may not exceed one month's rent; a small landlord who is a natural person (or an LLC whose members are all natural persons) owning no more than two residential rental properties with no more than four units in total may take up to two months.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1950.5 (security deposits)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.5"
+    },
+    {
+     "label": "AB 12 (2023), security deposit limit",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB12"
+    }
+   ]
+  },
+  {
+   "slides": [
+    51
+   ],
+   "kind": "Slide error",
+   "title": "Unpaid rent requires a 3-day notice, not a 7-day notice",
+   "text": "In California a landlord starts the eviction process for unpaid rent by serving a 3-day notice to pay rent or quit, and for a curable breach a 3-day notice to perform or quit (Code Civ. Proc. 1161); the three days exclude Saturdays, Sundays and judicial holidays. Most tenancies are also covered by the just-cause rules of Civil Code 1946.2 and local ordinances such as Los Angeles's. The slide has been corrected.",
+   "sources": [
+    {
+     "label": "Cal. Code of Civil Procedure 1161 (3-day notices)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1161"
+    },
+    {
+     "label": "Cal. Civil Code 1946.2 (just cause)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1946.2"
+    }
+   ]
+  },
+  {
+   "slides": [
+    87
+   ],
+   "kind": "Clarification",
+   "title": "Real estate contracts must be in writing",
+   "text": "Offer, acceptance and consideration are not enough on their own for real property. California's statute of frauds requires an agreement to sell real property or an interest in it, and a lease for longer than one year, to be in writing and signed by the party to be charged or that party's agent (Civ. Code 1624). An agent's authority to sign for a principal must also be in writing.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1624 (statute of frauds)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1624"
+    },
+    {
+     "label": "Cal. Civil Code 2309 (written authority for agents)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2309"
+    }
+   ]
+  },
+  {
+   "slides": [
+    116
+   ],
+   "kind": "Clarification",
+   "title": "E-signatures do not replace notarization of recorded documents",
+   "text": "Purchase agreements, addenda and leases may be signed electronically (Civ. Code 1633.7; federal E-SIGN Act). Deeds, deeds of trust and other documents to be recorded must still be acknowledged before a notary. California notaries cannot yet perform remote online notarizations: the Online Notarization Act (SB 696, 2023) is not operative until the Secretary of State completes its system, which was still being built in late 2026.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1633.7 (electronic signatures)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1633.7"
+    },
+    {
+     "label": "Cal. Government Code 27287 (acknowledgment before recording)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=27287"
+    },
+    {
+     "label": "CA Secretary of State: notary customer alerts (SB 696)",
+     "url": "https://www.sos.ca.gov/notary/customer-alerts"
+    }
+   ]
+  },
+  {
+   "slides": [
+    122
+   ],
+   "kind": "Slide error",
+   "title": "Name the privacy laws correctly: CCPA/CPRA, not 'FPPA'",
+   "text": "There is no general privacy statute called the 'FPPA' that applies to a California law office's client files. The California Consumer Privacy Act, as amended by the California Privacy Rights Act (CPRA), applies to businesses that meet its thresholds, and the EU's GDPR applies only to certain data about people in the EU. Separately, Civil Code 1798.81.5 requires reasonable security for personal information and Civil Code 1798.82 requires breach notices; the firm's duty of confidentiality comes from Bus. & Prof. Code 6068(e). The slide has been corrected.",
+   "sources": [
+    {
+     "label": "California Attorney General: CCPA",
+     "url": "https://oag.ca.gov/privacy/ccpa"
+    },
+    {
+     "label": "Cal. Civil Code 1798.82 (data breach notice)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.82"
+    },
+    {
+     "label": "Cal. Business & Professions Code 6068",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=6068"
+    }
+   ]
+  }
+ ],
+ "practiceLab": {
+  "title": "Practice Lab: The Okafor File",
+  "role": "Real estate legal assistant at Langford Real Estate Law Group",
+  "caseFile": {
+   "client": "Daniel and Grace Okafor (buyers), purchasing 1547 Hollyridge Terrace, Los Angeles, CA 90027 from Marjorie A. Pell, Trustee of the Pell Family Trust",
+   "matter": "Residential purchase (C.A.R. RPA) with contingency and closing deadlines, Addendum No. 1 (extension and repair credit) routed by e-signature, and review of a draft lease for the Okafors' condo",
+   "summary": "Daniel and Grace Okafor are buying a single-family home at 1547 Hollyridge Terrace, Los Angeles (APN 5589-014-022) for $1,285,000 with a $38,550 deposit and a $1,028,000 loan from Harborline Home Loans. Their offer was accepted on Friday, November 6, 2026. Escrow is with Brightwater Escrow, Inc. (No. BW-26-11873, officer Dana Kim) and title with Crestline Title Company (Order CT-4471209). The seller is Marjorie A. Pell as trustee of her family trust; her agent is Tessa Whitcomb of Arroyo Crest Realty, and the Okafors' agent is Luis Navarro of Sunfield Homes Realty. Langford Real Estate Law Group represents the Okafors; Atty. Rebecca Langford (she/her) is the supervising attorney. The Okafors also plan to rent out their condo at 880 S. Barrington Avenue, Unit 304, from January 1, 2027. Today is Thursday, December 3, 2026. Your job is to keep the contract file accurate, track every deadline, prepare the addendum and route it for signature, review the draft lease for issues and protect the clients' information. You do not give the Okafors legal advice; every legal judgment goes to Atty. Langford."
+  },
+  "activities": [
+   {
+    "id": "d3a1",
+    "title": "Opening the Contract File: Parties, Property and Authority",
+    "minutes": 10,
+    "slideRefs": [
+     7,
+     90,
+     101,
+     126
+    ],
+    "brief": "Atty. Langford has asked you to open the contract file and check the signed purchase agreement against the preliminary title report before she reviews it. Compare the contract summary with the title report and list what needs her attention. You are checking the documents, not deciding whether the contract is valid.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Contract summary sheet (from the signed RPA)",
+      "content": "LANGFORD REAL ESTATE LAW GROUP - CONTRACT SUMMARY\nMatter: Okafor purchase   Prepared by: Legal Assistant   11/09/2026\n\nForm: C.A.R. Residential Purchase Agreement (RPA), with Seller Counter Offer No. 1 (per RPA p. 1: 'subject to attached Counter Offer No. 1')\nBuyers: Daniel Okafor and Grace N. Okafor\nSeller (signature block): Marjorie Pell\nProperty: 1547 Hollyridge Terrace, Los Angeles, CA 90027\nAPN (per RPA): 5589-014-023\nPurchase price: $1,285,000   Deposit: $38,550 (3%) to Brightwater Escrow\nLoan: $1,028,000 (80%), Harborline Home Loans\nLiquidated damages clause: initialed by both buyers and by seller\nAcceptance: Friday, 11/06/2026\nDocuments in file: RPA (10 pp.), Agency Disclosure, Buyer Representation Agreement\nNot in file: Counter Offer No. 1"
+     },
+     {
+      "label": "Exhibit 2 - Preliminary title report excerpt",
+      "content": "CRESTLINE TITLE COMPANY - PRELIMINARY REPORT\nOrder No.: CT-4471209   Dated as of: 11/13/2026\nProperty: 1547 Hollyridge Terrace, Los Angeles, CA 90027\nAPN: 5589-014-022\n\nVesting: Marjorie A. Pell, Trustee of the Pell Family Trust dated March 14, 2009\n\nLegal description: Lot 22 of Tract No. 8712, in the City of Los Angeles, County of Los Angeles, State of California, as per map recorded in Book 112, Pages 41 to 43 inclusive of Maps, in the office of the County Recorder.\n\nRequirement 4: The Company will require a Certification of Trust (Prob. Code 18100.5) executed by the trustee."
+     },
+     {
+      "label": "Exhibit 3 - Email from Atty. Langford",
+      "content": "From: Rebecca Langford\nTo: Legal Assistant\nDate: 11/16/2026\nRe: Okafor - file check\n\nPlease compare the RPA with the prelim and send me a list of anything that does not match or is missing. Do not contact the seller's side about corrections until I have looked at your list. If the trust issue is what I think it is, I will have you ask escrow for the certification of trust."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Select ALL items you should put on your list for Atty. Langford.",
+      "options": [
+       "The APN on the RPA (5589-014-023) does not match the title report (5589-014-022)",
+       "The seller signed as 'Marjorie Pell' individually, but title is vested in her as trustee of the Pell Family Trust",
+       "Counter Offer No. 1 is referenced in the RPA but is not in the file",
+       "The deposit of $38,550 is 3% of the price",
+       "The liquidated damages clause is initialed by both buyers and the seller",
+       "The loan amount is 80% of the price"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Incorrect property identifiers, wrong party names or authority and missing exhibits are three of the common drafting issues. The deposit, loan figures and initialed liquidated damages clause are consistent (3% is within California's limit for a home the buyer will occupy), so they are not discrepancies.",
+      "slideRef": 126
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you handle the difference between the seller's signature block and the vesting on the title report?",
+      "options": [
+       "Ignore it, because Marjorie Pell is the same person either way",
+       "Correct the seller's name on the signed RPA yourself and re-send it to the listing agent",
+       "Tell the Okafors the contract is void because the wrong person signed",
+       "Report it to Atty. Langford with both documents and, when she directs, ask escrow for the trustee's certification of trust"
+      ],
+      "answer": 3,
+      "explanation": "For entities and trusts, the signer must have authority, confirmed by documents such as a trust certificate. Whether the signature is effective is a legal question for the attorney, and she asked you not to contact the seller's side until she reviews it. You never alter a signed contract.",
+      "slideRef": 90
+     },
+     {
+      "type": "order",
+      "prompt": "Put the contract-management phases for the Okafor file in order.",
+      "items": [
+       "Gather party details and deal terms from the signed RPA and counter offer",
+       "Track redlines and log the negotiation of the repair request",
+       "Verify full signature completion on each document before circulating it",
+       "Record contingency and closing deadlines in the tracker",
+       "Save final executed copies in the client folder under consistent names",
+       "Archive the file after post-closing deliverables are sent"
+      ],
+      "explanation": "The six phases are intake and drafting, review and negotiation, execution, tracking and compliance, storage and retrieval, and renewal and termination (for a purchase, closing out and archiving the file).",
+      "slideRef": 101
+     }
+    ]
+   },
+   {
+    "id": "d3a2",
+    "title": "Building the Key Dates Tracker",
+    "minutes": 10,
+    "slideRefs": [
+     92,
+     93,
+     102,
+     105,
+     127,
+     130
+    ],
+    "brief": "Build the key dates tracker for the Okafor purchase from the RPA's time periods. Count the days exactly as the contract says, and note which items are already done.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - RPA time periods (excerpt)",
+      "content": "Acceptance: Friday, November 6, 2026\n\nDays: calendar days after Acceptance, unless stated as business days. If the last day for performance falls on a Saturday, Sunday or legal holiday, performance is due on the next business day.\n\nInitial deposit: within 3 business days after Acceptance\nSeller disclosures (TDS, SPQ, NHD): within 7 Days after Acceptance\nInvestigation contingency: 17 Days after Acceptance\nAppraisal contingency: 17 Days after Acceptance\nLoan contingency: 25 Days after Acceptance\nClose of escrow: 35 Days after Acceptance\n\nNote: Wednesday, November 11, 2026 (Veterans Day) is a legal holiday."
+     },
+     {
+      "label": "Exhibit 2 - Email from escrow officer",
+      "content": "From: Dana Kim, Brightwater Escrow, Inc.\nTo: Legal Assistant; Luis Navarro\nDate: 11/23/2026\nRe: Escrow BW-26-11873 - Okafor / Pell Trust\n\nConfirming: buyers' deposit of $38,550 received by wire on 11/10/2026. Seller disclosures delivered 11/12/2026. Buyers' contingency removal for investigation and appraisal signed 11/20/2026 and is in our file. Loan contingency remains open. Please send any addendum to me as soon as it is fully signed."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "When was the Okafors' initial deposit due under the RPA?",
+      "options": [
+       "Monday, November 9, 2026",
+       "Thursday, November 12, 2026",
+       "Tuesday, November 10, 2026",
+       "Wednesday, November 11, 2026"
+      ],
+      "answer": 1,
+      "explanation": "Three business days after Friday, November 6 are Monday the 9th, Tuesday the 10th and, because Wednesday the 11th is a legal holiday, Thursday the 12th. The deposit arrived on November 10, so it was on time. Tracking deposit deadlines and getting proof of deposit from escrow prevents earnest money disputes.",
+      "slideRef": 127
+     },
+     {
+      "type": "order",
+      "prompt": "Put these Okafor deadlines in date order, earliest first.",
+      "items": [
+       "Initial deposit to escrow",
+       "Seller disclosures due",
+       "Investigation and appraisal contingencies",
+       "Loan contingency",
+       "Close of escrow"
+      ],
+      "explanation": "Deposit: November 12; disclosures: 7 days, Friday November 13; investigation and appraisal: 17 days, Monday November 23; loan: 25 days, Tuesday December 1; close of escrow: 35 days, Friday December 11.",
+      "slideRef": 130
+     },
+     {
+      "type": "mc",
+      "prompt": "Under the original RPA terms, what is the loan contingency deadline?",
+      "options": [
+       "Friday, November 27, 2026",
+       "Monday, November 30, 2026",
+       "Tuesday, December 1, 2026",
+       "Friday, December 11, 2026"
+      ],
+      "answer": 2,
+      "explanation": "Twenty-five calendar days after November 6 is Tuesday, December 1, a business day, so no adjustment is needed. December 11 is the close of escrow. Each contingency should be clear and time-bound in the tracker.",
+      "slideRef": 92
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL entries that belong in the Okafor key dates tracker.",
+      "options": [
+       "Contract title, parties and acceptance (effective) date",
+       "Each contingency deadline, with its status (open or removed)",
+       "Close of escrow date",
+       "Responsible attorney: Atty. Langford",
+       "The Okafors' Social Security numbers and bank account numbers",
+       "Notes on follow-ups, such as 'loan contingency open - confirm appraisal review with lender'"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       5
+      ],
+      "explanation": "Tracker fields include the contract title, parties, effective date, expiration or deadline dates, status, attorney assigned and notes. Sensitive identifiers such as Social Security and bank account numbers do not belong in a shared tracker.",
+      "slideRef": 105
+     }
+    ]
+   },
+   {
+    "id": "d3a3",
+    "title": "Drafting Addendum No. 1: Extension and Repair Credit",
+    "minutes": 10,
+    "slideRefs": [
+     112,
+     113,
+     114,
+     115,
+     118,
+     127
+    ],
+    "brief": "The lender needs more time, and the parties have agreed to a repair credit. Atty. Langford has asked you to draft Addendum No. 1 from the firm's template and manage the versions. Read her email and the version log.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Atty. Langford",
+      "content": "From: Rebecca Langford\nTo: Legal Assistant\nDate: 11/30/2026, 9:05 a.m.\nRe: Okafor - Addendum No. 1\n\nHarborline's appraisal review is delayed. Tessa Whitcomb confirms the seller agrees to:\n1. Extend the loan contingency from December 1 to December 8, 2026.\n2. Extend close of escrow from December 11 to December 18, 2026.\n3. A $6,500 seller credit to the buyers at closing for roof repairs (instead of the seller making the repairs).\nNothing else changes. Use our addendum template (counterparts and e-signature clause included) and send me the draft. Seller signs as trustee."
+     },
+     {
+      "label": "Exhibit 2 - Version log",
+      "content": "OKAFOR - VERSION LOG\nOkafor_RPA_Add01_v1.docx   11/30 10:20 a.m.  First draft (extension only)       LA\nOkafor_RPA_Add01_v2.docx   11/30 11:45 a.m.  Dates corrected; credit not added  LA\nOkafor_RPA_Add01_v3_FINAL.docx  11/30 4:10 p.m.  Credit added; approved by R. Langford  LA"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Select ALL items that belong in Addendum No. 1.",
+      "options": [
+       "Identification of the original RPA by date, property address and parties",
+       "Loan contingency extended from December 1 to December 8, 2026",
+       "Close of escrow extended from December 11 to December 18, 2026",
+       "A $6,500 seller credit to the buyers at closing for roof repairs",
+       "A statement that all other terms of the RPA remain in full force and effect",
+       "A reduced purchase price of $1,278,500"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "An addendum identifies the original agreement, states each agreed change and confirms that everything else stays in effect. No price change was agreed; the $6,500 is a credit, not a price reduction, and adding terms the parties did not agree to is a drafting error.",
+      "slideRef": 115
+     },
+     {
+      "type": "mc",
+      "prompt": "Which file should be sent for signature?",
+      "options": [
+       "Okafor_RPA_Add01_v3_FINAL.docx, converted to PDF",
+       "Okafor_RPA_Add01_v2.docx, because the dates are correct",
+       "Okafor_RPA_Add01_v1.docx, because it was the first draft the parties saw",
+       "Any version, since the seller already agreed by email"
+      ],
+      "answer": 0,
+      "explanation": "Only the version the attorney approved, v3_FINAL with the credit, should be signed. Signing an old version binds the parties to outdated terms; version-control naming and a final check before signature prevent this.",
+      "slideRef": 127
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for finishing Addendum No. 1 in order.",
+      "items": [
+       "Save the attorney-approved version as v3_FINAL and record it in the version log",
+       "Prepare the e-signature envelope with the correct signers, emails and signing order",
+       "Obtain the signatures of both buyers and the seller as trustee",
+       "Check the certificate of completion and confirm every party received the executed copy",
+       "Update the contract tracker with the new loan contingency and closing dates",
+       "Send the fully executed addendum to escrow and notify the lender and both agents"
+      ],
+      "explanation": "When changes occur, draft the addendum, use consistent naming, obtain all signatures, and update the contract tracker while notifying stakeholders. Escrow asked for the addendum as soon as it is fully signed.",
+      "slideRef": 112
+     }
+    ]
+   },
+   {
+    "id": "d3a4",
+    "title": "The E-Signature Envelope",
+    "minutes": 10,
+    "slideRefs": [
+     107,
+     109,
+     110,
+     116,
+     127,
+     129
+    ],
+    "brief": "It is Thursday, December 3. Escrow is asking for the signed addendum. Read the envelope status report and the emails, then decide what you report and what you do. Problems with the contract's legal effect go to Atty. Langford.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - E-signature envelope status (12/03/2026, 8:30 a.m.)",
+      "content": "Envelope: Okafor - Addendum No. 1   Sent: 11/30/2026 5:02 p.m.   Status: SENT (incomplete)\nDocument: Okafor_RPA_Add01_v2.pdf\n\nRouting order:\n1. Daniel Okafor   daniel.okafor@example.com   SIGNED 11/30/2026 7:42 p.m. PT   IP 203.0.113.24\n2. Grace N. Okafor  grace.okafor@exmaple.com    DELIVERY FAILED (address not found)\n3. Marjorie A. Pell, Trustee  mpell.trust@example.com  SIGNED 12/01/2026 10:15 a.m. PT  IP 198.51.100.77\n\nNote: recipient 3 was able to sign because routing order 2 and 3 were set to the same step."
+     },
+     {
+      "label": "Exhibit 2 - Emails received",
+      "content": "From: Dana Kim, Brightwater Escrow\nDate: 12/02/2026\nWe still do not have Addendum No. 1. Loan documents (including the deed of trust) will be ready for the buyers to sign next week.\n\nFrom: Daniel Okafor\nDate: 12/02/2026\nCan Grace and I sign the loan documents and deed of trust by DocuSign from home like the addendum? Also - the loan deadline was December 1. Are we still protected?"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "What is the best next step on the envelope?",
+      "options": [
+       "Fix Grace's email address and resend the same envelope so she can sign",
+       "Tell escrow the addendum is signed, since two of three signers have signed",
+       "Report to Atty. Langford that the envelope contains v2 (no credit) and Grace's email bounced, and with her approval void it and send v3_FINAL to all three signers with the corrected email",
+       "Ask Daniel to sign for Grace so the addendum is complete today"
+      ],
+      "answer": 2,
+      "explanation": "The envelope holds the wrong version and one signer never received it, so it cannot simply be completed. Double-check signer names and emails before sending, use the final approved version, and report discrepancies to the supervising attorney. One spouse may not sign for the other without written authority.",
+      "slideRef": 110
+     },
+     {
+      "type": "multi",
+      "prompt": "When the corrected envelope is complete, select ALL items you should confirm on the certificate of completion and in the execution log.",
+      "options": [
+       "Each signer's name and email address",
+       "Time stamps for each signature",
+       "IP addresses for each signature",
+       "That the document signed is Okafor_RPA_Add01_v3_FINAL",
+       "The signing order that was set",
+       "Each signer's credit score"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "Verify that time stamps and IP addresses appear in the signature certificate, that signers and emails are correct, and that the signing order was followed; log the document, signers, method, date, verifier and storage location. Credit information has nothing to do with execution.",
+      "slideRef": 109
+     },
+     {
+      "type": "mc",
+      "prompt": "How should you respond to Daniel's question about signing the deed of trust by DocuSign?",
+      "options": [
+       "Yes, any real estate document can be e-signed",
+       "Explain that documents to be recorded, such as the deed of trust, must be signed before a notary, and that you will ask escrow and Atty. Langford to arrange the signing",
+       "Tell him to find an online notary website and sign there",
+       "Tell him the deed of trust does not need to be signed until after closing"
+      ],
+      "answer": 1,
+      "explanation": "E-signatures work for the contract and addenda, but the deed of trust is recorded and must be acknowledged before a notary. California notaries cannot yet notarize remotely online, so the signing is arranged through escrow with the attorney's direction.",
+      "slideRef": 116
+     },
+     {
+      "type": "mc",
+      "prompt": "Daniel asks whether the Okafors are 'still protected' now that December 1 has passed without a fully signed extension. What do you do?",
+      "options": [
+       "Send Atty. Langford the facts at once (deadline, envelope status, Daniel's question) and tell Daniel she will answer him today",
+       "Tell him the contingency has expired and the deposit is lost",
+       "Tell him not to worry because the seller agreed by email",
+       "Remove the loan contingency on the Okafors' behalf so the deal stays on track"
+      ],
+      "answer": 0,
+      "explanation": "The effect of a passed deadline is a legal question only the attorney can answer. Report delays immediately to the supervising attorney, give her the facts, and never predict the outcome or act for the client.",
+      "slideRef": 129
+     }
+    ]
+   },
+   {
+    "id": "d3a5",
+    "title": "Lease Review: The Barrington Condo",
+    "minutes": 10,
+    "slideRefs": [
+     45,
+     50,
+     51,
+     54,
+     120,
+     124
+    ],
+    "brief": "The Okafors plan to rent out their condo from January 1, 2027. A friend gave them a lease from an out-of-state template. Atty. Langford asked you to flag anything that conflicts with what the training covered on California leases. You flag; she decides and drafts the changes.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email from Atty. Langford",
+      "content": "From: Rebecca Langford\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Okafor - Barrington lease\n\nDaniel and Grace own 880 S. Barrington Ave., Unit 304, Los Angeles 90049 in their own names. After closing it will be one of two properties they own. Proposed tenant: Marcus Bell, 12-month lease starting 1/1/2027, rent $3,400. Please review their draft and send me a list of provisions to look at. Do not mark up the legal terms yourself."
+     },
+     {
+      "label": "Exhibit 2 - Draft lease excerpts",
+      "content": "RESIDENTIAL LEASE - 880 S. Barrington Ave., Unit 304, Los Angeles, CA 90049\n3. Rent: $3,400 per month, due on the 1st.\n4. Security deposit: $6,800, returned within 15 days after the lease ends, less lawful deductions.\n9. Entry: Landlord may enter on 12 hours' oral notice.\n10. Default: If Tenant fails to pay rent, Landlord may issue a 7-day cure/vacate notice.\n12. Insurance: Tenant is encouraged to obtain renter's insurance.\n13. Governing law: State of Florida."
+     },
+     {
+      "label": "Exhibit 3 - Email from the tenant's agent",
+      "content": "From: Renee Cho, Westside Leasing Group\nDate: 12/02/2026\nMy client would like to see the Okafors' loan approval for their new house and the purchase price, so he knows the owners are financially stable. Can you send those over today?"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Select ALL lease provisions you should flag for Atty. Langford.",
+      "options": [
+       "Section 4: deposit returned within 15 days (California requires 21 days with an itemized statement)",
+       "Section 10: 7-day cure/vacate notice (California uses a 3-day notice to pay rent or quit)",
+       "Section 13: Florida governing law for a Los Angeles condo",
+       "Section 9: entry on 12 hours' oral notice",
+       "Section 4: a $6,800 deposit, two months' rent",
+       "Section 12: tenant encouraged to obtain renter's insurance"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "The 15-day return, 7-day notice, Florida law and 12-hour oral entry notice all conflict with California rules covered in the training (Civil Code 1954 calls for reasonable written notice, 24 hours presumed). The two-month deposit must also be flagged: the general cap is one month's rent, and whether the small-landlord exception applies is the attorney's call. A renter's insurance recommendation is fine.",
+      "slideRef": 45
+     },
+     {
+      "type": "mc",
+      "prompt": "Grace asks you to 'just fix' the deposit to whatever the law allows. What do you do?",
+      "options": [
+       "Tell Grace you have flagged the deposit for Atty. Langford, who will advise on the one-month cap and whether the small-landlord exception applies to them",
+       "Change it to $3,400 because the cap is always one month's rent",
+       "Leave it at $6,800 because owners can charge what they like",
+       "Delete the deposit clause until the attorney decides"
+      ],
+      "answer": 0,
+      "explanation": "Since July 1, 2024 most deposits are capped at one month's rent, but individuals who own no more than two residential rental properties with no more than four units may take two months. Applying that exception to the Okafors is legal advice, so it goes to the attorney.",
+      "slideRef": 45
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you respond to the tenant's agent's request?",
+      "options": [
+       "Send the loan approval and purchase price, since it helps the clients rent the unit",
+       "Send the purchase price only, because it will be public after closing anyway",
+       "Forward the request to the Okafors' lender to answer directly",
+       "Decline to share the Okafors' financial information, and tell her you will pass the request to Atty. Langford"
+      ],
+      "answer": 3,
+      "explanation": "Communicate only with authorized parties and verify authorization before releasing information. The Okafors' loan and purchase details are confidential client information; the attorney decides with the clients what, if anything, to share.",
+      "slideRef": 120
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A client wants a contract that gives an investor the right, but not the obligation, to buy a duplex at a fixed price any time in the next six months. Which contract type fits?",
+   "options": [
+    "Listing agreement",
+    "Option to purchase",
+    "Assignment agreement",
+    "Lease agreement"
+   ],
+   "answer": 1,
+   "explanation": "An option to purchase gives the optionee the right to buy later at agreed terms, in exchange for option consideration.",
+   "slideRef": 8
+  },
+  {
+   "q": "A California seller and buyer shake hands on a sale and exchange texts agreeing on the price, but nothing is signed. Under California's statute of frauds, what is the problem?",
+   "options": [
+    "None; offer, acceptance and consideration are enough",
+    "The deal needs a broker to be valid",
+    "The deal is valid only if escrow is opened within 30 days",
+    "An agreement to sell real property must be in writing and signed by the party to be bound"
+   ],
+   "answer": 3,
+   "explanation": "Civil Code 1624 requires a contract for the sale of real property, or a lease longer than one year, to be in writing and signed by the party to be charged. Whether a particular text exchange satisfies it is for the attorney.",
+   "slideRef": 87
+  },
+  {
+   "q": "The buyer's agent sends a 'counteroffer' that changes the closing date. What is the effect on the seller's original offer terms?",
+   "options": [
+    "The counteroffer replaces the original offer, which is no longer open to acceptance",
+    "The original offer stays open and the buyer can accept either one",
+    "The contract is formed on the original terms",
+    "Nothing changes until escrow opens"
+   ],
+   "answer": 0,
+   "explanation": "A valid contract requires acceptance on the same terms; a counteroffer replaces the original offer.",
+   "slideRef": 87
+  },
+  {
+   "q": "A California buyer is purchasing a home to live in for $900,000 and has deposited $45,000. The RPA's liquidated damages clause is initialed by both parties. Which statement is correct?",
+   "options": [
+    "The seller may keep the full $45,000 if the buyer defaults",
+    "Liquidated damages are not allowed in California",
+    "Only $9,000 can ever be kept",
+    "Only an amount up to 3% of the price ($27,000) is presumed valid; any excess is returned unless the seller proves it reasonable"
+   ],
+   "answer": 3,
+   "explanation": "For a 1-4 unit home the buyer intends to occupy, Civil Code 1675 presumes valid an amount no more than 3% of the price; the excess must be returned unless the seller establishes it is reasonable.",
+   "slideRef": 19
+  },
+  {
+   "q": "An entity buyer will sign the purchase agreement through its managing member. What should the legal assistant confirm before execution?",
+   "options": [
+    "The member's personal credit score",
+    "The member's authority, for example from the LLC's operating agreement or a resolution, and the entity's exact legal name",
+    "Nothing, because any member can sign",
+    "Only that the member has a driver's license"
+   ],
+   "answer": 1,
+   "explanation": "For entities, the signer must have authority, confirmed through resolutions, trust certificates or powers of attorney, and the entity's exact name should be confirmed against Secretary of State records.",
+   "slideRef": 90
+  },
+  {
+   "q": "Acceptance is Friday, November 6, 2026. The inspection contingency is 17 calendar days. What date goes in the tracker?",
+   "options": [
+    "Monday, November 23, 2026",
+    "Friday, November 20, 2026",
+    "Sunday, November 22, 2026",
+    "Tuesday, November 24, 2026"
+   ],
+   "answer": 0,
+   "explanation": "Seventeen days after November 6 is November 23, a Monday. Contingencies should be clear and time-bound, and every date-dependent obligation goes in the key dates tracker.",
+   "slideRef": 92
+  },
+  {
+   "q": "While building the tracker you notice the contract says closing is 'on or before July' with no day. What should you do?",
+   "options": [
+    "Pick July 31 and calendar it",
+    "Delete the date and leave it blank",
+    "Flag the ambiguous date to the attorney before the contract goes out",
+    "Calendar July 1 to be safe and say nothing"
+   ],
+   "answer": 2,
+   "explanation": "Ambiguous closing dates create confusion and breach disputes. Report discrepancies immediately to the supervising attorney rather than guessing.",
+   "slideRef": 126
+  },
+  {
+   "q": "Which form should a California legal assistant start from when drafting a residential purchase agreement, if the attorney does not provide another?",
+   "options": [
+    "A Florida FAR/BAR contract",
+    "Any free template found online",
+    "A lease template, edited to describe a sale",
+    "A California form such as the C.A.R. Residential Purchase Agreement, or the firm's attorney-approved form"
+   ],
+   "answer": 3,
+   "explanation": "Start with a state-specific or attorney-approved form; for California that is a C.A.R. form. The attorney is the final reviewer before execution.",
+   "slideRef": 96
+  },
+  {
+   "q": "Two drafts of an addendum exist: 'Smith_Add02_v2' and 'Smith_Add02_v3_FINAL', which the attorney approved. The client says v2 'looks fine'. Which should be signed?",
+   "options": [
+    "v3_FINAL, after a final check that it matches the attorney's approval",
+    "v2, because the client prefers it",
+    "Both, so all options are covered",
+    "Whichever was emailed last"
+   ],
+   "answer": 0,
+   "explanation": "Signing an old version binds the parties to outdated terms. Use version-control naming and double-check the final version before signature.",
+   "slideRef": 127
+  },
+  {
+   "q": "Which tracker field tells you the status of a contract?",
+   "options": [
+    "Notes",
+    "Attorney Assigned",
+    "Draft / Under Review / Executed / Expired",
+    "Contract Title"
+   ],
+   "answer": 2,
+   "explanation": "The sample tracker's Status field records whether a contract is a draft, under review, executed or expired.",
+   "slideRef": 105
+  },
+  {
+   "q": "A commercial lease the firm manages renews automatically unless the tenant gives notice by March 31. When should the reminder go out?",
+   "options": [
+    "On March 31",
+    "60-90 days before the deadline",
+    "After the lease renews",
+    "Only if the client asks"
+   ],
+   "answer": 1,
+   "explanation": "Set calendar alerts 60-90 days before renewal or termination deadlines so the attorney and client have time to act.",
+   "slideRef": 102
+  },
+  {
+   "q": "You are setting up an e-signature envelope in which the attorney must approve the signature page before the client signs. What feature do you use?",
+   "options": [
+    "Counterparts",
+    "A test send to the client",
+    "Sending it unsigned by email",
+    "A signing order, with the attorney routed before the client"
+   ],
+   "answer": 3,
+   "explanation": "Add a signing order when sequence matters, for example attorney review before the client.",
+   "slideRef": 110
+  },
+  {
+   "q": "A seller's grant deed has been prepared for closing. The seller asks to sign it by DocuSign. What is correct?",
+   "options": [
+    "Yes, because e-signatures are valid for all real estate documents",
+    "Yes, if the buyer agrees",
+    "No; a deed to be recorded must be acknowledged before a notary, and California notaries cannot yet notarize remotely online",
+    "Only if the deed is under $1 million"
+   ],
+   "answer": 2,
+   "explanation": "E-signatures are valid for contracts and addenda, but documents to be recorded must be notarized. California's online notarization law is not yet operative.",
+   "slideRef": 116
+  },
+  {
+   "q": "After all parties sign a closing date extension, which step completes the process described in the training?",
+   "options": [
+    "Update the contract tracker and notify the stakeholders (escrow, lender, brokers)",
+    "Delete the earlier versions",
+    "Mail the original contract back to the seller",
+    "Nothing further is needed"
+   ],
+   "answer": 0,
+   "explanation": "When changes occur, draft an addendum, use consistent naming, obtain all signatures and update the contract tracker while notifying stakeholders.",
+   "slideRef": 112
+  },
+  {
+   "q": "An addendum changes only the closing date. Which clause makes clear that the rest of the contract still applies?",
+   "options": [
+    "Counterparts clause",
+    "Governing law clause",
+    "Except as expressly modified, all terms of the original Agreement remain in full force and effect",
+    "Indemnification clause"
+   ],
+   "answer": 2,
+   "explanation": "The sample addendum's 'Effect of Addendum' clause confirms that all other terms remain in full force and effect.",
+   "slideRef": 115
+  },
+  {
+   "q": "A tenant in Los Angeles is one month behind on rent. Which notice does California law require before the landlord can file an unlawful detainer for nonpayment?",
+   "options": [
+    "A 7-day cure/vacate notice",
+    "A 3-day notice to pay rent or quit",
+    "A 30-day notice to vacate",
+    "No notice is required"
+   ],
+   "answer": 1,
+   "explanation": "Code of Civil Procedure 1161 requires a 3-day notice to pay rent or quit, counting court days only. Just-cause rules may also apply. The deck's sample was corrected.",
+   "slideRef": 51
+  },
+  {
+   "q": "A California tenant moved out on May 31. By when must the landlord return the deposit or send an itemized statement of deductions?",
+   "options": [
+    "Within 21 days, by June 21",
+    "Within 15 days",
+    "Within 30 days",
+    "Within 60 days"
+   ],
+   "answer": 0,
+   "explanation": "Civil Code 1950.5 gives the landlord 21 days after the tenant moves out to return the deposit with an itemized statement of any deductions.",
+   "slideRef": 45
+  },
+  {
+   "q": "A legal assistant wants to use a closed file's purchase agreement as a training sample. What must be done first?",
+   "options": [
+    "Nothing, because the deal has closed",
+    "Ask the other side's broker",
+    "Remove only the purchase price",
+    "Redact names, addresses, IDs, account information and signatures, replacing them with placeholders"
+   ],
+   "answer": 3,
+   "explanation": "Before using client documents for training, remove all personal details and replace them with placeholders such as [REDACTED]. Confidentiality continues after closing.",
+   "slideRef": 121
+  },
+  {
+   "q": "A buyer's cousin calls and asks for the escrow number and closing date 'to help with the move'. The buyer has not authorized the cousin. What do you do?",
+   "options": [
+    "Give the information, since family can help",
+    "Decline to share it until the client authorizes the release, and tell the attorney about the request",
+    "Give only the escrow number",
+    "Post the closing date in the shared calendar so the cousin can see it"
+   ],
+   "answer": 1,
+   "explanation": "Communicate only with authorized parties and verify third-party authorization before releasing information. Escrow details are also a target for wire fraud.",
+   "slideRef": 120
+  },
+  {
+   "q": "Which list correctly names privacy laws that may apply to a California law firm's data?",
+   "options": [
+    "FPPA and GDPR only",
+    "HIPAA for every client",
+    "The CCPA as amended by the CPRA (where its thresholds are met), and the GDPR for certain EU data",
+    "No privacy law applies to legal documents"
+   ],
+   "answer": 2,
+   "explanation": "The California Consumer Privacy Act, as amended by the CPRA, applies to businesses that meet its thresholds; the GDPR applies to certain EU data. The firm also has a statutory duty of confidentiality. The slide's 'FPPA' was corrected.",
+   "slideRef": 122
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "It is December 3, 2026. The Addendum No. 1 envelope for the Okafors contains the unapproved v2 (no $6,500 credit), Grace Okafor's email bounced, the seller has signed, and the original December 1 loan contingency date has passed. Write the email you send Atty. Langford.",
+   "modelAnswer": "Subject: Okafor - Addendum No. 1 envelope problems and December 1 loan deadline. Atty. Langford, I reviewed the envelope status this morning. Three problems: (1) the envelope sent on November 30 contains Okafor_RPA_Add01_v2.pdf, which does not include the $6,500 roof credit; your approved version is v3_FINAL; (2) Grace's email was mistyped (exmaple.com), so she never received it; (3) the routing let the seller sign before Grace. Daniel signed November 30 and Ms. Pell signed as trustee December 1. Because the extension is not fully signed, the original loan contingency date of December 1 has passed. Daniel asked yesterday whether they are 'still protected'; I told him you would answer him today and gave no advice. Dana Kim at escrow is waiting for the addendum. With your approval I will void this envelope and send v3_FINAL to all three signers with Grace's corrected email and a fixed signing order, then log the certificate, update the tracker to December 8 and December 18 and notify escrow, the lender and both agents. Please let me know how you want to respond to Daniel and to the seller's agent.",
+   "rubric": [
+    "Identifies the wrong version (v2 instead of the approved v3_FINAL) and the bounced email",
+    "Reports that the December 1 loan contingency date passed before the extension was fully signed, without giving a legal conclusion",
+    "States that Daniel's question was routed to the attorney and no advice was given",
+    "Proposes the corrective steps (void, resend v3_FINAL, verify certificate, update tracker, notify escrow, lender and agents) subject to the attorney's approval",
+    "Includes the key facts: dates, who has signed, and escrow's request"
+   ],
+   "slideRef": 110,
+   "keys": [
+    [
+     [
+      "v2"
+     ],
+     [
+      "v3"
+     ],
+     [
+      "bounce",
+      "mistyped",
+      "wrong email",
+      "misspelled",
+      "typo",
+      "exmaple"
+     ]
+    ],
+    [
+     [
+      "december 1",
+      "dec. 1",
+      "12/1",
+      "loan contingency"
+     ],
+     [
+      "passed",
+      "expired",
+      "before",
+      "lapsed"
+     ]
+    ],
+    [
+     [
+      "daniel"
+     ],
+     [
+      "langford",
+      "attorney"
+     ],
+     [
+      "no advice",
+      "not give advice",
+      "didn't give",
+      "did not give",
+      "legal advice"
+     ]
+    ],
+    [
+     [
+      "void"
+     ],
+     [
+      "resend",
+      "re-send",
+      "send v3",
+      "send the correct",
+      "new envelope"
+     ],
+     [
+      "certificate"
+     ],
+     [
+      "tracker"
+     ],
+     [
+      "escrow"
+     ],
+     [
+      "lender",
+      "agent"
+     ]
+    ],
+    [
+     [
+      "who has signed",
+      "signed",
+      "signature"
+     ],
+     [
+      "escrow"
+     ]
+    ]
+   ]
+  },
+  {
+   "prompt": "Grace Okafor emails you: 'Our friend's lease says the deposit comes back in 15 days and we can give a 7-day notice if Marcus pays late. Can we just use it as is and collect two months' deposit?' Explain how you respond to Grace and what you send to Atty. Langford.",
+   "modelAnswer": "I would thank Grace and explain that I cannot give legal advice or approve lease terms, but that I have already flagged the draft for Atty. Langford, who will review it and tell her what to change before Marcus signs. I would not tell her the lease is fine or that the deposit is allowed. To the attorney I would send a list of the provisions that conflict with the California rules covered in the training: Florida governing law; a 15-day deposit return (California requires 21 days with an itemized statement under Civil Code 1950.5); a 7-day cure/vacate notice (California uses a 3-day notice to pay rent or quit); entry on 12 hours' oral notice; and a $6,800 deposit, which is two months' rent. I would note the general one-month cap and that the Okafors may own only two properties, so she can decide whether the small-landlord exception applies. I would also mention that the tenant's agent asked for the Okafors' loan approval and purchase price, which I did not send.",
+   "rubric": [
+    "Declines to give legal advice or approve the lease, and routes Grace's question to the attorney",
+    "Flags the 15-day return (California 21 days) and the 7-day notice (California 3-day notice)",
+    "Flags the two-month deposit against the one-month cap and leaves the small-landlord exception to the attorney",
+    "Mentions other conflicts such as Florida governing law or the 12-hour oral entry notice",
+    "Keeps the clients' financial information confidential"
+   ],
+   "slideRef": 45,
+   "keys": [
+    [
+     [
+      "legal advice",
+      "can't advise",
+      "cannot advise",
+      "not advise",
+      "can't approve",
+      "cannot approve"
+     ],
+     [
+      "langford",
+      "attorney"
+     ]
+    ],
+    [
+     [
+      "21 days",
+      "21-day",
+      "twenty-one"
+     ],
+     [
+      "3-day",
+      "three-day",
+      "3 day",
+      "three day"
+     ]
+    ],
+    [
+     [
+      "one month",
+      "one-month",
+      "1 month",
+      "two months",
+      "two-month",
+      "cap"
+     ],
+     [
+      "small landlord",
+      "small-landlord",
+      "exception"
+     ]
+    ],
+    [
+     [
+      "florida",
+      "12-hour",
+      "12 hour",
+      "oral",
+      "24-hour",
+      "24 hour",
+      "entry"
+     ]
+    ],
+    [
+     [
+      "confidential",
+      "privacy",
+      "private",
+      "not share",
+      "did not send",
+      "didn't send",
+      "won't send",
+      "will not send"
+     ]
+    ]
+   ]
+  }
+ ]
+}

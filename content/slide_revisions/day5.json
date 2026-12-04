@@ -1,0 +1,191 @@
+{
+ "day": 5,
+ "slides": [
+  {
+   "day": 5,
+   "n": 7,
+   "patches": [
+    {
+     "x": 642,
+     "y": 598,
+     "w": 1250,
+     "h": 58,
+     "bg": "#443d3e",
+     "style": "background-image:url(data:image/webp;base64,UklGRhACAABXRUJQVlA4IAQCAABQEgCdASpxAh0APp1KnUusK6yqJTTr0ZATiWluLIEqDr7sh+hN1fB0hnKdQpAfIPboiKwF+cyICXnjdyknvq7bVmKe7zFrxqNLTKaHgxrkQ8jDpnLi778hScwTbsMSPFF0yYmG4xz+wudEpntQaXvJl4GxkzkfKJb5bfw55nkLiCy2cBZA6BZMy5QMV+52GMts+TM8q9v8w2taAAD+7CgZeRSHJEfOP9AY7DifE/a3dmzuH/6MKhWcklMp+6kuu9W9q9I/sovPdYMgWqpYixsx7+7IAOJxs246zoguBn4klE/I573/bOlAqbeGFXuTlctsxAaBjvb2EGMiuVDKfb5QYkUnQFVxDNki6AMisxU45Tml2Wjgwn7o8clz+13+wMsPrDWtoJQ0jWbmg3mImeRxw3b/mkqQ7he2f4Pvwg8jn0BP8iu8FgcoXR0nGyTOlC3HX6BxoUoX2xRR3wayYRkb51zIW3fBQ5jImMpUupaJy7J3QQBV7fZiIwqmXASdbkB/DRpRvXYzAJuRHbtoQ6/TBchW146sCQoF9EO72ljHHuP1CQG/mvQv/Cyg68Ptvk+TgNXBe3bsekHQzfJUiFUMM0asK+OE9xbpxAeGXGQC2Ylx2gwzfI8T63jXZz1Kp4rg37JvK2bKGEVHeaLeKkfCUFkn2CyEQhDD83MA3zQdj0AAAAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:44px;line-height:58px;font-weight:700;padding:1px 0 0 6px;letter-spacing:-0.2px;",
+     "html": "<div>recorded with the County Recorder to give constructive</div>"
+    },
+    {
+     "x": 642,
+     "y": 663,
+     "w": 1250,
+     "h": 58,
+     "bg": "#443f3d",
+     "style": "background-image:url(data:image/webp;base64,UklGRjwCAABXRUJQVlA4IDACAACwEQCdASpxAh0APp1InUsoK7MhpzR7mmATiWluCYEqDr7sw2r+0QkDkRAUIHOna6xpv92om7FhGgAvIGIZCIPpbg+DIpwFOFXM5kTJHfrWrQt/jQBDmv6/bQ7dUc/RwMYdvK+x0Qnq0TpTXPUtwK8ulbSJim6lE4n2qqHQuAMDrmJp6HPf6neC77Kl+/CvYgBg1j7ZJ4AA/uuFBOyQBtdjnzkE/Kg9yQoffNti9TAg9FXjNOSwc4jegBPTNiNounYyB0rZpzRjK8dghSVf+KPWPEGgYT0uLJrV1uHUdC1UtnTaOYTdgzXi/9wZWg6gMbwuy1EN6Ie79fSUEJ2X+jpejxPKaYOKN1IibygvVOXOrpzjtDWJYtTj3qcup2dttACM8p01L/Gi/JQkIWpkgIITqnTCX0A6jeCOthR9IVweUaUXDR+CRg6sZnGiOfu7rVx6o5I6MxBCV2l9gHYBn0RUkesnKBnrFUm4rArR56cLhB3F8S80CkaKfJdpDmqpRS1V/msd1xq2iCeiDQgFzEhBoxU/Ir4PEinC6HFHNotcJf0kFUyu6YQ9IDYRAgpefTbmQ5CgsRYEVnUMSC75hxgQJesXTNaQECVIMgY9ytwNUa788KbprpMENcMZEQYjjtaOyrknPxCE64H4SstVAAcbdewQunTx4h/DDHigZW1XULuOhwoQLK99bORYAA98dsDAaxEcKJ90ybAtddtBrwY7wogDcq4mZcNGWvFQ3MAAAA==);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:44px;line-height:58px;font-weight:700;padding:1px 0 0 6px;letter-spacing:-0.2px;",
+     "html": "<div>notice, set priority over later claims, and protect against</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 10,
+   "patches": [
+    {
+     "x": 740,
+     "y": 598,
+     "w": 1150,
+     "h": 58,
+     "bg": "#423b3d",
+     "style": "background-image:url(data:image/webp;base64,UklGRgICAABXRUJQVlA4IPYBAADQEACdASo/Ah0APp1InUulr6mqJXVbmfATiWlt5oEqDr7sh9z+7zQnwdI7xO3jW3u4iAhoNHlh903vUWmmeiit7Oyks6JEfhSs+lnuRtqdjnAmCSpZi9rgExwfD0FYdTSBQ8I5saGHxWGbynSGPoRyy6QTJBKHoK5MQ/Gd1TL8jiPUcL+yq1R4Ck/KUghBAAD+7w2cu5vuR7snF9HI5FjyM7k3UCvprDMbrWrwqjsE9Qfeb3SzbXkl7NOuZ/iwhCBkactLKH3k146W2Fe4LQ+NV8WMoJHyYueMZOcLLz5eE4FhRxpT47Ea808fkKFfLn3h5ddiIQYr3aSeS76iGbJEhca40hiiS6JlOSlDxWX717unRc3vbnmU33djXvif/FvoNM2x08FGHNhmmvUW3elA3UhdBPm5dB//XaoDskbAtA06ZWIAQ0iby1zOw6K/Sfr/LbPo5kwLrTvfpFGUZgCmfrHxcan6ilwK4V9cPYkXK7fI4ihjsLrQjt7BBZFmdU/0+gCkN4B+CgYC9nob1jY33nmNuC/mQPvNS2XxgHk9LLjOFV8jQKuFHu7pPMY5rNJ8/1lFX9GWEk4RyJAN6vKw2VB25iRPuaN9eXpZbSK4IMQX76PszyQtVJeN6BA/zGdnstiLvGceiz+hu7qBEllUElpgAAAA);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:44px;line-height:58px;font-weight:700;padding:1px 0 0 6px;letter-spacing:-0.2px;",
+     "html": "<div>documents from the County Recorder; the title</div>"
+    },
+    {
+     "x": 740,
+     "y": 663,
+     "w": 1150,
+     "h": 58,
+     "bg": "#433d3c",
+     "style": "background-image:url(data:image/webp;base64,UklGRhoCAABXRUJQVlA4IA4CAABQEwCdASo/Ah0APp1Em0qsLqkhqVVcOdATiWduLIEqDr7sh/T+tTh3wy1dmDFAONqx9hfdowOLYbR180iF1R1N92Y+QwGo7lslrqEbXgQUXfKm4t7UyH/7Ct+KZJ7qZpwZMe1h2dTry71s3Dxo11QT9v6VkAZTUeHhxDiq9JMZ61qSMMqwFdoJgOmixu2Xrt+t0OUU03NDKCFGDPPnrjZ8UhAAAP7vKMm8NRUPwtYR2nRGKUUAOq0sMHr7Oqg5N3GdEs2l/Z6itenCX7r1ggdVTaZZyrlegnV0UxFtWxkcpSqplu++T2psC3Sx9Yhp0WLJOplR0cTAnbzy7Io+5S7nKbzWoTdzR9YDSu6i9hvAMEdJM3BZ4hppqiECgnrubQn9J9CPIlmOHQUm438W3T3XYM7WbYdNcW5NNKJU1vNpr2BVJZS/IRLmQJPSX4Swu6X8E7TsexNI7kUDUb4aQVQE0LbF8RPq20RbO26e5PtBnBps52+nDVlw+HzZPA3KfD8tHfUoW3dfvmW+PSSd7YWbOiD4PYOo6v5YE5ZcPhBQ2orRcEb2s61PFMv92q9FVo4GvUQcnaG92s9S9wxRhg5dRg2JvY/FfzfU+V07GgY3TVOJq31Wgq3Ko6O8eOp61SvYwbxEZx4n2yw+xNtQgA9AM/OKNgOjCnmhqz9tLuLlabYotLXSDg6R/0EQAAAA);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:44px;line-height:58px;font-weight:700;padding:1px 0 0 6px;letter-spacing:-0.2px;",
+     "html": "<div>company can supply conformed copies. These are</div>"
+    },
+    {
+     "x": 740,
+     "y": 728,
+     "w": 1150,
+     "h": 52,
+     "bg": "#3a3434",
+     "style": "background-image:url(data:image/webp;base64,UklGRs4BAABXRUJQVlA4IMIBAACQEACdASo/AhoAPp1Inkulr60lJXaqQfATiWk4AqvO8XEHypeHTKLZ+lOfwGuUo7mwCplh2Cmr9GVoTeBlD3WeY5p+gy/k3nUxjzCbP/DIXH7BZqa6QFM5CHca9Mh5Wx33aHNfDBdv+RCeueN/rvsaGz3Z59k/vHbbGDNlmxZEpllVBFZBqWBNd+UejAAA/u+WZXc36Zh1pp6sbsZbBl0pw+9Qw+zRdVKzq5Y/ujzuPQb5wYzTQ+Zc49hdtATwINjuXgCuHk8HHYpyOLNm2URZBfPGRdvC0FRLrWJP3FWDGPREFogJFBqqZNisWG3uRnyuKn+ycB7rmFHdOYhgZ8ji3chocS1Sp2Dloqj7DHnJYNarYFu44/T5/KWq5OShd5az/gyKL/Bui06VQhCCzOo9Gr01B3/H3KxjRTlokbEi0nCRlCD7QaCKVDeVEwUGZWhupcolB6cJlZS0hagw7knNqAsAt0Ekw8TpalNAh/nd7vpvVg/eFT/80zZ2dfLjxmSETbWvLmeLweXoU0WQUuAA117I8puS7/e1m8YVobeqLvtwgo0HSTqgaTqOlfDqsClAo/Em0CA5eQKZtXn+PiAAAAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:44px;line-height:58px;font-weight:700;padding:1px 0 0 6px;letter-spacing:-0.2px;",
+     "html": "<div>proof of recordation; store them in the client&rsquo;s file.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 18,
+   "patches": [
+    {
+     "x": 778,
+     "y": 662,
+     "w": 1100,
+     "h": 50,
+     "bg": "#443f3c",
+     "style": "background-image:url(data:image/webp;base64,UklGRgwCAABXRUJQVlA4IAACAABQEgCdASomAhkAPp1GnUslry+ip9aa2fATiWdt5oEqDr7tGGT+3TQnwy4qApJGUHyHvgzIxIEecxOfEUvLDi8AkY7GDVD5QDHaSJShoqs9Ld6QA8h24EtRkZkh/N9jm9I90KlGt4vmWxJ9eOZPbvh9L8672bjXDxN8Mn2L/KIXN29b/i/ZTFfM6tUDje4AstINNde+HMXF7ka+UAD+7h2j2BuE+nI7xnRu4M/Hpe2IVljoOfmap1C+RwKgi9/GHI9InIVZvuuH65GdriNjNvrckv8ucObBArvBduzoNdB/HasiIUQjliHlinryjTf927Qqljbp53dyc2kiDCk8fozWZodv+dey14ET91VUx/fzS17TMK/xo+5a6fOu1mkXMdaH9oXaMZIekx7EqQM489y6GCem4xUB2cIZMfBsI3X/b5T9h4nT58+A0fohioyx9DpVsteSMLVfepEvPLaLKaCx8OV9XrTWNr7y3IFWYl68xIspPy4ljT9nFDXhx6Pf436IMYBHVVskqoiJrBNsCt5u3uOY3Ob85hafC9DyI4CaWPNgDv8lDCSoc4/PGwIIkcH/c04dkulaZ8YYvn5fkfQrVazycF7w0JHZah1IdWdZ7lVW4bY7kocSmOBdUIkFivu9BzhHCzYuHkEImkOJsyxdAYTp5koldUOZJ+NW8AAAAA==);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:39px;line-height:46px;font-weight:700;padding:0 0 0 4px;",
+     "html": "<div>ALTA / Escrow Settlement Statement</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 34,
+   "patches": [
+    {
+     "x": 1384,
+     "y": 444,
+     "w": 320,
+     "h": 32,
+     "bg": "#ffffff",
+     "style": "background:#ffffff;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-family:'Inter',sans-serif;font-weight:400;font-size:20px;line-height:24px;color:#1a1a1a;justify-content:center;padding-left:4px;",
+     "html": "<div>Grant Deed, CA</div>"
+    },
+    {
+     "x": 750,
+     "y": 510,
+     "w": 330,
+     "h": 34,
+     "bg": "#ffffff",
+     "style": "background:#ffffff;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-family:'Inter',sans-serif;font-weight:400;font-size:20px;line-height:24px;color:#1a1a1a;justify-content:center;padding-left:4px;",
+     "html": "<div>Deed of Trust</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 50,
+   "patches": [
+    {
+     "x": 740,
+     "y": 741,
+     "w": 1170,
+     "h": 58,
+     "bg": "#312e33",
+     "style": "background-image:url(data:image/webp;base64,UklGRq4BAABXRUJQVlA4IKIBAADwDQCdASpJAh0APp1InUulr6YnpbO7ifATiWlulYEqDr7sy+BBJD0cBTQ4Cv+rhJ9Ad/sJ0QQipOjKbB7vduCRYhO/RpZLMY/ul+O6m1jSjpG5Rh+aDA7V5jfKSjniJAUrJruHC1LcYTcrq7gMHrJm6x9fW6wafQAA/vBuXIRPPYtIT71Qy9iPXwN1CfSp4hS7hqdP8CBP9rgoOa+0MW/3hwZxGe5Aqy+vjMp5s4dj/LEdCooc3t8eTSPWACrX0oFCdtb0o8FtJyRynSCtxw6C0pgGFd2hGb4MXSjNz9smISLqIoPXRkA6OSoOilpsutrfqDGiZdd4tfY4vdD0KG9FISsfqUSC8CKYj748VIvjebxzmXqMobXQr3g68Z2BKfxB65dF0sCSyubiiuo/RRa+ltk93iMDx9QzNe1jY62YFbm2l4ole2Z5IQPMOTZdHo+9qC9yVeeidKwCUyr704DC1JMJfgY3Z0d/q1sPwwzyJlhli0R7ekHQbx/XRdgXymYdNXU+DvYE+N28p1HidwUG5fD/u1bvPCXOTMOMpPa8wAAA);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:44px;line-height:58px;font-weight:700;padding:1px 0 0 6px;letter-spacing:-0.2px;font-size:43px;",
+     "html": "<div>Post-Closing Notes &ndash; Instructions for homeowners&rsquo;</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 60,
+   "patches": [
+    {
+     "x": 707,
+     "y": 880,
+     "w": 1000,
+     "h": 90,
+     "bg": "transparent",
+     "style": "background:transparent;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:31px;line-height:40px;font-weight:600;white-space:normal;color:#f3c39b;padding:0;",
+     "html": "<div>California: adverse possession needs 5 years of open, continuous possession plus payment of all property taxes (CCP 325).</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 61,
+   "patches": [
+    {
+     "x": 756,
+     "y": 398,
+     "w": 1150,
+     "h": 58,
+     "bg": "#52414e",
+     "style": "background-image:url(data:image/webp;base64,UklGRmwBAABXRUJQVlA4IGABAAAQDQCdASo/Ah0APp1Mn0wlrDCiI5QKwhATiWkHFSxbgFusjwtte4Y55Pf7iTtrlInZ2264qMBRVKVwSvTKnLtQn8zJX4o4MfTBAH8uoGgm0yTQ4nnPzuXbl5y36VXYdYno/sk6BZdshksZydqH4vU94AD+8ITKxQMea331JuFgDb35350AuQhUftGn/lFN/t2YcnlLi00+TXtLb4M2JWpxq4XwgvAluykoyi++USy52QVo6WKemM86yADlsKVtHHfl5cRCvonMaFVdLKAAv6vlCy1slq8bTf0fNyyKAkjSpqrtilC/LIdpAOoWOFMJ+zD8VZAZ3mXtPBc8v0Mqs27RQy4AGL1FLcEb2hcEErSOipR0D2axf0rvRjZTZWGo9GKq+Q814Ccx78q2CVNOJKUswo+rJDp+MQj9Z72NhaHRYfCHecES46AzPww2J5jEPwOLrwhrF6oX7kaXWCzhjAAA);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:44px;line-height:58px;font-weight:700;padding:1px 0 0 6px;letter-spacing:-0.2px;font-size:45px;",
+     "html": "<div>Governed by lease agreements and state and local</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 71,
+   "patches": [
+    {
+     "x": 724,
+     "y": 895,
+     "w": 1010,
+     "h": 130,
+     "bg": "transparent",
+     "style": "background:transparent;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:31px;line-height:40px;font-weight:600;white-space:normal;color:#f3c39b;padding:0;",
+     "html": "<div>California: a defendant usually has 30 days after service to respond (CCP 412.20); a lis pendens gives notice when title is at issue (CCP 405.20).</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 87,
+   "patches": [
+    {
+     "x": 944,
+     "y": 606,
+     "w": 262,
+     "h": 50,
+     "bg": "#ffffff",
+     "style": "background:#ffffff;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-family:'Inter',sans-serif;font-weight:400;font-size:20px;line-height:24px;color:#1a1a1a;justify-content:center;padding-left:4px;line-height:26px;",
+     "html": "<div>Unlawful Detainer<br>Complaint</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 90,
+   "patches": [
+    {
+     "x": 822,
+     "y": 644,
+     "w": 1060,
+     "h": 58,
+     "bg": "#423d3d",
+     "style": "background-image:url(data:image/webp;base64,UklGRtoBAABXRUJQVlA4IM4BAAAwEACdASoSAh0APp1Knkslp6mqJrN7aUATiWluT4EqDr7s1GT+3TQn22rNL85PyD19LMlvEi3GBLctKQCyfjkMQzZY4s3OI7uOAqNdxOkNV5jmyTAkh2f1me0Urs6BrwjFIzvDae9UFEZAI41Dt7OMFYlndbHpfnnJmGQCF95Q0srgh0+CndLVHQAA/u2Yf1tHvIUDj9zEBIxMB574WxtebrenvxBCNSgVjE2xSkhAj82axlzn/EFAYg/ddy1wExmdSkJwFyz0NqV0dIaQA9noij8RlqfoH8Jd7YLY9XMMWVx6kAKUqFZfOXEOvass5SlbHKOO901yQsawa1CYlXzOqFVlVYCqZSKuULq9cS+TVfFOYxDmg/b7gI/d/mXeAR4lxbQjoDq7RywUWre0ebyKbCnGDTwJH7aysGIIqfPFezE2Kfdh/6OJyIOVoyxFw8mN32PSHWlSmH56E/7rUzMkSi5cQjTQUaq+JCdD1g6i7/jlXbElmk+REudzLecofj4JEfBZEgDSlLiofplQdQ70hvtSr4pO7pu2/kv90fSG6XRbkhyxiHJaeB6+ZhnsUGI6lTp3k/6KhlpHjguLb6FiDABsETAD1xY7Sv+YAAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;color:#fff;justify-content:flex-start;align-items:flex-start;white-space:nowrap;font-size:44px;line-height:58px;font-weight:700;padding:1px 0 0 6px;letter-spacing:-0.2px;",
+     "html": "<div>Tables summarizing title issues or</div>"
+    }
+   ]
+  }
+ ]
+}

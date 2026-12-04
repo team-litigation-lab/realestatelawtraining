@@ -1,6 +1,7 @@
 // Every step fits on one screen and fills it, as in the CM course (the stage takes the window's width and height): at 1366×768, 1920×1080 and 1280×720, each day's Objectives page
 // ends with its Start bar inside the window, and every step of the day (the Training Agenda, each module, Day complete)
 // ends with its Previous / Next bar inside the window. The deck and video frames are stubbed.
+// The 🛠 Practice Lab page and each day's tool fit too: no page scroll, and no window's text overflows.
 // Usage: node .github/scripts/fit.cjs http://localhost:8787/   (server.mjs with PORTAL_SSO_SECRET=ci-portal)
 const { chromium } = require('playwright');
 const crypto = require('node:crypto');
@@ -35,6 +36,35 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
       }
       await p.click('.nav button:has-text("Dashboard")');
       await p.waitForSelector('.day-card');
+    }
+    // 🛠 the Practice Lab page and every day's tool: one screen, the page never scrolls, and every window's text fits
+    // (each activity's assignment, emails, documents, its first task, and that task's review once submitted)
+    const noScroll = (what) => p.evaluate(() => [document.documentElement.scrollHeight - innerHeight, document.documentElement.scrollWidth - innerWidth,
+      [...document.querySelectorAll('.rl-fit,.cp-fit,.kt-page,.kt-rules,.lsc-mine > .lsc-card')].filter((e) => e.scrollHeight > e.clientHeight + 2).length]).then(([v, h, f]) => {
+      const t = `${vp.width}×${vp.height} ${what}`;
+      if (v > 1) fail.push(`${t}: the page scrolls ${v}px`);
+      if (h > 1) fail.push(`${t}: the page scrolls sideways`);
+      if (f) fail.push(`${t}: ${f} window(s) overflow`);
+    });
+    // 🧰 every tool, and 📁 every dossier tab: one screen
+    for (const id of ['file', 'recorder', 'assessor', 'tax', 'code', 'esign', 'firpta']) {
+      await p.evaluate((t) => { RETools.open(t); if (t === 'recorder' || t === 'assessor' || t === 'tax') RETools.search('4410-022-015'); if (t === 'recorder') RETools.doc('4410-022-015', 0); }, id);
+      await p.waitForSelector('.kt-wrap'); await noScroll(`tool ${id}`);
+    }
+    await p.evaluate(() => goto('scorecard')); await p.waitForSelector('.lsc-mine'); await p.waitForTimeout(600); await noScroll('My Scorecard');
+    await p.evaluate(() => goto('profile')); await p.waitForSelector('.cp-wrap');
+    for (let d = 0; d < 5; d++) { await p.click(`.cp-files button >> nth=${d}`); for (let t = 0; t < 12; t++) { await p.click(`.cp-tabs button >> nth=${t}`); await noScroll(`Case Profile day ${d + 1} tab ${t + 1}`); } }
+    await p.click('.nav button:has-text("Practice Lab")'); await p.waitForSelector('.rl-card');
+    await noScroll('Practice Lab page');
+    for (const n of await p.$$eval('.rl-card', (els) => els.map((e) => e.id.replace('lab-', '')))) {
+      await p.evaluate((d) => RELab.open(Number(d), 0), n); await p.waitForSelector('.rl-tool');
+      for (let act = 0; act < 5; act++) {
+        await p.click(`.rl-pill >> nth=${act}`);
+        for (let tab = 0; tab < await p.locator('.rl-tab').count(); tab++) { await p.locator('.rl-tab').nth(tab).click(); await noScroll(`Day ${n} lab activity ${act + 1} tab ${tab + 1}`); }
+        if (await p.locator('.rl-opt').count()) await p.locator('.rl-opt').first().click();
+        await p.click('.rl-actions button:has-text("Submit")'); await p.waitForSelector('.rl-fb');
+        await noScroll(`Day ${n} lab activity ${act + 1} reviewed task`);
+      }
     }
     await p.close();
   }

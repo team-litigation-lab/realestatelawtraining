@@ -1,0 +1,886 @@
+{
+ "title": "Real Estate Law Training · Day 1",
+ "sections": [
+  [
+   1,
+   4,
+   "Overview"
+  ],
+  [
+   5,
+   6,
+   "What Is Real Estate Law?"
+  ],
+  [
+   7,
+   14,
+   "Key Documents: Deeds and the Purchase Agreement"
+  ],
+  [
+   15,
+   24,
+   "Key Documents: Leases and Title Insurance"
+  ],
+  [
+   25,
+   36,
+   "Key Documents: Mortgages, Deeds of Trust and HOA Documents"
+  ],
+  [
+   37,
+   46,
+   "Key Documents: Disclosures, Parties and Glossary"
+  ],
+  [
+   47,
+   53,
+   "Buying, Selling and Other Transfers"
+  ],
+  [
+   54,
+   71,
+   "Property Rights, Zoning and Disputes"
+  ],
+  [
+   72,
+   74,
+   "Real vs. Personal Property"
+  ],
+  [
+   75,
+   87,
+   "Types of Property Ownership"
+  ],
+  [
+   88,
+   100,
+   "Property Transfers"
+  ],
+  [
+   101,
+   116,
+   "Key Parties in Real Estate Matters"
+  ],
+  [
+   117,
+   119,
+   "Recording & Title"
+  ],
+  [
+   120,
+   126,
+   "VA's Role in Client Intake"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "re-day1",
+   "n": 1
+  },
+  {
+   "src": "re-day1",
+   "n": 2
+  },
+  {
+   "src": "re-day1",
+   "n": 3
+  },
+  {
+   "src": "re-day1",
+   "n": 4
+  },
+  {
+   "src": "re-day1",
+   "n": 5
+  },
+  {
+   "src": "re-day1",
+   "n": 6
+  },
+  {
+   "src": "re-day1",
+   "n": 7
+  },
+  {
+   "src": "re-day1",
+   "n": 8
+  },
+  {
+   "src": "re-day1",
+   "n": 9
+  },
+  {
+   "src": "re-day1",
+   "n": 10
+  },
+  {
+   "src": "re-day1",
+   "n": 11
+  },
+  {
+   "src": "re-day1",
+   "n": 12
+  },
+  {
+   "src": "re-day1",
+   "n": 13
+  },
+  {
+   "src": "re-day1",
+   "n": 14
+  },
+  {
+   "src": "re-day1",
+   "n": 15
+  },
+  {
+   "src": "re-day1",
+   "n": 16
+  },
+  {
+   "src": "re-day1",
+   "n": 17
+  },
+  {
+   "src": "re-day1",
+   "n": 18
+  },
+  {
+   "src": "re-day1",
+   "n": 19
+  },
+  {
+   "src": "re-day1",
+   "n": 20
+  },
+  {
+   "src": "re-day1",
+   "n": 21
+  },
+  {
+   "src": "re-day1",
+   "n": 22
+  },
+  {
+   "src": "re-day1",
+   "n": 23
+  },
+  {
+   "src": "re-day1",
+   "n": 24
+  },
+  {
+   "src": "re-day1",
+   "n": 25
+  },
+  {
+   "src": "re-day1",
+   "n": 26
+  },
+  {
+   "src": "re-day1",
+   "n": 27
+  },
+  {
+   "src": "re-day1",
+   "n": 28
+  },
+  {
+   "src": "re-day1",
+   "n": 29
+  },
+  {
+   "src": "re-day1",
+   "n": 30
+  },
+  {
+   "src": "re-day1",
+   "n": 31
+  },
+  {
+   "src": "re-day1",
+   "n": 32
+  },
+  {
+   "src": "re-day1",
+   "n": 33
+  },
+  {
+   "src": "re-day1",
+   "n": 34
+  },
+  {
+   "src": "re-day1",
+   "n": 35
+  },
+  {
+   "src": "re-day1",
+   "n": 36
+  },
+  {
+   "src": "re-day1",
+   "n": 37
+  },
+  {
+   "src": "re-day1",
+   "n": 38
+  },
+  {
+   "src": "re-day1",
+   "n": 39
+  },
+  {
+   "src": "re-day1",
+   "n": 40
+  },
+  {
+   "src": "re-day1",
+   "n": 41
+  },
+  {
+   "src": "re-day1",
+   "n": 42
+  },
+  {
+   "src": "re-day1",
+   "n": 43
+  },
+  {
+   "src": "re-day1",
+   "n": 44
+  },
+  {
+   "src": "re-day1",
+   "n": 45
+  },
+  {
+   "src": "re-day1",
+   "n": 46
+  },
+  {
+   "src": "re-day1",
+   "n": 47
+  },
+  {
+   "src": "re-day1",
+   "n": 48
+  },
+  {
+   "src": "re-day1",
+   "n": 49
+  },
+  {
+   "src": "re-day1",
+   "n": 50
+  },
+  {
+   "src": "re-day1",
+   "n": 51
+  },
+  {
+   "src": "re-day1",
+   "n": 52
+  },
+  {
+   "src": "re-day1",
+   "n": 53
+  },
+  {
+   "src": "re-day1",
+   "n": 54
+  },
+  {
+   "src": "re-day1",
+   "n": 55
+  },
+  {
+   "src": "re-day1",
+   "n": 56
+  },
+  {
+   "src": "re-day1",
+   "n": 57
+  },
+  {
+   "src": "re-day1",
+   "n": 58
+  },
+  {
+   "src": "re-day1",
+   "n": 59
+  },
+  {
+   "src": "re-day1",
+   "n": 60
+  },
+  {
+   "src": "re-day1",
+   "n": 61
+  },
+  {
+   "src": "re-day1",
+   "n": 62
+  },
+  {
+   "src": "re-day1",
+   "n": 63
+  },
+  {
+   "src": "re-day1",
+   "n": 64
+  },
+  {
+   "src": "re-day1",
+   "n": 65
+  },
+  {
+   "src": "re-day1",
+   "n": 66
+  },
+  {
+   "src": "re-day1",
+   "n": 67
+  },
+  {
+   "src": "re-day1",
+   "n": 68
+  },
+  {
+   "src": "re-day1",
+   "n": 69
+  },
+  {
+   "src": "re-day1",
+   "n": 70
+  },
+  {
+   "src": "re-day1",
+   "n": 71
+  },
+  {
+   "src": "re-day1",
+   "n": 72
+  },
+  {
+   "src": "re-day1",
+   "n": 73
+  },
+  {
+   "src": "re-day1",
+   "n": 74
+  },
+  {
+   "src": "re-day1",
+   "n": 75
+  },
+  {
+   "src": "re-day1",
+   "n": 76
+  },
+  {
+   "src": "re-day1",
+   "n": 77
+  },
+  {
+   "src": "re-day1",
+   "n": 78
+  },
+  {
+   "src": "re-day1",
+   "n": 79
+  },
+  {
+   "src": "re-day1",
+   "n": 80
+  },
+  {
+   "src": "re-day1",
+   "n": 81
+  },
+  {
+   "src": "re-day1",
+   "n": 82
+  },
+  {
+   "src": "re-day1",
+   "n": 83
+  },
+  {
+   "src": "re-day1",
+   "n": 84
+  },
+  {
+   "src": "re-day1",
+   "n": 85
+  },
+  {
+   "src": "re-day1",
+   "n": 86
+  },
+  {
+   "src": "re-day1",
+   "n": 87
+  },
+  {
+   "src": "re-day1",
+   "n": 88
+  },
+  {
+   "src": "re-day1",
+   "n": 89
+  },
+  {
+   "src": "re-day1",
+   "n": 90
+  },
+  {
+   "src": "re-day1",
+   "n": 91
+  },
+  {
+   "src": "re-day1",
+   "n": 92
+  },
+  {
+   "src": "re-day1",
+   "n": 93
+  },
+  {
+   "src": "re-day1",
+   "n": 94
+  },
+  {
+   "src": "re-day1",
+   "n": 95
+  },
+  {
+   "src": "re-day1",
+   "n": 96
+  },
+  {
+   "src": "re-day1",
+   "n": 97
+  },
+  {
+   "src": "re-day1",
+   "n": 98
+  },
+  {
+   "src": "re-day1",
+   "n": 99
+  },
+  {
+   "src": "re-day1",
+   "n": 100
+  },
+  {
+   "src": "re-day1",
+   "n": 101
+  },
+  {
+   "src": "re-day1",
+   "n": 102
+  },
+  {
+   "src": "re-day1",
+   "n": 103
+  },
+  {
+   "src": "re-day1",
+   "n": 104
+  },
+  {
+   "src": "re-day1",
+   "n": 105
+  },
+  {
+   "src": "re-day1",
+   "n": 106
+  },
+  {
+   "src": "re-day1",
+   "n": 107
+  },
+  {
+   "src": "re-day1",
+   "n": 108
+  },
+  {
+   "src": "re-day1",
+   "n": 109
+  },
+  {
+   "src": "re-day1",
+   "n": 110
+  },
+  {
+   "src": "re-day1",
+   "n": 111
+  },
+  {
+   "src": "re-day1",
+   "n": 112
+  },
+  {
+   "src": "re-day1",
+   "n": 113
+  },
+  {
+   "src": "re-day1",
+   "n": 114
+  },
+  {
+   "src": "re-day1",
+   "n": 115
+  },
+  {
+   "src": "re-day1",
+   "n": 116
+  },
+  {
+   "src": "re-day1",
+   "n": 117
+  },
+  {
+   "src": "re-day1",
+   "n": 118
+  },
+  {
+   "src": "re-day1",
+   "n": 119
+  },
+  {
+   "src": "re-day1",
+   "n": 120
+  },
+  {
+   "src": "re-day1",
+   "n": 121
+  },
+  {
+   "src": "re-day1",
+   "n": 122
+  },
+  {
+   "src": "re-day1",
+   "n": 123
+  },
+  {
+   "src": "re-day1",
+   "n": 124
+  },
+  {
+   "src": "re-day1",
+   "n": 125
+  },
+  {
+   "src": "re-day1",
+   "n": 126
+  }
+ ],
+ "titles": [
+  "Real Estate Law - Day 1",
+  "Introduction to Real Estate Law & Client Intake",
+  "Objectives",
+  "Training Agenda",
+  "What Is Real Estate Law?",
+  "Major Areas of Real Estate Law",
+  "Key Legal Documents in Real Estate: Deed",
+  "Key Elements of a Property Deed",
+  "Types of Deeds: Warranty Deeds",
+  "Types of Deeds: Quitclaim and Grant Deeds",
+  "Key Legal Documents in Real Estate: Purchase & Sale Agreement",
+  "Key Elements of a PSA",
+  "Key Elements of a PSA (continued)",
+  "PSA: Purpose and Importance",
+  "Key Legal Documents in Real Estate: Lease Agreement",
+  "Key Elements of a Lease Agreement",
+  "Key Elements of a Lease Agreement (continued)",
+  "Key Elements of a Lease Agreement (continued)",
+  "Lease Agreement: Purpose and Importance",
+  "Key Legal Documents in Real Estate: Title Insurance Policy",
+  "Key Types of Title Insurance: Owner's Policy",
+  "Key Types of Title Insurance: Lender's Policy",
+  "Common Title Defects Covered",
+  "Title Insurance: Purpose and Importance",
+  "Key Legal Documents in Real Estate: Mortgage or Deed of Trust",
+  "Mortgage",
+  "Deed of Trust",
+  "Deed of Trust: Default",
+  "Key Provisions in Both Documents",
+  "Security Instruments: Purpose and Importance",
+  "Key Legal Documents in Real Estate: HOA or Condo Documents",
+  "Key Types of HOA / Condo Documents: CC&Rs",
+  "Key Types of HOA / Condo Documents: Bylaws",
+  "Key Types of HOA / Condo Documents: Rules and Regulations",
+  "Key Types of HOA / Condo Documents: Budget and Financial Documents",
+  "Key Types of HOA / Condo Documents: Disclosures and Minutes",
+  "Key Legal Documents in Real Estate: Disclosure Statements",
+  "Disclosure Statements: Purpose and Importance",
+  "Common Disclosures Include",
+  "Common Disclosures Include (continued)",
+  "Types of Disclosure Forms",
+  "Common Parties Involved",
+  "Real Estate Transaction Stages",
+  "Real Estate Law Glossary: Property Ownership & Title Terms",
+  "Real Estate Law Glossary: Transaction & Legal Process Terms",
+  "Real Estate Law Glossary: Property Features, Restrictions & Use",
+  "Buying and Selling Property",
+  "Buying and Selling Property: Process (Steps 1-2)",
+  "Buying and Selling Property: Process (Steps 3-5)",
+  "Buying and Selling Property: Process (Steps 6-7)",
+  "Buying and Selling Property: Process (Steps 8-10)",
+  "Transferring Property through Inheritance, Gifting, or Foreclosure",
+  "Transferring Property through Inheritance, Gifting, or Foreclosure (table)",
+  "Determining Property Rights and Responsibilities",
+  "How to Identify Property Rights and Responsibilities: 1. Review the Deed",
+  "How to Determine Property Rights and Responsibilities: 2. Check Title Records",
+  "How to Determine Property Rights: 3. Review Contracts & Agreements",
+  "How to Determine Property Rights: 4. Understand Zoning & Land Use Regulations",
+  "How to Determine Property Rights: 5. Consider State-Specific Laws",
+  "How to Determine Property Rights: 6. Identify Responsibilities of Ownership",
+  "Regulating Land Use through Zoning Laws",
+  "Common Zoning Categories",
+  "Zoning Restrictions May Include",
+  "How Zoning Affects Property Owners",
+  "VA's Role with Zoning",
+  "Resolving Disputes Involving Contracts, Tenants, or Boundaries",
+  "Common Types of Disputes: 1. Contract Disputes",
+  "Common Types of Disputes: 2. Tenant & Landlord Disputes",
+  "Common Types of Disputes: 3. Boundary & Easement Disputes",
+  "Common Types of Disputes: Resolution Methods",
+  "Resolving Disputes: Key Takeaway for VAs",
+  "Real vs. Personal Property",
+  "Real Property: Legal Significance",
+  "Personal Property",
+  "Types of Property Ownership",
+  "Types of Property Ownership: Sole Ownership",
+  "Sole Ownership: Advantages",
+  "Sole Ownership: Disadvantages",
+  "Types of Property Ownership: Joint Tenancy",
+  "Joint Tenancy: Advantages",
+  "Joint Tenancy: Disadvantages",
+  "Types of Property Ownership: Tenancy in Common",
+  "Tenancy in Common: Advantages",
+  "Tenancy in Common: Disadvantages",
+  "Types of Property Ownership: Community Property",
+  "Community Property: Advantages",
+  "Community Property: Disadvantages",
+  "Property Transfers",
+  "Types of Property Transfer: 1. Sale / Purchase",
+  "Sale / Purchase: Advantages",
+  "Sale / Purchase: Disadvantages",
+  "Types of Property Transfer: 2. Gift",
+  "Gift: Advantages",
+  "Gift: Disadvantages",
+  "Types of Property Transfer: 3. Inheritance",
+  "Inheritance: Advantages",
+  "Inheritance: Disadvantages",
+  "Types of Property Transfer: 4. Foreclosure",
+  "Foreclosure: Advantages",
+  "Foreclosure: Disadvantages",
+  "Key Parties in Real Estate Matters",
+  "Key Parties: 1. Buyers & Sellers",
+  "Buyers: Advantages",
+  "Buyers: Disadvantages",
+  "Sellers: Advantages",
+  "Key Parties: 2. Lenders",
+  "Lenders: Advantages",
+  "Key Parties: 3. Brokers & Agents",
+  "Brokers & Agents: Advantages",
+  "Brokers & Agents: Disadvantages",
+  "Key Parties: 4. Title Companies",
+  "Title Companies: Advantages",
+  "Title Companies: Disadvantages",
+  "Key Parties: 5. Attorneys",
+  "Attorneys: Advantages",
+  "Attorneys: Disadvantages",
+  "Recording & Title",
+  "Title",
+  "Recording",
+  "VA's Role in Client Intake",
+  "VA's Role in Client Intake: Why It Matters",
+  "VA's Role in Client Intake: 1. Gathering Client Information",
+  "VA's Role in Client Intake: 2. Collecting Preliminary Documents",
+  "VA's Role in Client Intake: 3. Creating an Organized Intake File",
+  "VA's Role in Client Intake: 4. Scheduling & Communication",
+  "Key Takeaway for VAs"
+ ],
+ "handouts": {
+  "re-day1": "/handouts/re-day1.pdf"
+ },
+ "updates": {
+  "10": {
+   "kind": "Context added",
+   "title": "The grant deed is California's standard deed",
+   "text": "The grant deed is not just 'state-specific': it is the deed used in most California sales, and general or special warranty deeds are rarely used here. Using the word 'grant' implies by statute (Civil Code 1113) that the grantor has not already conveyed the property and that it is free from encumbrances the grantor made or allowed, unless they are disclosed. Buyers rely on title insurance, not deed warranties, for broader protection.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1113 (implied covenants in a grant)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1113"
+    },
+    {
+     "t": "Cal. Civil Code 1092 (form of grant deed)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1092"
+    }
+   ]
+  },
+  "26": {
+   "kind": "Context added",
+   "title": "A mortgage is not always foreclosed in court",
+   "text": "A mortgage is foreclosed in court (judicial foreclosure, Code of Civil Procedure 725a) unless it contains a power of sale, in which case it can be foreclosed by a non-judicial sale under Civil Code 2924 et seq. In practice, California home loans are secured by deeds of trust with a power of sale, and most California foreclosures are non-judicial trustee's sales.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 2924 (power of sale; notice of default)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2924"
+    },
+    {
+     "t": "Cal. Code of Civil Procedure 725a (judicial foreclosure)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=725a"
+    }
+   ]
+  },
+  "41": {
+   "kind": "Context added",
+   "title": "California's seller disclosure form is the Transfer Disclosure Statement",
+   "text": "In California, the statutory seller disclosure for most sales of 1-4 unit residential property is the Real Estate Transfer Disclosure Statement (TDS) in the form set by Civil Code 1102.6, and the Natural Hazard Disclosure Statement is required by Civil Code 1103 et seq. The 'Seller Property Questionnaire' used in many California sales is a broker association form, not a statute. The federal lead-based paint disclosure applies to housing built before 1978.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1102.6 (TDS form)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.6"
+    },
+    {
+     "t": "Cal. Civil Code 1103.2 (Natural Hazard Disclosure)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1103.2"
+    }
+   ]
+  },
+  "51": {
+   "kind": "Error corrected",
+   "title": "Title passes on delivery of the deed; recording gives notice",
+   "text": "A deed takes effect, and title passes, when the signed deed is delivered to and accepted by the grantee (Civil Code 1054); recording is not what transfers ownership. Recording gives constructive notice to everyone (Civil Code 1213) and protects the buyer: an unrecorded conveyance is void against a later good-faith buyer or lender who records first (Civil Code 1214). In an escrow sale, delivery and recording happen together at close of escrow, so the recorded date is usually treated as the transfer date.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1054 (delivery)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1054"
+    },
+    {
+     "t": "Cal. Civil Code 1213 (constructive notice)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1213"
+    },
+    {
+     "t": "Cal. Civil Code 1214 (unrecorded conveyances)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1214"
+    }
+   ]
+  },
+  "89": {
+   "kind": "Error corrected",
+   "title": "Title passes on delivery of the deed; recording gives notice",
+   "text": "A deed takes effect, and title passes, when the signed deed is delivered to and accepted by the grantee (Civil Code 1054); recording is not what transfers ownership. Recording gives constructive notice to everyone (Civil Code 1213) and protects the buyer: an unrecorded conveyance is void against a later good-faith buyer or lender who records first (Civil Code 1214). In an escrow sale, delivery and recording happen together at close of escrow, so the recorded date is usually treated as the transfer date.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1054 (delivery)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1054"
+    },
+    {
+     "t": "Cal. Civil Code 1213 (constructive notice)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1213"
+    },
+    {
+     "t": "Cal. Civil Code 1214 (unrecorded conveyances)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1214"
+    }
+   ]
+  },
+  "76": {
+   "kind": "Context added",
+   "title": "Title in one name may still be community property",
+   "text": "In California, property a married person (or registered domestic partner) acquires during the marriage is presumed to be community property even if the deed names only one spouse (Family Code 760). Both spouses must join in signing any sale, lease of more than one year or encumbrance of community real property (Family Code 1102). At intake, always record marital status and how title is held, and flag any mismatch for the attorney.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code 760 (community property)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=760"
+    },
+    {
+     "t": "Cal. Family Code 1102 (both spouses must join)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=1102"
+    }
+   ]
+  },
+  "81": {
+   "kind": "Error corrected",
+   "title": "A joint tenant can sell or sever without the others' consent",
+   "text": "A joint tenant does not need the other owners' consent to transfer their own interest. Any joint tenant can sever the joint tenancy by conveying their interest to a third party or even to themselves (Civil Code 683.2); the transferred share becomes a tenancy in common and loses the right of survivorship. The real drawbacks are that a co-owner can sever without warning, and that selling the whole property still requires all owners to sign.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 683.2 (severance of joint tenancy)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=683.2"
+    },
+    {
+     "t": "Cal. Civil Code 683 (joint tenancy defined)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=683"
+    }
+   ]
+  },
+  "94": {
+   "kind": "Context added",
+   "title": "Gift tax reporting and California reassessment",
+   "text": "For 2026 the federal gift tax annual exclusion is $19,000 per recipient; a gift of real property above that amount must be reported on IRS Form 709, although tax is usually not owed until the lifetime exemption ($15 million for 2026) is used up. California has no gift or inheritance tax, but a gift of real property is a change in ownership that can trigger property tax reassessment; since Proposition 19 (effective February 16, 2021), the parent-child exclusion is limited to a family home that the child makes their own home, with a value cap.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "IRS: Frequently asked questions on gift taxes",
+     "u": "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes"
+    },
+    {
+     "t": "California State Board of Equalization: Proposition 19",
+     "u": "https://www.boe.ca.gov/prop19/"
+    }
+   ]
+  },
+  "101": {
+   "kind": "Error corrected",
+   "title": "Missing label: Attorneys",
+   "text": "The fifth orange label on this slide was blank. The party that oversees contracts, disputes and compliance is the attorney, as the deck's later 'Attorneys' slides (114-116) explain. In California, only a licensed attorney may give legal advice; the legal assistant works under the attorney's supervision.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Business and Professions Code 6125 (practice of law)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=6125"
+    },
+    {
+     "t": "State Bar of California: Rules of Professional Conduct (Rule 5.3)",
+     "u": "https://www.calbar.ca.gov/Attorneys/Conduct-Discipline/Rules/Rules-of-Professional-Conduct"
+    }
+   ]
+  },
+  "119": {
+   "kind": "Context added",
+   "title": "How recording works in California and Los Angeles County",
+   "text": "In Los Angeles County, deeds and liens are recorded with the Registrar-Recorder/County Clerk. A deed must be acknowledged before a notary to be recorded, and a transfer deed is normally submitted with a Preliminary Change of Ownership Report (Revenue and Taxation Code 480) and a documentary transfer tax declaration. California is a race-notice state: an unrecorded deed is still valid between the parties, but it is void against a later good-faith buyer or lender who records first (Civil Code 1214).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "LA County Registrar-Recorder/County Clerk: real estate records",
+     "u": "https://www.lavote.gov/home/records/real-estate-records"
+    },
+    {
+     "t": "Cal. Civil Code 1214",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1214"
+    },
+    {
+     "t": "Cal. Revenue and Taxation Code 480 (PCOR)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=480"
+    }
+   ]
+  }
+ }
+}

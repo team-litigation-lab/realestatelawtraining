@@ -1,0 +1,976 @@
+{
+ "title": "Real Estate Law Training · Day 4",
+ "sections": [
+  [
+   1,
+   4,
+   "Overview"
+  ],
+  [
+   5,
+   13,
+   "Overview of the Closing Process"
+  ],
+  [
+   14,
+   32,
+   "Preparation of Documents: Deeds and the Closing Disclosure"
+  ],
+  [
+   33,
+   46,
+   "Preparation of Documents: The Settlement Statement"
+  ],
+  [
+   47,
+   59,
+   "Preparation of Documents: The Note, Deed of Trust and Title Commitment"
+  ],
+  [
+   60,
+   73,
+   "Preparation of Documents: Affidavits and Certifications"
+  ],
+  [
+   74,
+   88,
+   "Preparation of Documents: Tax, HOA and Utility Documents"
+  ],
+  [
+   89,
+   103,
+   "Preparation of Documents: Reviewing Loan Documents"
+  ],
+  [
+   104,
+   120,
+   "Preparation of Documents: Title Insurance and FIRPTA Certificates"
+  ],
+  [
+   121,
+   126,
+   "Coordination & Communication"
+  ],
+  [
+   127,
+   131,
+   "Execution & Verification"
+  ],
+  [
+   132,
+   138,
+   "Funds Collection & Disbursement"
+  ],
+  [
+   139,
+   145,
+   "Post-Closing Filing & Recording"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "re-day4",
+   "n": 1
+  },
+  {
+   "src": "re-day4",
+   "n": 2
+  },
+  {
+   "src": "re-day4",
+   "n": 3
+  },
+  {
+   "src": "re-day4",
+   "n": 4
+  },
+  {
+   "src": "re-day4",
+   "n": 5
+  },
+  {
+   "src": "re-day4",
+   "n": 6
+  },
+  {
+   "src": "re-day4",
+   "n": 7
+  },
+  {
+   "src": "re-day4",
+   "n": 8
+  },
+  {
+   "src": "re-day4",
+   "n": 9
+  },
+  {
+   "src": "re-day4",
+   "n": 10
+  },
+  {
+   "src": "re-day4",
+   "n": 11
+  },
+  {
+   "src": "re-day4",
+   "n": 12
+  },
+  {
+   "src": "re-day4",
+   "n": 13
+  },
+  {
+   "src": "re-day4",
+   "n": 14
+  },
+  {
+   "src": "re-day4",
+   "n": 15
+  },
+  {
+   "src": "re-day4",
+   "n": 16
+  },
+  {
+   "src": "re-day4",
+   "n": 17
+  },
+  {
+   "src": "re-day4",
+   "n": 18
+  },
+  {
+   "src": "re-day4",
+   "n": 19
+  },
+  {
+   "src": "re-day4",
+   "n": 20
+  },
+  {
+   "src": "re-day4",
+   "n": 21
+  },
+  {
+   "src": "re-day4",
+   "n": 22
+  },
+  {
+   "src": "re-day4",
+   "n": 23
+  },
+  {
+   "src": "re-day4",
+   "n": 24
+  },
+  {
+   "src": "re-day4",
+   "n": 25
+  },
+  {
+   "src": "re-day4",
+   "n": 26
+  },
+  {
+   "src": "re-day4",
+   "n": 27
+  },
+  {
+   "src": "re-day4",
+   "n": 28
+  },
+  {
+   "src": "re-day4",
+   "n": 29
+  },
+  {
+   "src": "re-day4",
+   "n": 30
+  },
+  {
+   "src": "re-day4",
+   "n": 31
+  },
+  {
+   "src": "re-day4",
+   "n": 32
+  },
+  {
+   "src": "re-day4",
+   "n": 33
+  },
+  {
+   "src": "re-day4",
+   "n": 34
+  },
+  {
+   "src": "re-day4",
+   "n": 35
+  },
+  {
+   "src": "re-day4",
+   "n": 36
+  },
+  {
+   "src": "re-day4",
+   "n": 37
+  },
+  {
+   "src": "re-day4",
+   "n": 38
+  },
+  {
+   "src": "re-day4",
+   "n": 39
+  },
+  {
+   "src": "re-day4",
+   "n": 40
+  },
+  {
+   "src": "re-day4",
+   "n": 41
+  },
+  {
+   "src": "re-day4",
+   "n": 42
+  },
+  {
+   "src": "re-day4",
+   "n": 43
+  },
+  {
+   "src": "re-day4",
+   "n": 44
+  },
+  {
+   "src": "re-day4",
+   "n": 45
+  },
+  {
+   "src": "re-day4",
+   "n": 46
+  },
+  {
+   "src": "re-day4",
+   "n": 47
+  },
+  {
+   "src": "re-day4",
+   "n": 48
+  },
+  {
+   "src": "re-day4",
+   "n": 49
+  },
+  {
+   "src": "re-day4",
+   "n": 50
+  },
+  {
+   "src": "re-day4",
+   "n": 51
+  },
+  {
+   "src": "re-day4",
+   "n": 52
+  },
+  {
+   "src": "re-day4",
+   "n": 53
+  },
+  {
+   "src": "re-day4",
+   "n": 54
+  },
+  {
+   "src": "re-day4",
+   "n": 55
+  },
+  {
+   "src": "re-day4",
+   "n": 56
+  },
+  {
+   "src": "re-day4",
+   "n": 57
+  },
+  {
+   "src": "re-day4",
+   "n": 58
+  },
+  {
+   "src": "re-day4",
+   "n": 59
+  },
+  {
+   "src": "re-day4",
+   "n": 60
+  },
+  {
+   "src": "re-day4",
+   "n": 61
+  },
+  {
+   "src": "re-day4",
+   "n": 62
+  },
+  {
+   "src": "re-day4",
+   "n": 63
+  },
+  {
+   "src": "re-day4",
+   "n": 64
+  },
+  {
+   "src": "re-day4",
+   "n": 65
+  },
+  {
+   "src": "re-day4",
+   "n": 66
+  },
+  {
+   "src": "re-day4",
+   "n": 67
+  },
+  {
+   "src": "re-day4",
+   "n": 68
+  },
+  {
+   "src": "re-day4",
+   "n": 69
+  },
+  {
+   "src": "re-day4",
+   "n": 70
+  },
+  {
+   "src": "re-day4",
+   "n": 71
+  },
+  {
+   "src": "re-day4",
+   "n": 72
+  },
+  {
+   "src": "re-day4",
+   "n": 73
+  },
+  {
+   "src": "re-day4",
+   "n": 74
+  },
+  {
+   "src": "re-day4",
+   "n": 75
+  },
+  {
+   "src": "re-day4",
+   "n": 76
+  },
+  {
+   "src": "re-day4",
+   "n": 77
+  },
+  {
+   "src": "re-day4",
+   "n": 78
+  },
+  {
+   "src": "re-day4",
+   "n": 79
+  },
+  {
+   "src": "re-day4",
+   "n": 80
+  },
+  {
+   "src": "re-day4",
+   "n": 81
+  },
+  {
+   "src": "re-day4",
+   "n": 82
+  },
+  {
+   "src": "re-day4",
+   "n": 83
+  },
+  {
+   "src": "re-day4",
+   "n": 84
+  },
+  {
+   "src": "re-day4",
+   "n": 85
+  },
+  {
+   "src": "re-day4",
+   "n": 86
+  },
+  {
+   "src": "re-day4",
+   "n": 87
+  },
+  {
+   "src": "re-day4",
+   "n": 88
+  },
+  {
+   "src": "re-day4",
+   "n": 89
+  },
+  {
+   "src": "re-day4",
+   "n": 90
+  },
+  {
+   "src": "re-day4",
+   "n": 91
+  },
+  {
+   "src": "re-day4",
+   "n": 92
+  },
+  {
+   "src": "re-day4",
+   "n": 93
+  },
+  {
+   "src": "re-day4",
+   "n": 94
+  },
+  {
+   "src": "re-day4",
+   "n": 95
+  },
+  {
+   "src": "re-day4",
+   "n": 96
+  },
+  {
+   "src": "re-day4",
+   "n": 97
+  },
+  {
+   "src": "re-day4",
+   "n": 98
+  },
+  {
+   "src": "re-day4",
+   "n": 99
+  },
+  {
+   "src": "re-day4",
+   "n": 100
+  },
+  {
+   "src": "re-day4",
+   "n": 101
+  },
+  {
+   "src": "re-day4",
+   "n": 102
+  },
+  {
+   "src": "re-day4",
+   "n": 103
+  },
+  {
+   "src": "re-day4",
+   "n": 104
+  },
+  {
+   "src": "re-day4",
+   "n": 105
+  },
+  {
+   "src": "re-day4",
+   "n": 106
+  },
+  {
+   "src": "re-day4",
+   "n": 107
+  },
+  {
+   "src": "re-day4",
+   "n": 108
+  },
+  {
+   "src": "re-day4",
+   "n": 109
+  },
+  {
+   "src": "re-day4",
+   "n": 110
+  },
+  {
+   "src": "re-day4",
+   "n": 111
+  },
+  {
+   "src": "re-day4",
+   "n": 112
+  },
+  {
+   "src": "re-day4",
+   "n": 113
+  },
+  {
+   "src": "re-day4",
+   "n": 114
+  },
+  {
+   "src": "re-day4",
+   "n": 115
+  },
+  {
+   "src": "re-day4",
+   "n": 116
+  },
+  {
+   "src": "re-day4",
+   "n": 117
+  },
+  {
+   "src": "re-day4",
+   "n": 118
+  },
+  {
+   "src": "re-day4",
+   "n": 119
+  },
+  {
+   "src": "re-day4",
+   "n": 120
+  },
+  {
+   "src": "re-day4",
+   "n": 121
+  },
+  {
+   "src": "re-day4",
+   "n": 122
+  },
+  {
+   "src": "re-day4",
+   "n": 123
+  },
+  {
+   "src": "re-day4",
+   "n": 124
+  },
+  {
+   "src": "re-day4",
+   "n": 125
+  },
+  {
+   "src": "re-day4",
+   "n": 126
+  },
+  {
+   "src": "re-day4",
+   "n": 127
+  },
+  {
+   "src": "re-day4",
+   "n": 128
+  },
+  {
+   "src": "re-day4",
+   "n": 129
+  },
+  {
+   "src": "re-day4",
+   "n": 130
+  },
+  {
+   "src": "re-day4",
+   "n": 131
+  },
+  {
+   "src": "re-day4",
+   "n": 132
+  },
+  {
+   "src": "re-day4",
+   "n": 133
+  },
+  {
+   "src": "re-day4",
+   "n": 134
+  },
+  {
+   "src": "re-day4",
+   "n": 135
+  },
+  {
+   "src": "re-day4",
+   "n": 136
+  },
+  {
+   "src": "re-day4",
+   "n": 137
+  },
+  {
+   "src": "re-day4",
+   "n": 138
+  },
+  {
+   "src": "re-day4",
+   "n": 139
+  },
+  {
+   "src": "re-day4",
+   "n": 140
+  },
+  {
+   "src": "re-day4",
+   "n": 141
+  },
+  {
+   "src": "re-day4",
+   "n": 142
+  },
+  {
+   "src": "re-day4",
+   "n": 143
+  },
+  {
+   "src": "re-day4",
+   "n": 144
+  },
+  {
+   "src": "re-day4",
+   "n": 145
+  }
+ ],
+ "titles": [
+  "Real Estate Law - Training Day 4",
+  "Closing Preparation & Filing",
+  "Objectives",
+  "Training Agenda",
+  "01 - Overview of the Closing Process",
+  "Overview of the Closing Process",
+  "Overview of the Closing Process",
+  "Overview of the Closing Process",
+  "Overview of the Closing Process",
+  "Overview of the Closing Process",
+  "Overview of the Closing Process",
+  "Overview of the Closing Process",
+  "Overview of the Closing Process - Key Takeaways",
+  "02 - Preparation of All Necessary Documents",
+  "Preparation of All Necessary Documents",
+  "Preparation of All Necessary Documents",
+  "Preparation of All Necessary Documents",
+  "Sample Warranty Deed",
+  "Sample Warranty Deed (Texas)",
+  "Preparation of All Necessary Documents",
+  "Sample Quitclaim Deed",
+  "Preparation of All Necessary Documents",
+  "Sample Executor's Deed",
+  "Preparation of All Necessary Documents",
+  "Sample Closing Disclosure: Transaction Information",
+  "Sample Closing Disclosure: Loan Terms and Projected Payments",
+  "Sample Closing Disclosure: Costs at Closing",
+  "Sample Closing Disclosure: Services You Cannot Shop For",
+  "Sample Closing Disclosure: Services You Can Shop For",
+  "Sample Closing Disclosure: Taxes and Government Fees",
+  "Sample Closing Disclosure: Prepaids and Initial Escrow",
+  "Preparation of All Necessary Documents",
+  "Preparation of All Necessary Documents",
+  "Sample Settlement Statement: Transaction Information",
+  "Sample Settlement Statement: Financial Summary",
+  "Sample Settlement Statement: Prorations / Adjustments",
+  "Sample Settlement Statement: Loan Charges",
+  "Sample Settlement Statement: Title & Settlement Charges",
+  "Sample Settlement Statement: Government Fees and Prepaids",
+  "Sample Settlement Statement: Commission & Payoffs",
+  "Sample Settlement Statement: Summary of Buyer's Transaction",
+  "Sample Settlement Statement: Summary of Seller's Transaction",
+  "Sample Settlement Statement: Totals Check and Signatures",
+  "VA / Legal Assistant Training Notes",
+  "Key VA Review Checklist",
+  "Key VA Review Checklist",
+  "Preparation of All Necessary Documents",
+  "Sample Promissory Note: Loan Information",
+  "Sample Promissory Note: Promise to Pay",
+  "Sample Promissory Note: Payment Schedule and Location",
+  "Sample Promissory Note: Late Charges and Prepayment",
+  "Sample Promissory Note: Default and Governing Law",
+  "Sample Promissory Note: Secured Note",
+  "Preparation of All Necessary Documents",
+  "Sample Commitment for Title Insurance",
+  "Sample Title Commitment: Schedule A",
+  "Sample Title Commitment: Schedule B Requirements",
+  "Sample Title Commitment: Schedule B Requirements",
+  "Sample Title Commitment: Exceptions",
+  "Preparation of All Necessary Documents",
+  "Seller's Affidavit of Title",
+  "Sample Seller's Affidavit of Title",
+  "Sample Seller's Affidavit of Title",
+  "Sample Seller's Affidavit of Title",
+  "Sample Seller's Affidavit of Title: Jurat",
+  "Buyer's Affidavit",
+  "Sample Name Affidavit of Buyer",
+  "Affidavit of Identity",
+  "Affidavit of No Liens or Judgments",
+  "FIRPTA Certification (Non-Foreign Affidavit)",
+  "Affidavit of Occupancy",
+  "VA / Legal Assistant Training Notes: Common Affidavits at Closing",
+  "VA Responsibilities",
+  "Tax, HOA, and Utility Documents",
+  "Property Tax Certification / Tax Receipt",
+  "VA Checklist: Property Taxes",
+  "HOA Estoppel Certificate",
+  "Sample HOA Estoppel Certificate",
+  "Sample HOA Estoppel Certificate: HOA and Owner Information",
+  "Sample HOA Estoppel Certificate: Fees and Owner Status",
+  "Sample HOA Estoppel Certificate: Assessments and Liens",
+  "Sample HOA Estoppel Certificate: Restrictions and Disclosures",
+  "Sample HOA Estoppel Certificate: Certification",
+  "HOA Estoppel Certificate: Notes",
+  "Utility Documents",
+  "Common Types of Utility Documents",
+  "Common Types of Utility Documents",
+  "Utility Documents: Purpose",
+  "Mortgage / Promissory Note",
+  "Mortgage / Promissory Note",
+  "Mortgage / Promissory Note",
+  "VA Role",
+  "Key Components of a Promissory Note",
+  "Key Components of a Promissory Note",
+  "VA Checklist: Promissory Note",
+  "Key Components of a Mortgage / Deed of Trust",
+  "VA Checklist: Mortgage / Deed of Trust",
+  "VA Tasks in Preparation & Review",
+  "VA Tasks in Preparation & Review",
+  "VA Tasks in Preparation & Review",
+  "Common VA Challenges & Tips",
+  "Sample VA Checklist for Mortgage / Promissory Note Review",
+  "Best Practices for VAs",
+  "Title Insurance Policy / Commitment",
+  "Title Commitment: Key Sections",
+  "Title Insurance Policy",
+  "Title Insurance: Coverage and Exclusions",
+  "Sample Title Commitment (Simplified): Schedule A",
+  "Sample Title Commitment: Schedules B and C",
+  "Sample Title Commitment: Schedule B Requirements",
+  "Sample Title Insurance Policy (Simplified)",
+  "Title Insurance: Covered Risks and Exclusions",
+  "VA Tasks with Title Insurance",
+  "Affidavits / Certificates",
+  "Common Types: Seller's Affidavit",
+  "Certificate of Non-Foreign Status (FIRPTA)",
+  "VA Role: Affidavits and Certificates",
+  "Sample Seller's Affidavit",
+  "Certificate of Non-Foreign Status (FIRPTA)",
+  "Best Practices for VAs",
+  "03 - Coordination & Communication",
+  "Coordination & Communication: Purpose",
+  "Coordination & Communication: Key Practices",
+  "Coordination & Communication: Key Practices",
+  "Coordination & Communication: VA Tasks",
+  "Coordination & Communication",
+  "04 - Execution & Verification",
+  "Execution & Verification: Key Points",
+  "Execution & Verification: VA Tasks",
+  "Execution & Verification: VA Tasks",
+  "Execution & Verification: VA Tasks",
+  "05 - Funds Collection & Disbursement",
+  "Funds Collection & Disbursement: Key Points",
+  "Funds Collection & Disbursement: VA Tasks",
+  "Funds Collection & Disbursement: VA Tasks",
+  "Funds Collected May Include",
+  "Funds Disbursed To",
+  "Funds Collection & Disbursement: VA Tasks",
+  "06 - Post-Closing Filing & Recording",
+  "Post-Closing Filing & Recording: Purpose",
+  "Key Documents to Be Recorded",
+  "Recording Procedures: Submit Recordable Documents",
+  "Recording Procedures: Confirm Recording Fees",
+  "Recording: Quality Control Points",
+  "Recording: VA Best Practices"
+ ],
+ "handouts": {
+  "re-day4": "/handouts/re-day4.pdf"
+ },
+ "updates": {
+  "16": {
+   "kind": "Context added",
+   "title": "California sales normally use a grant deed, not a warranty deed",
+   "text": "Warranty and special warranty deeds are standard in many states, but in California the usual deed in a sale is the grant deed. Use of the word 'grant' carries the implied covenants in Civil Code 1113: the grantor has not previously conveyed the property and it is free from encumbrances done, made or suffered by the grantor, except those disclosed. Buyers rely mainly on title insurance, not deed warranties.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1113 (implied covenants of a grant deed)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1113"
+    },
+    {
+     "t": "Cal. Civil Code 1092 (form of grant)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1092"
+    }
+   ]
+  },
+  "8": {
+   "kind": "Context added",
+   "title": "California sales normally use a grant deed, not a warranty deed",
+   "text": "Warranty and special warranty deeds are standard in many states, but in California the usual deed in a sale is the grant deed. Use of the word 'grant' carries the implied covenants in Civil Code 1113: the grantor has not previously conveyed the property and it is free from encumbrances done, made or suffered by the grantor, except those disclosed. Buyers rely mainly on title insurance, not deed warranties.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1113 (implied covenants of a grant deed)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1113"
+    },
+    {
+     "t": "Cal. Civil Code 1092 (form of grant)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1092"
+    }
+   ]
+  },
+  "24": {
+   "kind": "Error corrected",
+   "title": "Who gets a Closing Disclosure",
+   "text": "The Closing Disclosure is not limited to 'federally related mortgages'. Regulation Z requires it for most closed-end consumer credit transactions secured by real property or a cooperative unit. It does not apply to HELOCs (open-end credit), reverse mortgages, or loans secured by a mobile home that is not attached to land, and it does not apply to business-purpose or all-cash purchases.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "12 CFR 1026.19(e)-(f) (Regulation Z), CFPB",
+     "u": "https://www.consumerfinance.gov/rules-policy/regulations/1026/19/"
+    },
+    {
+     "t": "CFPB: TRID compliance resources",
+     "u": "https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/"
+    }
+   ]
+  },
+  "32": {
+   "kind": "Context added",
+   "title": "The three-day rule counts business days and runs to receipt",
+   "text": "The borrower must receive the Closing Disclosure at least three business days before consummation. For this rule a business day is every calendar day except Sundays and federal legal public holidays. A CD that is mailed or emailed without proof of earlier receipt is treated as received three business days after it is sent. A new three-day period starts if the APR becomes inaccurate beyond tolerance, the loan product changes, or a prepayment penalty is added.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "12 CFR 1026.19(f)(1)(ii) and (f)(2)(ii), CFPB",
+     "u": "https://www.consumerfinance.gov/rules-policy/regulations/1026/19/"
+    },
+    {
+     "t": "12 CFR 1026.2(a)(6) (business day), CFPB",
+     "u": "https://www.consumerfinance.gov/rules-policy/regulations/1026/2/"
+    }
+   ]
+  },
+  "73": {
+   "kind": "Error corrected",
+   "title": "FIRPTA applies to every seller, including entities, and California has its own withholding",
+   "text": "The FIRPTA non-foreign certification is needed from every seller, not only individuals. Corporations, partnerships, LLCs, trusts and estates give an entity certification (with the entity's TIN). If a seller is a foreign person, the buyer must generally withhold 15% of the amount realized (10% or zero for some sales of $1 million or less that the buyer will use as a residence). Separately, California requires 3 1/3% withholding on Form 593 unless the seller certifies an exemption.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "IRS: FIRPTA withholding",
+     "u": "https://www.irs.gov/individuals/international-taxpayers/firpta-withholding"
+    },
+    {
+     "t": "FTB Form 593, Real Estate Withholding Statement (2026)",
+     "u": "https://www.ftb.ca.gov/forms/2026/2026-593.pdf"
+    }
+   ]
+  },
+  "77": {
+   "kind": "Context added",
+   "title": "HOA documents in a California sale come from the Davis-Stirling Act",
+   "text": "California does not use a Florida-style estoppel statute. In a common interest development, Civil Code 4525 lists the documents the seller must give the buyer, including the governing documents, budget and reserve information, a statement of assessments, fees, delinquencies and violations, and notice of pending litigation. The association must provide them within 10 days of a request (Civ. Code 4528) and may charge only the fees allowed by Civ. Code 4530.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 4525 (documents seller must provide)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=4525"
+    },
+    {
+     "t": "Cal. Civil Code 4528 (association to provide documents)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=4528"
+    },
+    {
+     "t": "Cal. Civil Code 4530 (fees for documents)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=4530"
+    }
+   ]
+  },
+  "105": {
+   "kind": "Error corrected",
+   "title": "Title commitment schedules: requirements are Schedule B-I, exceptions Schedule B-II",
+   "text": "On the current ALTA Commitment for Title Insurance (2021), Schedule A gives the basic information, Schedule B Part I lists the requirements to be met before the policy issues, and Schedule B Part II lists the exceptions. There is no standard 'Schedule C' for requirements. In California residential sales the title company usually issues a preliminary report, which is an offer to issue a policy and not a representation of the condition of title.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "ALTA: Policy and commitment forms",
+     "u": "https://www.alta.org/policy-forms/"
+    },
+    {
+     "t": "Cal. Insurance Code 12340.11 (preliminary report)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=12340.11"
+    }
+   ]
+  },
+  "97": {
+   "kind": "Context added",
+   "title": "California deeds need an acknowledgment, not witnesses",
+   "text": "California does not require witnesses on deeds or deeds of trust. To be recorded, the document must be acknowledged before a notary (or other officer) using the California certificate form. For a deed, quitclaim deed or deed of trust, the notary must also take the signer's right thumbprint in the journal. California notaries cannot yet perform remote online notarization: the SB 696 framework is not operative until the Secretary of State's system is ready (no later than January 1, 2030).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Government Code 8206 (notary journal and thumbprint)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8206"
+    },
+    {
+     "t": "Cal. Government Code 27287 (acknowledgment required to record)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=27287"
+    },
+    {
+     "t": "California Secretary of State: Notary Public",
+     "u": "https://www.sos.ca.gov/notary"
+    }
+   ]
+  },
+  "134": {
+   "kind": "Context added",
+   "title": "Verify wire instructions at an independently confirmed phone number",
+   "text": "Calling the escrow officer only helps if you dial a number you already know is real: one from the signed escrow instructions or the company's official website, not a number in the email that sent the instructions. Treat any last-minute change in wire instructions as a red flag. If a wire is misdirected, call the bank right away to request a recall and report it to the FBI at ic3.gov.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "CFPB: Mortgage closing scams",
+     "u": "https://www.consumerfinance.gov/about-us/blog/mortgage-closing-scams-how-protect-yourself-and-your-closing-funds/"
+    },
+    {
+     "t": "FBI Internet Crime Complaint Center (IC3)",
+     "u": "https://www.ic3.gov/"
+    }
+   ]
+  },
+  "143": {
+   "kind": "Context added",
+   "title": "Recording costs in Los Angeles County",
+   "text": "In Los Angeles County a deed is recorded with the recorder's fees (Gov. Code 27361 and related sections), the county documentary transfer tax of $0.55 per $500 of value ($1.10 per $1,000), and any city tax, such as the City of Los Angeles tax of $2.25 per $500 plus the Measure ULA tax on sales above about $5.4 million (from July 1, 2026). A Preliminary Change of Ownership Report must go with the deed or an extra $20 fee applies. The $75 SB 2 fee does not apply to documents recorded with a transfer that pays documentary transfer tax.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Revenue & Taxation Code 11911 (documentary transfer tax)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911"
+    },
+    {
+     "t": "Cal. Government Code 27388.1 (SB 2 fee)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=27388.1"
+    },
+    {
+     "t": "City of Los Angeles Office of Finance: Measure ULA",
+     "u": "https://finance.lacity.gov/faq/measure-ula"
+    }
+   ]
+  }
+ }
+}

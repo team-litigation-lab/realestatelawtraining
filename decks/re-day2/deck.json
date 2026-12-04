@@ -1,0 +1,747 @@
+{
+ "title": "Real Estate Law Training · Day 2",
+ "sections": [
+  [
+   1,
+   4,
+   "Overview"
+  ],
+  [
+   5,
+   9,
+   "Title Examination Basics"
+  ],
+  [
+   10,
+   17,
+   "Common Title Issues to Identify"
+  ],
+  [
+   18,
+   20,
+   "Legal Assistant's Role in Title Examination"
+  ],
+  [
+   21,
+   29,
+   "Title Insurance"
+  ],
+  [
+   30,
+   39,
+   "Title Reports"
+  ],
+  [
+   40,
+   45,
+   "Legal Assistant's Role with Title Reports"
+  ],
+  [
+   46,
+   54,
+   "Due Diligence: Purpose and the Legal Assistant's Role"
+  ],
+  [
+   55,
+   65,
+   "Zoning and Permits"
+  ],
+  [
+   66,
+   73,
+   "Environmental Issues"
+  ],
+  [
+   74,
+   81,
+   "Property Tax Review"
+  ],
+  [
+   82,
+   90,
+   "HOA Requirements"
+  ],
+  [
+   91,
+   100,
+   "VA's Role in Property Research"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "re-day2",
+   "n": 1
+  },
+  {
+   "src": "re-day2",
+   "n": 2
+  },
+  {
+   "src": "re-day2",
+   "n": 3
+  },
+  {
+   "src": "re-day2",
+   "n": 4
+  },
+  {
+   "src": "re-day2",
+   "n": 5
+  },
+  {
+   "src": "re-day2",
+   "n": 6
+  },
+  {
+   "src": "re-day2",
+   "n": 7
+  },
+  {
+   "src": "re-day2",
+   "n": 8
+  },
+  {
+   "src": "re-day2",
+   "n": 9
+  },
+  {
+   "src": "re-day2",
+   "n": 10
+  },
+  {
+   "src": "re-day2",
+   "n": 11
+  },
+  {
+   "src": "re-day2",
+   "n": 12
+  },
+  {
+   "src": "re-day2",
+   "n": 13
+  },
+  {
+   "src": "re-day2",
+   "n": 14
+  },
+  {
+   "src": "re-day2",
+   "n": 15
+  },
+  {
+   "src": "re-day2",
+   "n": 16
+  },
+  {
+   "src": "re-day2",
+   "n": 17
+  },
+  {
+   "src": "re-day2",
+   "n": 18
+  },
+  {
+   "src": "re-day2",
+   "n": 19
+  },
+  {
+   "src": "re-day2",
+   "n": 20
+  },
+  {
+   "src": "re-day2",
+   "n": 21
+  },
+  {
+   "src": "re-day2",
+   "n": 22
+  },
+  {
+   "src": "re-day2",
+   "n": 23
+  },
+  {
+   "src": "re-day2",
+   "n": 24
+  },
+  {
+   "src": "re-day2",
+   "n": 25
+  },
+  {
+   "src": "re-day2",
+   "n": 26
+  },
+  {
+   "src": "re-day2",
+   "n": 27
+  },
+  {
+   "src": "re-day2",
+   "n": 28
+  },
+  {
+   "src": "re-day2",
+   "n": 29
+  },
+  {
+   "src": "re-day2",
+   "n": 30
+  },
+  {
+   "src": "re-day2",
+   "n": 31
+  },
+  {
+   "src": "re-day2",
+   "n": 32
+  },
+  {
+   "src": "re-day2",
+   "n": 33
+  },
+  {
+   "src": "re-day2",
+   "n": 34
+  },
+  {
+   "src": "re-day2",
+   "n": 35
+  },
+  {
+   "src": "re-day2",
+   "n": 36
+  },
+  {
+   "src": "re-day2",
+   "n": 37
+  },
+  {
+   "src": "re-day2",
+   "n": 38
+  },
+  {
+   "src": "re-day2",
+   "n": 39
+  },
+  {
+   "src": "re-day2",
+   "n": 40
+  },
+  {
+   "src": "re-day2",
+   "n": 41
+  },
+  {
+   "src": "re-day2",
+   "n": 42
+  },
+  {
+   "src": "re-day2",
+   "n": 43
+  },
+  {
+   "src": "re-day2",
+   "n": 44
+  },
+  {
+   "src": "re-day2",
+   "n": 45
+  },
+  {
+   "src": "re-day2",
+   "n": 46
+  },
+  {
+   "src": "re-day2",
+   "n": 47
+  },
+  {
+   "src": "re-day2",
+   "n": 48
+  },
+  {
+   "src": "re-day2",
+   "n": 49
+  },
+  {
+   "src": "re-day2",
+   "n": 50
+  },
+  {
+   "src": "re-day2",
+   "n": 51
+  },
+  {
+   "src": "re-day2",
+   "n": 52
+  },
+  {
+   "src": "re-day2",
+   "n": 53
+  },
+  {
+   "src": "re-day2",
+   "n": 54
+  },
+  {
+   "src": "re-day2",
+   "n": 55
+  },
+  {
+   "src": "re-day2",
+   "n": 56
+  },
+  {
+   "src": "re-day2",
+   "n": 57
+  },
+  {
+   "src": "re-day2",
+   "n": 58
+  },
+  {
+   "src": "re-day2",
+   "n": 59
+  },
+  {
+   "src": "re-day2",
+   "n": 60
+  },
+  {
+   "src": "re-day2",
+   "n": 61
+  },
+  {
+   "src": "re-day2",
+   "n": 62
+  },
+  {
+   "src": "re-day2",
+   "n": 63
+  },
+  {
+   "src": "re-day2",
+   "n": 64
+  },
+  {
+   "src": "re-day2",
+   "n": 65
+  },
+  {
+   "src": "re-day2",
+   "n": 66
+  },
+  {
+   "src": "re-day2",
+   "n": 67
+  },
+  {
+   "src": "re-day2",
+   "n": 68
+  },
+  {
+   "src": "re-day2",
+   "n": 69
+  },
+  {
+   "src": "re-day2",
+   "n": 70
+  },
+  {
+   "src": "re-day2",
+   "n": 71
+  },
+  {
+   "src": "re-day2",
+   "n": 72
+  },
+  {
+   "src": "re-day2",
+   "n": 73
+  },
+  {
+   "src": "re-day2",
+   "n": 74
+  },
+  {
+   "src": "re-day2",
+   "n": 75
+  },
+  {
+   "src": "re-day2",
+   "n": 76
+  },
+  {
+   "src": "re-day2",
+   "n": 77
+  },
+  {
+   "src": "re-day2",
+   "n": 78
+  },
+  {
+   "src": "re-day2",
+   "n": 79
+  },
+  {
+   "src": "re-day2",
+   "n": 80
+  },
+  {
+   "src": "re-day2",
+   "n": 81
+  },
+  {
+   "src": "re-day2",
+   "n": 82
+  },
+  {
+   "src": "re-day2",
+   "n": 83
+  },
+  {
+   "src": "re-day2",
+   "n": 84
+  },
+  {
+   "src": "re-day2",
+   "n": 85
+  },
+  {
+   "src": "re-day2",
+   "n": 86
+  },
+  {
+   "src": "re-day2",
+   "n": 87
+  },
+  {
+   "src": "re-day2",
+   "n": 88
+  },
+  {
+   "src": "re-day2",
+   "n": 89
+  },
+  {
+   "src": "re-day2",
+   "n": 90
+  },
+  {
+   "src": "re-day2",
+   "n": 91
+  },
+  {
+   "src": "re-day2",
+   "n": 92
+  },
+  {
+   "src": "re-day2",
+   "n": 93
+  },
+  {
+   "src": "re-day2",
+   "n": 94
+  },
+  {
+   "src": "re-day2",
+   "n": 95
+  },
+  {
+   "src": "re-day2",
+   "n": 96
+  },
+  {
+   "src": "re-day2",
+   "n": 97
+  },
+  {
+   "src": "re-day2",
+   "n": 98
+  },
+  {
+   "src": "re-day2",
+   "n": 99
+  },
+  {
+   "src": "re-day2",
+   "n": 100
+  }
+ ],
+ "titles": [
+  "Real Estate Law - Training Day 2",
+  "Title Search, Due Diligence, and Property Research",
+  "Objectives",
+  "Training Agenda",
+  "01 Title Examination Basics",
+  "What Is a Title?",
+  "Example",
+  "The Purpose of Title Searches",
+  "The Purpose of Title Searches",
+  "Common Title Issues to Identify: Liens",
+  "Common Title Issues to Identify: Sample Lien Release",
+  "Common Title Issues to Identify: Sample Federal Tax Lien Withdrawal",
+  "Common Title Issues to Identify: Sample Mechanic's Lien",
+  "Common Title Issues to Identify: Encumbrances",
+  "Common Title Issues to Identify: Easements",
+  "Common Title Issues to Identify: Easements",
+  "Common Title Issues to Identify: Chain of Title",
+  "VA/Legal Assistant's Role in Title Examination",
+  "Sample Title Summary Report (Template)",
+  "Key Takeaways",
+  "02 Title Insurance and Reports",
+  "What is Title Insurance?",
+  "Coverage Examples: Errors in Public Records",
+  "Coverage Examples: Undisclosed Heirs Claiming Ownership",
+  "Coverage Examples: Fraud or Forgery in Previous Transfers",
+  "Coverage Examples: Sample Forgeries",
+  "Coverage Examples: Unknown Liens or Encumbrances",
+  "Additional Notes: Lender vs. Owner Coverage",
+  "Additional Notes",
+  "What is a Title Report?",
+  "Key Components of a Title Report: Ownership History",
+  "Key Components of a Title Report: What Is the Chain of Title?",
+  "Key Components of a Title Report: Liens and Mortgages",
+  "Key Components of a Title Report: Lien and Mortgage Defined",
+  "Key Components of a Title Report: Easements and Encumbrances",
+  "Key Components of a Title Report: Easement and Encumbrance Defined",
+  "Key Components of a Title Report: Restrictions Affecting Use",
+  "Purpose and Importance: For Attorneys",
+  "Purpose and Importance: For Buyers and Lenders",
+  "Legal Assistant's Role: Ensuring Reports Are Received on Time",
+  "Legal Assistant's Role: Filing and Organization",
+  "Legal Assistant's Role: Naming Conventions",
+  "Legal Assistant's Role: Maintain a Checklist",
+  "Legal Assistant's Role: Sample Title Report Summary (Template)",
+  "Legal Assistant's Role: Key Takeaways",
+  "03 Due Diligence Tasks",
+  "What is Due Diligence?",
+  "Purpose and Importance: For Buyers",
+  "Purpose and Importance: For Lenders and Attorneys",
+  "Purpose and Importance",
+  "Role of Legal Assistants in Due Diligence: Gathering Documents",
+  "Role of Legal Assistants in Due Diligence: Organizing Information",
+  "Role of Legal Assistants in Due Diligence: Tracking Deadlines",
+  "Role of Legal Assistants in Due Diligence: Identifying Issues for Review",
+  "Scope of VA/Legal Assistant Involvement: Zoning and Permits",
+  "Scope of VA/Legal Assistant Involvement: Building and Occupancy Permits",
+  "Scope of VA/Legal Assistant Involvement: Pending Changes and Variances",
+  "Scope of VA/Legal Assistant Involvement: Addressing Conflicts Early",
+  "Scope of VA/Legal Assistant Involvement: How VAs Support Attorneys",
+  "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit",
+  "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit (Applicant)",
+  "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit (Owner)",
+  "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit (Proposed Work)",
+  "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit (Zoning Review)",
+  "Scope of VA/Legal Assistant Involvement: Sample Zoning Permit (Conditions)",
+  "Scope of VA/Legal Assistant Involvement: Environmental Issues",
+  "Scope of VA/Legal Assistant Involvement: Flood Zones and Natural Hazards",
+  "Scope of VA/Legal Assistant Involvement: Soil and Ground Conditions",
+  "Scope of VA/Legal Assistant Involvement: Contamination and Hazardous Materials",
+  "Scope of VA/Legal Assistant Involvement: Environmental Assessments and Reports",
+  "Scope of VA/Legal Assistant Involvement: Regulatory Compliance and Restrictions",
+  "Scope of VA/Legal Assistant Involvement: VA's Role in Environmental Due Diligence",
+  "Scope of VA/Legal Assistant Involvement: Environmental Takeaway",
+  "Scope of VA/Legal Assistant Involvement: Property Tax Assessments",
+  "Scope of VA/Legal Assistant Involvement: Current and Past Tax Payments",
+  "Scope of VA/Legal Assistant Involvement: Tax Liens and Delinquencies",
+  "Scope of VA/Legal Assistant Involvement: Property Tax Assessments and Valuations",
+  "Scope of VA/Legal Assistant Involvement: Special Assessments and Fees",
+  "Scope of VA/Legal Assistant Involvement: Exemptions, Abatements, or Incentives",
+  "Scope of VA/Legal Assistant Involvement: VA's Role in Property Tax Due Diligence",
+  "Scope of VA/Legal Assistant Involvement: Why This Matters (Taxes)",
+  "Scope of VA/Legal Assistant Involvement: Homeowners Association (HOA) Requirements",
+  "Scope of VA/Legal Assistant Involvement: HOA Membership and Fees",
+  "Scope of VA/Legal Assistant Involvement: Owner's Compliance Status",
+  "Scope of VA/Legal Assistant Involvement: HOA Rules and Restrictions (CC&Rs)",
+  "Scope of VA/Legal Assistant Involvement: HOA Governance and Disputes",
+  "Scope of VA/Legal Assistant Involvement: HOA Financial Health",
+  "Scope of VA/Legal Assistant Involvement: HOA Financial Health",
+  "Scope of VA/Legal Assistant Involvement: VA's Role in HOA Due Diligence",
+  "Scope of VA/Legal Assistant Involvement: Why This Matters (HOA)",
+  "VA's Role in Property Research: Requesting Title Searches",
+  "VA's Role in Property Research: Best Practices",
+  "VA's Role in Property Research: Sample Title Request Email",
+  "VA's Role in Property Research: Organizing Title Reports and Related Documents",
+  "VA's Role in Property Research: Document Management Tips",
+  "VA's Role in Property Research: VA Tip",
+  "VA's Role in Property Research: Creating Property Summaries for Attorney Review",
+  "VA's Role in Property Research: Sample Property Data Sheet (Template)",
+  "VA's Role in Property Research: Key Takeaways",
+  "VA's Role in Property Research: Key Takeaways"
+ ],
+ "handouts": {
+  "re-day2": "/handouts/re-day2.pdf"
+ },
+ "updates": {
+  "10": {
+   "kind": "Context added",
+   "title": "California home loans are secured by deeds of trust, not mortgages",
+   "text": "In California almost every home loan is secured by a deed of trust, recorded with the county recorder, rather than a mortgage. When the loan is paid off, the trustee records a full reconveyance; the beneficiary must ask the trustee to reconvey within 30 days after payoff (Civ. Code 2941). Most California transfers use a grant deed, not the warranty deed and 'deed to secure debt' shown in the slide 32 chain-of-title image. The revised slides say 'deed of trust (mortgage)' and use a Los Angeles address in the sample summary.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 2941 (reconveyance)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2941"
+    },
+    {
+     "t": "Cal. Civil Code 1092 (grant deed form)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1092"
+    }
+   ]
+  },
+  "19": {
+   "kind": "Context added",
+   "title": "California home loans are secured by deeds of trust, not mortgages",
+   "text": "In California almost every home loan is secured by a deed of trust, recorded with the county recorder, rather than a mortgage. When the loan is paid off, the trustee records a full reconveyance; the beneficiary must ask the trustee to reconvey within 30 days after payoff (Civ. Code 2941). Most California transfers use a grant deed, not the warranty deed and 'deed to secure debt' shown in the slide 32 chain-of-title image. The revised slides say 'deed of trust (mortgage)' and use a Los Angeles address in the sample summary.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 2941 (reconveyance)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2941"
+    },
+    {
+     "t": "Cal. Civil Code 1092 (grant deed form)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1092"
+    }
+   ]
+  },
+  "11": {
+   "kind": "Error corrected",
+   "title": "The 'sample liens' are release forms, not liens",
+   "text": "The slide 11 form labelled 'Sample Mortgage lien' is a release of a vessel mortgage or lien, which discharges a debt; it is not a lien. The slide 12 form labelled 'Sample Tax lien' is IRS Form 10916(c), a Withdrawal of Filed Notice of Federal Tax Lien, which also removes a lien and concerns federal income tax, not property tax. A federal tax lien arises when a taxpayer fails to pay assessed federal tax after demand, and in California the Notice of Federal Tax Lien is recorded with the county recorder. The labels are corrected on the revised slides.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "IRS: Understanding a federal tax lien",
+     "u": "https://www.irs.gov/businesses/small-businesses-self-employed/understanding-a-federal-tax-lien"
+    },
+    {
+     "t": "Taxpayer Advocate Service: Withdrawal of a Notice of Federal Tax Lien",
+     "u": "https://www.taxpayeradvocate.irs.gov/notices/withdrawal-of-nftl"
+    }
+   ]
+  },
+  "12": {
+   "kind": "Error corrected",
+   "title": "The 'sample liens' are release forms, not liens",
+   "text": "The slide 11 form labelled 'Sample Mortgage lien' is a release of a vessel mortgage or lien, which discharges a debt; it is not a lien. The slide 12 form labelled 'Sample Tax lien' is IRS Form 10916(c), a Withdrawal of Filed Notice of Federal Tax Lien, which also removes a lien and concerns federal income tax, not property tax. A federal tax lien arises when a taxpayer fails to pay assessed federal tax after demand, and in California the Notice of Federal Tax Lien is recorded with the county recorder. The labels are corrected on the revised slides.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "IRS: Understanding a federal tax lien",
+     "u": "https://www.irs.gov/businesses/small-businesses-self-employed/understanding-a-federal-tax-lien"
+    },
+    {
+     "t": "Taxpayer Advocate Service: Withdrawal of a Notice of Federal Tax Lien",
+     "u": "https://www.taxpayeradvocate.irs.gov/notices/withdrawal-of-nftl"
+    }
+   ]
+  },
+  "30": {
+   "kind": "Context added",
+   "title": "A California preliminary report is an offer to insure, not a guarantee",
+   "text": "Under Insurance Code 12340.11 a preliminary report, commitment or binder is a report furnished in connection with an application for title insurance. It is an offer to issue a policy subject to the stated exceptions and conditions, not a representation of the condition of title and not an abstract of title. Only the issued policy gives coverage, and anything not shown, or listed as an exception, may be uninsured. The legal assistant summarizes the report; the attorney decides what it means for the client.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Insurance Code 12340.11",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=12340.11"
+    },
+    {
+     "t": "Cal. Insurance Code 12340.10 (abstract of title)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=12340.10"
+    }
+   ]
+  },
+  "67": {
+   "kind": "Context added",
+   "title": "California sellers must give a Natural Hazard Disclosure Statement",
+   "text": "In California the seller of residential property, or the seller's agent, must give the buyer a Natural Hazard Disclosure Statement. It says whether the property is in a special flood hazard area (FEMA Zone A or V), an area of potential flooding, a very high fire hazard severity zone, a wildland fire area, an earthquake fault zone or a seismic hazard zone (Civ. Code 1103 to 1103.2). Hurricanes are not a California hazard category. In addition to FEMA and county maps, the legal assistant should collect the NHD statement and report for the attorney.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 1103.2 (NHD statement form)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1103.2"
+    },
+    {
+     "t": "Cal. Civil Code 1103 (applicability)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1103"
+    }
+   ]
+  },
+  "76": {
+   "kind": "Context added",
+   "title": "Los Angeles County tax delinquency dates and the five-year redemption period",
+   "text": "California secured property taxes are paid in two installments. In Los Angeles County they are due November 1 and February 1 and become delinquent after 5 p.m. on December 10 and April 10 (or the next business day), with a 10% penalty, plus a $10 cost on the second installment (Rev. & Tax. Code 2617, 2618). Taxes unpaid at the end of the fiscal year make the property tax-defaulted. The owner can redeem by paying the taxes, penalties and interest, and the county gets the power to sell residential property after five years. The property tax lien has priority over private liens such as deeds of trust.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "LA County Treasurer and Tax Collector: secured property tax FAQs",
+     "u": "https://ttc.lacounty.gov/secured-property-taxes-frequently-asked-questions/"
+    },
+    {
+     "t": "Cal. Rev. & Tax. Code 2617 (first installment delinquency)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=2617"
+    },
+    {
+     "t": "Cal. Rev. & Tax. Code 3691 (power to sell after five years)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=3691"
+    }
+   ]
+  },
+  "77": {
+   "kind": "Context added",
+   "title": "In California a sale triggers reassessment and supplemental tax bills",
+   "text": "Under Proposition 13 the assessed value is the base-year value plus at most 2% a year. A change in ownership, such as a sale, generally resets it to market value, usually the purchase price, unless an exclusion applies. Reassessment is not merely 'potential'. The assessor then issues supplemental assessments, and the buyer gets supplemental tax bills for the rest of the fiscal year in addition to the regular bill (Rev. & Tax. Code 75 and following). The buyer files a Preliminary Change of Ownership Report with the deed.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Rev. & Tax. Code 110.1 (base year value)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=110.1"
+    },
+    {
+     "t": "Cal. Rev. & Tax. Code 75.10 (supplemental assessment on change in ownership)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=75.10"
+    },
+    {
+     "t": "LA County Assessor",
+     "u": "https://assessor.lacounty.gov/"
+    }
+   ]
+  },
+  "79": {
+   "kind": "Context added",
+   "title": "The California homeowners' exemption does not transfer to the buyer",
+   "text": "The homeowners' exemption reduces the assessed value of an owner-occupied principal residence by $7,000. It ends when the property is sold and does not pass to the buyer. A buyer who will live in the home must file a Claim for Homeowners' Property Tax Exemption (BOE-266) with the assessor: by February 15, or within 30 days of a supplemental assessment notice, for full credit. The Los Angeles County Assessor mails new owners a claim form.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Rev. & Tax. Code 218 (homeowners' exemption)",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=218"
+    },
+    {
+     "t": "CA Board of Equalization: Homeowners' Exemption",
+     "u": "https://boe.ca.gov/proptaxes/homeowners_exemption.htm"
+    }
+   ]
+  },
+  "89": {
+   "kind": "Context added",
+   "title": "California HOA resale disclosures come from the seller under Civil Code 4525",
+   "text": "In a California common interest development, the owner selling a separate interest must give the prospective buyer the documents listed in Civil Code 4525: the governing documents, the budget and reserve information, assessment and delinquency information, notices of violation, and pending litigation, among others. After the owner's written request, the association must provide the documents within 10 days (Civ. Code 4530). The seller pays the association's authorized fees. Requesting these documents early and tracking the 10-day period is a typical VA task.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Civil Code 4525",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=4525"
+    },
+    {
+     "t": "Cal. Civil Code 4530",
+     "u": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=4530"
+    }
+   ]
+  }
+ }
+}

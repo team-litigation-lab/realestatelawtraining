@@ -105,10 +105,13 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
           await p.fill('.qa-list li:nth-child(1) textarea', `Answer from ${tag}`);
           assert.match(await p.textContent('.qa-count'), /^1\//);
           // 🏅 the automated grader: key concepts covered, with what to think about
-          await p.fill('.qa-list li:nth-child(2) textarea', 'A statutory lien is created by law and must be repaid first; a contractual lien comes from the plan contract; a medical provider lien or letter of protection is the provider waiting to be paid from the settlement, so each has a different legal priority and reimbursement right.');
+          // the model answer covers every key concept; a one-line answer gets hints on what it missed
+          const mid = (await p.getAttribute('.qa-list li:nth-child(2) textarea', 'oninput')).match(/'([^']+)'/)[1];
+          await p.fill('.qa-list li:nth-child(2) textarea', await p.evaluate((id) => moduleById(id).questions[1].model, mid));
           await p.click('button:has-text("Check my answers")');
           await p.waitForSelector('.qa-grade');
-          assert.match(await p.textContent('.qa-list li:nth-child(2) .qa-fb'), /5\/5 key concepts/);
+          assert.match(await p.textContent('.qa-list li:nth-child(2) .qa-fb'), /^(\d+)\/\1 key concepts/, what + ': the model answer covers every key concept');
+          await p.click('.qa-list li:nth-child(2) .qa-model-btn'); await p.waitForSelector('#overlay .qa-model'); await p.click('#overlay .overlay-foot .btn');
           assert.match(await p.textContent('.qa-list li:nth-child(1) .qa-fb'), /think about/);
         }
         await noSideScroll(p, what);
@@ -116,16 +119,49 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
       await p.click('.next-btn');
       await p.waitForSelector('.stage-done');
       assert.doesNotMatch(await p.textContent('.stage-banner'), /&amp;|&lt;|&gt;|&#39;|&quot;/, `day ${day}: the wrap-up banner shows its title once escaped`);
-      // Days 3 and 5 have a Case Activity: clicking past it doesn't finish the case, so the day isn't complete yet
-      // (.github/scripts/desk.cjs plays the case itself). Days 1, 2 and 4 complete on their steps alone.
-      const hasLab = false;   // no Case Activity in this course: every day completes on its steps
-      assert.match(await p.textContent('.done-box h2'), hasLab ? /Almost there/ : new RegExp(`Day ${day} is complete`));
+      // The day's Practice Lab is off the deck (🛠 Practice Lab, js/re-lab.js): the steps alone leave the day "Almost there",
+      // and Day complete offers the lab. Playing its five activities completes the day.
+      assert.match(await p.textContent('.done-box h2'), /Almost there/, `day ${day}: waits for its Practice Lab`);
       assert.equal(await p.locator('.wrap-box').count(), 0, 'no role-request instructions');
       assert.equal(await p.locator('.trainer-notes').count(), 0, 'a trainee never sees trainer notes');
-      await p.click('.next-btn');   // Finish → the dashboard
+      await p.click('.done-actions button:has-text("Practice Lab")');
+      await p.waitForSelector('.rl-tool');
+      assert.match(await p.textContent('.rl-kick'), new RegExp(`Day ${day}`));
+      for (let act = 0; act < 5; act++) {
+        assert.match(await p.textContent('.rl-meta'), new RegExp(`Activity ${act + 1} of 5`));
+        for (let tab = 0; tab < await p.locator('.rl-tab').count(); tab++) await p.locator('.rl-tab').nth(tab).click();   // every email and document opens
+        await noSideScroll(p, `${tag} day ${day} lab activity ${act + 1}`);
+        for (let guard = 0; guard < 8 && !(await p.locator('.rl-report').count()); guard++) {
+          if (await p.locator('.rl-opt').count()) await p.locator('.rl-opt').first().click();
+          await p.click('.rl-actions button:has-text("Submit")');
+          await p.waitForSelector('.rl-fb');
+          await p.click('.rl-actions .btn-primary');
+        }
+        assert.match(await p.textContent('.rl-big'), /^\d+%$/, `day ${day} activity ${act + 1}: scored`);
+        if (act < 4) await p.click('.rl-actions button:has-text("Next activity")');
+      }
+      assert.match(await p.textContent('.rl-labscore'), /Lab score/, `day ${day}: the lab is scored once all five are in`);
+      await p.evaluate(() => goto('dashboard'));
       await p.waitForSelector('.day-card');
-      assert.equal(await p.locator(`#day-${day}.mc-done`).count(), hasLab ? 0 : 1, `day ${day} ${hasLab ? 'waits for its case activity' : 'shows as completed'}`);
+      assert.equal(await p.locator(`#day-${day}.mc-done`).count(), 1, `day ${day} shows as completed once its Practice Lab is done`);
     }
+    // 🧰 Know Your Tools: the bar above the day cards opens the simulators; a state changes the rules shown
+    assert.equal(await p.locator('.kt-bar-tools button').count(), 7, 'the Know Your Tools bar lists the seven tools');
+    if(await p.locator('.mobile-menu-btn').isVisible()) await p.evaluate(() => RETools.open('recorder')); else await p.click('.kt-bar-tools button:has-text("Recorder")');
+    await p.waitForSelector('.kt-wrap');
+    await p.click('.kt-try button >> nth=0'); await p.waitForSelector('.kt-click');
+    await p.click('.kt-click >> nth=0'); await p.waitForSelector('.kt-doc');
+    await p.selectOption('.kt-state select', 'TX');
+    assert.match(await p.textContent('.kt-rh'), /Texas/, 'choosing a state shows its mandates');
+    await p.selectOption('.kt-state select', 'CA');
+    await noSideScroll(p, `${tag} tools`);
+    // 📁 the Case Profile: five dossiers, twelve tabs each
+    await p.evaluate(() => goto('profile')); await p.waitForSelector('.cp-wrap');
+    assert.equal(await p.locator('.cp-tabs button').count(), 12, 'twelve dossier tabs');
+    assert.equal(await p.locator('.cp-files button').count(), 5, 'one dossier per day');
+    await p.click('.cp-tabs button >> nth=11'); assert.match(await p.textContent('.cp-card h2'), /\S/);
+    await noSideScroll(p, `${tag} case profile`);
+    await p.evaluate(() => goto('dashboard')); await p.waitForSelector('.day-card');
     // The Slide Map jumps to a step.
     await p.click('#day-1 .module-start-btn'); await p.waitForSelector('.obj-list li');
     await p.click('.stage-bar .btn-primary'); await p.waitForSelector('.stage');
@@ -153,10 +189,15 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   await a.waitForSelector('.day-card');
   await a.click('.nav button:has-text("Admin")');
   // 🏅 the batch scorecard: every trainee once, and one panel per trainee
-  await a.waitForSelector('.ad-table td:has-text("Ada Lovelace1366")');
-  assert.equal(await a.locator('.ad-table tbody tr').count(), 2);
+  await a.waitForSelector('.adm-sc .lsc-t td:has-text("Ada Lovelace1366")');
+  assert.equal(await a.locator('.adm-sc .lsc-t tbody tr[tabindex]').count(), 2);
   await noSideScroll(a, 'admin');
-  await a.locator('.ad-table tbody tr', { hasText: 'Ada Lovelace1366' }).locator('button:has-text("Open")').click();
+  // 🛡 the EA / PA sections: 👥 Trainees & Actions lists both, with their actions; 🛡 Admin Master Control holds the trainee files
+  await a.click('.eash-sub-b:has-text("Trainees & Actions")'); await a.waitForSelector('.eash-people tbody tr');
+  assert.equal(await a.locator('.eash-people tbody tr').count(), 2, 'Trainees & Actions: every trainee once');
+  assert.ok(await a.locator('.eash-banner button:has-text("Records (CSV)")').count(), 'the banner has the batch buttons');
+  await a.click('.eash-pill:has-text("Admin Master Control")');
+  await a.waitForFunction((n) => [...document.querySelectorAll('#ad-file-pick option')].some((o) => o.textContent.includes(n)), 'Ada Lovelace1366'); await a.selectOption('#ad-file-pick', { label: (await a.$$eval('#ad-file-pick option', (os, n) => os.map((o) => o.textContent).find((t) => t.includes(n)), 'Ada Lovelace1366')) }); await a.click('.ad-files button:has-text("Open")');
   await a.waitForSelector('#overlay .sc-card');
   assert.equal(await a.locator('#overlay .ad-tabs button:has-text("Lien Desk")').count(), 0, 'no Lien Desk in this course');
   await a.click('#overlay .overlay-foot .btn');
@@ -166,7 +207,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   // 🖥 Presenter view: the trainer's notes and the speaker's notes, in a second window that follows the lesson.
   const [pv] = await Promise.all([a.context().waitForEvent('page'), a.click('.pb-pres')]);
   await pv.waitForSelector('#pv-side .notes');
-  await a.click('.next-btn'); await a.click('.next-btn'); await pv.waitForTimeout(300);   // past 🧰 Know Your Tools to the first slide
+  await a.click('.next-btn'); await pv.waitForTimeout(300);   // from the agenda to the first slide (Know Your Tools is on the dashboard, not the deck)
   assert.equal(await pv.locator('.slide img').count(), 1, 'Presenter view shows the slide that is up');
   assert.ok((await pv.textContent('.notes')).length > 20, 'Presenter view shows the speaker\'s notes');
   const before = await pv.textContent('#pv-count'); await pv.click('#pv-next'); await pv.waitForTimeout(300);

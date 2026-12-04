@@ -1,0 +1,173 @@
+{
+ "day": 4,
+ "slides": [
+  {
+   "day": 4,
+   "n": 8,
+   "patches": [
+    {
+     "x": 730,
+     "y": 476,
+     "w": 1060,
+     "h": 62,
+     "bg": "#50414a",
+     "style": "background-image:url(data:image/webp;base64,UklGRoABAABXRUJQVlA4IHQBAABQDgCdASoSAh8APp1Inkulp60hpTRrEaATiWlJAlQdfdsN+IICe8JL4Ga9xoPhBPah9IKhudEl44dEnKxYCMXzKfOHeUi+8M0k6gdGssYdEdPDNbSaeXoZdXaJLWWEq8VrFzlvulAURxSstjjNPlQLxC3zc0iiaRKjewAA/u97c3mK2Jt2KNDKJC++SDNNMwbV09/AnSwq31430mYsJe5d2lOYXozZzN3Vr4MMGzCMyausZdDve5HhG3+mIe7Jcb2sSrafxTCZ083VI99X0fvXK6Omm7caCijp7Ku8OtAnCMP9VizvBo5I1L6LwkPdek79Lcyd6df31y8GMoLn92izJTYBYhA6Qq53zcih5k7TWI81MMBdVd1DKDtQxAjgfXZHk+MchmJkvyb+hk2ShwTQ8CfF4TIm7i4M6m+dSoTelLAOSiEIRtgz4PsjF3aQ4puo4IS9CPh+yJS9tgZdC1TpImjsFexE+oWwZ67oBg18GPNCAAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:43px;line-height:1.3;padding-left:6px",
+     "html": "<div>Deed (in California, usually a Grant Deed)</div>"
+    },
+    {
+     "x": 730,
+     "y": 594,
+     "w": 1060,
+     "h": 120,
+     "bg": "#41393b",
+     "style": "background-image:url(data:image/webp;base64,UklGRp4CAABXRUJQVlA4IJICAAAQGwCdASoSAjwAPp1Knky4r60loxO6SxATiWlJAlQdfdkPuN8OMpSf3/BZeQVuEw4ebTTStpgQOuUdsr8aS4PMOSSKDh0CT36JB5NnBhJMtId0mfS3uxHV8V8pnf7KUsPeEnSHydIuASy3uZLLFQrjjDKd1p7PfGPaZOZ2onkvR2bKKN29P38AiHRyYny+AjfQwjIIMyHPfRQD/inqlL5VNNWfiKOoKVIqzAc2vWgpeA3WwEq3b1ZOfsthbeYSkrjAMbCxXNITdJzt+uyUBWQ7caDrnVgovaRAmeUGlxljN/gA/u2SD8ISSwvlgKbGNv6fACWy4mn762eb3/S9D7tkB4RdqK9aPImL0EYILjse31G12b59tYRFsLwKyTkeMzOxoJnTrx9z14PieskD6SSE82Z8JY+WaLLcyADLXmb9po8eyyV+GxaeaPJ7UeqLbX6R9xdMCsHEQphI7QIcsuSQppZLiUXSBm30LCMjXDW5nNhVf+JZ4LaXFeROUzEK0axlX7ElhbPUs/bEP0mPQ9gjXPu97avJxNRDJptf1wbAuyldLQ3OlO18aQNBul7F1Lo8JDDlCVz0NLtbXEh1X2R0rvzI7m2IvfVn/63k3Y0KiCZps3IxGm/0Vzdk0dQ7tY5F/uk91j0Bufu64Wzqk4PXF0Wd/cF0slIGBSDNm+gMJYKPpcANegpNZAcsbEQRCBlBqvJ+kCcU6blpDvddu9XI48j4ZWtadezlp9Lq+19qP7LopiuxCBY7akdl7YhXd3V6j734T/H5AQQFpKHftO0dMXRFcuI9i/EYoa04rOP6CJJuS6NBq1gUDDsSAkWDLQQ4tes6u4qwkrqaSvWtyXXv4ZtxfI7b7+dfY3dZ6iY8MkQA);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:43px;line-height:59px;padding-left:6px",
+     "html": "<div>ALTA / escrow Settlement Statement (HUD-1<br>now used only for reverse mortgages)</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 16,
+   "patches": [
+    {
+     "x": 660,
+     "y": 852,
+     "w": 1070,
+     "h": 88,
+     "bg": "#343730",
+     "style": "background-image:url(data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAACwCwCdASoXAiwAPp1OoE2lpCMiIGlosBOJaW7gKmHhuAJQv1JcBtNMnYVFAumOhCaG31wivv+uEV9/oKGloRnkvRKve6cXiIS7zdzzlSa46kh6LJcXho+f+760Sn3W2tWBF/j9akAA/u+giY1x9jpcHf9TziKoJXow75HBUYoWEszZrKHXm+31UnamyacNWX9O+XwqwEVOsSsCGIF6gCdiUN+THklmHX876gHKj2AgmtSCLG/V08mcgGvcgODJjymeAhguoAAAAA==);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:36px;line-height:1.3;padding-left:4px",
+     "html": "<div><span style='color:#e8823a'>California:</span> sellers normally convey by Grant Deed, with limited implied warranties (Civ. Code 1113).</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 24,
+   "patches": [
+    {
+     "x": 660,
+     "y": 632,
+     "w": 1200,
+     "h": 200,
+     "bg": "#3a3c34",
+     "style": "background-image:url(data:image/webp;base64,UklGRloDAABXRUJQVlA4IE4DAABwIwCdASpYAmQAPp1On00lvK2ioxKZm5ATiWlu24EqDr77kwUJzi8f/7P+DP8hfpseeHX/mlyuT/ZTN7mZ4CMjBJkSf15tI754JShGOUuNfAxTFOZ7lwZPqs9JiJw6BsunVRhgiUmtJrtMmuWoR6oi5ONeZ4lM8n88O3xCPQgXnCJWlmAlVmwvOlfmJOmtJLPjUYbZtwN6o8ZSzLSCXY4ljKEsOgJh+hKCulcjRbrQxigElKxaGjcYkH+WC7iq329/AyW6Dm9WuOvOc3RS9EfjiwncZp0NU3ZJLtQo7ZC4f/KQgRwuJ/wne0Wy3wGmAh8XGfRetjkNsC7DzdzIxzSChFLq9apFwn8XYH+k6rdGdg1IQDdsZGpEfmz3/Fz+ZMGgrLRAAP6veEUaOl6R2uX9rsCh13r4WO/9r8+JUv8+kchi50toJL9zPn7p7Xq2JJaFFcteFknX0AmGepJ+GWLgBqzrGTOP9c/z73+YpS8u/MdMIejlkbj3DPLH865AFgw40bcUzofhmK3f7ZMtdHVVt0IZSV1QjuLZQ9fUSuojcGaiJ+L+Np263K3KT7KtNZYujFb8Wq3Ez2cjnulr7sZpA6Qel0XUfjkC6Bo2tjZagr4aaVRMC27Ta3QAT9j0yZiZkNetsSY139NUpMnISXjZzJAiqq1lbaZ3aDCVJgAqxoWtk1arTtkeMbP8qd6nGoHPzO5m0aZ54gNHEMOnmLfYhb0JCoessyoZDwQkWtQM9S1cKR3BJnxSK8WN3r/lPFDCxNVVHN1g/tfaoQ4ANQtQvmsCgCOcqWUKGoJIxiHKpR5lBCyzr7ZlztY0SOKWPEds5sI3ouwzs11CpjhXnFlSp/jNWBLEQ3AoI8jZGH0EVul7S1ueOwZn3jQLEq8dMT7P3FZ3SPzYmMJCmFhK/R84E7DGcSiJSVqwYO6CV+W9bfVbJYyLwO9PUi0nzxCUCq0uy/ncxjnndAKBsnP/uN+Ac+BkX4QVQInVqOFHQPd73asmSdp+GxKPnZeux8WNiZ/lr4F0jS6954XIVmCwDCZFP0nRVhl6MDim9aEKNPoWkwoQpGwoxX+8cNMx1XU57HgiHckbK1kPtoiJdhtVXEOYbfcXMIcg7SGTrMZdIAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:46px;line-height:65px;padding-left:10px",
+     "html": "<div>Applies To: Most closed-end consumer mortgage loans secured by real property (not HELOCs or reverse mortgages).</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 32,
+   "patches": [
+    {
+     "x": 660,
+     "y": 525,
+     "w": 1200,
+     "h": 240,
+     "bg": "#443c42",
+     "style": "background-image:url(data:image/webp;base64,UklGRrIDAABXRUJQVlA4IKYDAABwJwCdASpYAngAPp1Kn00lu6olodD6O3ATiWlu24EqDr7tuOWllv+w/+z/g1Ny555BK2pA+McoARJOZ0Bl8AEmKkfbAFT3HrpiC8TPF549Zd13QBm2Bs5+q30zf+1it53E3JE8qW3jNS2yoldXrEK0QMfLHmFZSPsl/GBPZRQ4CXbUfOhKEoHibNw/8UpAcDuCk7p23Hce3NeJiqmOoxm8cuuozlPYAI4ZYP7X0S89qGcVHM61Cioj9Z1RMP/axlC5Ihf5fyn5foSDCpakvLj/0aCdRue30Owe4vj+suPy0XPdampw11T3H+3A48KAEPRUEiqBs+Kgn6Bx4WhbAfot37B/7W3P9Jpwnq95oIU45Dm+qdoTLJiHOeYXYo4oqis+G4wv/klGhQeZWv666pJe5qSXOVkwCMx+0bMaF0Y4rGqX3CAA/u1KqGCkaIcGCXlI/YqsarLT3po8a/QFvMnMrXk2HBhGw7wegZveEhBRtqyQYPVmFwEx5du+azyQilk7/9LauzsCFsP+mztHtCzyxeYqWNGwXv4e2s2vesgX34nlq4rKHCd6Ie8TP/C8z9w7BeBl0Qq4QMnlfHHI45r4AjvgB9ewp2C+ZtDtG5LO+GgLjoS4hyDICkyAWTuKBXkKEVW+4MHl3UdZiy8uNGEFVRnX7jdX1o/EEq4HmaAO02G1NXl+CTDD/AGStaY/C1BOFSIkxrhbN3+sHXet7I/h3MY4jUO7W3nBfAOS7ml7Pl4Ynnq1ynVh2qvuz2GfJjBrYWpgFbN5bEzoFv3OVdVXBleBF+N+ANOgxFSbadJpwIUHsTTCWUIcZP7EWCgY4CbiCCjT9uR9df5M1QnY6R8yR4R1u6tHYFHg5Jl1hFzr/zHhwKdsHWAwaGV5m9QyGSliasLI9FnlY4OKzHblNLpLnbqQKDHCR8KBGsm25VKCDT1CNRg+VGz18xM3Mg0Fi5ehHPDcPV+ztTPlW6EL5rsOgpHqIiV84jgriNutMwJ151uk5OhJwUraQ/I6r8ulRbvily4IqNVbx9Yl59/LKjZKwJtA4oGwR5a1zJ9KB/Y+bAZDBp99MbVK8s1536jbHIpWQ9vXx620+YilxMTZhVh6iQR8AFKKVF7M9EwXZkxw62bmmGrSmxnAYXZAhFfUcMYYIqcSYcisBn5JCmFksNPVkkBv6zUBZo5jSX2dG1FBg3lBH4xGJsqq/hIBdbWTFY1UjsAFqTs1KTxA5tzWKo1T6FDPAAAA);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:47px;line-height:78px;padding-left:8px",
+     "html": "<div>against lender instructions, ensure the buyer<br>receives the CD 3 business days before closing,<br>and circulate for review.</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 73,
+   "patches": [
+    {
+     "x": 722,
+     "y": 722,
+     "w": 1150,
+     "h": 128,
+     "bg": "#393a32",
+     "style": "background-image:url(data:image/webp;base64,UklGRpACAABXRUJQVlA4IIQCAACQGACdASo/AkAAPp1Ook0lpCciolTZQOATiWlulYEqDr7tQuP/AcVicVREvUjT6f8oouz/KAXbYebxT9cStuP3cLy05f0k6usaiXwjvUniPxcrM9CyPTbII9aPGsqatX+pqhP4/HbmkmJPGRJteCDn5U+Q8zTJWJ68i6yueEIkB54185NsXA8epze5TjF+5y0z1/Zo0By1EaXHzVMWo6sTR7AgB0/4+SnyOWn3ZERdkCd8iSNl7Gw1sXICBBzzG/QJUHgDnVxI9jKlk/WAAP7wP4FXGo/YBVH6vCtg1kvnNpmryYbrR1u30Fvn1+jUWb0ayGnLyeU76MX1XSuvu2/PlOXozfFThaD5nG0+FQ06j8D8jH3X1adZN2Di0POal1ZL8Br9VA2bqTOoWrONC2fHLdW9jk7l9q6wRYCSm/OAKkqbmv+DfvOhXY4iqe8hcCFLEPIEiDOBQ6Hk6kWbOpFuqT+EW3CE4O79VGtl6C4W0qkDl9pddezeTSHbci5S18JrXY8uOzShDgSB+U0j4qBqjO8yCxt+M4NrrfEP9QbqrePDiwO2el4Wpf3Mir+41bD1zoLULmfqV0UxY4zc+ml0RZ3efce6aFWoSE8kz7y5FXH7DeqaQXCNkt/iO0bsLKK1p06gqzVYTI3RYvFdw2Ksxd4ifLMDa/CDVW988nB4P2RgTzKioTW0SCuHwKfp8dSbulAqjhFlXrL9Y7i6aIHcm0AHXjHdjz2NOsseLeyA4e+XwZVTm4IlkgOp2fPhVCF8qcXUrt7bKe6Jfn4kCEbmxWv7i1oUqFMMtJKynIrVQAB0igKBTbGbuqFWgs4QLGboj1NRZZKHs2hKntnbFgA9h4AAAA==);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:46px;line-height:65px;padding-left:6px",
+     "html": "<div>Verify the FIRPTA certification for every seller<br>(individual or entity) and the CA Form 593.</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 77,
+   "patches": [
+    {
+     "x": 648,
+     "y": 533,
+     "w": 1240,
+     "h": 62,
+     "bg": "#473c41",
+     "style": "background-image:url(data:image/webp;base64,UklGRu4BAABXRUJQVlA4IOIBAABQEgCdASpsAh8APp1GnUulqyylJxPLaZATiWlJAlQdfdmXxv3yEB/AUHcumBb2+9MXRm1/QYwtEmvwleQ8PERJHK4x65B0zskCDQYCadAxlrjQzZE+6uq3oXvvv/YSa32a5uWmZxpPYgoIkf11MCACXlxa8aQh5fQbOhj3aKyG1HghRtEyeTaJzSsv/c8lw4oQ+AYaaNJ38f3p4AD+7U8lr9CqKEaTofBqxtbqchiINhUj7mULyU4Hqv79lw2P4sCX59u/ZJ0vhlPK3lfGSRcAIjqYsRF4nKnqPHJiUqUqavFkDnU6/cjU0s+8CusvGPJTxqdGFfAlIp68LMA/wSV0688sIlmYBixga81zFMLEAmbLhpASPmp18tvwdZmc8PGlBhryXw7LDUT1w1gadc4cczgbLxr1vuMBQULv9mvU1BG9DVFCMHh1Bb3k1W7hlbl22EYMTFLe3ov4gWqBiwZaL51uNzLiz/aZXiTRQIH7h03/MytsEm1jHshFSHh8c1pngxfaTxEQKylVCPlQrnHv3HKw1Tpab3S1xGXlPpKnvFDf+5Djz4cCQIVYqquuk4PvOtohWsuXN5IAq6bBHxcMZ4AGRgCSE6cY149sQRBtRHw/bgdKN1CTuruBDd5aZ4AAAA==);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:38px;line-height:1.3;padding-left:8px",
+     "html": "<div>(In California: Civ. Code 4525&ndash;4530 HOA documents and statement.)</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 97,
+   "patches": [
+    {
+     "x": 735,
+     "y": 668,
+     "w": 1150,
+     "h": 132,
+     "bg": "#3c3637",
+     "style": "background-image:url(data:image/webp;base64,UklGRvoCAABXRUJQVlA4IO4CAAAwHwCdASo/AkIAPp1Onk0luKmoopJKUxATiWlu24EqDr7tD+7OSPRyM9yp5tNc2a67hb5ACuHbEzLVVFuQo8cJgsyk38BWHZ6RurEtKBLyoj4vsEcq1Xqk7WOU5ImuApQwV427tvCKgnJCK+Xe8RBqm5oDU+EP++ekmF/QtHynSHesq3Oez6ECvSzyGTYl+kjx06rdQDuL/sz+DS6spbfCsgdFTlkeGXlJMFov1hpRG5SHx2Nlx/5r1mXMw1bb0wVjWNF9zjrFeKj+dUi9U8WiEZHrK1gAupIEpoJ+xzyoSps+2Rm2m+NzYnjkQqIBHxKIXHGLbvgpKzKgHkBIrgPHCgAA/vAG/qP7FEQ7N6eo/qtOGd+zUS/+n5CuOy4ISky6v7Qf5eeHrL9//enPsTqI5A+w/1yCxYk1ljZgwkH95loVfeYjkOYeQVhYZ9whfT1V+57p2NvN32vLEXbzEhr6A7IKUiQlHQb/X+D76KwZIhjMIaiV+QRuq8jcXkllzzvPKMQlWaX1papjt2GpMigHvcJrgTpeF/5BqvjrOdezdf82TEgmiuopAA88LjHZTrvh/PqAia4iE1QOW3LS9SKQte4cwopYAlLXsq8SwtGVCTuwD1JZTb8iFCCcGovZhy4Uaodj7QI0opCiWHFg58M8zBfgrMavlfMagEKAMfQIgPGEOIa5gy0QQYH8qUSeIPNKeDjgfknQu9UfYHTrGrYtLlFyniYRR8Xq8aLzlGSRnJc6ofdjiAXZVeyarpwWY9Q1St4eALw/LRWwHdl4EqT8D7Z7IGfKc37D+JU0+eijQz+gKMartGOzc/dnglcC2GP4hqjnYuNVf6IBR2cNjCpsGep8opygGlR80hSwtxthdb/kXLaaEnNupRDzmyRNJw+lE9ENecAgA2Tj610KmXeWwRAA5RT8uVGjCXS1cuJgwHRg7CKzWQmB5RIzJiZldDOCnH4+EeK3/e6FJKeaOskcPcdcFDT3Z6siMgAAAAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:46px;line-height:65px;padding-left:6px",
+     "html": "<div>Confirm proper notarization (California deeds<br>need an acknowledgment, not witnesses).</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 105,
+   "patches": [
+    {
+     "x": 745,
+     "y": 626,
+     "w": 800,
+     "h": 62,
+     "bg": "#453e3d",
+     "style": "background-image:url(data:image/webp;base64,UklGRqoBAABXRUJQVlA4IJ4BAADQDQCdASqQAR8APp1GnEqlqyYnJ7aryWATiWltFIEqDr7sh+z+kzQnwM7wL9hRjVqKV5nTMA7fZVkvDEsZJVY/25KJ3eBgVGC3vznspFKFSY0vkFUNUl0+4X0GSu/PMhPBj9W1HljkEhfGWG7Dev96VirpzZfq0AD+7y5hRFDdBah9gwg9AYlOUQXleIu425yu44YqR8cL+6FhiWR4zwuhGvJ+WPI2Z1H0vmgvILeaCE5ij7LpjuEezgSi4qHo9+pb1kcCeENJeyvMKlRVIdr9ivwHWdEef9eJuZgs/O4IEmiXZ7xzkvt+MdcDjGFdup60dHg5kFkUSGjPGqsxHCrLdgO/vGIxkxOtTZdx24plQspTh9dcXSlTye5vxcmCHB00Zc6Gy4Kq0yNCaIyKLm2DJbou1qmzek+7JtrCH+07VQN2B6gnMcmUUPxgJu12nJOgRu5U70a/xw8QQsCP4r3i703BxkXhA74sSUuafcPG2I9gi1imbIb0xHnhfl21Osz5XWOd+AkGFmPZPV2MxBYZQXT/cCcjmtA7AaUK0AA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:49px;line-height:1.2;padding-left:4px",
+     "html": "<div>Schedule B-II &ndash; Exceptions</div>"
+    },
+    {
+     "x": 745,
+     "y": 738,
+     "w": 800,
+     "h": 62,
+     "bg": "#3c3736",
+     "style": "background-image:url(data:image/webp;base64,UklGRp4BAABXRUJQVlA4IJIBAADwDQCdASqQAR8APp1InUsltyKlJ7aq8uATiWdtoKaqAoBR5FgNYDQXM+Q4lft51kQeHW2zF7acWYrjqOKPGSJAhlpqQqTzhT0hlDnocuevUvWMDosUjDsDM0Kh01P8L9CZZJ9IZEFBPUM9mM6PncConmYOTkl/5iAA/vA55RTaREutK6tFvagh5Ova2Nav1iaF9iomWWUYiT2UduNB/EsMWBreXzRFRSwE4LHe0EZLdPzBsxmuSc6vhvYh/PNBn6WmEYq9bmlL4bOco1/5moNSv1AsmUG6MCIYfYDWKV/qoXBPZfpCYVDuLsz+FoaElDzEimIzJN5yMoSkMTJQl4byGSlPqJG8lel6eENFlWLpzdyYhTAqdf4iW95kzQ+MGYryVLbLfDGENpu5G4lkNYsm7kfnak69YCdW9x9eha/DeneFRQ9liggkcRV2vu7fuuuJv3+cjnKX5ffjqlMLN5CM/oAdg4TZ3u4ljbvHhlEMy38QJwYko4lDcoZvpKVaRwLpvSvC7ErWlhfXdgZOTdV2AAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:49px;line-height:1.2;padding-left:4px",
+     "html": "<div>Schedule B-I &ndash; Requirements</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 134,
+   "patches": [
+    {
+     "x": 735,
+     "y": 742,
+     "w": 1150,
+     "h": 150,
+     "bg": "#333730",
+     "style": "background-image:url(data:image/webp;base64,UklGRoACAABXRUJQVlA4IHQCAAAQGQCdASo/AksAPp1Ook2lpDIpIPzI+kATiWlu24EqDr77bGAN9wlo7dS557df+ZwXZ/lAMsxgU3nVFP760Io3Lq3211zAKQ6toRPJd1TtanXcl46ChX63c1ZJZcNAzV0qjl8kr8/g/fZEqUNhoOrjc/spq6bg+J4QJUMJ1aPkG31/Briy1Xe1+aGfPrYJmPnFBhmdNBRZ4B+PH0LSogtKu1eKTUHX+qMzAOsGrZtwLdFfcQLFr4Q4eLWlRE49gfJXGTSD34hqADFNTPeA+5EmAAD7opv2fWjSrposrgCSqDH3KCdG+P+zdpt7LH78O0e4JlGJSmuwc9o5Q2PWI27mOLs2FRxo3Y57hWElH2DgeWbhEkEaqpektsUVGj47nmGb9IgTKqGi28P9tqh9YVINWZ/5naBE2QGwnA4om0L41nr8x1Wc3+ysK2b8kbjn6vkwCtH5Ivn8sQe1mUJkBCgyqMr7S5l7WxGlA7zaVSQkN+LWXXhkXb0yk6RwR9dGi40WWGdxpBZrFiDeDuQjAiVzlRz9elXo4ZYQ83lqeDGcVtT3pTUldUhMzcjEh1u0SSeb0TI5fXUuxeTMt0e5xLOzkLZMkcADEUS8mtPeuKYvLbdxbXzf8u7CdpYfRMY4kIU2zHSXHBxtcImUYF8CJWNwsItNFetI9UERWTLmlDgGHANRmC04Fnqp2nY0Bvo2XFmX1OOscnXtqw5WXPqhRtwlCAhvS0CgCpsHJiDDXi6piRiZ719caAOyKje82MB5sBCDtG0W8DKVDe9gNbWiMJmQCbiGCvDmobP/oGWoQStIiN2KJqR7aWLlIL25DWp4of0w0AAA);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:46px;line-height:65px;padding-left:6px",
+     "html": "<div>instructions by phone at a number you verified<br>independently (never one from the email).</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 143,
+   "patches": [
+    {
+     "x": 662,
+     "y": 662,
+     "w": 1200,
+     "h": 250,
+     "bg": "#343732",
+     "style": "background-image:url(data:image/webp;base64,UklGRsADAABXRUJQVlA4ILQDAAAwKQCdASpYAn0APp1Ook0lpDIloZW5AkATiWlu24EqEcA2vCGIXKuwf+s727PkGdODzh6/84WPt6Hf8/D/0AIEwwqRITdRcRQJt14lnLcLYNAI4Ac2HCnwMbF2y3VWS07Zbi1Mn1mqZbZxpLS7ZHBHE+/uLZTVWNteYCaYvHIgRLv7BAHD3CffOK0Q1Z3zItRdK+v9K1yl7cF/wj3k/IjGYdV0zGT4ZAGzOUjbjygiCk8mNJBI+XJ8Z11iinPLSTUsLCv+a4ogXMgbFD7kIyDObCmfXKfIvOIuy3DWo8YKzhfvppQLq/S80DHlIqwSHlpGsuTyHRZYjZYL5pKqGFmJmC27F87gavUYLho/HBwKx0bi6ICI4GKJLCn/BPw8I+W+J0wvmzQVHI9IWGny0/5/dx5GWMIqj/63DcOqdeKKYy/lexh9PWwhvxqj9qWKmpx4AAD+6+arD2lmolWl+QluB3yEaO77xB191UaqATJ0i/uTooItlgwgI2v8WRAXV6y/HMwhvEwGIvpL2/cI4E2JmKaHD0mX7kN5/x7iNlmVQlorgoMUAtrAPWWO/4pV1LfA0JXEYftejdcS0Av1F1NRiF2h5f75vfPyx8RV6rUoKYTy2/I1vkEzKH4ryKA8bmKIPPadsyfOZ3yXCOewwqrfUU61opEnRx1CyRt0LnDw6cjTcvnqMlh7rtkHZYtag/IB2KypQXphGbl84b6M/wobb2qDy7FbIKBKtdZzIzrtYs+N4F3esUST81Qzv8ZT4HLQfuDTYvywQo1Scc3BunAy4X1aIxlwbX3eC57t5pUBaJS+itBEC1PLj6+Z+6v9o97mn71JYkPWU2psiaNyi41AMQPQEo7s5tsLzbjczreqCUBWnS3rcFh9hnhf6xU4mTMCxxLZ3jBc9LZtiTPfhbBn+j8vD5jUNEHNtZZ/L1oV2yLZhEnYW2qKrS1Z2Azzdssp6rzKhoejkxGUd84o4rF7LmjWC4GiBoan2W5UOW+w7Gp++PCFZsebIxapqpar7pt38CrGPNCemmxi6yIzoDsULVKBncC2uENtEuF6aXKrac1tvkoGObun+DC4YP5rpyYaalURnU++56Hu+wOhjBGHGc2k3bs2yJEIeiia4+ZDlRCmET+Zh8n/duGGjWQIW4t2J4/Unjtg/psl8Wc3RLkLef2ww1l1z/JQFgSQwVddhkDkY16MlARNNp94aOAcI/8PACC9zMD5AGBkx2dEMegTkjwJqzQhZWsLWNmjFJzJEAAAAAA=);background-size:100% 100%;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:-0.025em;color:#fff;text-shadow:2px 2px 3px rgba(0,0,0,.45);justify-content:flex-start;font-size:42px;line-height:59px;font-style:italic;padding-left:8px",
+     "html": "<div>Example: In Los Angeles County, a deed recording includes recorder fees, the county documentary transfer tax ($1.10 per $1,000) plus any city tax, and a PCOR.</div>"
+    }
+   ]
+  }
+ ]
+}

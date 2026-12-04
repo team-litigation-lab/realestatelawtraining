@@ -46,8 +46,17 @@ def deck_title(n):
 def load_days():
     days = []
     for f in sorted((ROOT / "content").glob("day*.json"), key=lambda p: int(p.stem[3:])):
-        days.append(json.loads(f.read_text(encoding="utf-8")))
+        days.append(drop_thanks(json.loads(f.read_text(encoding="utf-8"))))
     return days
+
+
+def drop_thanks(d):
+    """The deck's closing "Thank You" slide is left out: the day goes on to its Knowledge Check, Written Scenarios
+    and Practice Lab, so the lesson doesn't sign off before the modules are finished."""
+    while d["slides"] and re.match(r"(?i)\s*thank\s*you", d["slides"][-1]["title"]):
+        last = d["slides"].pop()["n"]
+        d["sections"] = [dict(x, end=min(x["end"], last - 1)) for x in d["sections"] if x["start"] < last]
+    return d
 
 
 def notes_for(d, s, sec):
@@ -65,6 +74,10 @@ def write_deck(d):
     out = ROOT / "decks" / deck
     out.mkdir(parents=True, exist_ok=True)
     slides = d["slides"]
+    keep = {f"{s['n']:02d}.webp" for s in slides}
+    for old in out.glob("*.webp"):   # a slide left out (the closing Thank You) leaves no image behind
+        if old.name not in keep:
+            old.unlink()
     if not NO_IMAGES:
         for old in out.glob("*.webp"):
             old.unlink()
@@ -153,20 +166,68 @@ def exhibit_lines(ex):
     return out
 
 
-def practice_for(d):
+STOP = set("""about above after again against also among another answer anything attorney because before being below between both cannot could does doing during each either every first from further general have having into itself just langford least make makes many more most must need needs only other over same should since some such than that their them then there these they this those through under until using very what when where which while will with within without would your training relevant correct correctly states explains includes mentions identifies notes lists flags""".split())
+
+
+def auto_keys(rubric, model):
+    """The automated grader's key concepts for a written scenario with no hand-set keys: for each rubric line, up to
+    three of its distinctive words that the model answer also uses, each a group (the word's stem) the answer must cover."""
+    m = model.lower()
+    out = []
+    for r in rubric:
+        words = [w for w in re.findall(r"[a-z][a-z'.-]{4,}", r.lower()) if w not in STOP]
+        groups = []
+        for w in sorted(set(words), key=lambda w: (-len(w), w)):
+            stem = w[:max(5, len(w) - 3)]
+            if stem in m and all(stem not in g[0] and g[0] not in stem for g in groups):
+                groups.append([stem])
+            if len(groups) == 3:
+                break
+        out.append(groups or [["langford"]])
+    return out
+
+
+def written_for(d):
+    """The day's written scenarios (content takeaways), graded by the automated grader (index.html gradeAnswer): each
+    rubric line is one or more key concepts (groups of words or phrases, any one of which counts)."""
+    qs = []
+    for t in d.get("takeaways", []):
+        keys = t.get("keys") or auto_keys(t["rubric"], t["modelAnswer"])
+        if len(keys) != len(t["rubric"]):
+            sys.exit(f"day {d['day']}: a written scenario's keys must have one entry per rubric line")
+        qs.append({"q": t["prompt"], "core": True, "keys": [g for item in keys for g in item],
+                   "rubric": t["rubric"], "model": t["modelAnswer"]})
+    return qs
+
+
+def lab_for(d):
+    """The day's Practice Lab, played off the deck in its own workspace (js/re-lab.js): the assignment email from the
+    supervising attorney, the file's emails and documents, and the work order's tasks."""
     n, lab = d["day"], d["practiceLab"]
-    cf = lab["caseFile"]
-    sim = {
-        "title": lab["title"],
-        "intro": f"{cf['summary']} Your role: {lab['role']}. {ATTY} supervises the file and makes every legal call.",
-        "scenarios": [],
-    }
+    theme, icon = THEME.get(n, (d["title"], "📘"))
+    acts = []
     for a in lab["activities"]:
-        sim["scenarios"].append({
-            "title": a["title"],
-            "brief": [a["brief"]] + exhibit_lines(a.get("exhibits", [])),
-            "steps": [task_step(t) for t in a["tasks"]],
-        })
+        ex = []
+        for e in a.get("exhibits", []):
+            body = e["content"].strip("\n")
+            is_mail = bool(re.match(r"(?i)\s*from:", body)) or "email" in e["label"].lower()
+            ex.append({"label": e["label"], "kind": "mail" if is_mail else "doc", "content": body})
+        tasks = []
+        for t in a["tasks"]:
+            x = {"type": t["type"], "prompt": t["prompt"], "explanation": t["explanation"]}
+            if t["type"] == "order":
+                x["items"] = t["items"]
+            else:
+                x["options"], x["answer"] = t["options"], t["answer"]
+            tasks.append(x)
+        acts.append({"id": a["id"], "title": a["title"], "minutes": a.get("minutes", 10), "brief": a["brief"],
+                     "slides": a.get("slideRefs", []), "exhibits": ex, "tasks": tasks})
+    return {"day": n, "dayTitle": d["title"], "icon": icon, "module": f"d{n}-sim", "title": lab["title"],
+            "role": lab["role"], "caseFile": lab["caseFile"], "activities": acts}
+
+
+def practice_for(d):
+    n = d["day"]
     check = {
         "title": f"Day {n} Knowledge Check",
         "intro": f"Twenty questions on Day {n}: {d['title']}. Each answer gets feedback before the next question. Pass mark: 80.",
@@ -176,9 +237,10 @@ def practice_for(d):
             "steps": [choice_step(q["q"], q["options"], q["answer"], q["explanation"]) for q in d["knowledgeCheck"]],
         }],
     }
-    return {f"re{n}-sim": sim, f"re{n}-check": check}
+    return {f"re{n}-check": check}
 
 
+PROFILE_TABS = ["first", "snapshot", "deadlines", "complex", "parties", "instructions", "facts", "timeline", "escrow", "liens", "documents", "dos"]
 REVIEWED = "December 3, 2026"
 KIND = {"Outdated": "Rule updated", "Slide error": "Error corrected", "Clarification": "Context added"}
 
@@ -246,21 +308,21 @@ TOOLS = [
 def course_day(d, deck):
     n = d["day"]
     theme, icon = THEME.get(n, (d["title"], "📘"))
-    mods = [{"id": "d1-tools", "kind": "tools", "title": "Know Your Tools", "label": "Know Your Tools",
-             "note": "Every tool the real estate legal assistant uses. Open each one now, and keep them to hand every day.",
-             "items": TOOLS}] if n == 1 else []
+    mods = []
     mods += [
         {"id": f"d{n}-deck", "kind": "slides", "deck": deck, "title": deck_title(n), "slides": len(d["slides"])},
     ]
     mods += [
-        {"id": f"d{n}-sim", "kind": "practice", "sim": f"re{n}-sim", "title": d["practiceLab"]["title"], "label": "Practice Lab",
-         "note": f"Five activities on one client file at {FIRM}, about 10 minutes each, scored out of 100."},
+        {"id": f"d{n}-sim", "kind": "practice", "offdeck": "lab", "title": d["practiceLab"]["title"], "label": "Practice Lab",
+         "note": f"Five activities on one client file at {FIRM}, about 10 minutes each, scored out of 100. Played in the 🛠 Practice Lab, not on the deck."},
         {"id": f"d{n}-check", "kind": "practice", "sim": f"re{n}-check", "title": "Knowledge Check", "label": "Knowledge Check",
          "note": "Twenty questions on today's lesson, scored out of 100, with feedback on every answer."},
-        {"id": f"d{n}-handouts", "kind": "files", "title": "Handouts", "label": "Handouts",
-         "note": "The full deck, to keep and read after the session.",
-         "items": [{"title": deck_title(n), "link": f"/handouts/{deck}.pdf"}]},
     ]
+    if d.get("takeaways"):
+        mods.append({"id": f"d{n}-written", "kind": "questions", "title": "Written Scenarios", "label": "Written Scenarios",
+                     "naming": f"RE_Day{n}_WrittenScenarios_LastName",
+                     "note": "Answer each scenario as you would on the file. The automated grader checks the key concepts.",
+                     "questions": written_for(d)})
     return {
         "day": n, "title": d["title"], "theme": theme, "icon": icon,
         "objectives": [objective(o) for o in d["learningOutcomes"]],
@@ -293,19 +355,41 @@ def main():
     if not days:
         sys.exit("no content/day*.json")
     course = dict(COURSE, days=[])
-    practice = {}
+    practice, labs = {}, {}
     for d in days:
         deck = write_deck(d)
         course["days"].append(course_day(d, deck))
         practice.update(practice_for(d))
+        labs[str(d["day"])] = lab_for(d)
         print(f"day {d['day']}: {len(d['slides'])} slides, {len(d['practiceLab']['activities'])} activities, {len(d['knowledgeCheck'])} questions, {len(d.get('updates', []))} updates")
     tail = (ROOT / "tools/cs-course-tail.js").read_text(encoding="utf-8")
     (ROOT / "js/cs-course.js").write_text(HEAD + "window.LN_COURSE = " + json.dumps(course, ensure_ascii=False, indent=1) + ";\n\n" + tail, encoding="utf-8")
     (ROOT / "js/re-practice.js").write_text(
         "/* GENERATED by tools/build_platform.py from content/dayN.json (practiceLab, knowledgeCheck). Do not edit by hand.\n"
-        "   re<N>-sim: Day N Practice Lab (five activities on one client file); re<N>-check: Day N Knowledge Check (20 questions).\n"
+        "   RE_LAB[N]: Day N Practice Lab (five activities on one client file); re<N>-check: Day N Knowledge Check (20 questions).\n"
         "   All clients, firms and cases are fictional. */\n"
-        "Object.assign(window.CS_PRACTICE, " + json.dumps(practice, ensure_ascii=False, indent=1) + ");\n", encoding="utf-8")
+        "Object.assign(window.CS_PRACTICE, " + json.dumps(practice, ensure_ascii=False, indent=1) + ");\n"
+        "/* RE_LAB[<day>]: the day's Practice Lab (js/re-lab.js), off the deck: the case file, and five activities, each an\n"
+        "   assignment email, the file's emails and documents, and the tasks. */\n"
+        "window.RE_LAB = " + json.dumps(labs, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+    # 🧰 the tools' state rules and 📁 the case profiles (js/re-tools.js, js/re-profile.js)
+    states = []
+    for f in sorted((ROOT / "content/tools").glob("states-*.json")):
+        states += json.loads(f.read_text(encoding="utf-8"))
+    states.sort(key=lambda x: x["name"])
+    profiles = {}
+    for f in sorted((ROOT / "content/profiles").glob("day*.json"), key=lambda p: int(p.stem[3:])):
+        pr = json.loads(f.read_text(encoding="utf-8"))
+        if [t["id"] for t in pr["tabs"]] != PROFILE_TABS:
+            sys.exit(f"{f.name}: a case profile needs the twelve standard tabs, in order")
+        profiles[str(pr["day"])] = pr
+    (ROOT / "js/re-tools-data.js").write_text(
+        "/* GENERATED by tools/build_platform.py from content/tools/states-*.json and content/profiles/dayN.json. Do not edit by hand.\n"
+        "   RE_STATES: each state's real estate mandates for the Know Your Tools simulators (js/re-tools.js).\n"
+        "   RE_PROFILES[<day>]: the day's Case Profile dossier (js/re-profile.js). */\n"
+        "window.RE_STATES = " + json.dumps(states, ensure_ascii=False, indent=1) + ";\n"
+        "window.RE_PROFILES = " + json.dumps(profiles, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+    print(f"tools: {len(states)} states; case profiles: days {', '.join(profiles)}")
     subprocess.run([sys.executable, str(ROOT / "decks/build_decks.py")], check=True)
 
 

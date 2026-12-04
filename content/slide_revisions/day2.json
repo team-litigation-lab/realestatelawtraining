@@ -1,0 +1,164 @@
+{
+ "day": 2,
+ "slides": [
+  {
+   "day": 2,
+   "n": 10,
+   "patches": [
+    {
+     "x": 800,
+     "y": 474,
+     "w": 1085,
+     "h": 392,
+     "bg": "#3a3346",
+     "style": "background-image:url(data:image/webp;base64,UklGRmYCAABXRUJQVlA4IFoCAADwJgCdASoeAsQAPp1OoE4lpCKiIChQsBOJaW7ggc8HwCC/v0n1Ef3YupXVei/YAV9citLJkyZMmTJkyZMmTHmNs1E5GPgV18tU5C+Mpt6vtML8g2/6BQLg2siyqizkbjGVWvaYhywzYj4/0bkslU3up28utayy0rCz9n4hIiugkoS9j82pF8friO0d7CECIDZWd7tldOwTFHFQ5juvheQonZUVZHsBD8WertQRgLtE+vV7eJnVNutc6YAD91Y+qHVYztLpKmatMf/gA2gknm08WcydSBOBHW8gGjwKx7eAeFsnK625FBaBKcD17aKfcUPQOWxQVgIg+l+EbZnSE39MTObmJ7NDWDttPL3hT5WBW2xuEBdpAsaz1dEJKaSj01293DljQAvSTkoxoibpBrGCcC2hsj2eo2uMu2KLpepXxgD+8G742qXsihXTw1H4e3BkuwWzi0POyioeilKS/K5dwbmIaTXqMo8mDCS10Dq/CIm5PdUeYBFFLg6fwBuGH2iGwdm+suhdLEEUtXShL/3mrFFLtERgNulqOuMwE8dTw55CphvVTHjTvwmj/QxtbThYZPoE7JVAKHyZxL8nEEXXoMyAQuBI4kDQsZstBFWjltvQrpr4u9wnxnNEl0KgYth+HjKzLnZRgI0tjiVsbpeqWzKxxFFlDgRCeyYcAeDwiUv7UK1F2pzyJSD5deF2y7NPs/z24RJ+fTD5PvMFAQYfKXZaYj2NkBQ+UcIunETXTq6fvlwtqYtNfR4XmULpfzsaexfzsdqvCZ9KBKAWCjj3yNNkzE5Qq6xCAA==);background-size:100% 100%;background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:42px;line-height:65px;justify-content:flex-start;padding:0 0 0 7px",
+     "html": "<div><div style=\"padding-left:38px;text-indent:-38px;margin:0\"><span style=\"display:inline-block;width:38px;text-indent:0;font-size:26px;vertical-align:middle;position:relative;top:-4px\">&#9675;</span><span style=\"color:#d67a2e\">Deed of trust (mortgage):</span> Secures repayment of a home loan.</div><div style=\"padding-left:38px;text-indent:-38px;margin:0\"><span style=\"display:inline-block;width:38px;text-indent:0;font-size:26px;vertical-align:middle;position:relative;top:-4px\">&#9675;</span><span style=\"color:#d67a2e\">Tax lien:</span> Imposed by the government for unpaid property, income or other taxes.</div><div style=\"padding-left:38px;text-indent:-38px;margin:0\"><span style=\"display:inline-block;width:38px;text-indent:0;font-size:26px;vertical-align:middle;position:relative;top:-4px\">&#9675;</span><span style=\"color:#d67a2e\">Mechanic&rsquo;s lien:</span> Recorded by contractors, suppliers or workers for unpaid work.</div></div>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 11,
+   "patches": [
+    {
+     "x": 1432,
+     "y": 446,
+     "w": 406,
+     "h": 138,
+     "bg": "#d67833",
+     "style": "font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-weight:500;font-size:50px;line-height:70px;text-align:center;align-items:center",
+     "html": "<div>Sample<br>Lien Release</div>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 12,
+   "patches": [
+    {
+     "x": 1432,
+     "y": 446,
+     "w": 406,
+     "h": 138,
+     "bg": "#d67932",
+     "style": "font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-weight:500;font-size:36px;line-height:52px;text-align:center;align-items:center",
+     "html": "<div>Sample Federal<br>Tax Lien Withdrawal</div>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 19,
+   "patches": [
+    {
+     "x": 760,
+     "y": 250,
+     "w": 1130,
+     "h": 66,
+     "bg": "#3a3346",
+     "style": "background-image:url(data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAABQCwCdASo1AiEAPp1On04lpCMjIEjAsBOJaW7dXvKAWoFuoSEY8vsSu3/SUoBblbmegKjAw0THTomKZJuCyg9n4zh/crzy4X9mtaDY1T++YIQyOCfndMOTAvkH7SI3gLxxx6gA/vAcKIoUwQoJ9TrTsM9Wr0GbByPhlNXnH7sfKvdkatfD2itF285H36X+YGPOPzYJHBJCS6YUx7sMDKIB1/tEWR5dZWhUk7lY5VOyiVFQRnsskWMtJpScG0+toB0SJuQ17VudANwPN5MqDp2SgwiAQE/FGAgz0d1VgyU8gIs+AAA=);background-size:100% 100%;background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:45px;line-height:66px;padding-left:6px;white-space:nowrap;letter-spacing:-0.3px",
+     "html": "<div>Property Address: 123 Main St., Los Angeles, CA</div>"
+    },
+    {
+     "x": 760,
+     "y": 520,
+     "w": 1130,
+     "h": 130,
+     "bg": "#3a3346",
+     "style": "background-image:url(data:image/webp;base64,UklGRswBAABXRUJQVlA4IMABAAAQEwCdASo1AkEAPp1On04lpCMjICiIsBOJaW7gTR9ar/ro8wA6f/n/Ft6MD4x6ABWiVSrOOv14PYui+m61zM60uZh93G02260iGBxuKUaDT+e6UJLovMIVA0OdjiucMnWnSzMyEefwfzhDDPmurILa5++E1wA+7JLrpndOJL/7Twh+PpAbrZK9w3P5nBDY/Asic9qshko8xxLUTMWTPd+oAAD+8EGU05tFawpWw+MdpUitZ2Zi4Bfa0CPgDLkNmGLVMkVeFw5xqBOnslX3Jtku2QuE0wL27AxZypRzddw/ZPfm29FwAY3scsWLJec6N4mE07/AU062Ah1I3UZg062PMQT0cDPaFo2rauHnYYKkEvCK8zScbjBnjdT3NPEUa0v9tHjw7DWlGpMMBHEzpmsaNa/KnJ21NBBy5h4m5bmvRbLxzUb5TnozYDfbqTOmXNDH8865FUq+hUrEOA6TEWRDYpfTl/1ShGzCCwpP3IpD16IJ3BNPFMCdulGwYuEShjeCYrrrrJmHJmh8QZzVMabuuy/aGQF1C4iBqUDpPcoqRVIxHa/8vEGzmdbyztYXNWR/sVJP40s8cGZ9AHse4AAA);background-size:100% 100%;background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:48px;line-height:66px;padding-left:6px",
+     "html": "<div>Liens Found: $15,000 deed of trust (First<br>Coastal Bank)</div>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 30,
+   "patches": [
+    {
+     "x": 668,
+     "y": 830,
+     "w": 1160,
+     "h": 100,
+     "bg": "#3a3346",
+     "style": "background-image:url(data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAABQDQCdASpEAjIAPp1Ook4lpDWiIEg6sBOJaW7dX1oTwPyASFwyqhWx86dOnTp07oXDKsHNPedW1aAA2+9Y0OfKWFAU9T6aN+aWYzIKonBokzH/Ds07V7nFhbXl4pXqKBL5olYWsgF9UP0sqKIGcPJH03AAAP7wHyGLoDxZ+RmiazelGDhtfPDdLDCeXeq3iwQqXj9CElHlZnTlIBlsF+W/652ZMZ/80PQNYpZQPrse1wuUJr5LO4pety5k/K4+Q+mU/OaAEltCI1R7X6EqGmrPrE9E740RyAPBe7GkZXEwMiSXqdbWNlIJWsAtzRfkhn34mVhAAAA=);background-size:100% 100%;background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:33px;line-height:44px;padding-left:4px",
+     "html": "<div><span style=\"color:#d67a2e\">In California:</span> a preliminary report is an offer to issue title insurance, not a guarantee or abstract of title (Ins. Code 12340.11).</div>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 67,
+   "patches": [
+    {
+     "x": 828,
+     "y": 892,
+     "w": 900,
+     "h": 96,
+     "bg": "#3a3346",
+     "style": "background-image:url(data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwCACdASrCATAAPp1OpE4lpCOiIGgAsBOJaW7dX5GAd2e3KCGqpPhS3NkxDqqW1LV32sqwOrCzzNK8hxyrFSO+Sn63r3d+g4gwAAD+8OkxNuq8lwKg/4Qczfq34mQiIMCbuFdzpx1RaImpagHf/TJU+ALLoJ3LJLmteJYCABOGdcdZwIAAAA==);background-size:100% 100%;background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:33px;line-height:44px;padding-left:4px",
+     "html": "<div><span style=\"color:#d67a2e\">In California:</span> also review the seller&rsquo;s Natural Hazard Disclosure Statement (Civ. Code 1103).</div>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 76,
+   "patches": [
+    {
+     "x": 830,
+     "y": 770,
+     "w": 1060,
+     "h": 150,
+     "bg": "#3a3346",
+     "style": "background-image:url(data:image/webp;base64,UklGRjwBAABXRUJQVlA4IDABAADQDgCdASoSAksAPp1OoE4lpCKiIEhYsBOJaW7div9oGmFt9AE+e9LkTSYB94+/3hbx5tSYCc6fCNWgSZh4gCGYn1kb2F0zNCLoiHeidOnUOxefndcUflJssYzrJCilr1xceky5pnRR87EUd6XJzhaPD9lx5EFeSrxY7GYM85AAAP7whW4+bUBw6T9Aqh6nOXqVhWRr1VDPxR8UghEDs1mshkRxdwboOmWkE3fYRvwh+3QcNZr/zPEgVTYoA1Fnoq+46rzuppYSKyWtZwCAtE8zrPTgNvod19SAKd73roiOysrYL6QHOo2HDB3PiePjMcdBODq9n8FGGeRInQvJoMG4V7Soeb9ngnjcpmuAHqhaz/eylm9imakZVRJgAahdonqf7JMxB2F4ulv+suZgQAAA);background-size:100% 100%;background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:33px;line-height:46px;padding-left:4px",
+     "html": "<div><span style=\"color:#d67a2e\">LA County:</span> installments become delinquent after Dec. 10 and Apr. 10 (10% penalty). Defaulted taxes can be redeemed for 5 years before a tax sale.</div>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 77,
+   "patches": [
+    {
+     "x": 822,
+     "y": 598,
+     "w": 1085,
+     "h": 212,
+     "bg": "#3a3346",
+     "style": "background-image:url(data:image/webp;base64,UklGRqoBAABXRUJQVlA4IJ4BAAAQFgCdASoeAmoAPp1OoE4lpCKjICgwsBOJaW7hDpD4hxLADc/+f8el4Hz4AFZtv+m1jahzjKAee9qhjwg1vjah07ocMn6tXQSQ/ya69Rdc8lQevLTVoKyn0lhSQbM+fLvpUg3fe1M2nQAcP5O7VdkDqh/jm7w5LH3dkdigtbipBgKhnDPSqo/BUflgr5veX1zyYDB9xKo2BSRjZeM9b1QuR17yAOkN29/nPx7k+4s++DliYRp5nQbAAAD+1lpX+cNYSGNOmeusP45/OfIdayZbarJlAHfv3NXi0vZbn+706W1zU752Re4Q40f4MaGEtRBz5AmU+rgqmC5djvoCuFB8ynVhyztn30XY7vdoZOA+sBFPjOho8B5Ym9cJJ8tfCa3ARqCRf9usAAXFIytDyIf9KIBSDWmCKiz+VbJMTJd2SnZPEhL7SE0xvhn5Th9CViJi4BTCkRI8o6+BxVociu+og8T5jHnk4/qFigDq6lw6flV6td6H/InFJur1RNP+lm78xAkL6+l+G9N0cpz7GWKjm3qKe32K79UkbDgAAAA=);background-size:100% 100%;background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:46px;line-height:71px;padding:0 0 0 8px;justify-content:flex-start",
+     "html": "<div>note that a sale triggers reassessment under Prop. 13 and supplemental tax bills that raise the buyer&rsquo;s taxes.</div>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 79,
+   "patches": [
+    {
+     "x": 752,
+     "y": 690,
+     "w": 1120,
+     "h": 110,
+     "bg": "#3a3346",
+     "style": "background-image:url(data:image/webp;base64,UklGRqYBAABXRUJQVlA4IJoBAACQEQCdASowAjcAPp1OoE2lpDEmIEjqIBOJaW7gOy8HCv+dIW3vqWzOyACSvPjphd3xLeiTgiBMMHXiGnKt+MYKrnz66K87rQHGD5Bco/UaBZJemBLUjXNpr2jPELAs8CVmiJekdT/je2RW1sd36JhH1vadaym8GWzA+VXcZu+Wl+yBAPpgRKabOoUEHUI1MBRaju5bIAD+8KAFrGAMqmcWwkXPcQQDGQ06bG99uMJWxcx8txNZECViyRABZmdCEOd6lmTLpLm4gF5GD3+u5KEVVeQnWiw7nj4Q8LlRpSzilw8tauXJGsjGhKwdYDXGwGT9soIZ2jihyLuykCgh3Vrp9CEkLE04+Dmj5PHRFKQ9DNonWq6nxH/DyV/DcGOm023Luimq9iNiZVGe/vu6lVfUWgCiU/tzVQ6/jEgbrllVJwNOVDkQ4/8adYVBxGGGcXWfJoH00AOn930mk7Pz4IVZsI6Cd2H1KAk+E9DpDZJNpadr/tFvk04oIh5aQs5ENYgtPKkykkjegLcPkDHeQRDinSg7G2UoKrgAAA==);background-size:100% 100%;background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:33px;line-height:46px;padding-left:4px",
+     "html": "<div><span style=\"color:#d67a2e\">In California:</span> the $7,000 homeowners&rsquo; exemption does not carry over to the buyer, who must file a new claim (BOE-266).</div>"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "n": 89,
+   "patches": [
+    {
+     "x": 736,
+     "y": 862,
+     "w": 1010,
+     "h": 80,
+     "bg": "#3a3346",
+     "style": "background-image:url(data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABQCQCdASr5ASgAPp1On04lpCKiIGhAsBOJaW7dXtgAggpfSv836UD5y+ocOHDhw4cUywc9Es+CCymLUz+6T2/a0LpnuoBjCO5UL1dmz+CutJwruAD+8IpRB0wqNDw4guASL0h8gvOVh3dBX6MuVCl528YAdt8B/FnyzB9AzRB7Kmew64Y7gGVQmpbfoD5J598eVaYY8SeT93rNz7toNshAfUmwgX6yM3IxaQt6utqdPUkBv6GsrBewAAA=);background-size:100% 100%;background-size:100% 100%;font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:28px;line-height:38px;padding-left:4px",
+     "html": "<div><span style=\"color:#d67a2e\">In California:</span> the seller gives the buyer the HOA documents listed in Civ. Code 4525 (the HOA delivers them within 10 days).</div>"
+    }
+   ]
+  }
+ ]
+}

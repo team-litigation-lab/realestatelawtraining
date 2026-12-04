@@ -1,0 +1,1901 @@
+{
+ "day": 1,
+ "title": "Introduction to Real Estate Law & Client Intake",
+ "subtitle": "Foundations of real estate law for legal support staff: what the field covers, the key documents (deeds, purchase agreements, leases, title insurance, deeds of trust, HOA papers and disclosures), real versus personal property, forms of ownership, how property is transferred, the key parties, recording and title, and the VA's role in client intake.",
+ "objective": "Real estate law governs property ownership, transfers and use. It distinguishes real from personal property, outlines ownership types and transfers, and identifies the key transaction parties. Virtual assistants support client intake and file preparation to maintain accurate, organized documentation.",
+ "learningOutcomes": [
+  "Describe what real estate law covers and the key documents in a real estate matter",
+  "Distinguish real property, fixtures and personal property",
+  "Compare sole ownership, joint tenancy, tenancy in common and community property",
+  "Explain how property is transferred by sale, gift, inheritance and foreclosure",
+  "Identify the key parties and explain how recording and title protect ownership",
+  "Run a real estate client intake and open an organized file for the attorney"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 4,
+   "summary": "The deck opens with the Day 1 title, the section title 'Introduction to Real Estate Law & Client Intake', the objectives and the seven-part training agenda.",
+   "keyPoints": [
+    "Real estate law governs property ownership, transfers and use.",
+    "The day distinguishes real from personal property, outlines ownership types and transfers, and identifies the key transaction parties.",
+    "Virtual assistants support client intake and file preparation to keep documentation accurate and organized.",
+    "Agenda: What Is Real Estate Law?; Real vs. Personal Property; Types of Property Ownership; Property Transfers; Key Parties in Real Estate Matters; Recording & Title; VA's Role in Client Intake."
+   ]
+  },
+  {
+   "title": "What Is Real Estate Law?",
+   "start": 5,
+   "end": 6,
+   "summary": "Real estate law governs the ownership, use and transfer of land and property, including buying, selling, leasing and developing real estate and resolving disputes. A table maps its major areas to typical VA and legal assistant tasks.",
+   "keyPoints": [
+    "Real estate law sets the rules for buying, selling, leasing and developing real estate and for disputes over ownership, boundaries, zoning and financing.",
+    "Major areas: property ownership, land use and zoning, transactions, financing and mortgages, landlord-tenant law, title and deeds, and dispute resolution.",
+    "Each area has matching support tasks: ownership summaries, zoning research, escrow checklists, payoff letters, lease summaries, deed review and dispute trackers."
+   ]
+  },
+  {
+   "title": "Key Documents: Deeds and the Purchase Agreement",
+   "start": 7,
+   "end": 14,
+   "summary": "A deed transfers title from grantor to grantee. The deck lists a deed's key elements and the main deed types, then covers the purchase and sale agreement (PSA), the main contract of a sale, and its key terms.",
+   "keyPoints": [
+    "A deed needs identified parties, a legal description, words of conveyance, the grantor's signature (acknowledged before a notary so it can be recorded), and delivery and acceptance; recording gives public notice.",
+    "Warranty deeds give the broadest promises; a quitclaim deed transfers whatever interest the grantor has with no warranties.",
+    "California's standard deed is the grant deed, which carries statutory implied promises that the grantor has not already conveyed the property and has not created undisclosed encumbrances (Civil Code 1113).",
+    "The PSA sets out parties, property description, price and deposit, contingencies, closing and possession, title and deed, disclosures, and default and remedies.",
+    "The PSA is the roadmap escrow officers, lenders and attorneys use to prepare closing documents."
+   ]
+  },
+  {
+   "title": "Key Documents: Leases and Title Insurance",
+   "start": 15,
+   "end": 24,
+   "summary": "A lease gives a tenant the right to occupy property for a term in exchange for rent; the deck lists its key elements and purpose. Title insurance protects owners and lenders against losses from title defects that existed at purchase.",
+   "keyPoints": [
+    "Lease elements: parties, premises, term (fixed or month-to-month), rent and payment terms, security deposit, use, maintenance, utilities, termination and renewal, default and remedies.",
+    "Leases must comply with landlord-tenant and fair housing laws.",
+    "An owner's policy protects the buyer for the purchase price for as long as the owner or heirs hold title; a lender's (loan) policy protects the lender up to the loan balance.",
+    "Covered defects include unknown liens, forgery or fraud in prior transfers, record errors, missing heirs and improperly executed or acknowledged deeds."
+   ]
+  },
+  {
+   "title": "Key Documents: Mortgages, Deeds of Trust and HOA Documents",
+   "start": 25,
+   "end": 36,
+   "summary": "Mortgages and deeds of trust secure a loan with real property. The deck contrasts the two, lists their shared provisions, and then explains the HOA and condominium documents a buyer reviews: CC&Rs, bylaws, rules, budgets and reserve studies, and disclosures and minutes.",
+   "keyPoints": [
+    "A mortgage has two parties (mortgagor and mortgagee); a deed of trust has three (trustor-borrower, beneficiary-lender and a neutral trustee).",
+    "California home loans are normally secured by deeds of trust, which can be foreclosed by a non-judicial trustee's sale; a mortgage is foreclosed in court unless it contains a power of sale.",
+    "Both instruments cover loan terms, property description, borrower covenants, default and foreclosure, and release or reconveyance when the loan is paid.",
+    "Recording the security instrument gives public notice and sets lien priority.",
+    "CC&Rs create the association and bind all owners; bylaws govern operations; rules handle day-to-day standards; budgets and reserve studies set dues."
+   ]
+  },
+  {
+   "title": "Key Documents: Disclosures, Parties and Glossary",
+   "start": 37,
+   "end": 46,
+   "summary": "Sellers must disclose known defects that affect value or desirability. The deck lists common disclosures and forms, the common parties and the stages of a transaction, and closes the documents unit with a three-part glossary.",
+   "keyPoints": [
+    "Disclosures cover structural issues, systems, environmental hazards, legal and title issues, and neighborhood conditions.",
+    "In California, most 1-4 unit residential sales require the Real Estate Transfer Disclosure Statement (Civil Code 1102 et seq.) and a Natural Hazard Disclosure; the federal lead-based paint disclosure applies to housing built before 1978.",
+    "Common parties: buyer and seller, agents or brokers, lender, title company or escrow, attorney and legal assistant, and surveyor, appraiser or inspector.",
+    "Transaction stages: pre-contract, contract, due diligence, closing and post-closing.",
+    "Key glossary terms include chain of title, cloud on title, marketable title, escrow, encumbrance, easement, encroachment and fixture."
+   ]
+  },
+  {
+   "title": "Buying, Selling and Other Transfers",
+   "start": 47,
+   "end": 53,
+   "summary": "Buying and selling property is the legal process of transferring ownership from seller to buyer. The deck walks through ten steps from listing to recording, then introduces transfers by inheritance, gift and foreclosure with the key documents and VA tasks for each.",
+   "keyPoints": [
+    "Steps: listing, offer, negotiation and acceptance, escrow and deposit, inspections and disclosures, financing and appraisal, title search and insurance, closing preparation, closing, and recording.",
+    "Title passes when the signed deed is delivered; recording gives public (constructive) notice and protects the buyer's priority.",
+    "Inheritance passes property under a will, trust or intestacy; gifts need a deed and may have tax consequences; foreclosure is an involuntary transfer after a loan default.",
+    "VA tasks include tracking probate deadlines, confirming deed recording and calendaring foreclosure notices."
+   ]
+  },
+  {
+   "title": "Property Rights, Zoning and Disputes",
+   "start": 54,
+   "end": 71,
+   "summary": "Owners have rights to occupy, lease, sell and develop, and responsibilities such as taxes, zoning compliance, maintenance and honoring easements. The deck explains how to identify rights from deeds, title records, contracts, zoning and state law, then covers zoning and the common real estate disputes.",
+   "keyPoints": [
+    "Review the deed for the form of ownership, check title records for liens, easements and restrictions, and read contracts, leases and HOA covenants.",
+    "Zoning categories include residential, commercial, industrial, agricultural and mixed-use; restrictions cover height, setbacks, density and special permits.",
+    "Owners who want a different use may need a variance or rezoning; noncompliance can bring fines, lawsuits or stop-work orders.",
+    "Common disputes: contract disputes, landlord-tenant disputes and boundary or easement disputes, resolved by negotiation, mediation or litigation.",
+    "The VA collects documents, tracks deadlines and filings, and keeps communication logs for the attorney."
+   ]
+  },
+  {
+   "title": "Real vs. Personal Property",
+   "start": 72,
+   "end": 74,
+   "summary": "Real property is land and anything permanently attached to it; personal property is movable. Real property is transferred by deed and recorded, and is subject to taxes, zoning and easements.",
+   "keyPoints": [
+    "Real property includes land and natural resources, structures, and permanent attachments such as fences, driveways, wells and fixtures.",
+    "Personal property includes vehicles, furniture, jewelry and business equipment, and can be transferred without affecting the real estate.",
+    "Real property is formally transferred by deed, and ownership and liens are recorded in county records.",
+    "At intake, the VA collects deeds and property descriptions and tracks recording confirmations."
+   ]
+  },
+  {
+   "title": "Types of Property Ownership",
+   "start": 75,
+   "end": 87,
+   "summary": "The deck compares four forms of ownership, with examples, advantages, disadvantages and VA tasks: sole ownership (severalty), joint tenancy, tenancy in common and community property.",
+   "keyPoints": [
+    "Sole ownership: one person holds title, but in California a married owner's property bought during marriage is presumed community property even if titled in one name.",
+    "Joint tenancy: equal shares with a right of survivorship that avoids probate for that interest; any joint tenant can sever by conveying their share without the others' consent.",
+    "Tenancy in common: shares can be unequal, there is no survivorship, and each owner can sell, gift or will their share.",
+    "Community property: spouses share property acquired during marriage equally; in California both spouses must join in selling or encumbering community real property.",
+    "The VA records the vesting exactly and flags survivorship and community property issues for attorney review."
+   ]
+  },
+  {
+   "title": "Property Transfers",
+   "start": 88,
+   "end": 100,
+   "summary": "Ownership can be transferred by sale, gift, inheritance or foreclosure. For each the deck gives a definition, an example, advantages, disadvantages and the VA's role.",
+   "keyPoints": [
+    "Sale: a formal transaction with contracts, financing and closing documents; title passes on delivery of the deed and recording gives notice.",
+    "Gift: a voluntary transfer without payment, documented by deed; gifts over the federal annual exclusion ($19,000 per recipient in 2026) require IRS Form 709, and a California transfer may trigger property tax reassessment.",
+    "Inheritance: passes by will, trust or intestacy, sometimes through probate, which can be slow and costly.",
+    "Foreclosure: an involuntary transfer after a loan default; in California most foreclosures are non-judicial trustee's sales.",
+    "VA tasks: collect contracts and loan documents, obtain and record deeds, maintain probate filings and track foreclosure notices."
+   ]
+  },
+  {
+   "title": "Key Parties in Real Estate Matters",
+   "start": 101,
+   "end": 116,
+   "summary": "The deck profiles the five key parties: buyers and sellers, lenders, brokers and agents, title companies and attorneys, with each party's role, an example, advantages, disadvantages and the VA's tasks.",
+   "keyPoints": [
+    "Buyers acquire and sellers transfer the property; they are the main transaction parties.",
+    "Lenders finance the purchase and secure the loan with a promissory note and a recorded lien.",
+    "Brokers and agents market the property and negotiate; commissions and possible conflicts of interest are drawbacks.",
+    "Title companies search title, issue title insurance and help manage closing and recording.",
+    "Attorneys oversee contracts, resolve disputes and ensure compliance; the VA prepares documents and tracks deadlines under the attorney's supervision."
+   ]
+  },
+  {
+   "title": "Recording & Title",
+   "start": 117,
+   "end": 119,
+   "summary": "Title is legal ownership, the bundle of rights to use, transfer and exclude. Recording registers deeds and liens with the county to give public notice of ownership and protect against competing claims.",
+   "keyPoints": [
+    "Title can be transferred by sale, gift, inheritance or foreclosure.",
+    "Recording gives constructive notice; an unrecorded deed is valid between the parties but risks losing to a later good-faith buyer who records first (Civil Code 1214).",
+    "In Los Angeles County, documents are recorded with the Registrar-Recorder/County Clerk."
+   ]
+  },
+  {
+   "title": "VA's Role in Client Intake",
+   "start": 120,
+   "end": 126,
+   "summary": "Intake is the foundation of a real estate case or transaction. The VA gathers client information, collects preliminary documents, builds an organized intake file and handles scheduling and communication logs.",
+   "keyPoints": [
+    "Gather names, addresses, marital status, contact details and how title is held or will be held.",
+    "Collect IDs, deeds, purchase agreements and loan or payoff statements.",
+    "Build labeled digital or physical folders that the attorney and title company can use easily.",
+    "Book consultations, confirm appointments and log calls, emails and status updates.",
+    "The VA sets up the file correctly and keeps everyone on the same page, but legal advice always comes from the attorney."
+   ]
+  },
+  {
+   "title": "Wrap-up",
+   "start": 127,
+   "end": 127,
+   "summary": "The deck closes with a thank-you slide.",
+   "keyPoints": [
+    "Review the intake checklist, the four forms of ownership and the recording rules before Day 2."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Real property",
+   "definition": "Land and anything permanently attached to it, such as buildings, fixtures and natural resources. Transferred by deed."
+  },
+  {
+   "term": "Personal property",
+   "definition": "Movable property not permanently attached to land, such as furniture, vehicles and jewelry. Transferred without a deed."
+  },
+  {
+   "term": "Fixture",
+   "definition": "An item of personal property that has been attached to real property (for example, a wired-in chandelier or built-in dishwasher) so that it is treated as part of the real estate and passes with it unless the contract excludes it."
+  },
+  {
+   "term": "Grant deed",
+   "definition": "The standard deed for California sales. Using the word 'grant' implies by statute (Civil Code 1113) that the grantor has not already conveyed the property and that it is free of undisclosed encumbrances the grantor created."
+  },
+  {
+   "term": "Quitclaim deed",
+   "definition": "A deed that transfers whatever interest the grantor has, if any, with no warranties. Often used between family members or to clear title."
+  },
+  {
+   "term": "Grantor / grantee",
+   "definition": "The grantor conveys the property by deed; the grantee receives it."
+  },
+  {
+   "term": "Vesting",
+   "definition": "The way title is held as shown on the deed, such as 'a single woman', 'husband and wife as joint tenants' or 'as community property with right of survivorship'."
+  },
+  {
+   "term": "Joint tenancy",
+   "definition": "Co-ownership in equal shares with a right of survivorship: when one joint tenant dies, the survivors take that interest without probate. Any joint tenant can sever it by conveying their share."
+  },
+  {
+   "term": "Tenancy in common",
+   "definition": "Co-ownership in equal or unequal shares with no right of survivorship; each owner's share passes by will, trust or intestacy."
+  },
+  {
+   "term": "Community property",
+   "definition": "In California, property acquired by a married person (or registered domestic partner) during the marriage, presumed owned equally by both spouses (Family Code 760). Both must join in selling or encumbering community real property."
+  },
+  {
+   "term": "Community property with right of survivorship",
+   "definition": "A California vesting for spouses or registered domestic partners (Civil Code 682.1) that combines community property treatment with automatic passage to the survivor."
+  },
+  {
+   "term": "Affidavit - Death of Joint Tenant",
+   "definition": "A sworn statement, recorded with a certified copy of the death certificate, that clears a deceased joint tenant's name from title (Probate Code 210)."
+  },
+  {
+   "term": "Deed of trust",
+   "definition": "The security instrument normally used for California real estate loans: the trustor (borrower) conveys title in trust to a trustee for the beneficiary (lender), with a power of sale for non-judicial foreclosure."
+  },
+  {
+   "term": "Encumbrance",
+   "definition": "Any claim, lien or right of another in the property, such as a deed of trust, judgment lien, easement or CC&R, that affects title."
+  },
+  {
+   "term": "Easement",
+   "definition": "A right to use another's land for a specific purpose, such as utility lines or access. It generally runs with the land and survives a sale."
+  },
+  {
+   "term": "Preliminary title report",
+   "definition": "A title company's report, issued before closing, showing current vesting and the liens, easements and other exceptions it would list in a title policy."
+  },
+  {
+   "term": "Recording",
+   "definition": "Filing a document with the county recorder (in Los Angeles County, the Registrar-Recorder/County Clerk) to give constructive notice of it to the world."
+  },
+  {
+   "term": "Transfer Disclosure Statement (TDS)",
+   "definition": "California's statutory seller disclosure form for most sales of 1-4 unit residential property (Civil Code 1102 et seq.)."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Real Estate Law - Day 1",
+   "text": "Title slide: 'Day 1, Real Estate Law' with the Legal Support Help logo over a dusk photo of a suburban house, with a strip of images below: hands holding a glowing line drawing of houses over a rising market chart, and a gavel resting on an open law book."
+  },
+  {
+   "n": 2,
+   "title": "Introduction to Real Estate Law & Client Intake",
+   "text": "Section title: 'Introduction to Real Estate Law & Client Intake', over a photo of a house at dusk beside a glass office tower against the sky."
+  },
+  {
+   "n": 3,
+   "title": "Objectives",
+   "text": "Objectives: Real estate law governs property ownership, transfers, and use. It distinguishes real from personal property, outlines ownership types and transfers, and identifies key transaction parties. Virtual assistants support client intake and file preparation to maintain accurate, organized documentation."
+  },
+  {
+   "n": 4,
+   "title": "Training Agenda",
+   "text": "Training Agenda: 01 What Is Real Estate Law?; 02 Real vs. Personal Property; 03 Types of Property Ownership; 04 Property Transfers; 05 Key Parties in Real Estate Matters; 06 Recording & Title; 07 VA's Role in Client Intake."
+  },
+  {
+   "n": 5,
+   "title": "What Is Real Estate Law?",
+   "text": "01. Real estate law is the area of law that governs the ownership, use, and transfer of land and property. It sets the legal rules for buying, selling, leasing, and developing real estate, as well as resolving disputes over ownership, boundaries, zoning, and financing."
+  },
+  {
+   "n": 6,
+   "title": "Major Areas of Real Estate Law",
+   "text": "Table (Category: Description; Examples of VA/Legal Assistant Tasks). Property Ownership: defines who legally owns real estate and how title is held; title search, prepare ownership summary. Land Use & Zoning: regulates how property can be developed or used; research zoning classifications or permits. Real Estate Transactions: covers buying, selling, and leasing property; prepare purchase agreements, escrow checklists. Financing & Mortgages: involves lending, liens, and foreclosure rights; draft mortgage releases, verify payoff letters. Landlord-Tenant Law: sets rules for leases, rent, and evictions; prepare lease summaries, notice tracking. Title & Deeds: ensures legal transfer of ownership and clear title; review deeds, prepare title affidavits. Dispute Resolution: handles conflicts over contracts, boundaries, or defects; organize exhibits, maintain dispute tracker."
+  },
+  {
+   "n": 7,
+   "title": "Key Legal Documents in Real Estate: Deed",
+   "text": "Deed - transfers ownership from seller to buyer. A deed is a legal document used to transfer ownership (title) of real property from one party (the grantor, or seller) to another (the grantee, or buyer). It serves as proof of the transfer and establishes the buyer's legal right to the property. (Shown beside a sample 'Deed of Sale' form.)"
+  },
+  {
+   "n": 8,
+   "title": "Key Elements of a Property Deed",
+   "text": "Key elements of a property deed: identification of parties (grantor and grantee); legal description of the property; words of conveyance indicating ownership transfer; grantor's signature, usually notarized; delivery and acceptance by the buyer; recording for public notice and protection against title disputes."
+  },
+  {
+   "n": 9,
+   "title": "Types of Deeds: Warranty Deeds",
+   "text": "General warranty deed: offers the highest level of protection; guarantees clear title and that the seller has the right to transfer ownership. Special warranty deed: guarantees title only against claims arising during the seller's ownership."
+  },
+  {
+   "n": 10,
+   "title": "Types of Deeds: Quitclaim and Grant Deeds",
+   "text": "Quitclaim deed: transfers any interest the grantor may have without warranties; often used between family members or to clear title defects. Grant deed (state-specific): guarantees the property hasn't been sold to someone else and that it's free from undisclosed encumbrances made by the seller."
+  },
+  {
+   "n": 11,
+   "title": "Key Legal Documents in Real Estate: Purchase & Sale Agreement",
+   "text": "Purchase & Sale Agreement (PSA) - main contract outlining sale terms. A Purchase and Sale Agreement (PSA) is the main contract between a buyer and seller that details the terms and obligations for transferring real property, serving as the foundation for a real estate transaction before closing. (Shown beside a sample Real Estate Purchase and Sale Agreement.)"
+  },
+  {
+   "n": 12,
+   "title": "Key Elements of a PSA",
+   "text": "Key elements of a PSA: Parties: buyer(s) and seller(s) contact information. Property description: legal and street address details. Purchase price and payment: sale price, earnest money, financing terms. Contingencies: conditions for closing (financing, inspections, etc.)."
+  },
+  {
+   "n": 13,
+   "title": "Key Elements of a PSA (continued)",
+   "text": "Key elements of a PSA (continued): Closing date and possession: ownership transfer and possession timeline. Title and deed: type of deed and title issue resolution. Disclosures: required seller disclosures (e.g., lead paint). Default and remedies: consequences for non-performance."
+  },
+  {
+   "n": 14,
+   "title": "PSA: Purpose and Importance",
+   "text": "Purpose and importance of the PSA: establishes mutual obligations, ensuring both parties understand their rights and responsibilities; protects both sides by clarifying financial terms, timelines, and risk allocation; serves as the legal roadmap for escrow officers, lenders, and attorneys to prepare closing documents."
+  },
+  {
+   "n": 15,
+   "title": "Key Legal Documents in Real Estate: Lease Agreement",
+   "text": "Lease agreement: a binding contract between a landlord (lessor) and a tenant (lessee) that grants the tenant the legal right to occupy and use a property for a specified period in exchange for rent. It defines the terms, duration, and responsibilities of both parties during the tenancy. (Shown beside a sample residential house lease agreement.)"
+  },
+  {
+   "n": 16,
+   "title": "Key Elements of a Lease Agreement",
+   "text": "Key elements of a lease agreement: Parties involved: contact info for landlord and tenant. Property description: address and details of the leased premises. Lease term: start and end dates; can be fixed-term or month-to-month. Rent and payment terms: rent amount, due date, late fees, and payment methods."
+  },
+  {
+   "n": 17,
+   "title": "Key Elements of a Lease Agreement (continued)",
+   "text": "Security deposit: amount for damages or unpaid rent; conditions for return. Use of property: permitted uses and restrictions. Maintenance and repairs: responsibilities for upkeep. Utilities and services: who pays for utilities."
+  },
+  {
+   "n": 18,
+   "title": "Key Elements of a Lease Agreement (continued)",
+   "text": "Termination and renewal: conditions for ending or renewing the lease. Default and remedies: consequences of breaching the agreement."
+  },
+  {
+   "n": 19,
+   "title": "Lease Agreement: Purpose and Importance",
+   "text": "Purpose and importance of the lease: defines the tenant's rights to occupy and the landlord's rights to receive rent; prevents disputes by setting clear expectations for both parties; serves as legal evidence of the rental arrangement if conflicts arise; ensures compliance with local landlord-tenant laws and fair housing regulations."
+  },
+  {
+   "n": 20,
+   "title": "Key Legal Documents in Real Estate: Title Insurance Policy",
+   "text": "Title insurance policy: a contract that protects property owners and lenders from financial losses due to unknown defects in title at the time of purchase. It ensures clear ownership rights, free from undisclosed liens, claims, or legal challenges."
+  },
+  {
+   "n": 21,
+   "title": "Key Types of Title Insurance: Owner's Policy",
+   "text": "An owner's policy: protects the buyer's ownership interest in the property; covers losses from pre-existing title defects, such as forged deeds and undisclosed heirs; is issued for the purchase price and remains effective as long as the owner or heirs hold the title."
+  },
+  {
+   "n": 22,
+   "title": "Key Types of Title Insurance: Lender's Policy",
+   "text": "Lender's policy (loan policy): protects the mortgage lender's financial interest in the property until the loan is paid off; typically required by lenders in financed transactions; issued in the amount of the loan balance and decreases as the loan is paid down."
+  },
+  {
+   "n": 23,
+   "title": "Common Title Defects Covered",
+   "text": "Common title defects covered: unknown liens (e.g., unpaid taxes, judgments, or mortgages); forgery or fraud in prior transfers; errors in public records or legal descriptions; missing heirs or undisclosed ownership claims; improper execution or acknowledgment of deeds."
+  },
+  {
+   "n": 24,
+   "title": "Title Insurance: Purpose and Importance",
+   "text": "Purpose and importance of title insurance: provides financial protection against past title problems; reduces legal risk for both buyers and lenders; ensures confidence that ownership is valid and marketable; supports smooth closing by confirming clear title before transfer."
+  },
+  {
+   "n": 25,
+   "title": "Key Legal Documents in Real Estate: Mortgage or Deed of Trust",
+   "text": "Mortgage or deed of trust: a security instrument that gives a lender a legal interest in real property as collateral for a loan. It ensures that if the borrower fails to repay the loan, the lender has the right to foreclose and recover the outstanding balance by selling the property. (Shown beside a sample mortgage deed form.)"
+  },
+  {
+   "n": 26,
+   "title": "Mortgage",
+   "text": "Mortgage: in a mortgage, the borrower (mortgagor) grants the lender (mortgagee) a lien on the property as security for repayment. The borrower retains title, but the lender holds a legal claim until the loan is paid in full. If the borrower defaults, the lender must go through a judicial foreclosure process to sell the property."
+  },
+  {
+   "n": 27,
+   "title": "Deed of Trust",
+   "text": "Deed of trust: used instead of a mortgage in many states (e.g., California, Texas, Virginia). Involves three parties: trustor - the borrower; beneficiary - the lender; trustee - a neutral third party who holds the title in trust."
+  },
+  {
+   "n": 28,
+   "title": "Deed of Trust: Default",
+   "text": "Deed of trust: if the borrower defaults, the trustee may sell the property through a non-judicial foreclosure, which is typically faster and less costly than judicial foreclosure."
+  },
+  {
+   "n": 29,
+   "title": "Key Provisions in Both Documents",
+   "text": "Key provisions in both documents (mortgage and deed of trust): loan amount and repayment terms; property description (legal and physical); borrower's covenants (e.g., maintaining insurance, paying taxes); default and foreclosure procedures; release or reconveyance clause once the loan is paid off."
+  },
+  {
+   "n": 30,
+   "title": "Security Instruments: Purpose and Importance",
+   "text": "Purpose and importance: protects the lender's investment by securing repayment; gives the borrower access to financing while pledging the property as collateral; ensures proper recording of the lender's interest, providing public notice and lien priority."
+  },
+  {
+   "n": 31,
+   "title": "Key Legal Documents in Real Estate: HOA or Condo Documents",
+   "text": "HOA or condo documents: Homeowners Association (HOA) and condominium (condo) documents define the rules, rights, and responsibilities of property owners in shared communities. They ensure consistent property maintenance and compliance with community standards. (Shown beside a sample HOA addendum form.)"
+  },
+  {
+   "n": 32,
+   "title": "Key Types of HOA / Condo Documents: CC&Rs",
+   "text": "Declaration of Covenants, Conditions & Restrictions (CC&Rs): the primary document that creates the HOA or condo association; details property use restrictions, architectural guidelines, maintenance responsibilities, and common area rights; recorded in public records and legally binding on all property owners."
+  },
+  {
+   "n": 33,
+   "title": "Key Types of HOA / Condo Documents: Bylaws",
+   "text": "Bylaws: govern how the association operates, including board elections, voting rights, meeting procedures, and assessment collection; focus on administrative and procedural matters rather than property use."
+  },
+  {
+   "n": 34,
+   "title": "Key Types of HOA / Condo Documents: Rules and Regulations",
+   "text": "Rules and regulations: supplement the CC&Rs by addressing day-to-day community standards, such as parking, noise, pets, and landscaping; adopted and amended by the HOA or condo board."
+  },
+  {
+   "n": 35,
+   "title": "Key Types of HOA / Condo Documents: Budget and Financial Documents",
+   "text": "Budget and financial documents: include annual budgets, reserve studies, and assessment schedules showing how maintenance and repairs are funded; help determine the amount of monthly or annual dues."
+  },
+  {
+   "n": 36,
+   "title": "Key Types of HOA / Condo Documents: Disclosures and Minutes",
+   "text": "Association disclosures and minutes: disclose pending litigation, maintenance issues, or rule violations that may affect property value or future assessments; buyers often review these during escrow or due diligence."
+  },
+  {
+   "n": 37,
+   "title": "Key Legal Documents in Real Estate: Disclosure Statements",
+   "text": "Disclosure statements: a disclosure statement is a legal document requiring property sellers to reveal known defects that may impact the property's value, safety, or appeal. It promotes transparency in real estate transactions and protects buyers from hidden issues post-closing. (Shown beside a sample federal lead-based paint disclosure form.)"
+  },
+  {
+   "n": 38,
+   "title": "Disclosure Statements: Purpose and Importance",
+   "text": "Purpose and importance of disclosures: ensures the buyer makes an informed decision before purchasing; protects the seller from future liability if full disclosure was made in good faith; promotes honesty and transparency, reducing post-closing disputes and potential lawsuits; fulfills state-mandated disclosure laws, which vary by jurisdiction."
+  },
+  {
+   "n": 39,
+   "title": "Common Disclosures Include",
+   "text": "Common disclosures include: structural issues - foundation cracks, roof leaks, or prior fire or water damage; systems and appliances - known defects in plumbing, electrical, or HVAC systems; environmental hazards - lead-based paint (for homes built before 1978), asbestos, radon, mold, or contaminated soil."
+  },
+  {
+   "n": 40,
+   "title": "Common Disclosures Include (continued)",
+   "text": "Legal and title issues - boundary disputes, easements, unpermitted work, or pending litigation. Neighborhood and property conditions - noise problems, shared driveways, or HOA violations."
+  },
+  {
+   "n": 41,
+   "title": "Types of Disclosure Forms",
+   "text": "Types of disclosure forms: Residential Property Disclosure Statement - standard form used in most residential sales. Lead-Based Paint Disclosure - federal requirement for properties built before 1978. Natural Hazard Disclosure (NHD) - required in some states (e.g., California) to disclose location in flood, earthquake, or fire zones. Seller's Property Information Sheet (SPIS) - used in some states to provide detailed property condition information."
+  },
+  {
+   "n": 42,
+   "title": "Common Parties Involved",
+   "text": "Common parties involved: buyer / seller; real estate agent or broker; lender / mortgage company; title company or escrow agent; attorney / legal assistant; surveyor / appraiser / inspector."
+  },
+  {
+   "n": 43,
+   "title": "Real Estate Transaction Stages",
+   "text": "Flow chart of transaction stages: Pre-contract - offer, negotiation, letter of intent. Contract stage - drafting and signing purchase agreement. Due diligence - title search, inspection, financing review. Closing - execution of documents and funds transfer. Post-closing - recording documents, confirming ownership, resolving issues."
+  },
+  {
+   "n": 44,
+   "title": "Real Estate Law Glossary: Property Ownership & Title Terms",
+   "text": "Glossary table, property ownership and title terms (Term: Definition). Abstract of title: a summary of the property's ownership history and recorded documents. Chain of title: the sequence of historical transfers of title to a property. Cloud on title: any claim or defect that could affect ownership, such as an old lien or deed. Deed: the legal document that transfers property ownership. Grantor / grantee: the seller (grantor) conveys property to the buyer (grantee). Marketable title: a title free from significant defects or disputes. Quitclaim deed: transfers whatever interest the grantor has, with no warranties. Warranty deed: guarantees clear title and seller's right to transfer ownership. Recording: the act of filing documents with the county recorder to make them public. Title insurance: protects against losses from title defects or undisclosed claims."
+  },
+  {
+   "n": 45,
+   "title": "Real Estate Law Glossary: Transaction & Legal Process Terms",
+   "text": "Glossary table, transaction and legal process terms (Term: Definition). Appraisal: an estimate of a property's market value prepared by a certified appraiser. Broker: a licensed professional authorized to act for buyers or sellers. Closing: the final stage of a real estate transaction where ownership and funds transfer. Disclosure: the seller's legal obligation to reveal material facts about the property. Escrow: a neutral third party holding funds and documents until conditions are met. Foreclosure: the legal process where a lender takes property due to unpaid mortgage. Mortgage: a loan secured by real property. Notary public: an official authorized to verify signatures and administer oaths. Purchase agreement: the main contract outlining sale terms between buyer and seller. Option to purchase: a contract giving one party the right to buy property at a set price."
+  },
+  {
+   "n": 46,
+   "title": "Real Estate Law Glossary: Property Features, Restrictions & Use",
+   "text": "Glossary table, property features, restrictions and use (Term: Definition). As-is clause: states that a property is sold in its current condition with no required repairs. Covenant: a written promise or restriction in a deed or HOA agreement. Easement: a right to use another's land for a specific purpose (e.g., utilities, access). Encroachment: when a structure extends onto another's property without permission. Encumbrance: any claim or lien on a property that affects its title. Fixture: a personal item permanently attached to property (e.g., built-in appliances). Plat map: a survey map showing property boundaries and lot divisions. Possession date: the date the buyer or tenant can take physical control of the property. Real property: land and anything permanently attached to it. Restrictive covenant: a rule limiting property use (e.g., no commercial activity in residential areas). Survey: a map establishing property lines and identifying encroachments. Tenancy: the right to occupy or hold property, such as in a lease or co-ownership. Zoning: local government rules that control land use (residential, commercial, etc.)."
+  },
+  {
+   "n": 47,
+   "title": "Buying and Selling Property",
+   "text": "Buying and selling property refers to the legal process of transferring ownership of real estate from a seller to a buyer. It involves contracts, negotiations, financing, title searches, and closing procedures to ensure the transfer is valid and properly recorded. (Image of a hand holding a model house with 'Buy' and 'Sell' lettering, and property-type icons.)"
+  },
+  {
+   "n": 48,
+   "title": "Buying and Selling Property: Process (Steps 1-2)",
+   "text": "Process: 1. Listing the property - the seller hires a broker/agent to market the property. 2. Making an offer - the buyer submits an offer, which may include contingencies (financing, inspections, appraisal)."
+  },
+  {
+   "n": 49,
+   "title": "Buying and Selling Property: Process (Steps 3-5)",
+   "text": "Process: 3. Negotiation and acceptance - parties review terms, negotiate, and sign a purchase agreement. 4. Escrow and earnest money - buyer deposits funds into escrow to show commitment. 5. Inspections and disclosures - property is inspected; seller provides required disclosures."
+  },
+  {
+   "n": 50,
+   "title": "Buying and Selling Property: Process (Steps 6-7)",
+   "text": "Process: 6. Financing and appraisal - buyer secures a loan; lender orders an appraisal to confirm value. 7. Title search and insurance - title company verifies clear ownership and issues title insurance."
+  },
+  {
+   "n": 51,
+   "title": "Buying and Selling Property: Process (Steps 8-10)",
+   "text": "Process: 8. Closing preparation - legal documents, deeds, and settlement statements are drafted. 9. Closing the transaction - buyer pays remaining funds, seller transfers title, and documents are signed. 10. Recording and finalization - the deed and mortgage are recorded with the county, officially transferring ownership."
+  },
+  {
+   "n": 52,
+   "title": "Transferring Property through Inheritance, Gifting, or Foreclosure",
+   "text": "Inheritance: passes to heirs under a will or intestacy laws. Gifting: voluntary transfer without payment, requiring a deed and possible tax implications. Foreclosure: involuntary transfer when a lender reclaims property after loan default."
+  },
+  {
+   "n": 53,
+   "title": "Transferring Property through Inheritance, Gifting, or Foreclosure (table)",
+   "text": "Table (Method of transfer: How it works; Key documents; VA's role). Inheritance: property passes to heirs through a will or by state intestacy laws; will, probate filings, death certificate; track probate deadlines, organize estate documents, assist with beneficiary communications. Gifting: owner voluntarily transfers property to another without payment; gift deed, tax forms (e.g., gift tax return if applicable); prepare file copies, confirm deed recording, note tax filing requirements. Foreclosure: lender repossesses property after borrower defaults on mortgage, then sells it; notice of default, foreclosure filings, trustee's deed; monitor notices, maintain case files, calendar deadlines, assist attorney with communications."
+  },
+  {
+   "n": 54,
+   "title": "Determining Property Rights and Responsibilities",
+   "text": "Property rights define what owners can do - occupy, lease, sell, or develop - while responsibilities include paying taxes, complying with zoning laws, maintaining the property, and honoring easements or restrictions."
+  },
+  {
+   "n": 55,
+   "title": "How to Identify Property Rights and Responsibilities: 1. Review the Deed",
+   "text": "1. Review the deed. The deed is the main document that shows who owns the property and in what form (sole ownership, joint tenancy, tenancy in common, etc.). Look for wording that specifies ownership type and any restrictions."
+  },
+  {
+   "n": 56,
+   "title": "How to Determine Property Rights and Responsibilities: 2. Check Title Records",
+   "text": "2. Check for title records. Title searches uncover liens, easements, or restrictions that affect rights. A clear title = full ownership rights. Encumbered title = rights may be limited (e.g., a lien gives a lender certain rights)."
+  },
+  {
+   "n": 57,
+   "title": "How to Determine Property Rights: 3. Review Contracts & Agreements",
+   "text": "3. Review contracts and agreements. Purchase agreements, leases, or homeowner association (HOA) covenants outline specific responsibilities (maintenance, payment terms, restrictions)."
+  },
+  {
+   "n": 58,
+   "title": "How to Determine Property Rights: 4. Understand Zoning & Land Use Regulations",
+   "text": "4. Understand zoning and land use regulations. Local governments decide how property can be used (residential, commercial, agricultural, mixed-use). Zoning laws define what activities are allowed and what permits are needed."
+  },
+  {
+   "n": 59,
+   "title": "How to Determine Property Rights: 5. Consider State-Specific Laws",
+   "text": "5. Consider state-specific laws. States differ on property ownership rules (e.g., community property states like California and Texas vs. separate property states). Rights and responsibilities may vary on inheritance, marital property, and spousal interests."
+  },
+  {
+   "n": 60,
+   "title": "How to Determine Property Rights: 6. Identify Responsibilities of Ownership",
+   "text": "6. Identify responsibilities of ownership. Typical property responsibilities include: paying property taxes; maintaining the property in safe condition; following zoning/building codes; paying mortgages, liens, or HOA dues."
+  },
+  {
+   "n": 61,
+   "title": "Regulating Land Use through Zoning Laws",
+   "text": "What are zoning laws? Zoning laws are local government rules that control how land can be used. They help organize communities, prevent conflicts between different land uses, and protect property values."
+  },
+  {
+   "n": 62,
+   "title": "Common Zoning Categories",
+   "text": "Common zoning categories: residential - homes, apartments, condos; commercial - offices, stores, restaurants; industrial - factories, warehouses; agricultural - farms, livestock, crops; mixed-use - combination of residential and commercial."
+  },
+  {
+   "n": 63,
+   "title": "Zoning Restrictions May Include",
+   "text": "Zoning restrictions may include: building height and size limits (e.g., no taller than 3 stories); lot size and setbacks (how far a house must be from the road or neighbor); density limits (number of homes allowed per acre); special permits for home businesses, rentals, or developments."
+  },
+  {
+   "n": 64,
+   "title": "How Zoning Affects Property Owners",
+   "text": "How zoning affects property owners: owners must comply with zoning rules when building, renovating, or using property; if an owner wants to use property differently, they may need a variance or rezoning request; noncompliance can lead to fines, lawsuits, or orders to stop construction."
+  },
+  {
+   "n": 65,
+   "title": "VA's Role with Zoning",
+   "text": "VA's role with zoning: collect zoning documents (permits, variance requests, notices); organize communication between the client, attorney, and city/county offices; calendar deadlines for permit applications or hearings; flag zoning issues noted in intake so attorneys can address them early."
+  },
+  {
+   "n": 66,
+   "title": "Resolving Disputes Involving Contracts, Tenants, or Boundaries",
+   "text": "Real estate disputes overview: disputes arise when parties disagree over property rights, responsibilities, or agreements. These issues may lead to negotiations, mediation, or litigation."
+  },
+  {
+   "n": 67,
+   "title": "Common Types of Disputes: 1. Contract Disputes",
+   "text": "1. Contract disputes: breach of purchase or sale agreement; failure to close on time; disputes over inspection or financing contingencies; disagreements over repair obligations. VA role: track contract deadlines (closing date, inspection period, financing approval); organize all versions of contracts and amendments; maintain communication logs between parties."
+  },
+  {
+   "n": 68,
+   "title": "Common Types of Disputes: 2. Tenant & Landlord Disputes",
+   "text": "2. Tenant and landlord disputes: nonpayment of rent; lease violations (pets, subleasing, property damage); security deposit disagreements; eviction proceedings. VA role: gather leases, payment histories, and notices; calendar court hearing dates or response deadlines; prepare tenant/landlord correspondence files."
+  },
+  {
+   "n": 69,
+   "title": "Common Types of Disputes: 3. Boundary & Easement Disputes",
+   "text": "3. Boundary and easement disputes: property line disagreements with neighbors; encroachments (fence, driveway, or building crossing property lines); easement rights (right to cross or use land). VA role: collect surveys, deeds, and maps; file correspondence with surveyors or title companies; organize exhibits (photos, plats) for attorney use in negotiations or court."
+  },
+  {
+   "n": 70,
+   "title": "Common Types of Disputes: Resolution Methods",
+   "text": "Resolution methods: negotiation - parties try to reach an agreement directly; mediation - a neutral third party helps settle the dispute; litigation - the case is brought to court for a legal decision. VA role across all methods: keep documents organized; track deadlines and court filings; maintain client communication updates."
+  },
+  {
+   "n": 71,
+   "title": "Resolving Disputes: Key Takeaway for VAs",
+   "text": "Key takeaway for VAs: real estate disputes often arise in contracts, tenant issues, and property boundaries. VAs support by managing documents, deadlines, and communications, aiding attorneys in client representation."
+  },
+  {
+   "n": 72,
+   "title": "Real vs. Personal Property",
+   "text": "Real property refers to land and anything permanently attached to it. This includes: Land - the surface of the earth and natural resources (soil, trees, minerals). Structures - homes, buildings, garages, and sheds. Permanent attachments - fences, driveways, wells, or other fixtures that cannot be removed without damage. (Image: 'Personal Property vs Real Property' with a key and house keychain.)"
+  },
+  {
+   "n": 73,
+   "title": "Real Property: Legal Significance",
+   "text": "Legal significance: real property must be formally transferred using deeds; ownership and liens are recorded in county records; real property is often subject to taxes, zoning laws, and easements. VA role: collect deeds and property descriptions during intake; track recording confirmations from title companies; organize documents showing property improvements or restrictions (permits, surveys)."
+  },
+  {
+   "n": 74,
+   "title": "Personal Property",
+   "text": "Personal property is any property that is movable and not permanently attached to land or buildings. It includes items like furniture, vehicles, electronics, jewelry, and other possessions that can be owned and transferred without affecting real estate. Examples include: vehicles - cars, motorcycles, boats; furniture and appliances - sofas, beds, refrigerators; jewelry and valuables - watches, artwork, collectibles; business assets - office equipment, computers, inventory."
+  },
+  {
+   "n": 75,
+   "title": "Types of Property Ownership",
+   "text": "Sole ownership: one individual holds title. Joint tenancy: two or more owners share equal interest, with survivorship rights. Tenancy in common: owners may hold unequal shares, no survivorship rights. Community property: in some states, spouses share equal ownership of property acquired during marriage."
+  },
+  {
+   "n": 76,
+   "title": "Types of Property Ownership: Sole Ownership",
+   "text": "Sole ownership. Definition: one individual holds title and all rights to the property. Example: Maria buys a condo in her name only. She can sell, mortgage, or gift it without needing anyone else's consent. VA role: track Maria as the sole owner in client files and ensure all documents reflect her name only."
+  },
+  {
+   "n": 77,
+   "title": "Sole Ownership: Advantages",
+   "text": "Sole ownership (also called ownership in severalty) means one person holds full title to a property. Advantages: 1. Full control - the owner can make all decisions regarding the property. 2. Simplicity - fewer legal formalities compared to co-ownership. 3. Clear transfer - selling or gifting the property is straightforward."
+  },
+  {
+   "n": 78,
+   "title": "Sole Ownership: Disadvantages",
+   "text": "Disadvantages: full liability - the owner is personally responsible for debts, taxes, and legal claims. No shared resources - costs, maintenance, and responsibilities are not shared. Inheritance risk - if the owner dies without a will, the property may be subject to probate delays."
+  },
+  {
+   "n": 79,
+   "title": "Types of Property Ownership: Joint Tenancy",
+   "text": "Joint tenancy. Definition: two or more owners share equal ownership, with right of survivorship (if one dies, their share automatically passes to the other(s)). Example: John and Lisa buy a vacation home as joint tenants. If John dies, Lisa automatically becomes the sole owner. VA role: note joint tenancy in intake forms and flag for attorney review of survivorship implications."
+  },
+  {
+   "n": 80,
+   "title": "Joint Tenancy: Advantages",
+   "text": "Joint tenancy is a form of property ownership where two or more people own equal shares with the right of survivorship, meaning when one owner dies, their share automatically passes to the surviving owners. Advantages: right of survivorship - avoids probate; property automatically passes to surviving owners. Shared responsibility - costs, maintenance, and decision-making can be shared among owners. Simplicity in transfer among owners - each owner has equal ownership rights."
+  },
+  {
+   "n": 81,
+   "title": "Joint Tenancy: Disadvantages",
+   "text": "Disadvantages: limited control - decisions require agreement among all owners. Liability exposure - each owner is liable for debts or legal claims related to the property. Difficult to sell individually - selling your share requires consent from other owners or may be restricted."
+  },
+  {
+   "n": 82,
+   "title": "Types of Property Ownership: Tenancy in Common",
+   "text": "Tenancy in common. Definition: two or more owners hold property, possibly in unequal shares, with no survivorship rights. Example: Alex (70%) and Priya (30%) co-own an office building as tenants in common. If Alex dies, his 70% share goes to his heirs, not Priya. VA role: record ownership percentages and heirs for estate planning or sale purposes."
+  },
+  {
+   "n": 83,
+   "title": "Tenancy in Common: Advantages",
+   "text": "Tenancy in common - advantages: flexible ownership shares - owners can hold unequal percentages of the property. Individual control over share - each owner can sell, gift, or bequeath their portion without consent from others. Shared costs and responsibilities - expenses like taxes and maintenance can be divided among owners."
+  },
+  {
+   "n": 84,
+   "title": "Tenancy in Common: Disadvantages",
+   "text": "Disadvantages: no right of survivorship - upon death, an owner's share passes according to their will or estate plan, which can complicate ownership. Potential disputes - differences in use, management, or financial contribution can lead to conflicts among owners. Complex transfers - selling or dividing property may require coordination with co-owners or legal action."
+  },
+  {
+   "n": 85,
+   "title": "Types of Property Ownership: Community Property",
+   "text": "Community property. Definition: spouses equally share property acquired during marriage. Property acquired before marriage or by gift/inheritance may remain separate. Example: Carlos and Sofia buy a house after marriage. Both have 50% ownership regardless of who paid for it. VA role: flag community property matters for estate planning, divorce, or sales. Ensure both spouses are listed on documents."
+  },
+  {
+   "n": 86,
+   "title": "Community Property: Advantages",
+   "text": "Advantages: equal ownership - both spouses have a 50/50 interest in property acquired during the marriage. Simplicity in estate planning - upon death, a spouse automatically retains their half, simplifying transfers. Shared responsibility - both spouses share in management, expenses, and liabilities."
+  },
+  {
+   "n": 87,
+   "title": "Community Property: Disadvantages",
+   "text": "Disadvantages: limited individual control - one spouse cannot sell or encumber community property without the other's consent. Liability exposure - debts or legal claims against one spouse can affect the community property. State-specific rules - only recognized in community property states, so legal treatment varies by jurisdiction."
+  },
+  {
+   "n": 88,
+   "title": "Property Transfers",
+   "text": "Ownership can be transferred through: sale/purchase - requires contracts, financing, and closing documents; gift - voluntary transfer without payment; inheritance - governed by wills, trusts, or probate; foreclosure - property seized by lenders due to non-payment."
+  },
+  {
+   "n": 89,
+   "title": "Types of Property Transfer: 1. Sale / Purchase",
+   "text": "1. Sale / purchase. Definition: ownership transfers from seller to buyer through a formal transaction. Requires contracts, financing, and closing documents. Example: Emily buys a townhouse from David. They sign a purchase agreement, arrange a mortgage, and close at the title company. Ownership transfers when the deed is recorded. VA role: collect and organize contracts, mortgage documents, and ensure the closing is scheduled."
+  },
+  {
+   "n": 90,
+   "title": "Sale / Purchase: Advantages",
+   "text": "Advantages: clear ownership transfer - legal title is fully transferred to the buyer. Financial benefit - seller receives payment; buyer acquires property rights. Flexibility - buyer and seller can negotiate terms, contingencies, and timelines."
+  },
+  {
+   "n": 91,
+   "title": "Sale / Purchase: Disadvantages",
+   "text": "Disadvantages: costs and fees - closing costs, taxes, agent commissions, and legal fees can be significant. Time-consuming process - inspections, financing, and title work can delay the transaction. Risk of disputes - issues may arise over property condition, disclosures, or contract terms."
+  },
+  {
+   "n": 92,
+   "title": "Types of Property Transfer: 2. Gift",
+   "text": "Gift. Definition: voluntary transfer of property without receiving payment. Often documented with a deed of gift. Example: Grandpa gifts his vacation cabin to his granddaughter. No money changes hands, but the transfer must be recorded to update legal ownership. VA role: obtain the deed of gift, ensure proper recording, and track tax documentation if required."
+  },
+  {
+   "n": 93,
+   "title": "Gift: Advantages",
+   "text": "Advantages: simple transfer - can transfer property without a sale or complex transaction. Estate planning tool - helps reduce estate size and distribute assets to heirs or beneficiaries. Potential tax benefits - in some cases, gifting can minimize estate or inheritance taxes."
+  },
+  {
+   "n": 94,
+   "title": "Gift: Disadvantages",
+   "text": "Disadvantages: tax implications - gifts may be subject to gift tax or reporting requirements. Irrevocable transfer - once gifted, the donor loses ownership and control. Potential disputes - family disagreements or challenges to the gift can arise."
+  },
+  {
+   "n": 95,
+   "title": "Types of Property Transfer: 3. Inheritance",
+   "text": "Inheritance. Definition: transfer of property after death, typically governed by a will, trust, or probate court. Example: Sarah inherits her uncle's farm according to his will. The attorney must open probate, confirm heirs, and record the deed in her name. VA role: gather the will or trust documents, maintain probate filings, and ensure deeds are updated."
+  },
+  {
+   "n": 96,
+   "title": "Inheritance: Advantages",
+   "text": "Advantages: automatic transfer via will - property passes according to the deceased's wishes. Preserves family assets - keeps property within the family or designated beneficiaries. No immediate purchase required - heirs acquire property without paying for it."
+  },
+  {
+   "n": 97,
+   "title": "Inheritance: Disadvantages",
+   "text": "Disadvantages: probate process - property may be delayed or subject to court supervision, which can be time-consuming and costly. Potential disputes - conflicts can arise among heirs or beneficiaries. Tax implications - inheritance may be subject to estate or inheritance taxes depending on jurisdiction."
+  },
+  {
+   "n": 98,
+   "title": "Types of Property Transfer: 4. Foreclosure",
+   "text": "Foreclosure. Definition: property is seized by lenders when the owner fails to pay the mortgage or loan. Example: Mark defaults on his home mortgage. The bank initiates foreclosure, sells the property at auction, and ownership transfers to the winning bidder. VA role: track foreclosure notices, organize court filings, and maintain communication between lender, attorney, and client."
+  },
+  {
+   "n": 99,
+   "title": "Foreclosure: Advantages",
+   "text": "Advantages: debt recovery for lender - lender can reclaim funds through the sale of the property. Opportunity for buyers - foreclosed properties are sometimes sold at below-market prices. Clears defaulted loans - removes non-performing loans from the lender's books."
+  },
+  {
+   "n": 100,
+   "title": "Foreclosure: Disadvantages",
+   "text": "Disadvantages: loss for borrower - homeowner loses property and equity. Credit impact - foreclosure severely damages the borrower's credit rating. Complex legal process - involves legal notices, court filings, and potential delays."
+  },
+  {
+   "n": 101,
+   "title": "Key Parties in Real Estate Matters",
+   "text": "Buyers and sellers: main transaction parties. Lenders: provide financing; require promissory notes, liens, and mortgage agreements. Brokers and agents: market properties and negotiate sales. Title companies: verify ownership, issue title insurance, manage closings. [Label missing on the slide; the fifth party is attorneys]: oversee contracts, disputes, and compliance."
+  },
+  {
+   "n": 102,
+   "title": "Key Parties: 1. Buyers & Sellers",
+   "text": "1. Buyers and sellers. Role: main parties in the transaction; buyer acquires property, seller transfers it. Example: John wants to buy a condo from Lisa. John is the buyer; Lisa is the seller. VA role: track communications, document submissions, and deadlines for both parties."
+  },
+  {
+   "n": 103,
+   "title": "Buyers: Advantages",
+   "text": "Buyers - individuals or entities purchasing property. Advantages: ownership acquisition - gain legal title and property rights. Investment opportunity - potential for appreciation or rental income. Control over property use - decide how to use, develop, or modify the property."
+  },
+  {
+   "n": 104,
+   "title": "Buyers: Disadvantages",
+   "text": "Disadvantages: financial burden - must secure financing and pay purchase price, closing costs, and ongoing expenses. Risk of property issues - may inherit liens, defects, or legal disputes if due diligence is insufficient. Time and effort - buying property involves inspections, negotiations, and paperwork."
+  },
+  {
+   "n": 105,
+   "title": "Sellers: Advantages",
+   "text": "Sellers - individuals or entities transferring property ownership to a buyer. Advantages: financial gain - receive payment for the property. Debt relief - can use proceeds to pay off mortgages or other obligations. Ability to divest unwanted property - free up assets or move resources elsewhere."
+  },
+  {
+   "n": 106,
+   "title": "Key Parties: 2. Lenders",
+   "text": "2. Lenders. Role: provide financing for buyers; secure loans with promissory notes and liens. Example: Bank of America provides a mortgage for John's condo purchase. The bank files a lien on the property until the loan is repaid. VA role: collect loan documents, track approval deadlines, and organize lien filings."
+  },
+  {
+   "n": 107,
+   "title": "Lenders: Advantages",
+   "text": "Advantages: interest income - earn money from loan interest and fees. Security - mortgage liens give lenders a legal claim to the property if the borrower defaults. Expand business - lending supports property market activity and client relationships."
+  },
+  {
+   "n": 108,
+   "title": "Key Parties: 3. Brokers & Agents",
+   "text": "3. Brokers and agents. Role: market the property, facilitate offers, and negotiate terms. Example: a real estate agent lists Lisa's condo, schedules showings, and negotiates the price with John. VA role: maintain communication logs, track listing agreements, and organize inspection schedules."
+  },
+  {
+   "n": 109,
+   "title": "Brokers & Agents: Advantages",
+   "text": "Advantages: expert guidance - provide knowledge of market conditions, pricing, and legal requirements. Negotiation support - help clients secure favorable terms and navigate contracts. Time-saving - handle showings, paperwork, and coordination between parties."
+  },
+  {
+   "n": 110,
+   "title": "Brokers & Agents: Disadvantages",
+   "text": "Disadvantages: cost - commissions and fees can be substantial. Potential conflicts of interest - may prioritize higher commissions or personal gain over client needs. Reliance on professional performance - poor service or errors can lead to delays or disputes."
+  },
+  {
+   "n": 111,
+   "title": "Key Parties: 4. Title Companies",
+   "text": "4. Title companies. Role: verify ownership, issue title insurance, and manage the closing process. Example: Fidelity Title conducts a title search, confirms Lisa owns the condo free of encumbrances, and prepares the closing statement. VA role: follow up on title reports, ensure recording of deeds, and store certified copies."
+  },
+  {
+   "n": 112,
+   "title": "Title Companies: Advantages",
+   "text": "Advantages: title verification - ensure the property has a clear title, free of liens or disputes. Title insurance - protects buyers and lenders against future claims or legal issues. Facilitates closing - coordinates documents, funds, and recording to complete the transaction smoothly."
+  },
+  {
+   "n": 113,
+   "title": "Title Companies: Disadvantages",
+   "text": "Disadvantages: cost - title search and insurance fees add to closing expenses. Limited control - cannot resolve all underlying legal disputes; only provides insurance and verification. Dependent on records - accuracy relies on public records, which may sometimes be incomplete or outdated."
+  },
+  {
+   "n": 114,
+   "title": "Key Parties: 5. Attorneys",
+   "text": "5. Attorneys. Role: oversee contracts, resolve disputes, and ensure legal compliance. Example: Lisa hires a real estate attorney to review the purchase agreement and handle any closing issues. VA role: prepare documents, organize correspondence, and track deadlines for contract review or dispute resolution."
+  },
+  {
+   "n": 115,
+   "title": "Attorneys: Advantages",
+   "text": "Advantages: legal expertise - ensure compliance with laws, contracts, and local regulations. Risk reduction - help prevent disputes and identify potential legal issues before closing. Representation - can advocate for clients in negotiations, closings, or litigation."
+  },
+  {
+   "n": 116,
+   "title": "Attorneys: Disadvantages",
+   "text": "Disadvantages: cost - legal fees can be significant, especially for complex transactions or disputes. Time-consuming - legal review and consultations may extend the transaction timeline. Limited necessity in some states - in certain jurisdictions, attorney involvement is optional, making their role less direct in some transactions."
+  },
+  {
+   "n": 117,
+   "title": "Recording & Title",
+   "text": "Title - legal ownership of property. Recording - registering deeds and liens with the county to give public notice."
+  },
+  {
+   "n": 118,
+   "title": "Title",
+   "text": "Title means the legal ownership of a property. It represents the bundle of rights that come with owning real estate (use, transfer, exclude others, etc.). Title can be transferred through sale, gift, inheritance, or foreclosure."
+  },
+  {
+   "n": 119,
+   "title": "Recording",
+   "text": "Recording registers property documents with the county, providing public notice of ownership and preventing disputes. Unrecorded documents risk ownership challenges."
+  },
+  {
+   "n": 120,
+   "title": "VA's Role in Client Intake",
+   "text": "The intake process highlights the strengths of VAs, including: gathering client information (names, addresses, marital status, ownership details); collecting preliminary documents (IDs, deeds, contracts, loan statements); organizing an intake file for the attorney; scheduling consultations and maintaining communication logs."
+  },
+  {
+   "n": 121,
+   "title": "VA's Role in Client Intake: Why It Matters",
+   "text": "Why it matters: the intake process is the foundation of a real estate case or transaction. A well-organized intake saves attorneys time, reduces errors, and ensures smoother communication with clients."
+  },
+  {
+   "n": 122,
+   "title": "VA's Role in Client Intake: 1. Gathering Client Information",
+   "text": "1. Gathering client information: names, addresses, marital status, contact details; ownership details (sole, joint tenancy, community property). Example: for a married couple buying a home, you would note both names and confirm how they wish to hold title."
+  },
+  {
+   "n": 123,
+   "title": "VA's Role in Client Intake: 2. Collecting Preliminary Documents",
+   "text": "2. Collecting preliminary documents: IDs, property deeds, purchase agreements, mortgage/loan statements. Example: if a seller is refinancing, the VA ensures copies of the existing deed and loan payoff statements are included."
+  },
+  {
+   "n": 124,
+   "title": "VA's Role in Client Intake: 3. Creating an Organized Intake File",
+   "text": "3. Creating an organized intake file: build digital or physical folders with labeled sections; keep documents easily accessible for the attorney and title company."
+  },
+  {
+   "n": 125,
+   "title": "VA's Role in Client Intake: 4. Scheduling & Communication",
+   "text": "4. Scheduling and communication: book client consultations, confirm appointments; maintain a log of calls, emails, and status updates. Example: you may note that the buyer emailed in proof of funds on Monday, and a follow-up call is scheduled with the lender Wednesday."
+  },
+  {
+   "n": 126,
+   "title": "Key Takeaway for VAs",
+   "text": "Key takeaway for VAs: the intake process is where organization and attention to detail make the biggest impact. VAs act as the first point of structure - setting up the file correctly, ensuring complete documentation, and keeping everyone on the same page."
+  },
+  {
+   "n": 127,
+   "title": "Thank You!",
+   "text": "Closing slide: 'Thank You!' with the Legal Support Help logo over a dusk photo of a suburban house."
+  }
+ ],
+ "updates": [
+  {
+   "slides": [
+    10
+   ],
+   "kind": "Clarification",
+   "title": "The grant deed is California's standard deed",
+   "text": "The grant deed is not just 'state-specific': it is the deed used in most California sales, and general or special warranty deeds are rarely used here. Using the word 'grant' implies by statute (Civil Code 1113) that the grantor has not already conveyed the property and that it is free from encumbrances the grantor made or allowed, unless they are disclosed. Buyers rely on title insurance, not deed warranties, for broader protection.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1113 (implied covenants in a grant)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1113"
+    },
+    {
+     "label": "Cal. Civil Code 1092 (form of grant deed)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1092"
+    }
+   ]
+  },
+  {
+   "slides": [
+    26
+   ],
+   "kind": "Clarification",
+   "title": "A mortgage is not always foreclosed in court",
+   "text": "A mortgage is foreclosed in court (judicial foreclosure, Code of Civil Procedure 725a) unless it contains a power of sale, in which case it can be foreclosed by a non-judicial sale under Civil Code 2924 et seq. In practice, California home loans are secured by deeds of trust with a power of sale, and most California foreclosures are non-judicial trustee's sales.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 2924 (power of sale; notice of default)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2924"
+    },
+    {
+     "label": "Cal. Code of Civil Procedure 725a (judicial foreclosure)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=725a"
+    }
+   ]
+  },
+  {
+   "slides": [
+    41
+   ],
+   "kind": "Clarification",
+   "title": "California's seller disclosure form is the Transfer Disclosure Statement",
+   "text": "In California, the statutory seller disclosure for most sales of 1-4 unit residential property is the Real Estate Transfer Disclosure Statement (TDS) in the form set by Civil Code 1102.6, and the Natural Hazard Disclosure Statement is required by Civil Code 1103 et seq. The 'Seller Property Questionnaire' used in many California sales is a broker association form, not a statute. The federal lead-based paint disclosure applies to housing built before 1978.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1102.6 (TDS form)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1102.6"
+    },
+    {
+     "label": "Cal. Civil Code 1103.2 (Natural Hazard Disclosure)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1103.2"
+    }
+   ]
+  },
+  {
+   "slides": [
+    51,
+    89
+   ],
+   "kind": "Slide error",
+   "title": "Title passes on delivery of the deed; recording gives notice",
+   "text": "A deed takes effect, and title passes, when the signed deed is delivered to and accepted by the grantee (Civil Code 1054); recording is not what transfers ownership. Recording gives constructive notice to everyone (Civil Code 1213) and protects the buyer: an unrecorded conveyance is void against a later good-faith buyer or lender who records first (Civil Code 1214). In an escrow sale, delivery and recording happen together at close of escrow, so the recorded date is usually treated as the transfer date.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1054 (delivery)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1054"
+    },
+    {
+     "label": "Cal. Civil Code 1213 (constructive notice)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1213"
+    },
+    {
+     "label": "Cal. Civil Code 1214 (unrecorded conveyances)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1214"
+    }
+   ]
+  },
+  {
+   "slides": [
+    76
+   ],
+   "kind": "Clarification",
+   "title": "Title in one name may still be community property",
+   "text": "In California, property a married person (or registered domestic partner) acquires during the marriage is presumed to be community property even if the deed names only one spouse (Family Code 760). Both spouses must join in signing any sale, lease of more than one year or encumbrance of community real property (Family Code 1102). At intake, always record marital status and how title is held, and flag any mismatch for the attorney.",
+   "sources": [
+    {
+     "label": "Cal. Family Code 760 (community property)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=760"
+    },
+    {
+     "label": "Cal. Family Code 1102 (both spouses must join)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=1102"
+    }
+   ]
+  },
+  {
+   "slides": [
+    81
+   ],
+   "kind": "Slide error",
+   "title": "A joint tenant can sell or sever without the others' consent",
+   "text": "A joint tenant does not need the other owners' consent to transfer their own interest. Any joint tenant can sever the joint tenancy by conveying their interest to a third party or even to themselves (Civil Code 683.2); the transferred share becomes a tenancy in common and loses the right of survivorship. The real drawbacks are that a co-owner can sever without warning, and that selling the whole property still requires all owners to sign.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 683.2 (severance of joint tenancy)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=683.2"
+    },
+    {
+     "label": "Cal. Civil Code 683 (joint tenancy defined)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=683"
+    }
+   ]
+  },
+  {
+   "slides": [
+    94
+   ],
+   "kind": "Clarification",
+   "title": "Gift tax reporting and California reassessment",
+   "text": "For 2026 the federal gift tax annual exclusion is $19,000 per recipient; a gift of real property above that amount must be reported on IRS Form 709, although tax is usually not owed until the lifetime exemption ($15 million for 2026) is used up. California has no gift or inheritance tax, but a gift of real property is a change in ownership that can trigger property tax reassessment; since Proposition 19 (effective February 16, 2021), the parent-child exclusion is limited to a family home that the child makes their own home, with a value cap.",
+   "sources": [
+    {
+     "label": "IRS: Frequently asked questions on gift taxes",
+     "url": "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes"
+    },
+    {
+     "label": "California State Board of Equalization: Proposition 19",
+     "url": "https://www.boe.ca.gov/prop19/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    101
+   ],
+   "kind": "Slide error",
+   "title": "Missing label: Attorneys",
+   "text": "The fifth orange label on this slide was blank. The party that oversees contracts, disputes and compliance is the attorney, as the deck's later 'Attorneys' slides (114-116) explain. In California, only a licensed attorney may give legal advice; the legal assistant works under the attorney's supervision.",
+   "sources": [
+    {
+     "label": "Cal. Business and Professions Code 6125 (practice of law)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=6125"
+    },
+    {
+     "label": "State Bar of California: Rules of Professional Conduct (Rule 5.3)",
+     "url": "https://www.calbar.ca.gov/Attorneys/Conduct-Discipline/Rules/Rules-of-Professional-Conduct"
+    }
+   ]
+  },
+  {
+   "slides": [
+    119
+   ],
+   "kind": "Clarification",
+   "title": "How recording works in California and Los Angeles County",
+   "text": "In Los Angeles County, deeds and liens are recorded with the Registrar-Recorder/County Clerk. A deed must be acknowledged before a notary to be recorded, and a transfer deed is normally submitted with a Preliminary Change of Ownership Report (Revenue and Taxation Code 480) and a documentary transfer tax declaration. California is a race-notice state: an unrecorded deed is still valid between the parties, but it is void against a later good-faith buyer or lender who records first (Civil Code 1214).",
+   "sources": [
+    {
+     "label": "LA County Registrar-Recorder/County Clerk: real estate records",
+     "url": "https://www.lavote.gov/home/records/real-estate-records"
+    },
+    {
+     "label": "Cal. Civil Code 1214",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1214"
+    },
+    {
+     "label": "Cal. Revenue and Taxation Code 480 (PCOR)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=480"
+    }
+   ]
+  }
+ ],
+ "practiceLab": {
+  "title": "Practice Lab: The Delgado File",
+  "role": "Real estate legal assistant (VA) at Langford Real Estate Law Group",
+  "caseFile": {
+   "client": "Rosa Delgado (seller), widow of Victor Delgado (died March 9, 2025); her son Tomas Delgado lives in the backyard ADU",
+   "matter": "Seller representation in the sale of 2318 Jacaranda Lane, Whittier, CA 90601 (APN 8138-014-022), Los Angeles County, to Andre and Natalie Brooks for $985,000",
+   "summary": "Rosa Delgado, 68, and her late husband Victor bought 2318 Jacaranda Lane in Whittier in 2004. The house was built in 1952; a detached ADU was added in 2021. Victor died on March 9, 2025. On November 30, 2026 Rosa accepted an offer of $985,000 from Andre and Natalie Brooks, with escrow at Sierra Vista Escrow, Inc. (Escrow No. SVE-26-04418) and title through Golden Mesa Title Company (Order No. GMT-26-118452). Close of escrow is set for January 8, 2027. Rosa retained Langford Real Estate Law Group on December 1, 2026 to review the sale and clear title issues. Atty. Rebecca Langford (she/her) is the supervising attorney. Today is December 3, 2026. Your job is to open the file, read the vesting deed and the preliminary title report, organize the transaction documents and track closing and recording. You do not give Rosa legal advice; every legal judgment goes to Atty. Langford."
+  },
+  "activities": [
+   {
+    "id": "d1a1",
+    "title": "Opening the Delgado File",
+    "minutes": 10,
+    "slideRefs": [
+     120,
+     121,
+     122,
+     123,
+     124,
+     125
+    ],
+    "brief": "Rosa called the firm on December 1 and Atty. Langford has agreed to take the matter. Read the intake notes and the attorney's email, then work through the intake steps. You are opening and organizing the file, not answering Rosa's legal questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Intake notes",
+      "content": "LANGFORD REAL ESTATE LAW GROUP - NEW CLIENT INTAKE\nTaken by: Legal Assistant   Date: 12/01/2026\n\nClient: Rosa Delgado, (562) 555-0173, rosa.delgado@example.com\nMailing address: 2318 Jacaranda Lane, Whittier, CA 90601\nMarital status: widowed - husband Victor Delgado died 03/09/2025\nProperty: 2318 Jacaranda Lane, Whittier (APN 8138-014-022), single-family home built 1952, detached ADU built 2021\nTitle (per Rosa): 'Victor and I bought it together in 2004. I think both our names are on it.'\nSale: accepted offer from Andre & Natalie Brooks, $985,000, accepted 11/30/2026; COE 01/08/2027\nEscrow: Sierra Vista Escrow, Inc., Esc. No. SVE-26-04418, officer Dana Whitley\nTitle: Golden Mesa Title Company, Order No. GMT-26-118452\nListing agent: Lynn Paik, Westridge Realty\nLoan: Harborline Bank, N.A. (Rosa still makes the payments)\nOther occupants: son Tomas Delgado lives in the ADU, pays $1,400/month, nothing in writing\n\nRosa's questions:\n- 'Do I have to go through probate for Victor's half before I can sell?'\n- 'Can I just sign a quitclaim to put Tomas on title now so he gets part of the money?'"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Langford",
+      "content": "From: Rebecca Langford\nTo: Legal Assistant\nDate: 12/01/2026\nRe: Delgado - 2318 Jacaranda Lane\n\nPlease open the Delgado file today. I need the vesting deed, a certified copy of Victor's death certificate, the preliminary title report, the purchase agreement and counters, and the current Harborline payoff statement. Set up the usual folders and send me a summary of what we have and what is missing. Book Rosa for a consultation with me this week.\n\nDo not answer Rosa's probate or quitclaim questions yourself - tell her I will go over them with her at the consultation, and log both questions in the file."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the VA's intake steps for the Delgado matter in the order the training presents them.",
+      "items": [
+       "Gather Rosa's information: names, contact details, marital status and ownership details",
+       "Collect the preliminary documents: ID, vesting deed, purchase agreement and loan payoff statement",
+       "Build the organized intake file with labeled sections for the attorney and title company",
+       "Book Rosa's consultation with Atty. Langford and log calls, emails and status updates"
+      ],
+      "explanation": "The training lists the VA's intake role in four steps: gathering client information, collecting preliminary documents, creating an organized intake file, and scheduling and communication.",
+      "slideRef": 122
+     },
+     {
+      "type": "multi",
+      "prompt": "Atty. Langford asked for a summary of what is still missing. Select ALL items she asked for that the intake notes show the firm does NOT yet have in hand.",
+      "options": [
+       "The recorded vesting deed (Rosa only 'thinks' both names are on it)",
+       "A certified copy of Victor's death certificate",
+       "The preliminary title report from Golden Mesa Title",
+       "The current Harborline Bank payoff statement",
+       "Rosa's phone number and email address",
+       "The escrow number and escrow officer's name"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "The intake notes record Rosa's contact details and the escrow information, but nothing shows the firm has received the vesting deed, the death certificate, the preliminary report or the payoff statement. Collecting deeds and loan or payoff statements is part of step 2 of intake.",
+      "slideRef": 123
+     },
+     {
+      "type": "mc",
+      "prompt": "Rosa calls again: 'Just tell me yes or no - can I quitclaim the house to Tomas before closing?' What is the best response?",
+      "options": [
+       "Tell her yes, because a quitclaim deed has no warranties and is meant for family transfers",
+       "Tell her no, because the house is already in escrow",
+       "Explain that you cannot give legal advice, that Atty. Langford will go over it at her consultation, and log the question in the file",
+       "Email her a blank quitclaim deed form so she can decide for herself"
+      ],
+      "answer": 2,
+      "explanation": "The VA gathers information and keeps the file organized but never gives legal advice; Atty. Langford asked that both questions be routed to her and logged. A quitclaim to Tomas would also affect the pending sale, title and taxes, which are legal judgments.",
+      "slideRef": 125
+     }
+    ]
+   },
+   {
+    "id": "d1a2",
+    "title": "Reading the Vesting Deed",
+    "minutes": 10,
+    "slideRefs": [
+     7,
+     8,
+     10,
+     55,
+     79,
+     80,
+     81
+    ],
+    "brief": "Golden Mesa Title sent a copy of the deed that vested title in the Delgados. Read it with Rosa's statement about Victor's estate and answer the questions Atty. Langford will expect you to flag.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Vesting deed (excerpt)",
+      "content": "RECORDING REQUESTED BY: Westlake Title Co.\nWHEN RECORDED MAIL TO: Victor and Rosa Delgado, 2318 Jacaranda Lane, Whittier, CA 90601\nRecorded in Official Records, County of Los Angeles, 06/18/2004, Instrument No. 20041553207\nAPN: 8138-014-022\n\nGRANT DEED\nFOR A VALUABLE CONSIDERATION, receipt of which is hereby acknowledged,\nHAROLD J. WHITCOMB and JUNE A. WHITCOMB, husband and wife as joint tenants,\nhereby GRANT(S) to\nVICTOR DELGADO and ROSA DELGADO, husband and wife as joint tenants,\nthe following described real property in the City of Whittier, County of Los Angeles, State of California:\nLot 14 of Tract No. 15521, as per map recorded in Book 341, Pages 18 to 20 of Maps, in the office of the County Recorder of said County.\n\n[signed] Harold J. Whitcomb   [signed] June A. Whitcomb\n[Notary acknowledgment, State of California, County of Los Angeles, 06/14/2004]"
+     },
+     {
+      "label": "Exhibit 4 - Rosa's statement (from consultation prep call)",
+      "content": "'Victor left a will that splits everything between me and our two kids, Tomas and Elena. Elena says that means she owns part of the house now and has to sign the sale papers. Nobody has filed anything with a court. I have Victor's death certificate somewhere but it is a photocopy.'"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Based on the deed, who are the grantees and how did they take title?",
+      "options": [
+       "Harold and June Whitcomb, as joint tenants",
+       "Victor and Rosa Delgado, as tenants in common",
+       "Victor and Rosa Delgado, as joint tenants",
+       "Victor and Rosa Delgado, as community property with right of survivorship"
+      ],
+      "answer": 2,
+      "explanation": "The grantors (Whitcombs) granted to the grantees, 'Victor Delgado and Rosa Delgado, husband and wife as joint tenants'. The deed's vesting language is what the VA records; the training says to review the deed for the form of ownership.",
+      "slideRef": 55
+     },
+     {
+      "type": "mc",
+      "prompt": "Elena says Victor's will gives her part of the house. Under the joint tenancy shown on the deed, what is the general rule you should note for Atty. Langford?",
+      "options": [
+       "Victor's half passes under his will, so Elena and Tomas each own part of the house",
+       "The house must be sold through probate court because Victor had a will",
+       "Title stays in Victor's name until the buyers' deed is recorded",
+       "On Victor's death his interest passed to Rosa by right of survivorship, outside his will and probate; the attorney will confirm and advise"
+      ],
+      "answer": 3,
+      "explanation": "Joint tenancy carries a right of survivorship: when one joint tenant dies, the interest passes automatically to the surviving joint tenant and avoids probate for that interest. A will does not control joint tenancy property. Atty. Langford gives the advice; the VA flags the survivorship issue.",
+      "slideRef": 79
+     },
+     {
+      "type": "multi",
+      "prompt": "Before Rosa can sell as the sole owner, Victor's name must be cleared from title of record. Select ALL items the VA should gather or prepare for Atty. Langford's review.",
+      "options": [
+       "A certified copy of Victor's death certificate (not a photocopy)",
+       "A draft Affidavit - Death of Joint Tenant for Atty. Langford to review",
+       "A copy of the 2004 recorded grant deed showing the joint tenancy",
+       "A grant deed from Elena and Tomas to Rosa",
+       "A probate petition naming Elena as executor",
+       "Notes of Elena's claim for the attorney"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       5
+      ],
+      "explanation": "A surviving joint tenant clears the deceased owner from title by recording an affidavit of death of joint tenant with a certified copy of the death certificate (Probate Code 210), referencing the vesting deed. Elena and Tomas did not hold title, so their deeds are not needed, and no probate is required for joint tenancy property; Elena's claim still goes to the attorney.",
+      "slideRef": 80
+     },
+     {
+      "type": "mc",
+      "prompt": "Rosa mentions that in 2023 she 'thought about' deeding her half to Tomas but never did. Why does the training's joint tenancy material make that worth noting?",
+      "options": [
+       "Because a joint tenant can sever the joint tenancy by conveying their own interest, which would have ended survivorship for that share, so the attorney should confirm no such deed was ever recorded",
+       "Because a joint tenant cannot convey their interest without the other owner's consent",
+       "Because quitclaim deeds are illegal between family members",
+       "Because joint tenancy ends automatically after 20 years"
+      ],
+      "answer": 0,
+      "explanation": "A joint tenant can sever without the other's consent by conveying their own share (Civil Code 683.2); a severed share becomes a tenancy in common with no survivorship. The title search should confirm that no severance deed was recorded before Victor died.",
+      "slideRef": 81
+     }
+    ]
+   },
+   {
+    "id": "d1a3",
+    "title": "Preliminary Report, Encumbrances and Fixtures",
+    "minutes": 10,
+    "slideRefs": [
+     23,
+     44,
+     46,
+     56,
+     72,
+     73,
+     74
+    ],
+    "brief": "The preliminary title report has arrived, and Rosa has sent a list of things she wants to take with her. Read both and sort out what affects title and what passes with the house.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Preliminary report excerpt",
+      "content": "GOLDEN MESA TITLE COMPANY - PRELIMINARY REPORT\nOrder No. GMT-26-118452   Dated as of 11/28/2026 at 7:30 a.m.\nProperty: 2318 Jacaranda Lane, Whittier, CA 90601   APN 8138-014-022\n\nVested in: VICTOR DELGADO and ROSA DELGADO, husband and wife as joint tenants\n\nExceptions:\n1. General and special county taxes, fiscal year 2026-2027: 1st installment $4,812.40 PAID; 2nd installment $4,812.40 OPEN (delinquent after 04/10/2027).\n2. Easement for public utilities (poles and wires) over the rear 5 feet, recorded 03/02/1951, Book 35612, Page 88.\n3. Deed of trust to secure $310,000, recorded 08/22/2016, Instrument No. 20161004417. Trustor: Victor Delgado and Rosa Delgado. Beneficiary: Harborline Bank, N.A.\n4. Abstract of judgment against VICTOR M. DELGADO, $14,250, in favor of Pacific Crest Collections LLC, recorded 05/07/2019.\n5. UCC fixture filing, secured party BrightArc Solar Leasing LLC, collateral: rooftop solar energy system, recorded 09/12/2022.\n\nRequirement: Death of Victor Delgado to be established by recorded affidavit with certified death certificate."
+     },
+     {
+      "label": "Exhibit 6 - Rosa's 'taking with me' list (email)",
+      "content": "From: Rosa Delgado\nTo: Legal Assistant\nDate: 12/02/2026\n\nThings I'm taking when I move:\n- the dining room chandelier (it was my mother's) - it's wired into the ceiling\n- my washer and dryer (freestanding)\n- the wooden garden shed - it just sits on skids, not bolted down\n- the patio furniture\n- the built-in dishwasher (it's brand new)\nAlso, Victor never had any court judgments. His middle name was Antonio, not M."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Under the training's definitions, which items on Rosa's list are fixtures or other real property that would normally pass to the buyers with the house unless the purchase agreement excludes them? Select ALL that apply.",
+      "options": [
+       "The dining room chandelier wired into the ceiling",
+       "The built-in dishwasher",
+       "The freestanding washer and dryer",
+       "The garden shed resting on skids",
+       "The patio furniture"
+      ],
+      "answer": [
+       0,
+       1
+      ],
+      "explanation": "Fixtures are items permanently attached to the property, such as built-in appliances and wired-in light fixtures, and they are treated as real property. Freestanding appliances, a movable shed on skids and patio furniture are personal property. Because Rosa wants the chandelier and dishwasher, the attorney must make sure they are excluded in writing in the purchase agreement.",
+      "slideRef": 72
+     },
+     {
+      "type": "mc",
+      "prompt": "Exception 4 is an abstract of judgment against 'Victor M. Delgado', and Rosa says Victor's middle name was Antonio. What should you do?",
+      "options": [
+       "Flag it for Atty. Langford and ask escrow/title for the statement of information process so the title company can determine whether the judgment affects this property",
+       "Remove exception 4 from the report yourself, since it is obviously someone else",
+       "Tell Rosa the judgment will be paid from her sale proceeds",
+       "Ignore it, because judgments are not liens on real property"
+      ],
+      "answer": 0,
+      "explanation": "An abstract of judgment is a possible lien and a cloud on title. Whether it attaches to this property is a legal and title question: the VA flags it for the attorney and helps gather the identity information (statement of information) the title company uses to rule out a different person with a similar name.",
+      "slideRef": 23
+     },
+     {
+      "type": "mc",
+      "prompt": "Which exception on the report is most likely to remain on title after the sale, because the buyers normally take the property subject to it?",
+      "options": [
+       "Exception 3, the Harborline Bank deed of trust",
+       "Exception 4, the abstract of judgment",
+       "Exception 2, the public utility easement over the rear 5 feet",
+       "The requirement to record the affidavit of Victor's death"
+      ],
+      "answer": 2,
+      "explanation": "An easement is a right to use another's land for a specific purpose such as utilities, and it generally runs with the land, so the buyers take title subject to it. The deed of trust is paid off and reconveyed at closing, and the judgment and the death requirement must be resolved before closing.",
+      "slideRef": 46
+     },
+     {
+      "type": "order",
+      "prompt": "Put these title-clearing steps for the Delgado closing in a sensible order.",
+      "items": [
+       "Record the affidavit of death of joint tenant so title stands in Rosa alone",
+       "Resolve exception 4 (judgment) through the statement of information with Golden Mesa",
+       "Order the Harborline Bank payoff demand through escrow",
+       "At close of escrow, pay off the loan and record the reconveyance of the deed of trust"
+      ],
+      "explanation": "Title must first show Rosa as the sole owner and the judgment cloud must be cleared, so the title company can insure the sale. Escrow then orders the lender's payoff demand, pays the loan from the sale proceeds at closing, and the trustee records a reconveyance releasing the lien.",
+      "slideRef": 56
+     }
+    ]
+   },
+   {
+    "id": "d1a4",
+    "title": "Parties, Purchase Agreement and Disclosures",
+    "minutes": 10,
+    "slideRefs": [
+     12,
+     13,
+     39,
+     41,
+     42,
+     43,
+     101,
+     111,
+     114
+    ],
+    "brief": "Escrow has opened. Read the purchase agreement summary and the escrow officer's email, then identify the parties, the required disclosures and the occupancy issue Atty. Langford needs to see.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Purchase agreement summary",
+      "content": "RESIDENTIAL PURCHASE AGREEMENT - KEY TERMS (accepted 11/30/2026)\nBuyers: Andre Brooks and Natalie Brooks\nSeller: Rosa Delgado (agreement lists 'Rosa Delgado, surviving joint tenant')\nProperty: 2318 Jacaranda Lane, Whittier, CA 90601, APN 8138-014-022\nPrice: $985,000; initial deposit $29,550 to escrow within 3 business days\nFinancing: new loan $788,000 from Crestline Home Loans; loan contingency 17 days\nInspection contingency: 17 days\nClose of escrow: 01/08/2027\nPossession: on close of escrow, property delivered vacant\nExcluded items: none listed\nTitle: seller to convey by grant deed; buyers to receive a CLTA/ALTA homeowner's policy of title insurance"
+     },
+     {
+      "label": "Exhibit 8 - Email from escrow officer",
+      "content": "From: Dana Whitley, Sierra Vista Escrow, Inc.\nTo: Legal Assistant\nDate: 12/02/2026\nRe: SVE-26-04418 Delgado/Brooks\n\nBuyers' deposit of $29,550 received 12/02. Still waiting on seller disclosures. The listing agent says the house is 'from the fifties.' Also, the buyers' agent mentioned someone is living in the back unit - the contract says vacant at close. Please confirm."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which seller disclosures should you make sure are in the file for Atty. Langford's review? Select ALL that apply.",
+      "options": [
+       "Real Estate Transfer Disclosure Statement (TDS)",
+       "Natural Hazard Disclosure (NHD) statement",
+       "Federal lead-based paint disclosure, because the house was built in 1952",
+       "A Seller's Property Information Sheet required by California statute",
+       "The buyers' owner's title insurance policy"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "In California a sale of a single-family home generally needs the TDS (Civil Code 1102 et seq.) and an NHD; the federal lead-based paint disclosure applies to housing built before 1978. There is no California statute requiring a 'Seller's Property Information Sheet', and the title policy is not a seller disclosure.",
+      "slideRef": 41
+     },
+     {
+      "type": "mc",
+      "prompt": "The agreement says the property is delivered vacant at close, but Tomas lives in the ADU and pays $1,400 a month with nothing in writing. What do you do?",
+      "options": [
+       "Nothing; an oral arrangement is not a tenancy",
+       "Tell Tomas he must move out by January 8",
+       "Flag it for Atty. Langford: Tomas may be a month-to-month tenant, which affects the possession term and requires proper notice, and gather any payment records",
+       "Ask the escrow officer to change the possession date"
+      ],
+      "answer": 2,
+      "explanation": "A lease can be oral or month-to-month; paying monthly rent for occupancy suggests a tenancy. Whether and how Tomas must leave, and how that fits the 'vacant at close' term, are legal questions for the attorney. The VA gathers the facts (payment history, any notices) and flags the issue.",
+      "slideRef": 16
+     },
+     {
+      "type": "mc",
+      "prompt": "Which party in this transaction is responsible for searching title, issuing the title policy and handling the recording at closing?",
+      "options": [
+       "Westridge Realty",
+       "Crestline Home Loans",
+       "Langford Real Estate Law Group",
+       "Golden Mesa Title Company"
+      ],
+      "answer": 3,
+      "explanation": "Title companies verify ownership, issue title insurance and help manage closing and recording. The broker markets and negotiates, the lender finances, and the attorney oversees the contract, compliance and disputes.",
+      "slideRef": 111
+     },
+     {
+      "type": "order",
+      "prompt": "Put the stages of the Delgado/Brooks transaction in order, using the training's transaction stages.",
+      "items": [
+       "Offer and negotiation between the Brooks and Rosa",
+       "Purchase agreement signed and accepted on 11/30/2026",
+       "Due diligence: title report, inspections and loan review",
+       "Closing: documents signed and funds transferred",
+       "Post-closing: deed recorded, ownership confirmed and file closed out"
+      ],
+      "explanation": "The training's stages are pre-contract (offer and negotiation), contract, due diligence (title search, inspection, financing review), closing (execution and funds) and post-closing (recording and confirming ownership).",
+      "slideRef": 43
+     }
+    ]
+   },
+   {
+    "id": "d1a5",
+    "title": "Closing, Recording and Title Insurance",
+    "minutes": 10,
+    "slideRefs": [
+     21,
+     22,
+     51,
+     89,
+     117,
+     118,
+     119
+    ],
+    "brief": "Closing is approaching. Read Atty. Langford's closing instructions and the recording log, then answer the buyers' and Rosa's questions the way the attorney has approved.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Email from Atty. Langford",
+      "content": "From: Rebecca Langford\nTo: Legal Assistant\nDate: 01/04/2027\nRe: Delgado closing\n\nThe affidavit of death of joint tenant recorded 12/16/2026 and the judgment item has been eliminated by Golden Mesa. Rosa signs the grant deed before a notary on 01/06. Escrow will hold it until the buyers' funds and loan are in, then Golden Mesa will record. After recording, get the conformed copy for our file and calendar a check for the Harborline reconveyance. If the Brooks or their agent call with legal questions, tell them to talk to their own agent or attorney - we represent Rosa."
+     },
+     {
+      "label": "Exhibit 10 - Recording log",
+      "content": "DELGADO / BROOKS - RECORDING LOG\n12/16/2026  Affidavit - Death of Joint Tenant (Victor Delgado)   LA County RR/CC Instr. No. 20261288340\n01/06/2027  Grant deed signed by Rosa Delgado; notarized; deposited with escrow\n01/08/2027  Funds and loan in; grant deed to Andre Brooks and Natalie Brooks recorded, Instr. No. 20270019265\n01/08/2027  Deed of trust, Brooks to Crestline Home Loans, recorded, Instr. No. 20270019266\n01/22/2027  Reconveyance (Harborline Bank deed of trust) - NOT YET RECEIVED"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the Delgado closing events in the order they happen.",
+      "items": [
+       "Affidavit of death of joint tenant recorded so title stands in Rosa alone",
+       "Rosa signs the grant deed before a notary",
+       "Escrow holds the deed until the buyers' funds and loan arrive",
+       "The grant deed and the buyers' deed of trust are recorded with the LA County Registrar-Recorder/County Clerk",
+       "The VA files the conformed copy and follows up on the Harborline reconveyance"
+      ],
+      "explanation": "Title is cleared first, the seller signs and acknowledges the deed so it can be recorded, escrow delivers and records it when all conditions are met, and post-closing the VA confirms recording and tracks the reconveyance of the old loan.",
+      "slideRef": 119
+     },
+     {
+      "type": "mc",
+      "prompt": "Rosa asks: 'If I signed the deed on January 6, did the house stop being mine that day?' Which statement reflects the rule from the training's legal review?",
+      "options": [
+       "Yes, signing a deed always transfers title immediately",
+       "No; title passes only when the county mails the recorded deed back",
+       "Yes, because notarizing the deed is what transfers ownership",
+       "No; title passes when the signed deed is delivered to the grantees, which here happened through escrow at close on January 8, and recording that day gave public notice"
+      ],
+      "answer": 3,
+      "explanation": "A deed takes effect on delivery and acceptance, not on signing or notarization. Escrow held the deed until all conditions were met, so delivery and recording occurred together at close of escrow on January 8. Recording gives constructive notice. The attorney answers Rosa's question; this is the rule you note for her.",
+      "slideRef": 89
+     },
+     {
+      "type": "mc",
+      "prompt": "Crestline Home Loans required a title policy too. How does the lender's policy differ from the Brooks' owner's policy?",
+      "options": [
+       "The lender's policy protects Crestline's loan interest up to the loan balance; the owner's policy protects the Brooks' ownership for the purchase price",
+       "They are the same policy issued twice",
+       "The owner's policy protects Rosa after the sale",
+       "The lender's policy covers only future defects created after closing"
+      ],
+      "answer": 0,
+      "explanation": "An owner's policy protects the buyer's ownership interest for the purchase price for as long as the owner or heirs hold title. A lender's (loan) policy protects the lender's interest and is issued in the amount of the loan. Both cover defects that existed before the policy date.",
+      "slideRef": 22
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL the post-closing tasks you should complete for the Delgado file based on the exhibits.",
+      "options": [
+       "Save the conformed copy of the recorded grant deed (Instr. No. 20270019265) to the file",
+       "Calendar a follow-up for the Harborline Bank reconveyance that has not arrived",
+       "Answer Natalie Brooks' question about how she and Andre should hold title",
+       "Update the communication log with the closing and recording dates",
+       "Destroy the photocopy of Victor's death certificate now that the affidavit is recorded"
+      ],
+      "answer": [
+       0,
+       1,
+       3
+      ],
+      "explanation": "Atty. Langford asked for the conformed copy and a reconveyance follow-up, and the VA keeps the log current. The Brooks are not the firm's clients and vesting advice is legal advice, so their question goes back to their own agent or attorney. File documents are kept under the firm's retention policy, not destroyed on your own.",
+      "slideRef": 124
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A new client asks what real estate law covers. Which answer best matches the training?",
+   "options": [
+    "The ownership, use and transfer of land and property, including buying, selling, leasing, developing and resolving disputes",
+    "Only the sale of single-family homes",
+    "Only landlord-tenant evictions",
+    "Only property tax appeals"
+   ],
+   "answer": 0,
+   "explanation": "Real estate law governs the ownership, use and transfer of land and property and sets the rules for buying, selling, leasing and developing it, as well as resolving disputes over ownership, boundaries, zoning and financing.",
+   "slideRef": 5
+  },
+  {
+   "q": "A seller in Glendale is conveying her house to a buyer. Which deed will a California escrow normally use?",
+   "options": [
+    "A general warranty deed",
+    "A grant deed",
+    "A quitclaim deed",
+    "A special warranty deed"
+   ],
+   "answer": 1,
+   "explanation": "The grant deed is California's standard deed for sales; the word 'grant' carries statutory implied promises that the grantor has not already conveyed the property and has not created undisclosed encumbrances (Civil Code 1113).",
+   "slideRef": 10
+  },
+  {
+   "q": "A father wants to add his daughter to title and makes no promises about the title. Which deed transfers whatever interest he has without warranties?",
+   "options": [
+    "A grant deed",
+    "A general warranty deed",
+    "A quitclaim deed",
+    "A deed of trust"
+   ],
+   "answer": 2,
+   "explanation": "A quitclaim deed transfers any interest the grantor may have without warranties and is often used between family members or to clear title defects.",
+   "slideRef": 10
+  },
+  {
+   "q": "Which of these is NOT one of the key elements of a property deed listed in the training?",
+   "options": [
+    "Identification of the grantor and grantee",
+    "A legal description of the property",
+    "Words of conveyance showing the transfer",
+    "The buyer's loan approval letter"
+   ],
+   "answer": 3,
+   "explanation": "A deed's elements are the parties, the legal description, words of conveyance, the grantor's signature (usually notarized), delivery and acceptance, and recording. Loan approval belongs to the financing, not the deed.",
+   "slideRef": 8
+  },
+  {
+   "q": "A buyer and seller in Long Beach finish their transaction. When does title pass to the buyer under California law?",
+   "options": [
+    "When the signed deed is delivered to and accepted by the buyer; recording then gives public notice",
+    "When the buyer signs the purchase agreement",
+    "Only when the county mails back the recorded deed",
+    "When the seller's agent removes the listing"
+   ],
+   "answer": 0,
+   "explanation": "A deed takes effect on delivery (Civil Code 1054). Recording gives constructive notice and protects the buyer against later good-faith purchasers, and in an escrow both happen at close.",
+   "slideRef": 89
+  },
+  {
+   "q": "A home buyer's lender is protected against title defects up to the loan balance. Which policy does that?",
+   "options": [
+    "An owner's policy",
+    "A lender's (loan) policy",
+    "A homeowner's hazard policy",
+    "A home warranty contract"
+   ],
+   "answer": 1,
+   "explanation": "A lender's policy protects the mortgage lender's interest until the loan is paid off and is issued in the amount of the loan; an owner's policy protects the buyer's ownership for the purchase price.",
+   "slideRef": 22
+  },
+  {
+   "q": "Who are the three parties to a deed of trust?",
+   "options": [
+    "Mortgagor, mortgagee and escrow officer",
+    "Grantor, grantee and notary",
+    "Trustor (borrower), beneficiary (lender) and trustee (neutral third party)",
+    "Buyer, seller and broker"
+   ],
+   "answer": 2,
+   "explanation": "A deed of trust involves the trustor (borrower), the beneficiary (lender) and a trustee who holds title in trust and can conduct a non-judicial sale on default.",
+   "slideRef": 27
+  },
+  {
+   "q": "A Torrance homeowner defaults on a loan secured by a deed of trust with a power of sale. How is the foreclosure usually handled in California?",
+   "options": [
+    "Only by a lawsuit in Superior Court",
+    "By the HOA board",
+    "By the county assessor",
+    "By a non-judicial trustee's sale after recorded notices, without a lawsuit"
+   ],
+   "answer": 3,
+   "explanation": "California home loans are secured by deeds of trust with a power of sale, which the trustee can enforce through a non-judicial sale under Civil Code 2924 et seq., usually faster and cheaper than judicial foreclosure.",
+   "slideRef": 28
+  },
+  {
+   "q": "Which HOA document creates the association and sets use restrictions binding on every owner?",
+   "options": [
+    "The recorded Declaration of CC&Rs",
+    "The bylaws",
+    "The annual budget",
+    "The board meeting minutes"
+   ],
+   "answer": 0,
+   "explanation": "The CC&Rs are the primary document that creates the HOA or condo association, set use restrictions and maintenance duties, and are recorded and binding on all owners. Bylaws govern the association's internal operations.",
+   "slideRef": 32
+  },
+  {
+   "q": "A seller in Pomona is selling a 1962 house. Which disclosure is required by federal law because of the house's age?",
+   "options": [
+    "The Natural Hazard Disclosure",
+    "The lead-based paint disclosure",
+    "The HOA reserve study",
+    "The title insurance commitment"
+   ],
+   "answer": 1,
+   "explanation": "The federal lead-based paint disclosure applies to housing built before 1978. The NHD and Transfer Disclosure Statement are California requirements.",
+   "slideRef": 41
+  },
+  {
+   "q": "Which item is a fixture that would normally pass with the house unless the contract excludes it?",
+   "options": [
+    "A sofa",
+    "A freestanding refrigerator the seller moves in a truck",
+    "A ceiling fan wired into the living room ceiling",
+    "A parked car in the garage"
+   ],
+   "answer": 2,
+   "explanation": "Real property includes land, structures and permanent attachments such as fixtures; items wired or built in are fixtures. Furniture, freestanding items and vehicles are personal property.",
+   "slideRef": 72
+  },
+  {
+   "q": "Ana and Ben bought a cabin as joint tenants. Ana dies with a will leaving everything to her brother. Who owns the cabin?",
+   "options": [
+    "Ana's brother and Ben as tenants in common",
+    "Ana's brother alone",
+    "Nobody until a probate court decides",
+    "Ben, by right of survivorship"
+   ],
+   "answer": 3,
+   "explanation": "Joint tenancy carries a right of survivorship: a deceased joint tenant's interest passes automatically to the survivor, outside the will and probate. Ben records an affidavit of death of joint tenant to clear title.",
+   "slideRef": 79
+  },
+  {
+   "q": "Two joint tenants own a duplex. One wants to sell her share to a friend without telling the other. Under California law:",
+   "options": [
+    "She may convey her own share without consent, which severs the joint tenancy as to that share",
+    "She needs the other joint tenant's written consent",
+    "She can only sell the whole duplex",
+    "She must first go to court"
+   ],
+   "answer": 0,
+   "explanation": "Any joint tenant can sever the joint tenancy by conveying their own interest (Civil Code 683.2); the buyer becomes a tenant in common with no survivorship.",
+   "slideRef": 81
+  },
+  {
+   "q": "Alex owns 70% and Priya 30% of a building as tenants in common. Alex dies. What happens to his share?",
+   "options": [
+    "It passes to Priya automatically",
+    "It passes under Alex's will, trust or intestacy, not to Priya",
+    "It is split 50/50 with Priya",
+    "It returns to the original seller"
+   ],
+   "answer": 1,
+   "explanation": "Tenancy in common has no right of survivorship; each owner's share passes according to their will or estate plan.",
+   "slideRef": 82
+  },
+  {
+   "q": "A married client in Pasadena says, 'The house is in my name only, so I can sell it without my wife.' What should the VA do?",
+   "options": [
+    "Confirm he can sell it alone",
+    "Tell him to quitclaim the house to himself",
+    "Note the marital status and vesting and flag it for the attorney, because property acquired during marriage is presumed community property and both spouses generally must sign",
+    "Remove the wife's name from the intake form"
+   ],
+   "answer": 2,
+   "explanation": "In California, property acquired during marriage is presumed community property even if titled in one name (Family Code 760), and both spouses must join in selling or encumbering community real property (Family Code 1102). The VA flags this; the attorney advises.",
+   "slideRef": 76
+  },
+  {
+   "q": "A grandmother gives her LA County house (worth $700,000) to her grandson in 2026. Which statement is accurate?",
+   "options": [
+    "No paperwork is needed because California has no gift tax",
+    "The grandson must pay California inheritance tax",
+    "Gifts of real estate are exempt from all reporting",
+    "She must report the gift on IRS Form 709 because it exceeds the $19,000 annual exclusion, and the transfer may trigger a property tax reassessment"
+   ],
+   "answer": 3,
+   "explanation": "Gifts above the federal annual exclusion ($19,000 per recipient in 2026) require Form 709, though tax is usually not due until the lifetime exemption is used. California has no gift tax, but a gift is a change in ownership that can trigger reassessment.",
+   "slideRef": 94
+  },
+  {
+   "q": "Which party searches title, issues title insurance and helps manage the closing and recording?",
+   "options": [
+    "The title company",
+    "The real estate agent",
+    "The appraiser",
+    "The HOA"
+   ],
+   "answer": 0,
+   "explanation": "Title companies verify ownership, issue title insurance and manage the closing process, including recording.",
+   "slideRef": 111
+  },
+  {
+   "q": "A buyer bought a house but never recorded her deed. The seller then deeds the same house to a second buyer who pays value, knows nothing of the first sale and records first. Generally:",
+   "options": [
+    "The first buyer wins because her deed was signed first",
+    "The second buyer has priority, because an unrecorded deed is void against a later good-faith buyer who records first",
+    "Both buyers own the house equally",
+    "The county decides by lottery"
+   ],
+   "answer": 1,
+   "explanation": "California is a race-notice state: an unrecorded conveyance is void against a subsequent good-faith purchaser for value who records first (Civil Code 1214). That is why prompt recording matters.",
+   "slideRef": 119
+  },
+  {
+   "q": "During intake for a married couple buying a home in Burbank, what does the training say the VA should note about title?",
+   "options": [
+    "Only the name of the spouse who earns more",
+    "Nothing; title is decided by the lender",
+    "Both spouses' names and how they wish to hold title",
+    "The couple's preferred escrow color-coding"
+   ],
+   "answer": 2,
+   "explanation": "The intake example says that for a married couple buying a home, the VA notes both names and confirms how they wish to hold title, then the attorney advises on the options.",
+   "slideRef": 122
+  },
+  {
+   "q": "A client asks the VA during intake whether she should hold title as joint tenants or as community property with right of survivorship. What is the correct response?",
+   "options": [
+    "Recommend joint tenancy because it avoids probate",
+    "Recommend community property because it is California law",
+    "Tell her to ask the escrow officer to choose",
+    "Log the question and route it to the supervising attorney, because choosing a vesting is legal advice"
+   ],
+   "answer": 3,
+   "explanation": "The VA gathers information and organizes the file but does not give legal advice. Vesting has survivorship, tax and estate consequences, so the attorney advises the client.",
+   "slideRef": 125
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Rosa Delgado asks you: 'Elena says Victor's will gives her part of the house, so does she have to sign the sale papers, and do I need probate first?' Explain how you respond to Rosa and what you send to Atty. Langford, using the rules from the training.",
+   "modelAnswer": "I would tell Rosa kindly that I cannot give legal advice, that Atty. Langford will go over both questions with her at the consultation, and I would log the questions in the file. I would then send the attorney a note with the facts: the 2004 grant deed vests title in 'Victor Delgado and Rosa Delgado, husband and wife as joint tenants'; Victor died March 9, 2025; his will leaves his estate to Rosa, Tomas and Elena; Elena claims an interest; no probate has been filed; and we only have a photocopy of the death certificate. I would note the general rule from the training that joint tenancy carries a right of survivorship, so a deceased joint tenant's interest usually passes to the survivor outside the will and probate, and that title is normally cleared by recording an affidavit of death of joint tenant with a certified death certificate. I would also note that the title search should confirm no severance deed was recorded. I would ask whether to order a certified death certificate and prepare a draft affidavit for her review.",
+   "rubric": [
+    "Declines to give legal advice and routes both questions to Atty. Langford, logging them in the file",
+    "Identifies the vesting as joint tenancy from the deed and explains the right of survivorship in general terms",
+    "Notes that the affidavit of death of joint tenant with a certified death certificate is the usual way to clear title, and offers to prepare a draft for attorney review",
+    "Includes the relevant facts (death date, will, Elena's claim, no probate filed, photocopy only) and flags checking for any severance"
+   ],
+   "slideRef": 79,
+   "keys": [
+    [
+     [
+      "legal advice",
+      "can't advise",
+      "cannot advise",
+      "not able to advise",
+      "not advise",
+      "can't give advice",
+      "cannot give advice"
+     ],
+     [
+      "langford",
+      "attorney"
+     ]
+    ],
+    [
+     [
+      "joint tenancy",
+      "joint tenan"
+     ],
+     [
+      "survivorship",
+      "surviving",
+      "survivor",
+      "passes to rosa",
+      "passes to the survivor"
+     ]
+    ],
+    [
+     [
+      "affidavit"
+     ],
+     [
+      "certified death certificate",
+      "certified copy",
+      "certified"
+     ]
+    ],
+    [
+     [
+      "march 9",
+      "2025"
+     ],
+     [
+      "will",
+      "elena"
+     ],
+     [
+      "probate"
+     ],
+     [
+      "severance",
+      "severed",
+      "sever"
+     ]
+    ]
+   ]
+  },
+  {
+   "prompt": "Write a short file-opening memo to Atty. Langford summarizing the Delgado matter after you receive the preliminary title report and Rosa's 'taking with me' list. Identify the title items and property issues she needs to address before closing.",
+   "modelAnswer": "Matter: Rosa Delgado, sale of 2318 Jacaranda Lane, Whittier (APN 8138-014-022) to Andre and Natalie Brooks for $985,000; escrow SVE-26-04418 at Sierra Vista Escrow, title order GMT-26-118452 at Golden Mesa; close of escrow January 8, 2027. Vesting: Victor and Rosa Delgado as joint tenants; Victor died March 9, 2025, and title requires a recorded affidavit with a certified death certificate (we have only a photocopy). Title exceptions: second-half 2026-27 taxes open; a 1951 utility easement over the rear 5 feet that will likely remain; the 2016 Harborline Bank deed of trust to be paid off and reconveyed; an abstract of judgment against 'Victor M. Delgado' that Rosa says is not her husband (his middle name was Antonio), so a statement of information is needed; and a BrightArc Solar UCC fixture filing for leased solar panels that must be addressed with the buyers and the lessor. Property issues: Rosa wants to take the wired-in chandelier and the built-in dishwasher, which are fixtures, but the agreement lists no excluded items; her washer, dryer, shed on skids and patio furniture are personal property. Tomas pays $1,400 a month to live in the ADU with no written lease, while the agreement requires vacant possession at close. Disclosures pending: TDS, NHD and lead-based paint (built 1952). Please advise on each item.",
+   "rubric": [
+    "Includes the key file facts (parties, property and APN, price, escrow and title numbers, closing date)",
+    "States the joint tenancy vesting and the need for a recorded affidavit with a certified death certificate",
+    "Lists the title exceptions correctly, including the payoff and reconveyance, the possible misidentified judgment, the easement and the solar fixture filing",
+    "Separates fixtures (chandelier, built-in dishwasher) from personal property and flags that exclusions must be in writing",
+    "Flags Tomas's occupancy against the vacant-possession term and the pending disclosures, without giving legal conclusions"
+   ],
+   "slideRef": 124,
+   "keys": [
+    [
+     [
+      "apn",
+      "assessor"
+     ],
+     [
+      "escrow"
+     ],
+     [
+      "closing",
+      "close of escrow",
+      "coe"
+     ]
+    ],
+    [
+     [
+      "joint tenancy",
+      "joint tenan"
+     ],
+     [
+      "affidavit"
+     ]
+    ],
+    [
+     [
+      "reconveyance",
+      "reconvey",
+      "payoff",
+      "pay off"
+     ],
+     [
+      "judgment",
+      "abstract"
+     ],
+     [
+      "easement"
+     ],
+     [
+      "solar",
+      "fixture filing",
+      "ucc"
+     ]
+    ],
+    [
+     [
+      "chandelier",
+      "dishwasher"
+     ],
+     [
+      "personal property"
+     ],
+     [
+      "writing",
+      "written",
+      "in writing"
+     ]
+    ],
+    [
+     [
+      "tomas"
+     ],
+     [
+      "vacant",
+      "possession",
+      "occupan"
+     ],
+     [
+      "disclosure",
+      "tds"
+     ]
+    ]
+   ]
+  }
+ ]
+}

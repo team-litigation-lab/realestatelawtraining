@@ -1,0 +1,2055 @@
+{
+ "day": 4,
+ "title": "Closing Preparation & Filing",
+ "subtitle": "How a legal assistant carries a real estate transaction from cleared contingencies to a recorded deed: the closing documents and disclosures, settlement statements, title commitments and affidavits, scheduling and signing appointments, signature and notary checks, escrow funds and wire safety, and post-closing recording and filing.",
+ "objective": "By the end of this session, participants will be able to understand the closing process, key documents and timelines; prepare and organize all necessary closing documents and disclosures; coordinate with title companies, lenders and clients for signing appointments; verify signatures, notarizations and witness requirements; and assist in post-closing filing, recording and escrow reconciliation.",
+ "learningOutcomes": [
+  "Describe the six stages of a real estate closing and the legal assistant's tasks at each stage",
+  "Identify the key closing documents, including the deed, Closing Disclosure, settlement statement, note and deed of trust, title commitment or preliminary report, and closing affidavits",
+  "Check a settlement statement against the contract, the Closing Disclosure, payoff letters and the HOA statement, including prorations and transfer taxes",
+  "Coordinate signing appointments and verify signatures, notarial acknowledgments and signing authority before funding",
+  "Apply wire-fraud verification steps and track the collection and disbursement of escrow funds",
+  "Prepare documents for recording and keep a recording log through reconveyance and the final title policy"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 4,
+   "summary": "The deck opens with the Day 4 title, the 'Closing Preparation & Filing' title slide, the session objectives and the six-part training agenda.",
+   "keyPoints": [
+    "Objectives: understand the closing process, key documents and timelines; prepare closing documents and disclosures; coordinate signing appointments; verify signatures and notarizations; assist with post-closing filing, recording and escrow reconciliation.",
+    "Agenda: Overview of the Closing Process; Preparation of All Necessary Documents; Coordination & Communication; Execution & Verification; Funds Collection & Disbursement; Post-Closing Filing & Recording.",
+    "The legal assistant supports the closing; legal judgments (title objections, contract interpretation, tax questions) belong to the supervising attorney."
+   ]
+  },
+  {
+   "title": "Overview of the Closing Process",
+   "start": 5,
+   "end": 13,
+   "summary": "A closing moves through six stages: review of contracts and contingencies, scheduling, preparation of documents and disclosures, collection and disbursement of funds, execution and notarization, and recording with post-closing filing. Each stage has defined VA tasks.",
+   "keyPoints": [
+    "Before closing, every condition of the purchase agreement must be satisfied: inspections, repairs, appraisal, loan approval, title clearance, amendments and payoff letters.",
+    "The closing appointment is scheduled only after contingencies are cleared; the final Closing Disclosure or settlement statement is reviewed and approved.",
+    "Typical documents: deed, Closing Disclosure, settlement statement, note and deed of trust, title policy or commitment, seller's affidavit and FIRPTA certification, proration statement, wire instructions and payoff statements.",
+    "Funds are collected and paid out through escrow or the title company; the VA confirms incoming funds, verifies wire instructions and tracks holdbacks.",
+    "After signing and funding, the deed and deed of trust are recorded with the county recorder, and final documents are delivered and archived.",
+    "The closing is both legal and logistical: accuracy, timing, communication and document tracking prevent costly errors."
+   ]
+  },
+  {
+   "title": "Preparation of Documents: Deeds and the Closing Disclosure",
+   "start": 14,
+   "end": 32,
+   "summary": "Closing documents are the legal evidence that ownership, financing and title transfer occurred as agreed. The deck covers the main deed types with samples, then walks through a sample Closing Disclosure: transaction information, loan terms, projected payments and each block of closing costs.",
+   "keyPoints": [
+    "Deeds: a general warranty deed gives the broadest guarantee; a quitclaim deed conveys only whatever interest the grantor has, with no warranties; a special purpose deed (executor's, trustee's, guardian's) conveys only as far as the grantor's authority allows. In California the standard sale deed is the grant deed.",
+    "Deed key elements: grantor and grantee names, legal description, consideration and notarial acknowledgment; the VA checks them against the contract and prepares the deed for execution.",
+    "The Closing Disclosure (TRID) sets out the loan terms, projected payments and closing costs for most closed-end consumer mortgage loans secured by real property.",
+    "Closing cost blocks: origination charges (A), services the borrower cannot shop for (B), services the borrower can shop for (C), taxes and government fees (D), prepaids (E) and initial escrow payment (F).",
+    "The buyer must receive the Closing Disclosure at least three business days before consummation."
+   ]
+  },
+  {
+   "title": "Preparation of Documents: The Settlement Statement",
+   "start": 33,
+   "end": 46,
+   "summary": "The ALTA or escrow settlement statement is the itemized financial summary of the whole transaction for buyer and seller. The deck walks through a sample: financial summary, prorations, closing costs, commissions and payoffs, the buyer's and seller's summaries and the totals check, followed by a VA review checklist.",
+   "keyPoints": [
+    "The settlement statement covers both cash and financed sales; totals must match the Closing Disclosure and lender instructions, and the final signed copy is filed.",
+    "Prorations (taxes, HOA dues, rent) are split between buyer and seller as of the closing date and appear as matching debits and credits.",
+    "Seller-side charges include payoffs of existing loans, commissions, title and escrow fees and transfer taxes; cash to seller is what remains.",
+    "Checklist: CD and ALTA statement agree; loan amount, price and cash to close match; commissions match the listing agreement; prorations run to the closing date; payoffs are ordered before funding; recording fees and transfer taxes follow county and state rules; all signatures are present before disbursement."
+   ]
+  },
+  {
+   "title": "Preparation of Documents: The Note, Deed of Trust and Title Commitment",
+   "start": 47,
+   "end": 59,
+   "summary": "The promissory note creates the borrower's obligation to repay and the deed of trust (or mortgage) secures it with the property. A sample note shows each clause. The deck then introduces the title commitment with a sample Schedule A, requirements and exceptions.",
+   "keyPoints": [
+    "Verify that the note and the deed of trust match the Closing Disclosure, that every page is initialed and that the correct state forms are used.",
+    "Sample note clauses: promise to pay, payment schedule and place, late charges, prepayment, default and acceleration, governing law, and the statement that the note is secured by a deed of trust.",
+    "The title commitment shows who owns the property, the policies to be issued and amounts, the requirements that must be met before the policy issues, and the exceptions the policy will not cover.",
+    "Requirements typically include recording the deed and new deed of trust, paying off existing liens, paying taxes and assessments and HOA dues, and paying title and escrow charges."
+   ]
+  },
+  {
+   "title": "Preparation of Documents: Affidavits and Certifications",
+   "start": 60,
+   "end": 73,
+   "summary": "Closings use sworn statements to confirm facts the title company and lender rely on: the seller's affidavit of title, the buyer's affidavit, name or identity affidavits, no-lien affidavits, the FIRPTA non-foreign certification and the occupancy affidavit. The VA makes sure the forms are complete, accurate, signed and filed.",
+   "keyPoints": [
+    "Seller's (owner's) affidavit of title: the seller owns and possesses the property and knows of no undisclosed liens, unpaid work, pending actions, bankruptcies or assessments.",
+    "Affidavit of identity (name or AKA affidavit) resolves name variations in the records; a no-lien affidavit confirms there are no outstanding judgments or liens.",
+    "The FIRPTA certification is the seller's statement, under penalty of perjury, that the seller is not a foreign person; it is required from every seller, individual or entity, to avoid withholding.",
+    "The occupancy affidavit confirms the borrower's intent to live in the property when the loan requires it.",
+    "VA duties: correct names and descriptions, complete notarization, no blank fields in sworn documents, and organized filing of executed affidavits."
+   ]
+  },
+  {
+   "title": "Preparation of Documents: Tax, HOA and Utility Documents",
+   "start": 74,
+   "end": 88,
+   "summary": "Tax, HOA and utility documents let escrow prorate expenses and pay off balances. The deck shows a property tax certification, a sample HOA estoppel certificate and the main types of utility documents, with VA checklists for each.",
+   "keyPoints": [
+    "Collect the current tax bill and utility balances, confirm HOA dues, special assessments and transfer fees, and enter prorations accurately on the settlement statement.",
+    "The tax certification confirms the current year's taxes are paid or identifies balances to prorate; match the parcel number to the deed and title report.",
+    "The HOA estoppel or demand statement confirms dues, special assessments, delinquencies, violations and pending litigation, signed by an authorized HOA representative. In California the Davis-Stirling Act (Civ. Code 4525-4530) governs the documents a seller must provide.",
+    "Utility documents include bills, service status letters, transfer letters, HOA utility certifications and final meter readings, which protect buyers, sellers and lenders from unpaid charges."
+   ]
+  },
+  {
+   "title": "Preparation of Documents: Reviewing Loan Documents",
+   "start": 89,
+   "end": 103,
+   "summary": "The deck returns to the promissory note and the deed of trust, listing the key components of each, VA checklists, the VA's preparation and review tasks, common challenges and best practices.",
+   "keyPoints": [
+    "Note components: parties, principal, interest rate, payment schedule, late charges, prepayment terms, default terms and signatures.",
+    "Deed of trust components: the parties, the legal description from the vesting deed, the secured amount (matching the note), terms and conditions, default and foreclosure provisions, and signature with notarization for recording.",
+    "In California the deed of trust has three parties: the trustor (borrower), the trustee and the beneficiary (lender).",
+    "Common problems: names that do not match ID or title, payment schedules that differ from the CD, missing notarization and multiple loans; a tracker and checklist catch them.",
+    "Loan documents contain sensitive financial data and must be kept confidential."
+   ]
+  },
+  {
+   "title": "Preparation of Documents: Title Insurance and FIRPTA Certificates",
+   "start": 104,
+   "end": 120,
+   "summary": "The title commitment is the title company's promise to insure once requirements are met; the title policy issued after closing protects the owner or lender against covered pre-existing defects. The deck then summarizes closing affidavits and the FIRPTA certificate, with a California C.A.R. sample form.",
+   "keyPoints": [
+    "The commitment identifies the owner, lists requirements to clear title and lists exceptions; in California a preliminary report usually comes first.",
+    "Under the ALTA commitment form, Schedule B Part I lists requirements and Schedule B Part II lists exceptions.",
+    "The policy covers forgery, undisclosed heirs, public-record errors and unknown liens existing at the policy date; it excludes zoning, eminent domain and matters created after the policy date.",
+    "The FIRPTA certificate is the seller's sworn non-foreign statement; it is given to the buyer or the qualified substitute (escrow) and is not recorded.",
+    "VA role: organize templates, verify names and details, make sure notarization is complete, track delivery to the title or escrow officer and track FIRPTA compliance."
+   ]
+  },
+  {
+   "title": "Coordination & Communication",
+   "start": 121,
+   "end": 126,
+   "summary": "The VA coordinates the closing date, time and place, confirms every party's availability, schedules signing appointments, confirms signing authority and keeps everyone updated on deadlines and instructions.",
+   "keyPoints": [
+    "Schedule signing appointments with buyers, sellers and notaries, considering time zones and signing method (in person or mail-away; California notaries cannot yet notarize remotely).",
+    "Confirm signatory authority for entities (and trusts and powers of attorney) before signing.",
+    "Send reminders with date, time, location, ID requirements and special instructions to prevent no-shows.",
+    "Use a notarization checklist and prepare e-signature packages with the correct signer order, storing completed documents securely."
+   ]
+  },
+  {
+   "title": "Execution & Verification",
+   "start": 127,
+   "end": 131,
+   "summary": "Proper execution makes the transfer legally binding. The VA verifies every signature, initial, date and notary block against a checklist and reports discrepancies to the attorney or title company before closing.",
+   "keyPoints": [
+    "Missing signatures or incorrect dates can cause title defects, funding delays or legal problems.",
+    "Cross-check names and signing capacities against the contract and IDs, and confirm notarization requirements for each document.",
+    "Make sure every party signed the correct final version of each document.",
+    "Report discrepancies promptly to the attorney or title company so they can be fixed before funding."
+   ]
+  },
+  {
+   "title": "Funds Collection & Disbursement",
+   "start": 132,
+   "end": 138,
+   "summary": "Escrow holds funds as a neutral third party and releases them only when conditions are met. The VA tracks escrow instructions and wires, follows anti-fraud verification, confirms funds received and checks disbursements against the final settlement statement.",
+   "keyPoints": [
+    "Funds collected: the earnest money deposit, the buyer's down payment, loan proceeds, and amounts for payoffs, prorations and fees.",
+    "Funds disbursed: net proceeds to the seller, loan payoffs, commissions, title and escrow fees, transfer taxes and recording fees, and HOA or utility balances.",
+    "Verify wire instructions by calling a phone number you confirmed independently, never one supplied in the email that sent the instructions.",
+    "Keep a payment log and report any discrepancy to the attorney, title company or escrow officer immediately."
+   ]
+  },
+  {
+   "title": "Post-Closing Filing & Recording",
+   "start": 139,
+   "end": 145,
+   "summary": "Recording gives public notice and protects the buyer's ownership and the lender's lien. The VA submits recordable documents, confirms fees and transfer taxes, runs quality-control checks and keeps a recording log through the return of recorded originals.",
+   "keyPoints": [
+    "Documents recorded: the deed, the new deed of trust, reconveyances or releases of paid-off liens, and required affidavits or notices.",
+    "Check execution and formatting, confirm the correct recording office and submit electronically or in person.",
+    "In Los Angeles County, the deed is recorded with recorder fees, the documentary transfer tax (county and any city tax) and a Preliminary Change of Ownership Report.",
+    "Quality control: signatures and notary seals, legal descriptions and parcel numbers that match, names and consideration.",
+    "Recording log: date, method, fees, confirmation number and recorded document number; confirm the originals go back to the right party."
+   ]
+  },
+  {
+   "title": "Wrap-up",
+   "start": 146,
+   "end": 146,
+   "summary": "The deck closes with a thank-you slide.",
+   "keyPoints": [
+    "Review the closing checklist, the settlement statement checks and the recording log practices before the Practice Lab."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Close of Escrow (COE)",
+   "definition": "The point at which the escrow holder has the signed documents and funds, the deed records and the money is disbursed. In California, closing usually happens through a neutral escrow company or title company rather than at a closing table."
+  },
+  {
+   "term": "Grant Deed",
+   "definition": "The deed normally used to transfer California real property in a sale. Under Civil Code 1113, the grantor impliedly promises that it has not already conveyed the property and that the property is free of encumbrances made by the grantor, except those disclosed."
+  },
+  {
+   "term": "Quitclaim Deed",
+   "definition": "A deed that transfers whatever interest the grantor has, if any, with no promises about title. Often used between spouses, family members or to clear a title issue."
+  },
+  {
+   "term": "Closing Disclosure (CD)",
+   "definition": "The five-page federal TRID form for most closed-end consumer mortgage loans secured by real property. The borrower must receive it at least three business days before consummation."
+  },
+  {
+   "term": "Settlement Statement",
+   "definition": "The itemized list of every debit and credit for the buyer and the seller, prepared by the escrow or title company (often on the ALTA form). It must match the Closing Disclosure and the escrow instructions."
+  },
+  {
+   "term": "Proration",
+   "definition": "Dividing a recurring expense, such as property taxes or HOA dues, between seller and buyer as of the closing date. California escrows usually prorate on a 30-day month, 360-day year basis unless the instructions say otherwise."
+  },
+  {
+   "term": "Payoff Demand (Payoff Letter)",
+   "definition": "The lender's written statement of the exact amount needed to pay off an existing loan through a stated date, with the daily interest after that date. Escrow pays it at closing."
+  },
+  {
+   "term": "Deed of Trust",
+   "definition": "The security instrument used in California instead of a mortgage. The trustor (borrower) conveys title to a trustee to secure the note held by the beneficiary (lender)."
+  },
+  {
+   "term": "Full Reconveyance",
+   "definition": "The recorded document by which the trustee releases a paid-off deed of trust. Under Civil Code 2941, the beneficiary must request it within 30 days after payoff and the trustee must record it within 21 days of the request."
+  },
+  {
+   "term": "Preliminary Report",
+   "definition": "The California title company's report issued before closing, listing the vested owner, liens, exceptions and requirements. It is an offer to issue a policy on stated terms, not a guarantee of title."
+  },
+  {
+   "term": "Title Commitment (Schedules A, B-I, B-II)",
+   "definition": "The title insurer's promise to issue a policy once requirements are met. Schedule A gives the basic information, Schedule B Part I the requirements and Schedule B Part II the exceptions."
+  },
+  {
+   "term": "Seller's (Owner's) Affidavit",
+   "definition": "A sworn statement by the seller that it owns and possesses the property and knows of no unrecorded liens, unpaid work, pending actions or other claims. The title company relies on it."
+  },
+  {
+   "term": "FIRPTA",
+   "definition": "The Foreign Investment in Real Property Tax Act. If the seller is a foreign person, the buyer (through escrow) must generally withhold 15% of the amount realized. A non-foreign certification from each seller, individual or entity, avoids withholding."
+  },
+  {
+   "term": "FTB Form 593",
+   "definition": "The California real estate withholding form. Escrow withholds 3 1/3% of the sales price for the Franchise Tax Board unless the seller certifies an exemption, such as sale of a principal residence."
+  },
+  {
+   "term": "HOA Demand / Statement (Civ. Code 4525-4530)",
+   "definition": "In a California common interest development, the seller must give the buyer the HOA documents listed in Civil Code 4525, and the association must provide them, including a statement of assessments, fees, delinquencies and violations, on request."
+  },
+  {
+   "term": "Notarial Acknowledgment",
+   "definition": "The notary's certificate that the signer personally appeared, proved identity and acknowledged signing. A deed or deed of trust must be acknowledged to be recorded in California; witnesses are not required."
+  },
+  {
+   "term": "Documentary Transfer Tax (DTT)",
+   "definition": "Tax on recorded transfers of real property. Los Angeles County charges $1.10 per $1,000 of value; cities such as the City of Los Angeles add their own tax, plus the Measure ULA tax on high-value sales."
+  },
+  {
+   "term": "Preliminary Change of Ownership Report (PCOR)",
+   "definition": "The form filed with a deed so the Assessor can reassess the property. If it is not filed with the deed, the recorder charges an extra $20 fee."
+  },
+  {
+   "term": "Wire Fraud (Business Email Compromise)",
+   "definition": "A scam in which criminals send fake or altered wire instructions, often from a spoofed or look-alike email address, to divert closing funds. Instructions must be confirmed by calling a phone number verified independently."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Real Estate Law - Training Day 4",
+   "text": "Title slide: 'Day 4, Real Estate Law' with the Legal Support Help (LSH) logo over a photo of a suburban home, with images of a digital house-and-growth-chart graphic and a gavel resting on an open law book."
+  },
+  {
+   "n": 2,
+   "title": "Closing Preparation & Filing",
+   "text": "Section title: Closing Preparation & Filing."
+  },
+  {
+   "n": 3,
+   "title": "Objectives",
+   "text": "By the end of this session, participants will be able to: 1. Understand the closing process, key documents, and timelines. 2. Prepare and organize all necessary closing documents and disclosures. 3. Coordinate with title companies, lenders, and clients for signing appointments. 4. Verify signatures, notarizations, and witness requirements. 5. Assist in post-closing filing, recording, and escrow reconciliation."
+  },
+  {
+   "n": 4,
+   "title": "Training Agenda",
+   "text": "Training Agenda: 01 Overview of the Closing Process; 02 Preparation of All Necessary Documents; 03 Coordination & Communication; 04 Execution & Verification; 05 Funds Collection & Disbursement; 06 Post-Closing Filing & Recording."
+  },
+  {
+   "n": 5,
+   "title": "01 - Overview of the Closing Process",
+   "text": "Section divider: 01, Overview of the Closing Process."
+  },
+  {
+   "n": 6,
+   "title": "Overview of the Closing Process",
+   "text": "1. Review of Contracts and Contingencies. Before the closing can occur, all conditions of the purchase agreement must be satisfied. VA Tasks: Review the contract for contingencies and confirm completion of inspections, repairs, appraisal, lender approval, title clearance, amendments, and payoff letters for existing loans."
+  },
+  {
+   "n": 7,
+   "title": "Overview of the Closing Process",
+   "text": "2. Coordination of Closing Schedule. Once all contingencies are cleared, the closing appointment is scheduled. VA Tasks: Coordinate with all parties on closing logistics, confirm e-signing if needed, send reminders, and ensure the final Closing Disclosure or Settlement Statement is reviewed and approved."
+  },
+  {
+   "n": 8,
+   "title": "Overview of the Closing Process",
+   "text": "Preparation of documents and disclosures is vital for a legally valid transfer, and typical closing documents include: Deed (Warranty, Special Warranty, or Quitclaim); Closing Disclosure (CD) for loan costs and terms; ALTA Settlement Statement / HUD-1 for financial transactions; Mortgage and Promissory Note (if financing); Title Insurance Policy / Commitment; Seller's Affidavit / Non-Foreign Certification (FIRPTA); Tax and Utility Proration Statement; Wire Instructions and Payoff Statements."
+  },
+  {
+   "n": 9,
+   "title": "Overview of the Closing Process",
+   "text": "3. Preparation of Documents and Disclosures. VA Tasks: Collect, label, and organize documents, verify client and property details, ensure forms are current, and coordinate with the attorney or title officer for review."
+  },
+  {
+   "n": 10,
+   "title": "Overview of the Closing Process",
+   "text": "4. Collection and Disbursement of Funds. At closing, all payments are collected and distributed through escrow or the title company. VA Tasks: Confirm incoming funds, verify wire instructions, ensure closing costs match the settlement statement, and track escrow releases for taxes, insurance, or holdbacks."
+  },
+  {
+   "n": 11,
+   "title": "Overview of the Closing Process",
+   "text": "5. Execution, Notarization, and Signing. Proper execution ensures the documents are legally binding. VA Tasks: Ensure all documents are properly signed, notarized, and witnessed, verify authority for trusts/LLCs/POAs, and organize copies for attorney review."
+  },
+  {
+   "n": 12,
+   "title": "Overview of the Closing Process",
+   "text": "6. Recording and Post-Closing Filing. Once signed and funded, the documents must be recorded with the county recorder or registrar of deeds. VA Tasks: Submit the deed and mortgage for recording, confirm receipt, update records, deliver final documents to all parties, and archive files per firm policy."
+  },
+  {
+   "n": 13,
+   "title": "Overview of the Closing Process - Key Takeaways",
+   "text": "Key takeaways: The closing process is both legal and logistical; accuracy and timing are critical. A VA's attention to detail can prevent major legal or financial errors. Communication and documentation tracking are the foundation of a smooth closing."
+  },
+  {
+   "n": 14,
+   "title": "02 - Preparation of All Necessary Documents",
+   "text": "Section divider: 02, Preparation of All Necessary Documents."
+  },
+  {
+   "n": 15,
+   "title": "Preparation of All Necessary Documents",
+   "text": "Section 1: Purpose of Closing Documents. Closing documents serve as the legal evidence that ownership, financing, and title transfer have occurred according to contract terms. They ensure: clear title, correct fund disbursement, protection of buyer and lender rights, and compliance with disclosure laws. VAs assist by drafting forms, checking accuracy, coordinating signatures, and managing timely delivery."
+  },
+  {
+   "n": 16,
+   "title": "Preparation of All Necessary Documents",
+   "text": "Section 2: Key Closing Documents. A. Deed (Warranty, Quitclaim, or Special Purpose Deed). Purpose: Transfers ownership with the strongest guarantee; the seller (grantor) assures that the title is clear of all liens or claims from any time in history and agrees to defend against all title defects. Footer: Key Closing Documents."
+  },
+  {
+   "n": 17,
+   "title": "Preparation of All Necessary Documents",
+   "text": "A. Deed (Warranty, Quitclaim, or Special Purpose Deed). Key Elements: Grantor/Grantee names, property legal description, consideration, notary acknowledgment. VA Tasks: Verify legal description, names, and signatures match the contract, confirm deed type, and prepare for execution and notarization. Footer: Key Closing Documents."
+  },
+  {
+   "n": 18,
+   "title": "Sample Warranty Deed",
+   "text": "Image of a sample Warranty Deed form: 'This Agreement' between Grantor and Grantee with blanks for names, residences and purchase price; 'Attests' that the Grantor transfers and conveys the property to the Grantee and its successors; 'With the intent of possessing and maintaining' clause; 'Moreover' covenant by the Grantor to warrant and defend the title; 'In witness whereof' signature clause. Caption: Sample Warranty Deed."
+  },
+  {
+   "n": 19,
+   "title": "Sample Warranty Deed (Texas)",
+   "text": "Image of the first page of a Texas General Warranty Deed form: 'This instrument was prepared by' and 'Once recorded, return to' blocks, the space reserved for the recorder, the Texas notice of confidentiality rights, the 'Know all men by these presents' granting clause with blanks for consideration, grantor and grantee, a reference to the legal description attached as Exhibit A, the tax parcel ID number and homestead checkboxes."
+  },
+  {
+   "n": 20,
+   "title": "Preparation of All Necessary Documents",
+   "text": "B. Quitclaim Deed. Purpose: Transfers only whatever interest the grantor currently has; no warranties or guarantees about title. Often used between family members, to clear title issues, or in divorce settlements. Footer: Key Closing Documents."
+  },
+  {
+   "n": 21,
+   "title": "Sample Quitclaim Deed",
+   "text": "Image of a sample 'Deed of Quitclaim of Real Property' (a Philippine form): a co-owner waives, conveys, transfers and quitclaims all rights in a parcel of land to another co-owner, signed by the affiant before witnesses, with a separate Acknowledgment page before a notary public. Caption: Sample Quitclaim Deed."
+  },
+  {
+   "n": 22,
+   "title": "Preparation of All Necessary Documents",
+   "text": "C. Special Purpose Deed (Example: Executor's Deed). Purpose: Used when the grantor holds property in a representative capacity (e.g., as an executor, trustee, or guardian). Conveys title only as far as the grantor's authority allows, not with personal warranties. Footer: Key Closing Documents."
+  },
+  {
+   "n": 23,
+   "title": "Sample Executor's Deed",
+   "text": "Image of a sample Georgia Executor's Deed (Under Power): 'After recording return to' block, State of Georgia, County of ___, an indenture between the grantor individually and as executor of the last will of the deceased and the grantee, conveying under the power in the probated will for ten dollars and other consideration, with the habendum clause ('To have and to hold ... in fee simple') and signature blocks for the witness, notary public and grantor/executrix. Caption: Sample Executor's Deed."
+  },
+  {
+   "n": 24,
+   "title": "Preparation of All Necessary Documents",
+   "text": "1. Closing Disclosure (CD). Purpose: Federally required disclosure (under TRID) showing all loan terms, interest rates, and costs. Applies To: Residential transactions with federally related mortgages. Footer: Key Closing Documents."
+  },
+  {
+   "n": 25,
+   "title": "Sample Closing Disclosure: Transaction Information",
+   "text": "Table, Transaction Information: Borrower: Jane B. Buyer; Seller: John A. Seller; Lender: ABC Mortgage Company; Property Address: 123 Maple Lane, Austin, TX 78701; Sale Price: $450,000.00; Closing Date: September 15, 2025; Loan Term: 30 years; Loan Type: Conventional Fixed Rate; Loan Number: 2025-001245; Settlement Agent: Lone Star Title & Escrow, LLC; File Number: TX-2025-4589."
+  },
+  {
+   "n": 26,
+   "title": "Sample Closing Disclosure: Loan Terms and Projected Payments",
+   "text": "1. Loan Terms: Description: Fixed-Rate Loan; Loan Amount: $360,000.00; Interest Rate: 6.25%; Monthly Principal & Interest: $2,217.42; Prepayment Penalty: No; Balloon Payment: No. 2. Projected Payments: Years 1-7: Principal & Interest $2,217.42, Mortgage Insurance $125.00, Estimated Escrow (Taxes & Insurance) $450.00, Total Estimated Monthly Payment $2,792.42; Years 8-30: Principal & Interest $2,217.42, Mortgage Insurance $0.00, Estimated Escrow $450.00, Total $2,667.42."
+  },
+  {
+   "n": 27,
+   "title": "Sample Closing Disclosure: Costs at Closing",
+   "text": "3. Costs at Closing: Closing Costs: $12,450.00; Cash to Close: $93,000.00. 4. Closing Cost Details, A. Origination Charges (Borrower-Paid at Closing): Loan Origination Fee (1%): $3,600.00; Application Fee: $500.00; Underwriting Fee: $800.00; Total Origination Charges (A): $4,900.00."
+  },
+  {
+   "n": 28,
+   "title": "Sample Closing Disclosure: Services You Cannot Shop For",
+   "text": "B. Services You Cannot Shop For (Borrower-Paid at Closing): Appraisal Fee: $650.00; Credit Report Fee: $50.00; Flood Determination Fee: $20.00; Tax Service Fee: $75.00; Total (B): $795.00."
+  },
+  {
+   "n": 29,
+   "title": "Sample Closing Disclosure: Services You Can Shop For",
+   "text": "C. Services You Can Shop For (Borrower-Paid at Closing): Title - Settlement Agent Fee: $1,200.00; Title - Lender's Policy: $900.00; Title - Owner's Policy: $1,500.00; Pest Inspection: $175.00; Total (C): $3,775.00."
+  },
+  {
+   "n": 30,
+   "title": "Sample Closing Disclosure: Taxes and Government Fees",
+   "text": "D. Taxes and Other Government Fees (Borrower-Paid at Closing): Recording Fees (Deed & Mortgage): $150.00; Transfer Taxes: $850.00; Total (D): $1,000.00."
+  },
+  {
+   "n": 31,
+   "title": "Sample Closing Disclosure: Prepaids and Initial Escrow",
+   "text": "E. Prepaids (Borrower-Paid at Closing): Homeowner's Insurance Premium (12 mo.): $1,200.00; Prepaid Interest (5 days @ $61.64/day): $308.20; Property Taxes (3 months): $1,020.00; Total (E): $2,528.20. F. Initial Escrow Payment at Closing: Homeowner's Insurance (2 mo.): $200.00; Property Taxes (3 mo.): $1,020.00; Mortgage Insurance (1 mo.): $125.00; Total (F): $1,345.00."
+  },
+  {
+   "n": 32,
+   "title": "Preparation of All Necessary Documents",
+   "text": "VA Tasks: Check loan details, credits, prorations, and fees against lender instructions, ensure 3-day delivery before closing, and circulate for review."
+  },
+  {
+   "n": 33,
+   "title": "Preparation of All Necessary Documents",
+   "text": "2. Settlement Statement (ALTA or HUD-1). Purpose: Itemized financial summary of the transaction, detailing all debits, credits, and disbursements. Used For: Both cash and financed transactions. VA Tasks: Verify all amounts and payees, ensure totals match the Closing Disclosure and lender instructions, and file the final signed copy. Footer: Key Closing Documents."
+  },
+  {
+   "n": 34,
+   "title": "Sample Settlement Statement: Transaction Information",
+   "text": "Table, Transaction Information: Property: 123 Maple Lane, Austin, TX 78701; Settlement Date: September 15, 2025; File Number: TX-2025-4589; Escrow Officer: Lone Star Title & Escrow, LLC; Seller: John A. Seller; Buyer: Jane B. Buyer; Lender: ABC Mortgage Company; Loan Number: 2025-001245."
+  },
+  {
+   "n": 35,
+   "title": "Sample Settlement Statement: Financial Summary",
+   "text": "1. Financial Summary (Category: Borrower (Buyer); Seller): Contract Sales Price: $450,000.00; $450,000.00. Deposit / Earnest Money: -$5,000.00. Loan Amount: -$360,000.00. Seller Credit: -$4,450.00. Gross Amount Due: $80,550.00; $450,000.00."
+  },
+  {
+   "n": 36,
+   "title": "Sample Settlement Statement: Prorations / Adjustments",
+   "text": "2. Prorations / Adjustments (Description: Borrower (Buyer); Seller): County Property Taxes (1/1/25-9/15/25): +$2,100.00; -$2,100.00. HOA Dues (Prepaid by Seller): -$200.00; +$200.00. Subtotal Adjustments: +$1,900.00; -$1,900.00."
+  },
+  {
+   "n": 37,
+   "title": "Sample Settlement Statement: Loan Charges",
+   "text": "3. Closing Costs (Debits). A. Loan Charges (Item; Paid By; Amount): Origination Fee (1%): Buyer, $3,600.00; Credit Report: Buyer, $50.00; Appraisal Fee: Buyer, $650.00; Flood Certification: Buyer, $20.00; Subtotal A: $4,320.00."
+  },
+  {
+   "n": 38,
+   "title": "Sample Settlement Statement: Title & Settlement Charges",
+   "text": "B. Title & Settlement Charges (Item; Paid By; Amount): Settlement / Escrow Fee: Split, $1,200.00; Owner's Title Policy: Buyer, $1,500.00; Lender's Title Policy: Buyer, $900.00; Title Search & Examination: Seller, $500.00; Subtotal B: $4,100.00."
+  },
+  {
+   "n": 39,
+   "title": "Sample Settlement Statement: Government Fees and Prepaids",
+   "text": "Recording Fees (Deed & Mortgage): Buyer, $150.00; Transfer Taxes: Seller, $850.00; Subtotal C: $1,000.00. D. Prepaids & Escrows: Homeowner's Insurance Premium (1 yr): Buyer, $1,200.00; Property Taxes (3 mo.): Buyer, $1,020.00; Prepaid Interest (5 days @ $61.64): Buyer, $308.20; Subtotal D: $2,528.20."
+  },
+  {
+   "n": 40,
+   "title": "Sample Settlement Statement: Commission & Payoffs",
+   "text": "E. Commission & Payoffs (Item; Paid By; Amount): Broker Commission - 3% to ABC Realty: Seller, $13,500.00; Broker Commission - 3% to HomeSmart Realty: Seller, $13,500.00; Mortgage Payoff (Existing Loan): Seller, $175,000.00; Subtotal E: $202,000.00."
+  },
+  {
+   "n": 41,
+   "title": "Sample Settlement Statement: Summary of Buyer's Transaction",
+   "text": "4. Summary of Buyer's Transaction (Description: Amount): Gross Amount Due from Borrower: 80,550.00; Plus/Minus Adjustments: +1,900.00; Closing Costs (Total A-D): +12,450.00; Total Due from Borrower: $94,900.00; Less: Deposit: -5,000.00; Less: Loan Amount: -360,000.00; Less: Seller Credit: -4,450.00; Cash to Close from Buyer: $93,000.00."
+  },
+  {
+   "n": 42,
+   "title": "Sample Settlement Statement: Summary of Seller's Transaction",
+   "text": "5. Summary of Seller's Transaction (Description: Amount): Gross Amount Due to Seller: 450,000.00; Less: Payoff of Existing Mortgage: -175,000.00; Less: Seller-Paid Closing Costs (Title, Commissions, Transfer Tax): -19,350.00; Adjustments (Taxes, HOA, etc.): -1,900.00; Cash to Seller: $253,750.00."
+  },
+  {
+   "n": 43,
+   "title": "Sample Settlement Statement: Totals Check and Signatures",
+   "text": "Totals Check (Buyer; Seller): Total Debits: 454,900.00; 196,250.00. Total Credits: 361,900.00; 450,000.00. Balance Due: 93,000.00 (from Buyer); 253,750.00 (to Seller). Signatures: Buyer, Seller and Settlement Agent signature lines, each with a date."
+  },
+  {
+   "n": 44,
+   "title": "VA / Legal Assistant Training Notes",
+   "text": "VA / Legal Assistant Training Notes. Purpose: The Settlement Statement (ALTA or HUD-1) shows the complete financial breakdown of the real estate transaction: who pays what, who receives what, and how funds are distributed."
+  },
+  {
+   "n": 45,
+   "title": "Key VA Review Checklist",
+   "text": "Key VA Review Checklist: Verify consistency between the CD (Closing Disclosure) and this ALTA Statement. Ensure loan amount, sale price, and cash to close match lender and escrow documents. Check commission disbursements match the listing agreement. Confirm prorations (taxes, HOA, rent) are calculated correctly up to the closing date."
+  },
+  {
+   "n": 46,
+   "title": "Key VA Review Checklist",
+   "text": "Key VA Review Checklist (continued): Review payoff statements for accuracy and confirm they are ordered prior to funding. Verify recording fees and transfer taxes align with county/state requirements. Ensure buyer/seller signatures and settlement agent sign-off are present before final disbursement."
+  },
+  {
+   "n": 47,
+   "title": "Preparation of All Necessary Documents",
+   "text": "3. Promissory Note and Mortgage / Deed of Trust. Purpose: Establishes the borrower's legal obligation to repay the loan and secures the lender's interest in the property. VA Tasks: Verify loan terms match the CD, ensure all pages are initialed, confirm correct state forms, and prepare for notarization and recording. Footer: Key Closing Documents."
+  },
+  {
+   "n": 48,
+   "title": "Sample Promissory Note: Loan Information",
+   "text": "Sample promissory note heading: September 15, 2025; Loan Number 2025-001245; Borrower(s): Jane B. Buyer; Lender: ABC Mortgage Company; Property Address: 123 Maple Lane, Austin, TX 78701; Principal Amount: $360,000.00; Interest Rate: 6.25% per annum; Loan Term: 30 years (360 months); Monthly Payment: $2,217.42."
+  },
+  {
+   "n": 49,
+   "title": "Sample Promissory Note: Promise to Pay",
+   "text": "A. Promise to Pay. I, Jane B. Buyer ('Borrower'), promise to pay ABC Mortgage Company ('Lender') $360,000 with 6.25% annual interest until fully repaid."
+  },
+  {
+   "n": 50,
+   "title": "Sample Promissory Note: Payment Schedule and Location",
+   "text": "B. Payment Schedule. I will pay $2,217.42 monthly starting November 1, 2025, continuing on the first of each month until October 1, 2055, when the full balance is due. C. Payment Location. Payments shall be made to ABC Mortgage Company, or such other place as the Lender may designate in writing."
+  },
+  {
+   "n": 51,
+   "title": "Sample Promissory Note: Late Charges and Prepayment",
+   "text": "D. Late Charges. If a payment is more than 15 days late, I will pay a late charge of 5% of the overdue amount of the payment of principal and interest. E. Prepayment. I may make full or partial prepayments without penalty at any time. Any partial prepayment will not relieve me of the obligation to make the scheduled monthly payments unless otherwise agreed."
+  },
+  {
+   "n": 52,
+   "title": "Sample Promissory Note: Default and Governing Law",
+   "text": "F. Default. If I fail to make a payment when due, the Lender may declare the entire unpaid balance of this Note and all accrued interest immediately due and payable. In addition, I may be charged for collection costs and reasonable attorney's fees as permitted by law. G. Governing Law. This Note is governed by the laws of the State of Texas."
+  },
+  {
+   "n": 53,
+   "title": "Sample Promissory Note: Secured Note",
+   "text": "H. Secured Note. This Note is secured by a Deed of Trust dated the same date as this Note, on the property described above. Borrower's Signature: ____. Name: Jane B. Buyer."
+  },
+  {
+   "n": 54,
+   "title": "Preparation of All Necessary Documents",
+   "text": "4. Title Insurance Policy and Commitment. Purpose: Protects buyers and lenders from losses due to title defects or ownership disputes. VA Tasks: Review Title Commitment Schedules A and B, ensure all requirements are met, and track issuance of the Final Title Policy after recording. Footer: Key Closing Documents."
+  },
+  {
+   "n": 55,
+   "title": "Sample Commitment for Title Insurance",
+   "text": "Commitment for Title Insurance. Issued By: Horizon Title & Escrow Services, Inc.; Order No.: 2025-7845; Effective Date: August 15, 2025; Property Address: 125 Oak Ridge Drive, Orlando, FL 32806; Proposed Insured: Emma R. Buyer; Proposed Policy Amount: $520,000.00."
+  },
+  {
+   "n": 56,
+   "title": "Sample Title Commitment: Schedule A",
+   "text": "Schedule A - Basic Information: 1. Commitment Effective Date: August 15, 2025. 2. Policies to Be Issued: Owner's Policy - $520,000.00 to Emma R. Buyer; Lender's Policy - $416,000.00 to Sunshine Bank. 3. Estate or Interest Covered: Fee Simple. 4. Current Record Owner: Thomas and Julia Seller. 5. Legal Description: Lot 14, Block 9, Pineview Subdivision, according to the Plat recorded in Plat Book 52, Page 87, of the Public Records of Orange County, Florida."
+  },
+  {
+   "n": 57,
+   "title": "Sample Title Commitment: Schedule B Requirements",
+   "text": "Schedule B - Requirements (must be satisfied before the final policy is issued): 1. Record Warranty Deed from Thomas and Julia Seller to Emma R. Buyer. 2. Record Mortgage from Emma R. Buyer to Sunshine Bank. 3. Pay and satisfy existing Mortgage Lien recorded in O.R. Book 9821, Page 1021."
+  },
+  {
+   "n": 58,
+   "title": "Sample Title Commitment: Schedule B Requirements",
+   "text": "Schedule B - Requirements (continued; must be satisfied before the final policy is issued): 4. Pay 2025 real estate taxes and any delinquent assessments. 5. Obtain proof of HOA dues paid in full through closing date. 6. Pay all title premiums, escrow, and recording charges."
+  },
+  {
+   "n": 59,
+   "title": "Sample Title Commitment: Exceptions",
+   "text": "Schedule C - Exceptions (Matters Not Insured Against): 1. Rights of tenants in possession under unrecorded leases. 2. Easements and building set-back lines shown in Plat Book 52, Page 87. 3. Covenants, conditions, and restrictions recorded in O.R. Book 6510, Page 245, Public Records of Orange County, Florida. 4. Taxes for 2026 and subsequent years. 5. Any matters that would be disclosed by an accurate survey."
+  },
+  {
+   "n": 60,
+   "title": "Preparation of All Necessary Documents",
+   "text": "5. Affidavits, Certifications, and Disclosures. Common examples: Seller's Affidavit of Title; FIRPTA (Foreign Investment in Real Property Tax Act) Affidavit; Non-Foreign Status Certification (Form W-9); Property Condition or Lead-Based Paint Disclosure; Identity Verification or Patriot Act Disclosure. VA Tasks: Ensure all required forms are included, verify signatures and dates, and organize affidavits in the final closing binder or digital folder. Footer: Key Closing Documents."
+  },
+  {
+   "n": 61,
+   "title": "Seller's Affidavit of Title",
+   "text": "A. Seller's Affidavit of Title (also called 'Owner's Affidavit' or 'Title Affidavit'). Purpose: Confirms the seller's ownership, absence of liens, and that there are no undisclosed claims or parties with interest in the property."
+  },
+  {
+   "n": 62,
+   "title": "Sample Seller's Affidavit of Title",
+   "text": "Seller's Affidavit of Title. State of Florida, County of Orange. Before me, the undersigned authority, personally appeared Thomas Seller and Julia Seller, who, being duly sworn, state as follows: 1. We are the owners of the property located at 125 Oak Ridge Drive, Orlando, FL 32806, legally described as: 2. Lot 14, Block 9, Pineview Subdivision, according to the Plat recorded in Plat Book 52, Page 87, Public Records of Orange County, Florida."
+  },
+  {
+   "n": 63,
+   "title": "Sample Seller's Affidavit of Title",
+   "text": "3. We are in actual possession of the property and know of no one else who claims any interest, lien, or encumbrance upon it, except those disclosed in the title report. 4. There are no unpaid bills for labor, services, or materials furnished for improvements on the property."
+  },
+  {
+   "n": 64,
+   "title": "Sample Seller's Affidavit of Title",
+   "text": "5. There are no pending actions, judgments, bankruptcies, or divorces that affect our ownership. 6. We have not received notice of any pending special assessments, boundary disputes, or violations of covenants or zoning ordinances."
+  },
+  {
+   "n": 65,
+   "title": "Sample Seller's Affidavit of Title: Jurat",
+   "text": "Further affiants sayeth naught. Thomas Seller ____; Julia Seller ____. Sworn to and subscribed before me this 30th day of August, 2025, by Thomas Seller and Julia Seller, who are personally known to me. Notary Public: ____. My Commission Expires: ____."
+  },
+  {
+   "n": 66,
+   "title": "Buyer's Affidavit",
+   "text": "B. Buyer's Affidavit. Purpose: Confirms that the buyer is purchasing for their own account, not under duress, and acknowledges responsibility for future obligations (taxes, maintenance, etc.)."
+  },
+  {
+   "n": 67,
+   "title": "Sample Name Affidavit of Buyer",
+   "text": "Image of a Florida 'Name Affidavit of Buyer' form: the undersigned, being duly sworn, certifies that their legal signature is as written and printed below and must exactly match the signatures on any deed, note, mortgage or deed of trust executed at closing; lines for printed names and signatures; a statement that the signer is one and the same person as set forth in all closing documents for the property; buyer signature, jurat and notary public block."
+  },
+  {
+   "n": 68,
+   "title": "Affidavit of Identity",
+   "text": "C. Affidavit of Identity (sometimes called 'Name Affidavit' or 'AKA Affidavit'). Purpose: Confirms that a person appearing in records under multiple names is the same individual. Image of an Affidavit of Identity form: the affiant states they are or are not the same person named in the attached document, that the affidavit is given to be relied upon, and that the affiant will indemnify for any misrepresentation; with signature lines and a notarial jurat."
+  },
+  {
+   "n": 69,
+   "title": "Affidavit of No Liens or Judgments",
+   "text": "D. Affidavit of No Liens or Judgments. Purpose: Ensures that no outstanding judgments, bankruptcies, or liens exist that could cloud the title. Image of an 'Affidavit of No Lien' form: the affiant swears that they own the improved property described, that it is not subject to any bankruptcy or insolvency proceeding, that no one else is in possession, that there are no unrecorded labor, mechanics' or materialmen's liens, easements, assessments, claims, or unrecorded contracts, deeds or mortgages, and states the purpose of the affidavit; signed and sworn before a notary."
+  },
+  {
+   "n": 70,
+   "title": "FIRPTA Certification (Non-Foreign Affidavit)",
+   "text": "E. FIRPTA Certification (Non-Foreign Affidavit). Purpose: Required under federal law to confirm that the seller is not a foreign person for tax withholding purposes. Image of a 'Non-Foreign Affidavit Under Internal Revenue Code Section 1445(b)(2)': the seller(s), under penalties of perjury, state that they are the transferor(s) of the described property, give each seller's U.S. taxpayer identification number and address, and state that they are not 'foreign persons' as defined in IRC Section 1445(f)(3), for the purpose of establishing the non-foreign exemption from withholding; signed and sworn before a notary."
+  },
+  {
+   "n": 71,
+   "title": "Affidavit of Occupancy",
+   "text": "6. Affidavit of Occupancy (For Lender Closings). Purpose: Confirms the borrower's intent to occupy the property as a primary residence (required by lenders for certain loans). Image of a sample Texas Affidavit of Occupancy form: the affiant states their name and age, that they own the property at the stated address, and lists the people living there; sworn before a notary, with owner information lines."
+  },
+  {
+   "n": 72,
+   "title": "VA / Legal Assistant Training Notes: Common Affidavits at Closing",
+   "text": "Table, Common Affidavits at Closing (Type; Purpose; Typical Signer): Seller's Affidavit of Title; Confirms clear title; Seller. Buyer's Affidavit; Confirms good faith and funds; Buyer. Affidavit of Identity; Resolves name discrepancies; Buyer or Seller. No Liens / Judgments; Verifies clear title; Seller. FIRPTA; IRS compliance; Seller. Occupancy; Loan compliance; Buyer. Closing Disclosure Certification; Confirms document review; Both Parties."
+  },
+  {
+   "n": 73,
+   "title": "VA Responsibilities",
+   "text": "VA Responsibilities: Ensure correct names and property descriptions appear on all affidavits. Confirm all affidavits are notarized and dated on the closing date. Scan and save in the closing binder under 'Executed Affidavits & Certifications.' Verify the FIRPTA certification if the seller is an individual (non-entity). Ensure no blank fields remain in sworn documents."
+  },
+  {
+   "n": 74,
+   "title": "Tax, HOA, and Utility Documents",
+   "text": "F. Tax, HOA, and Utility Documents. Purpose: Adjusts and prorates expenses between buyer and seller. VA Tasks: Collect latest property tax bill and utility balances. Confirm HOA dues, special assessments, or transfer fees. Enter prorations accurately in the settlement statement. Obtain HOA estoppel letters where applicable (especially in Florida)."
+  },
+  {
+   "n": 75,
+   "title": "Property Tax Certification / Tax Receipt",
+   "text": "1. Property Tax Certification / Tax Receipt. Purpose: Confirms the current year's property taxes have been paid (or identifies outstanding balances to be prorated at closing). Sample Property Tax Certification: Property Address: 125 Oak Ridge Drive, Orlando, FL 32806; Parcel ID: 28-23-29-4567-0014-0090; Owner(s): Thomas & Julia Seller; Tax Year: 2025. County Property Tax: $4,800.00, Paid (Receipt #256893); City Municipal Tax: $450.00, Paid; Solid Waste Assessment: $150.00, Paid; Stormwater Utility Fee: $120.00, Paid. Total Taxes for 2025: $5,520.00; Outstanding Taxes: $0.00. Certification Issued By: Orange County Tax Collector's Office; Date Issued: August 20, 2025; Authorized Signature, Tax Office Representative."
+  },
+  {
+   "n": 76,
+   "title": "VA Checklist: Property Taxes",
+   "text": "VA Checklist: Confirm tax parcel ID matches the deed and title report. Check that all taxes are marked as 'Paid' or properly prorated. Save certification in Closing Binder > Tax Certificates folder. Note the payment receipt number for lender's post-closing file."
+  },
+  {
+   "n": 77,
+   "title": "HOA Estoppel Certificate",
+   "text": "2. Homeowners Association (HOA) Estoppel Certificate. Purpose: Issued by the HOA to confirm the status of dues, assessments, and any outstanding obligations before transfer of ownership. (Florida and many other states require this before closing.) HOA Estoppel Certificate: Community Association: Pineview Homeowners Association, Inc.; Property Address: 125 Oak Ridge Drive, Orlando, FL 32806; Parcel No.: 28-23-29-4567-0014-0090; Owner: Thomas & Julia Seller."
+  },
+  {
+   "n": 78,
+   "title": "Sample HOA Estoppel Certificate",
+   "text": "Date: October 7, 2025. To: [Buyer or Lender Name]. Address: 123 Main Street, City, State, ZIP. Re: Estoppel Certificate for Property Located at: Property Address: 456 Oakwood Lane, Springfield, IL 62704; Unit/Parcel Number: Unit 12B."
+  },
+  {
+   "n": 79,
+   "title": "Sample HOA Estoppel Certificate: HOA and Owner Information",
+   "text": "Homeowners Association Information: Name of HOA: Oakwood Estates Homeowners Association; Address: 789 Pine Street, Springfield, IL 62704; Contact: Jane Doe, HOA Manager; Phone / Email: (217) 555-1234 / manager@oakwoodhoa.org. b. Owner Information: Owner(s): John A. Smith and Mary B. Smith; Mailing Address: 456 Oakwood Lane, Springfield, IL 62704."
+  },
+  {
+   "n": 80,
+   "title": "Sample HOA Estoppel Certificate: Fees and Owner Status",
+   "text": "HOA Fees / Assessments: Regular monthly assessment: $250; Special assessments: $0; Total due as of Certificate Date: $500 (covering current month + late fees if any); Next assessment due: November 1, 2025. d. Status of Owner: The above-referenced owner is current / delinquent in payment of assessments (circle one). If delinquent, total amount owed: $500."
+  },
+  {
+   "n": 81,
+   "title": "Sample HOA Estoppel Certificate: Assessments and Liens",
+   "text": "Pending or Planned Assessments: There are no / the following pending or planned special assessments: ____. f. Liens / Legal Actions: There are no / the following liens, fines, or legal actions against the property: ____."
+  },
+  {
+   "n": 82,
+   "title": "Sample HOA Estoppel Certificate: Restrictions and Disclosures",
+   "text": "Architectural / Use Restrictions: Owner is in compliance / not in compliance with all HOA rules, covenants, and restrictions. h. Other Disclosures: [Optional: e.g., pending litigation, upcoming capital improvements, insurance coverage requirements.]"
+  },
+  {
+   "n": 83,
+   "title": "Sample HOA Estoppel Certificate: Certification",
+   "text": "Certification: The undersigned hereby certifies that the above statements are true and correct as of the date set forth below. HOA Representative: Name: Jane Doe; Title: HOA Manager; Signature: ____; Date: October 7, 2025."
+  },
+  {
+   "n": 84,
+   "title": "HOA Estoppel Certificate: Notes",
+   "text": "Notes: Property Address, Unit Number, and Owner Information: Always pull from HOA or title records. Assessment Status: Confirm from HOA accounting system or ledger. Pending Assessments / Liens: Must be verified with HOA board or management company. Compliance: Confirm with HOA rules and inspection records. Certification: Must be signed by authorized HOA representative."
+  },
+  {
+   "n": 85,
+   "title": "Utility Documents",
+   "text": "Utility Documents: Official records showing the current state, history, and transfer instructions of utility services for a property. They include information about payments, accounts, and service obligations. Common Types of Utility Documents: a. Utility Bills / Statements: electricity, gas, water, sewer, trash, cable, or internet bills; shows account number, current balance, payment history, and usage."
+  },
+  {
+   "n": 86,
+   "title": "Common Types of Utility Documents",
+   "text": "b. Service Status Letters / Verification Letters: Letters from utility companies confirming that accounts are active, paid, or delinquent; often required for closings to prove no outstanding debt. c. Transfer or Authorization Letters: Documents authorizing the utility provider to transfer service to a new owner or tenant; includes account numbers, effective date, and contact information."
+  },
+  {
+   "n": 87,
+   "title": "Common Types of Utility Documents",
+   "text": "d. HOA Utility Certifications (if applicable): If utilities are bundled in HOA fees, a certification may confirm current payment status. e. Final Readings or Meter Reports: Evidence of the last meter reading for electricity, gas, or water; ensures proper billing between the seller and buyer at closing."
+  },
+  {
+   "n": 88,
+   "title": "Utility Documents: Purpose",
+   "text": "Purpose: For Buyers: Confirms all utilities are active, paid, and transferable. For Sellers: Provides proof of account closure or proper final payment. For Lenders / Title Companies: Protects against undisclosed liens or unpaid utility charges. For VAs / Legal Assistants: Prepares necessary documents for smooth closings and transfers."
+  },
+  {
+   "n": 89,
+   "title": "Mortgage / Promissory Note",
+   "text": "Mortgage / Promissory Note. Promissory Note: A written promise by the borrower to pay a specific amount to the lender, typically with interest, on agreed terms."
+  },
+  {
+   "n": 90,
+   "title": "Mortgage / Promissory Note",
+   "text": "Mortgage / Promissory Note. Mortgage / Deed of Trust: A security instrument that pledges the property as collateral for the loan."
+  },
+  {
+   "n": 91,
+   "title": "Mortgage / Promissory Note",
+   "text": "Mortgage / Promissory Note. Together, these documents formalize the loan transaction and are critical for legal and financial compliance."
+  },
+  {
+   "n": 92,
+   "title": "VA Role",
+   "text": "VA Role: Assist in organizing, verifying, and preparing documents for closing. Ensure all loan-related documents are accurate, complete, and executed properly."
+  },
+  {
+   "n": 93,
+   "title": "Key Components of a Promissory Note",
+   "text": "Key Components of a Promissory Note: Borrower & Lender Details: full legal names and addresses. Principal Amount: the original loan amount. Interest Rate: fixed or variable; specify calculation method. Payment Schedule: monthly/quarterly payments, due dates, and total number of payments."
+  },
+  {
+   "n": 94,
+   "title": "Key Components of a Promissory Note",
+   "text": "Late Payment Terms: penalties, grace periods, and fees. Prepayment Terms: conditions if the borrower pays off the loan early. Default Terms: events constituting default and remedies. Signatures & Dates: borrower and sometimes lender signatures."
+  },
+  {
+   "n": 95,
+   "title": "VA Checklist: Promissory Note",
+   "text": "VA Checklist: Confirm all personal and loan details match the contract. Ensure payment schedule aligns with lender's instructions. Verify all terms (interest rate, prepayment, late fees) are correct. Cross-check with mortgage application and loan approval documents."
+  },
+  {
+   "n": 96,
+   "title": "Key Components of a Mortgage / Deed of Trust",
+   "text": "Key Components of a Mortgage / Deed of Trust: Grantor (Borrower) & Grantee (Lender / Trustee) Information. Property Description: legal description from the deed. Loan Amount Secured: must match promissory note. Terms & Conditions: rights, obligations, insurance, property taxes. Default & Foreclosure Clauses. Signatures & Notarization: required for recording."
+  },
+  {
+   "n": 97,
+   "title": "VA Checklist: Mortgage / Deed of Trust",
+   "text": "VA Checklist: Compare the mortgage/deed with the promissory note to ensure consistency. Ensure legal property description matches the deed. Confirm proper notarization and witness signatures (as required by state law)."
+  },
+  {
+   "n": 98,
+   "title": "VA Tasks in Preparation & Review",
+   "text": "VA Tasks in Preparation & Review: 1. Document Collection & Organization: Gather lender-signed promissory notes and mortgage/deed of trust. Collect related loan documents: loan estimate, closing disclosure, payoff statements."
+  },
+  {
+   "n": 99,
+   "title": "VA Tasks in Preparation & Review",
+   "text": "2. Review for Accuracy: Cross-check names, property address, and loan amount. Verify interest rate, term, and payment schedule. Confirm all blanks are filled and no conflicting terms exist. 3. Assist with Execution: Coordinate with borrowers and lenders for signatures. Ensure notarization and witnesses are scheduled."
+  },
+  {
+   "n": 100,
+   "title": "VA Tasks in Preparation & Review",
+   "text": "4. Coordinate Recording: Send mortgage/deed of trust to county recorder after execution. Track recording confirmation and return recorded copies to parties. 5. File & Archive: Maintain digital and physical copies. Ensure version control: original, executed, and recorded documents."
+  },
+  {
+   "n": 101,
+   "title": "Common VA Challenges & Tips",
+   "text": "4. Common VA Challenges & Tips: Challenge: Borrower names inconsistent with ID or title. Tip: Always verify against driver's license, title, or prior recorded documents. Challenge: Payment schedule mismatch. Tip: Check CD (Closing Disclosure) and lender's loan docs for alignment. Challenge: Missing notarization. Tip: Schedule notary well before closing; track completion. Challenge: Multiple financing sources. Tip: Create a simple VA-friendly checklist with each loan's details."
+  },
+  {
+   "n": 102,
+   "title": "Sample VA Checklist for Mortgage / Promissory Note Review",
+   "text": "5. Sample VA Checklist for Mortgage / Promissory Note Review (Task: Status, all checked): Verify borrower & lender names; Verify property legal description; Cross-check loan amount; Confirm interest rate & term; Check payment schedule & due date; Review prepayment & late payment terms; Ensure promissory note & mortgage consistency; Confirm signatures & notarization; Prepare for recording & filing."
+  },
+  {
+   "n": 103,
+   "title": "Best Practices for VAs",
+   "text": "6. Best Practices for VAs: Use a document tracker to monitor execution and recording status. Keep communication clear with lender, title company, and borrower. Double-check all numbers (loan amount, interest rate, taxes, insurance) to prevent post-closing corrections. Maintain confidentiality: mortgage and promissory notes contain sensitive financial data."
+  },
+  {
+   "n": 104,
+   "title": "Title Insurance Policy / Commitment",
+   "text": "Title Insurance Policy / Commitment. A. Title Commitment: A preliminary document issued by a title company before closing. It shows the title company's intention to issue a title insurance policy once certain requirements are met. Purpose: Identifies the current owner of the property. Lists requirements to clear title issues. Notes any exceptions (liens, easements, covenants, restrictions)."
+  },
+  {
+   "n": 105,
+   "title": "Title Commitment: Key Sections",
+   "text": "Key Sections: 1. Schedule A - Basic Info: buyer and seller names; legal description of property; proposed insured amount. 2. Schedule B - Exceptions: liens, easements, restrictions, unpaid taxes. 3. Schedule C - Requirements: steps to clear title issues (e.g., pay off lien, record affidavit)."
+  },
+  {
+   "n": 106,
+   "title": "Title Insurance Policy",
+   "text": "B. Title Insurance Policy. Definition: The final insurance policy issued after closing that protects the buyer (owner) or lender against losses due to pre-existing title defects. Purpose: Protects against unknown liens, ownership claims, or other defects in title. Lender's policy covers the mortgage; owner's policy covers the buyer."
+  },
+  {
+   "n": 107,
+   "title": "Title Insurance: Coverage and Exclusions",
+   "text": "Coverage: Forged documents; Undisclosed heirs; Errors in public records; Unknown liens. Exclusions: Zoning violations; Eminent domain; Post-closing encroachments."
+  },
+  {
+   "n": 108,
+   "title": "Sample Title Commitment (Simplified): Schedule A",
+   "text": "Image of an annotated sample Commitment for Title Insurance, Schedule A, issued by 'Blank Title Insurance Company': 1. Effective Date (the date and time to which the real estate records have been searched); 2. Policies to be issued, ALTA Owner's Policy (proposed insured John Buyer) and ALTA Loan Policy (proposed insured Mortgage Company), with policy amounts; 3. The estate or interest (Fee Simple); 4. Title vested in Sam Seller (the actual owners); 5. The insured legal description; countersignature (the commitment is not valid unless countersigned by the title company's authorized agent). Caption: Sample Title Commitment (Simplified), Schedule A."
+  },
+  {
+   "n": 109,
+   "title": "Sample Title Commitment: Schedules B and C",
+   "text": "Schedule B - Exceptions (Not Covered): 1. Easement for utilities recorded in Book 10, Page 100. 2. Outstanding property tax for 2025. 3. Restrictive covenant recorded in Book 8, Page 50. Schedule C - Requirements (To be Cleared Before Closing): 1. Pay all outstanding property taxes for 2025. 2. Release any liens of record. 3. Record Affidavit confirming no undisclosed heirs."
+  },
+  {
+   "n": 110,
+   "title": "Sample Title Commitment: Schedule B Requirements",
+   "text": "Image of an annotated sample Commitment for Title Insurance, Schedule B, Section I (Requirements): pay the agreed amounts for the interest and the mortgage to be insured; pay the premiums, fees and charges for the policy; documents creating the interest and mortgage must be signed, delivered and recorded (for example, a deed or mortgage); tell the company in writing of anyone else who will get an interest or make a loan; receipt of a satisfactory owner's affidavit from the seller; a satisfactory mortgage location survey. Annotations explain that each requirement must be satisfied or waived before a policy can be issued, and that liens listed must be paid off and released, using payoff statements, at or before closing."
+  },
+  {
+   "n": 111,
+   "title": "Sample Title Insurance Policy (Simplified)",
+   "text": "Image of a sample Policy of Title Insurance from First American Title Insurance Company, stamped 'SAMPLE', with the policy number, the insuring clause, covered risks and authorized signatures. Caption: Sample Title Insurance Policy (Simplified)."
+  },
+  {
+   "n": 112,
+   "title": "Title Insurance: Covered Risks and Exclusions",
+   "text": "Covered Risks: 1. Loss due to forged or fraudulent documents affecting ownership. 2. Defects in the chain of title existing prior to the policy date. 3. Liens, encumbrances, or claims unknown at the time of closing. Exclusions: 1. Zoning restrictions or violations. 2. Eminent domain actions. 3. Matters created after the policy date."
+  },
+  {
+   "n": 113,
+   "title": "VA Tasks with Title Insurance",
+   "text": "VA Tasks with Title Insurance: Review Title Commitment and ensure Schedule C items are cleared. Track Title Insurance Policy issuance post-closing. Maintain a record of all title documents in the closing file. Communicate with the title company if exceptions or requirements delay closing."
+  },
+  {
+   "n": 114,
+   "title": "Affidavits / Certificates",
+   "text": "Affidavits / Certificates - e.g., Seller's Affidavit, Certificate of Non-Foreign Status (FIRPTA). Overview: Affidavits / Certificates in Real Estate Closings. Purpose: Affidavits and certificates are sworn statements or legal confirmations that help verify facts, clear title issues, and satisfy federal or state compliance requirements during a real estate closing. They are usually signed and notarized before closing, and are part of the closing document package prepared by the title company or attorney."
+  },
+  {
+   "n": 115,
+   "title": "Common Types: Seller's Affidavit",
+   "text": "Common Types. A. Seller's Affidavit (also called Owner's Affidavit or Affidavit of Title). Purpose: To assure the buyer and title company that: the seller owns the property; there are no undisclosed liens, disputes, or claims on the property; no one else has rights to the property; there have been no recent legal issues affecting title (like bankruptcy or divorce proceedings). Used By: Seller. Filed With: Title company and sometimes lender."
+  },
+  {
+   "n": 116,
+   "title": "Certificate of Non-Foreign Status (FIRPTA)",
+   "text": "B. Certificate of Non-Foreign Status (FIRPTA). Purpose: To comply with the Foreign Investment in Real Property Tax Act (FIRPTA), which requires withholding tax if the seller is a foreign person. This certificate is the seller's sworn statement that they are not a foreign person as defined by the IRS. Used By: Seller. Filed With: Buyer and closing agent (not recorded)."
+  },
+  {
+   "n": 117,
+   "title": "VA Role: Affidavits and Certificates",
+   "text": "VA Role. Virtual assistants assist by: organizing affidavit and certificate templates for each closing; verifying that names, property details, and signatures are accurate; ensuring notarization is completed; tracking document submission to the title company or escrow officer; filing signed copies in the closing record."
+  },
+  {
+   "n": 118,
+   "title": "Sample Seller's Affidavit",
+   "text": "Image of a two-page North Carolina Housing Finance Agency 'Seller Affidavit' (FirstHome Mortgage / Mortgage Credit Certificate program): the seller certifies the residence, whether it was previously occupied, and the total acquisition cost, acknowledges that the affidavit is made under penalties of perjury and will be relied on to determine the borrower's eligibility, and signs before a notary. Caption: Seller's Affidavit."
+  },
+  {
+   "n": 119,
+   "title": "Certificate of Non-Foreign Status (FIRPTA)",
+   "text": "Image of the California Association of Realtors 'Seller's Affidavit of Nonforeign Status (FIRPTA)' (C.A.R. Form AS): 1. general information on IRC Section 1445 and the seller's affidavit of non-foreign status; 2. seller's information (property address in Los Angeles, CA, transferor's name, authority to sign for an entity, exemption claimed for individual or entity transferors); 3. use of a qualified substitute (title or escrow) or direct delivery to the buyer; 4. seller information (TIN, address, telephone); 5. California withholding: seller agrees to give escrow the information needed to comply with California withholding law (Revenue and Taxation Code 18662). Caption: Certificate of Non-Foreign Status (FIRPTA)."
+  },
+  {
+   "n": 120,
+   "title": "Best Practices for VAs",
+   "text": "Best Practices for VAs: Verify Accuracy; Check Execution; Organize Files; Track FIRPTA Compliance; Coordinate with Title or Escrow Officer."
+  },
+  {
+   "n": 121,
+   "title": "03 - Coordination & Communication",
+   "text": "Section divider: 03, Coordination & Communication."
+  },
+  {
+   "n": 122,
+   "title": "Coordination & Communication: Purpose",
+   "text": "Purpose: Coordinate closing date, time, and location, confirm availability of all parties, and provide consistent updates to ensure a timely, accurate, and smooth closing."
+  },
+  {
+   "n": 123,
+   "title": "Coordination & Communication: Key Practices",
+   "text": "Key Practices: Schedule signing appointments with all parties (buyers, sellers, and notaries), ensuring timely notice, access to documents, and coordination of time zones and preferred signing methods (in-person, remote, or mail-away) to avoid conflicts."
+  },
+  {
+   "n": 124,
+   "title": "Coordination & Communication: Key Practices",
+   "text": "Key Practices: Confirm signatory authority for all entities by ensuring authorization documents are filed before signing. Inform stakeholders about document deadlines, delivery timelines, and signing instructions, while providing updates to avoid delays."
+  },
+  {
+   "n": 125,
+   "title": "Coordination & Communication: VA Tasks",
+   "text": "VA Tasks: Sending reminders to clients about signing appointments. Detailing date, time, location, and login info for remote signings. Outlining identification requirements and special instructions. Preventing no-shows or delays on closing day through timely reminders."
+  },
+  {
+   "n": 126,
+   "title": "Coordination & Communication",
+   "text": "Use a checklist to track documents for notarization, coordinating with the notary or closing agent for specific formats. Prepare e-signature packages according to legal guidelines, upload to platforms like DocuSign, verify signer order, ensure accuracy, and securely store completed documents."
+  },
+  {
+   "n": 127,
+   "title": "04 - Execution & Verification",
+   "text": "Section divider: 04, Execution & Verification."
+  },
+  {
+   "n": 128,
+   "title": "Execution & Verification: Key Points",
+   "text": "Key Points: Proper document execution ensures legally binding transfers and prevents post-closing disputes. Errors like missing signatures or incorrect dates can cause title defects, funding delays, or legal issues."
+  },
+  {
+   "n": 129,
+   "title": "Execution & Verification: VA Tasks",
+   "text": "VA Tasks: Verify signatures, initials, and dates for accuracy on each page. Cross-check names and signing capacities against contracts and IDs. Confirm notarization and witness requirements based on state laws and document types. Coordinate with notaries to ensure proper completion and venue accuracy, and obtain necessary witness signatures."
+  },
+  {
+   "n": 130,
+   "title": "Execution & Verification: VA Tasks",
+   "text": "VA Tasks: Use a signature verification checklist to review all closing documents, listing each signer, required signatures, initials, dates, and notary blocks. Highlight missing signatures or incorrect dates immediately, and ensure all parties have signed the correct final version of each document."
+  },
+  {
+   "n": 131,
+   "title": "Execution & Verification: VA Tasks",
+   "text": "VA Tasks: Promptly report discrepancies to the attorney or title company to resolve issues before closing. Timely communication prevents funding delays, rejections, and post-closing problems."
+  },
+  {
+   "n": 132,
+   "title": "05 - Funds Collection & Disbursement",
+   "text": "Section divider: 05, Funds Collection & Disbursement."
+  },
+  {
+   "n": 133,
+   "title": "Funds Collection & Disbursement: Key Points",
+   "text": "Key Points: Escrow accounts secure fund transfers in real estate transactions. They serve as neutral third-party accounts, ensuring conditions are met before releasing funds, protecting buyers and sellers from fraud. Funds managed include the purchase price, loan payoffs, and closing costs. Escrow accounts handle various funds, such as buyer deposits, loan proceeds, commissions, fees, taxes, and insurance premiums, ensuring compliance and transparency in final statements."
+  },
+  {
+   "n": 134,
+   "title": "Funds Collection & Disbursement: VA Tasks",
+   "text": "VA Tasks: Tracking escrow instructions and wire transfers. Reviewing escrow or closing instructions for payment recipients, disbursement conditions, and deadlines. Monitoring wire confirmations for secure routing and correct account details. Following anti-fraud protocols by verifying wire instructions with the escrow officer by phone."
+  },
+  {
+   "n": 135,
+   "title": "Funds Collection & Disbursement: VA Tasks",
+   "text": "VA Tasks: Coordinate with the lender and closing agent to confirm funding timelines and ensure all pre-funding conditions are met. Record prorated taxes, HOA fees, utilities, and lien payoffs in a spreadsheet to ensure accuracy on the final settlement statement."
+  },
+  {
+   "n": 136,
+   "title": "Funds Collected May Include",
+   "text": "VA Tasks. Funds Collected May Include: Buyer's earnest money deposit; Buyer's down payment or cash to close; Loan proceeds from the lender; Seller's payoff information for existing mortgage; Prorated taxes, HOA dues, or utility adjustments; Closing and title fees."
+  },
+  {
+   "n": 137,
+   "title": "Funds Disbursed To",
+   "text": "VA Tasks. Funds Disbursed To: Seller - for net sale proceeds. Lender - for loan payoff. Real estate agents - for commissions. Title or escrow company - for service and recording fees. County or city - for transfer taxes and recording fees. HOA or utilities - for outstanding balances."
+  },
+  {
+   "n": 138,
+   "title": "Funds Collection & Disbursement: VA Tasks",
+   "text": "VA Tasks: Confirm that all required funds have been received in escrow. Verify wire transfer details and confirmations. Cross-check disbursement amounts against the final Closing Disclosure or Settlement Statement. Keep a simple log of payments, dates, and recipients. Report any discrepancies to the attorney, title company, or escrow officer immediately."
+  },
+  {
+   "n": 139,
+   "title": "06 - Post-Closing Filing & Recording",
+   "text": "Section divider: 06, Post-Closing Filing & Recording."
+  },
+  {
+   "n": 140,
+   "title": "Post-Closing Filing & Recording: Purpose",
+   "text": "Purpose: Ensure legal effect and compliance by filing all executed real estate documents with the county recorder (or land records office). Proper recording protects ownership rights, provides public notice of the transfer, and ensures the enforceability of liens and other encumbrances."
+  },
+  {
+   "n": 141,
+   "title": "Key Documents to Be Recorded",
+   "text": "VA Tasks. Key Documents to Be Recorded: Deed (e.g., Warranty Deed, Quitclaim Deed, Special Purpose Deed) - transfers ownership. Mortgage or Deed of Trust - secures the lender's interest in the property. Reconveyance, Satisfaction, or Release of Mortgage (if applicable) - removes a prior lien. Affidavits or Notices - depending on local recording requirements."
+  },
+  {
+   "n": 142,
+   "title": "Recording Procedures: Submit Recordable Documents",
+   "text": "VA Tasks. Procedures: 1. Submit Recordable Documents: Check documents for proper execution and formatting, confirm the correct recording office, and submit electronically or in-person as required. Tip: Many counties now use eRecording systems such as Simplifile, CSC, or eRecording Partners Network (ePN); always confirm the client's preferred platform."
+  },
+  {
+   "n": 143,
+   "title": "Recording Procedures: Confirm Recording Fees",
+   "text": "VA Tasks. 2. Confirm Recording Fees: Verify recorder fees, applicable transfer taxes, and ensure payment is prepared according to escrow or title company procedures. Example: In Florida, a deed recording might include both per-page fees and documentary stamp taxes based on the sale price."
+  },
+  {
+   "n": 144,
+   "title": "Recording: Quality Control Points",
+   "text": "VA Tasks. Quality Control Points: Confirm all required signatures and notary seals are present before submission. Ensure legal descriptions match exactly between the deed, mortgage, and title commitment. Double-check parcel ID numbers, names, and consideration amounts. Save digital copies of both submitted and recorded versions in the file management system."
+  },
+  {
+   "n": 145,
+   "title": "Recording: VA Best Practices",
+   "text": "VA Best Practices: Maintain a Recording Log tracking: date of submission; method (eRecording / Mail / Drop-off); fees paid; confirmation number; recorded document reference. Keep a checklist to ensure nothing is missed before filing. Confirm that the original recorded documents are returned to the proper party (attorney, title company, or lender)."
+  },
+  {
+   "n": 146,
+   "title": "Thank You",
+   "text": "Closing slide: 'Thank You!' with the Legal Support Help (LSH) logo over a photo of a suburban home."
+  }
+ ],
+ "updates": [
+  {
+   "slides": [
+    16,
+    8
+   ],
+   "kind": "Clarification",
+   "title": "California sales normally use a grant deed, not a warranty deed",
+   "text": "Warranty and special warranty deeds are standard in many states, but in California the usual deed in a sale is the grant deed. Use of the word 'grant' carries the implied covenants in Civil Code 1113: the grantor has not previously conveyed the property and it is free from encumbrances done, made or suffered by the grantor, except those disclosed. Buyers rely mainly on title insurance, not deed warranties.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 1113 (implied covenants of a grant deed)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1113"
+    },
+    {
+     "label": "Cal. Civil Code 1092 (form of grant)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1092"
+    }
+   ]
+  },
+  {
+   "slides": [
+    8
+   ],
+   "kind": "Outdated",
+   "title": "The HUD-1 is no longer the standard settlement form",
+   "text": "Since October 3, 2015, the TRID rule replaced the HUD-1 and the final Truth-in-Lending statement with the Closing Disclosure for most closed-end consumer mortgage loans. The HUD-1 is still used mainly for reverse mortgages. California escrow and title companies also prepare an ALTA or escrow settlement statement, which must match the Closing Disclosure.",
+   "sources": [
+    {
+     "label": "CFPB: TILA-RESPA Integrated Disclosures (TRID)",
+     "url": "https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/"
+    },
+    {
+     "label": "12 CFR 1026.19 (Regulation Z), CFPB",
+     "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/19/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    24
+   ],
+   "kind": "Slide error",
+   "title": "Who gets a Closing Disclosure",
+   "text": "The Closing Disclosure is not limited to 'federally related mortgages'. Regulation Z requires it for most closed-end consumer credit transactions secured by real property or a cooperative unit. It does not apply to HELOCs (open-end credit), reverse mortgages, or loans secured by a mobile home that is not attached to land, and it does not apply to business-purpose or all-cash purchases.",
+   "sources": [
+    {
+     "label": "12 CFR 1026.19(e)-(f) (Regulation Z), CFPB",
+     "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/19/"
+    },
+    {
+     "label": "CFPB: TRID compliance resources",
+     "url": "https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    32
+   ],
+   "kind": "Clarification",
+   "title": "The three-day rule counts business days and runs to receipt",
+   "text": "The borrower must receive the Closing Disclosure at least three business days before consummation. For this rule a business day is every calendar day except Sundays and federal legal public holidays. A CD that is mailed or emailed without proof of earlier receipt is treated as received three business days after it is sent. A new three-day period starts if the APR becomes inaccurate beyond tolerance, the loan product changes, or a prepayment penalty is added.",
+   "sources": [
+    {
+     "label": "12 CFR 1026.19(f)(1)(ii) and (f)(2)(ii), CFPB",
+     "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/19/"
+    },
+    {
+     "label": "12 CFR 1026.2(a)(6) (business day), CFPB",
+     "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/2/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    73
+   ],
+   "kind": "Slide error",
+   "title": "FIRPTA applies to every seller, including entities, and California has its own withholding",
+   "text": "The FIRPTA non-foreign certification is needed from every seller, not only individuals. Corporations, partnerships, LLCs, trusts and estates give an entity certification (with the entity's TIN). If a seller is a foreign person, the buyer must generally withhold 15% of the amount realized (10% or zero for some sales of $1 million or less that the buyer will use as a residence). Separately, California requires 3 1/3% withholding on Form 593 unless the seller certifies an exemption.",
+   "sources": [
+    {
+     "label": "IRS: FIRPTA withholding",
+     "url": "https://www.irs.gov/individuals/international-taxpayers/firpta-withholding"
+    },
+    {
+     "label": "FTB Form 593, Real Estate Withholding Statement (2026)",
+     "url": "https://www.ftb.ca.gov/forms/2026/2026-593.pdf"
+    }
+   ]
+  },
+  {
+   "slides": [
+    77
+   ],
+   "kind": "Clarification",
+   "title": "HOA documents in a California sale come from the Davis-Stirling Act",
+   "text": "California does not use a Florida-style estoppel statute. In a common interest development, Civil Code 4525 lists the documents the seller must give the buyer, including the governing documents, budget and reserve information, a statement of assessments, fees, delinquencies and violations, and notice of pending litigation. The association must provide them within 10 days of a request (Civ. Code 4528) and may charge only the fees allowed by Civ. Code 4530.",
+   "sources": [
+    {
+     "label": "Cal. Civil Code 4525 (documents seller must provide)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=4525"
+    },
+    {
+     "label": "Cal. Civil Code 4528 (association to provide documents)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=4528"
+    },
+    {
+     "label": "Cal. Civil Code 4530 (fees for documents)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=4530"
+    }
+   ]
+  },
+  {
+   "slides": [
+    105
+   ],
+   "kind": "Slide error",
+   "title": "Title commitment schedules: requirements are Schedule B-I, exceptions Schedule B-II",
+   "text": "On the current ALTA Commitment for Title Insurance (2021), Schedule A gives the basic information, Schedule B Part I lists the requirements to be met before the policy issues, and Schedule B Part II lists the exceptions. There is no standard 'Schedule C' for requirements. In California residential sales the title company usually issues a preliminary report, which is an offer to issue a policy and not a representation of the condition of title.",
+   "sources": [
+    {
+     "label": "ALTA: Policy and commitment forms",
+     "url": "https://www.alta.org/policy-forms/"
+    },
+    {
+     "label": "Cal. Insurance Code 12340.11 (preliminary report)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=12340.11"
+    }
+   ]
+  },
+  {
+   "slides": [
+    97
+   ],
+   "kind": "Clarification",
+   "title": "California deeds need an acknowledgment, not witnesses",
+   "text": "California does not require witnesses on deeds or deeds of trust. To be recorded, the document must be acknowledged before a notary (or other officer) using the California certificate form. For a deed, quitclaim deed or deed of trust, the notary must also take the signer's right thumbprint in the journal. California notaries cannot yet perform remote online notarization: the SB 696 framework is not operative until the Secretary of State's system is ready (no later than January 1, 2030).",
+   "sources": [
+    {
+     "label": "Cal. Government Code 8206 (notary journal and thumbprint)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8206"
+    },
+    {
+     "label": "Cal. Government Code 27287 (acknowledgment required to record)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=27287"
+    },
+    {
+     "label": "California Secretary of State: Notary Public",
+     "url": "https://www.sos.ca.gov/notary"
+    }
+   ]
+  },
+  {
+   "slides": [
+    134
+   ],
+   "kind": "Clarification",
+   "title": "Verify wire instructions at an independently confirmed phone number",
+   "text": "Calling the escrow officer only helps if you dial a number you already know is real: one from the signed escrow instructions or the company's official website, not a number in the email that sent the instructions. Treat any last-minute change in wire instructions as a red flag. If a wire is misdirected, call the bank right away to request a recall and report it to the FBI at ic3.gov.",
+   "sources": [
+    {
+     "label": "CFPB: Mortgage closing scams",
+     "url": "https://www.consumerfinance.gov/about-us/blog/mortgage-closing-scams-how-protect-yourself-and-your-closing-funds/"
+    },
+    {
+     "label": "FBI Internet Crime Complaint Center (IC3)",
+     "url": "https://www.ic3.gov/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    143
+   ],
+   "kind": "Clarification",
+   "title": "Recording costs in Los Angeles County",
+   "text": "In Los Angeles County a deed is recorded with the recorder's fees (Gov. Code 27361 and related sections), the county documentary transfer tax of $0.55 per $500 of value ($1.10 per $1,000), and any city tax, such as the City of Los Angeles tax of $2.25 per $500 plus the Measure ULA tax on sales above about $5.4 million (from July 1, 2026). A Preliminary Change of Ownership Report must go with the deed or an extra $20 fee applies. The $75 SB 2 fee does not apply to documents recorded with a transfer that pays documentary transfer tax.",
+   "sources": [
+    {
+     "label": "Cal. Revenue & Taxation Code 11911 (documentary transfer tax)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911"
+    },
+    {
+     "label": "Cal. Government Code 27388.1 (SB 2 fee)",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=27388.1"
+    },
+    {
+     "label": "City of Los Angeles Office of Finance: Measure ULA",
+     "url": "https://finance.lacity.gov/faq/measure-ula"
+    }
+   ]
+  }
+ ],
+ "practiceLab": {
+  "title": "Practice Lab: The Whitcombe File",
+  "role": "Real estate legal assistant at Langford Real Estate Law Group",
+  "caseFile": {
+   "client": "Eleanor Whitcombe and Tomas Whitcombe (sellers), wife and husband",
+   "matter": "Sale of a condominium at 4521 Hazeltine Avenue, Unit 12, Sherman Oaks (City of Los Angeles), APN 2263-014-087, for $985,000; Crescent Escrow No. 26-4417-GB; Larkspur Title Order No. HTC-2611-0729; close of escrow December 15, 2026",
+   "summary": "Eleanor and Tomas Whitcombe are selling their Sherman Oaks condominium in Hazeltine Court, a homeowners association community, to Lena and Marcus Ortiz for $985,000. The buyers are financing $788,000 with Westgate Home Lending. Crescent Escrow Services (escrow officer Gloria Benavides) holds the escrow, and Larkspur Title Company issued the preliminary report. The sellers have a first deed of trust with Pacific Crest Bank and an old Silverline Credit Union credit line still of record. Eleanor, a U.S. citizen, lives in the unit; Tomas, a British citizen, has lived in London since 2023. The firm represents the sellers, and Atty. Rebecca Langford (she/her) supervises. Today is Thursday, December 3, 2026, and close of escrow is set for Tuesday, December 15. Your job is to track the open items, check the settlement figures, the HOA statement and the title report, prepare the signing appointments, watch the wires and keep the recording log. You do not give the clients legal or tax advice; every judgment call goes to Atty. Langford."
+  },
+  "activities": [
+   {
+    "id": "d4a1",
+    "title": "Contingencies, Closing Timeline and the Closing Disclosure",
+    "minutes": 10,
+    "slideRefs": [
+     6,
+     7,
+     12,
+     24,
+     32
+    ],
+    "brief": "Atty. Langford wants a closing timeline for the Whitcombe sale, with close of escrow set for Tuesday, December 15, 2026. Read the escrow status sheet and her email, then work out what is still open and whether the buyers' Closing Disclosure timing fits the schedule. You are tracking the file, not deciding contract or lending questions.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Escrow status sheet (Crescent Escrow Services)",
+      "content": "CRESCENT ESCROW SERVICES, INC. - ESCROW STATUS\nEscrow No. 26-4417-GB   Officer: Gloria Benavides   Date: 12/02/2026\nProperty: 4521 Hazeltine Avenue, Unit 12, Sherman Oaks, CA 91423 (APN 2263-014-087)\nSellers: Eleanor Whitcombe and Tomas Whitcombe   Buyers: Lena Ortiz and Marcus Ortiz\nPrice: $985,000   New loan: $788,000, Westgate Home Lending   COE: 12/15/2026\n\nBuyer inspection contingency ....... REMOVED 11/10/2026\nAppraisal ($990,000) ............... REMOVED 11/20/2026\nLoan contingency ................... Removal due 12/04/2026 - NOT YET REMOVED\nHOA documents (Civ. Code 4525) ..... Delivered 11/12; buyer approved 11/15\nAddendum No. 1 ($3,500 repair credit to buyers)\n   Signed: buyers, Eleanor Whitcombe - Tomas Whitcombe: PENDING\nPayoff demand, Pacific Crest Bank .. RECEIVED 12/01 (good through 12/18)\nPayoff demand, Silverline CU ....... Requested 11/30 - NOT RECEIVED\nPreliminary report (Larkspur Title, Order HTC-2611-0729): items 7 and 8 open"
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Langford",
+      "content": "From: Rebecca Langford\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Whitcombe - closing timeline\n\nPlease build the closing timeline for the 12/15 COE and send me a list of everything still open. Westgate tells escrow it will email the buyers' Closing Disclosure on Tuesday 12/8 and the buyers will sign their loan documents at Crescent's Encino office on Friday 12/11. Eleanor signs here on Thursday 12/10; Tomas is in London and we need a plan for him. Do not confirm any appointment with the parties until I approve the schedule."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Select ALL items that are still open and belong on your list for Atty. Langford before the closing can go forward.",
+      "options": [
+       "Removal of the buyers' loan contingency (due 12/04)",
+       "Tomas Whitcombe's signature on Addendum No. 1",
+       "The Silverline Credit Union payoff demand",
+       "The buyers' inspection contingency",
+       "The appraisal contingency",
+       "The Pacific Crest Bank payoff demand"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "All conditions of the purchase agreement must be satisfied before closing, including lender approval, signed amendments and payoff letters for existing loans. The inspection and appraisal contingencies were removed and the Pacific Crest demand has been received. The loan contingency, Tomas's signature on the addendum and the Silverline demand are still open.",
+      "slideRef": 6
+     },
+     {
+      "type": "mc",
+      "prompt": "Westgate emails the Closing Disclosure on Tuesday, December 8, and the buyers confirm receipt the same day. What is the earliest day the buyers can sign the note (consummation)?",
+      "options": [
+       "Thursday, December 10",
+       "Friday, December 11",
+       "Monday, December 14",
+       "Tuesday, December 15"
+      ],
+      "answer": 1,
+      "explanation": "The buyers must receive the CD at least three business days before consummation. Business days for this rule are all days except Sundays and federal holidays: Wednesday 12/9, Thursday 12/10 and Friday 12/11. The buyers can sign on Friday, December 11, so the planned signing works.",
+      "slideRef": 32
+     },
+     {
+      "type": "mc",
+      "prompt": "Westgate now says it will mail the CD on Wednesday, December 9, with no proof that the buyers receive it sooner. What should you tell Atty. Langford?",
+      "options": [
+       "Nothing changes, because the CD only has to be mailed three days before closing",
+       "The sellers can sign a waiver so the buyers sign on 12/11",
+       "The mailed CD is treated as received on Saturday 12/12, so the buyers could not sign before Wednesday 12/16, after the planned 12/15 closing",
+       "Mailing does not matter, because only calendar days are counted"
+      ],
+      "answer": 2,
+      "explanation": "A CD that is mailed is treated as received three business days after it is sent (Thursday 12/10, Friday 12/11, Saturday 12/12). Three more business days must then pass before consummation: Monday 12/14, Tuesday 12/15 and Wednesday 12/16. The 12/11 loan signing and the 12/15 closing would no longer work, so the attorney needs to know now.",
+      "slideRef": 32
+     },
+     {
+      "type": "order",
+      "prompt": "Put the stages of the Whitcombe closing in order.",
+      "items": [
+       "Confirm that all contingencies are removed and payoff demands are received",
+       "Schedule the signing appointments once Atty. Langford approves",
+       "Collect and review the deed, affidavits and settlement statement",
+       "The sellers and buyers sign, and the notary acknowledges the documents",
+       "Escrow receives the buyers' funds and Westgate's loan funds, and the deed and deed of trust record",
+       "Escrow disburses payoffs and proceeds, and final documents are delivered and archived"
+      ],
+      "explanation": "The closing begins with cleared contingencies, then scheduling, document preparation and execution. In a California escrow, the funds are deposited and the documents record before escrow disburses the money. Recorded documents are then delivered and the file is archived.",
+      "slideRef": 12
+     }
+    ]
+   },
+   {
+    "id": "d4a2",
+    "title": "Reviewing the Seller's Settlement Statement and Payoffs",
+    "minutes": 10,
+    "slideRefs": [
+     33,
+     36,
+     40,
+     42,
+     45,
+     46
+    ],
+    "brief": "Crescent Escrow sent the sellers' estimated settlement statement. Atty. Langford wants it checked against the purchase agreement, the addendum and the payoff letter before Eleanor approves it. Find the errors and open items. Do not tell the clients the statement is final.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Seller's estimated settlement statement",
+      "content": "CRESCENT ESCROW SERVICES, INC. - SELLER'S ESTIMATED STATEMENT\nEscrow No. 26-4417-GB   Proration date: 12/15/2026   Prepared 12/02/2026\n\nCREDITS TO SELLER\nSales price ............................................ $985,000.00\nCounty taxes 12/16-12/31 (1st inst. 2026-27 paid) ......... $528.00\nHOA dues 12/16-12/31 (December paid) .................... $258.67\nTOTAL CREDITS .......................................... $985,786.67\n\nDEBITS TO SELLER\nRepair credit to buyers (Addendum No. 1) ............... $3,500.00\nPayoff - Pacific Crest Bank (to 12/18) ............... $415,263.73\nPayoff - Silverline Credit Union ..... DEMAND PENDING        $0.00\nCommission - Ridgeview Realty (2.5%) .................. $24,625.00\nCommission - Northpoint Homes (3.0%) .................. $29,550.00\nCounty documentary transfer tax ........................ $1,083.50\nCity of Los Angeles transfer tax ....................... $4,432.50\nOwner's title policy (Larkspur) ...................... $2,280.00\nEscrow fee (seller 1/2) ................................ $1,450.00\nHOA transfer and document fees ........................... $350.00\nNatural hazard disclosure report .......................... $99.00\nFTB Form 593 withholding ........ exemption forms pending   $0.00\nTOTAL DEBITS ........................................... $482,633.73\n\nESTIMATED NET TO SELLER ................................ $503,152.94"
+     },
+     {
+      "label": "Exhibit 2 - Contract excerpts",
+      "content": "Purchase agreement (accepted 10/21/2026), para. 3 and 10:\n- Purchase price $985,000; COE 12/15/2026.\n- Seller agrees to pay the buyer's broker (Northpoint Homes) compensation of 2.5% of the purchase price.\n- Property taxes and HOA dues prorated as of COE on a 30-day month basis.\n\nListing agreement (Ridgeview Realty): listing broker compensation 2.5% of the purchase price.\n\nAddendum No. 1: Seller to credit Buyer $3,500 at close of escrow in lieu of repairs. (Signed by buyers and Eleanor Whitcombe; Tomas Whitcombe has not signed.)"
+     },
+     {
+      "label": "Exhibit 3 - Payoff demand, Pacific Crest Bank",
+      "content": "PACIFIC CREST BANK - PAYOFF DEMAND\nLoan No. 0081-552210   Borrowers: Eleanor Whitcombe, Tomas Whitcombe\nPrincipal balance ......................... $412,318.44\nInterest 11/01/2026 to 12/18/2026 (47 days @ $61.07) ... $2,870.29\nReconveyance fee ............................... $45.00\nStatement fee .................................. $30.00\nTOTAL DUE IF RECEIVED BY 12/18/2026 ...... $415,263.73\nAdd $61.07 per day after 12/18/2026. Wire only to the account on page 2; call (888) 555-0114 to verify."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Compare the statement with the contract excerpts. Which line is wrong?",
+      "options": [
+       "The Pacific Crest Bank payoff",
+       "The county documentary transfer tax",
+       "The repair credit to the buyers",
+       "The commission to Northpoint Homes"
+      ],
+      "answer": 3,
+      "explanation": "The VA checks that commission disbursements match the agreements. The seller agreed to pay Northpoint Homes 2.5% ($24,625.00), but the statement charges 3.0% ($29,550.00). The payoff matches the demand, the county tax is $0.55 per $500 ($1,083.50) and the repair credit matches the addendum.",
+      "slideRef": 45
+     },
+     {
+      "type": "mc",
+      "prompt": "Once the Northpoint commission is corrected to 2.5%, what is the sellers' estimated net, before any Silverline payoff?",
+      "options": [
+       "$508,077.94",
+       "$503,152.94",
+       "$478,527.94",
+       "$505,615.44"
+      ],
+      "answer": 0,
+      "explanation": "Charging 2.5% instead of 3.0% lowers the debit by $4,925.00 ($29,550.00 - $24,625.00). $503,152.94 + $4,925.00 = $508,077.94. The figure is still an estimate until the Silverline demand and the 593 forms are in.",
+      "slideRef": 42
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL points to confirm or raise in your note to Atty. Langford about this statement.",
+      "options": [
+       "The Pacific Crest payoff matches the demand, and the 12/18 good-through date covers the 12/15 closing",
+       "The county ($1,083.50) and City of Los Angeles ($4,432.50) transfer taxes are computed on the $985,000 price",
+       "The tax and HOA prorations run to 12/15 on a 30-day month basis, as the contract requires",
+       "The $3,500 repair credit depends on an addendum that Tomas has not signed",
+       "The Silverline line shows $0.00 only because the demand is still pending",
+       "Whether the buyers could have found a lower interest rate"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "The review checklist covers payoffs ordered and accurate before funding, transfer taxes that follow county and city rules, prorations to the closing date, and amounts that match the signed agreements. The buyers' interest rate is not part of the seller's statement review and is not the firm's business.",
+      "slideRef": 46
+     },
+     {
+      "type": "mc",
+      "prompt": "Eleanor tells you the Silverline home equity line was paid off and closed in March 2025, so 'that line can be deleted'. What do you do?",
+      "options": [
+       "Delete the Silverline line, since the client confirmed it is paid",
+       "Ask Eleanor to sign an affidavit and close without telling title",
+       "Report it to Atty. Langford and escrow: Silverline's deed of trust is still of record, so escrow needs a payoff demand showing a zero balance or a recorded reconveyance before title can insure without it",
+       "Pay Silverline $75,000 from the proceeds to be safe"
+      ],
+      "answer": 2,
+      "explanation": "A paid loan stays a lien of record until the trustee records a full reconveyance. The VA does not delete it on the client's word. Escrow and the title company need Silverline's demand or a reconveyance, and the attorney decides how to handle it.",
+      "slideRef": 46
+     }
+    ]
+   },
+   {
+    "id": "d4a3",
+    "title": "HOA Statement, Tax Proration and the Preliminary Report",
+    "minutes": 10,
+    "slideRefs": [
+     74,
+     77,
+     84,
+     104,
+     105,
+     141
+    ],
+    "brief": "The HOA's statement and Larkspur's preliminary report are in. Atty. Langford asked for a short summary of anything that affects the closing figures or title. Read both, then answer. Allocation questions under the purchase agreement are hers to decide.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - HOA statement (Civ. Code 4525/4528)",
+      "content": "HAZELTINE COURT OWNERS ASSOCIATION\nc/o Summit Community Management - Statement for Escrow\nDate: 11/20/2026   Unit 12, 4521 Hazeltine Avenue, Sherman Oaks, CA 91423\nOwners of record: Eleanor and Tomas Whitcombe\n\nRegular assessment: $485.00 per month, due on the 1st\nAccount status: CURRENT, paid through 12/31/2026\nSpecial assessment: $1,800.00 (roof replacement), approved by the Board 10/14/2026, due in one installment on 01/01/2027\nViolations: Notice 09/08/2026 - unapproved patio enclosure; hearing held 10/06/2026; fine of $250.00 UNPAID\nPending litigation: Hazeltine Court Owners Association v. Brightline Construction, Inc. (construction defect; Association is plaintiff)\nTransfer fee $250.00; document fee $100.00\nCertified by: Karen Liu, Community Manager (authorized agent)"
+     },
+     {
+      "label": "Exhibit 2 - Preliminary report excerpt (Larkspur Title)",
+      "content": "LARKSPUR TITLE COMPANY - PRELIMINARY REPORT\nOrder No. HTC-2611-0729   Dated as of 10/28/2026, 7:30 a.m.\nVested in: Eleanor Whitcombe and Tomas Whitcombe, wife and husband as community property with right of survivorship\n\nExceptions:\n1. General and special county taxes, fiscal year 2026-2027: total $11,880.00\n   1st installment $5,940.00 PAID; 2nd installment $5,940.00 OPEN (due 02/01/2027)\n5. Covenants, conditions and restrictions recorded 04/02/1987, Instrument 87-512044\n6. Easement for public utilities in favor of the City of Los Angeles\n7. Deed of Trust to secure $425,000; Trustor: Eleanor Whitcombe and Tomas Whitcombe; Beneficiary: Pacific Crest Bank; recorded 05/22/2018, Instrument 20180511427\n8. Deed of Trust (revolving line of credit) to secure $75,000; Beneficiary: Silverline Credit Union; recorded 03/14/2019, Instrument 20190218865\nNotes: The Company requires Statements of Information from both sellers. Any document signed under a power of attorney requires the Company's prior approval."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "The $1,800 special assessment was approved before closing but is due on January 1, 2027, after closing. What do you do?",
+      "options": [
+       "Charge it to the buyers, because it falls due after closing",
+       "Send Atty. Langford the HOA statement, point out the approval and due dates, and ask how the purchase agreement allocates it",
+       "Tell the HOA to bill the sellers after closing",
+       "Leave it off the summary, because it is not a lien yet"
+      ],
+      "answer": 1,
+      "explanation": "The VA confirms HOA dues and special assessments and enters prorations as instructed, but who pays an assessment depends on the contract and is the attorney's call. You report the facts with the dates and let her decide.",
+      "slideRef": 74
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL items from the HOA statement to flag in your summary for Atty. Langford.",
+      "options": [
+       "The $1,800 special assessment due 01/01/2027",
+       "The unpaid $250 fine for the unapproved patio enclosure",
+       "The Association's pending construction-defect lawsuit",
+       "Dues are paid through 12/31, so the buyers owe the sellers for 12/16-12/31",
+       "The $350 total transfer and document fees, which match the statement's $350 charge",
+       "The community manager's office hours"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "The HOA statement is reviewed for dues, special assessments, delinquencies and fines, violations and pending litigation, and its figures are tied to the settlement statement. Each of the first five items affects money, disclosure or the buyers' decision. Office hours do not.",
+      "slideRef": 84
+     },
+     {
+      "type": "mc",
+      "prompt": "The sellers paid the first 2026-27 tax installment ($5,940, covering July 1 to December 31). Taxes are prorated as of the 12/15 closing on a 360-day year. Which entry is correct?",
+      "options": [
+       "The sellers credit the buyers $528.00",
+       "The buyers credit the sellers $528.00 (16 days at $33.00 per day)",
+       "The buyers credit the sellers $5,940.00",
+       "No proration, because the second installment is still open"
+      ],
+      "answer": 1,
+      "explanation": "Annual tax of $11,880 / 360 = $33.00 per day. The sellers prepaid through 12/31 but own the property only through 12/15, so the buyers reimburse 12/16-12/31: 16 days x $33.00 = $528.00. The buyers will pay the second installment when it is due.",
+      "slideRef": 36
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for clearing exception 7 (the Pacific Crest Bank deed of trust) in order.",
+      "items": [
+       "Escrow obtains Pacific Crest's written payoff demand",
+       "Atty. Langford and the sellers approve the payoff on the settlement statement",
+       "Escrow pays the payoff from the sale proceeds at closing",
+       "Pacific Crest sends a request for full reconveyance to its trustee (within 30 days of payoff)",
+       "The trustee records the full reconveyance (within 21 days of the request)",
+       "You confirm the reconveyance is recorded and the owner's policy issues without exception 7"
+      ],
+      "explanation": "Payoffs are ordered and checked before funding and paid at closing. The lien leaves the record only when the full reconveyance records (Civ. Code 2941 sets 30 days for the beneficiary's request and 21 days for the trustee). The VA tracks it until the final policy issues.",
+      "slideRef": 141
+     }
+    ]
+   },
+   {
+    "id": "d4a4",
+    "title": "Signing Appointments, Notarization and the FIRPTA Flag",
+    "minutes": 10,
+    "slideRefs": [
+     11,
+     73,
+     97,
+     116,
+     123,
+     129,
+     130
+    ],
+    "brief": "You are preparing the sellers' signing appointments. Eleanor signs at the firm; Tomas is in London. Review the draft schedule, Tomas's email and the draft grant deed. You do not give Tomas tax or legal advice; anything about his FIRPTA status goes to Atty. Langford.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Draft signing schedule",
+      "content": "WHITCOMBE SALE - SIGNING SCHEDULE (DRAFT, not yet approved)\nThu 12/10, 2:00 p.m., Langford Real Estate Law Group, Los Angeles\n   Signer: Eleanor Whitcombe\n   Documents: Grant Deed; seller's escrow instructions; Statement of Information; C.A.R. Form AS (FIRPTA); FTB Form 593; approval of estimated statement; seller's wire instructions\n   Notary: Rafael Ibarra, mobile notary (California commission)\nFri 12/11, 10:00 a.m., Crescent Escrow, Encino: buyers' loan documents\nTomas Whitcombe (London, UK): METHOD TBD"
+     },
+     {
+      "label": "Exhibit 2 - Email from Tomas Whitcombe",
+      "content": "From: Tomas Whitcombe\nTo: Legal Assistant\nDate: 12/02/2026\nRe: Signing\n\nI'm in London until mid-January. Can your notary just do it over a video call?\nAlso, on the FIRPTA form I ticked the box saying I'm not a foreign person. I'm British, but I had a green card when we bought the flat. I handed it back at the U.S. Embassy in 2024 when we decided to stay in London. Eleanor says it doesn't matter because she's American. Can you just tell me which box is right?"
+     },
+     {
+      "label": "Exhibit 3 - Draft grant deed (excerpt)",
+      "content": "RECORDING REQUESTED BY: Larkspur Title Company\nWHEN RECORDED MAIL TO / MAIL TAX STATEMENTS TO: Lena Ortiz and Marcus Ortiz, 4521 Hazeltine Avenue, Unit 12, Sherman Oaks, CA 91423\nAPN 2263-014-087\nDocumentary transfer tax: County $1,083.50; City of Los Angeles $4,432.50 (computed on full value)\n\nGRANT DEED\nFOR A VALUABLE CONSIDERATION, receipt of which is hereby acknowledged, ELEANOR WHITCOMBE AND THOMAS WHITCOMBE, wife and husband, hereby GRANT to LENA ORTIZ AND MARCUS ORTIZ, husband and wife as community property with right of survivorship, the real property in the City of Los Angeles, County of Los Angeles, State of California, described as: Unit 12 of Tract 33106 ... (see Exhibit A)\n[Signature lines for both grantors; California all-purpose acknowledgment to be attached]"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Tomas asks whether the firm's California notary can notarize his deed over a video call. What do you do?",
+      "options": [
+       "Book Rafael Ibarra for a video session, since remote signing is common now",
+       "Tell Tomas you will check with Atty. Langford; send her the options to put to Larkspur (a U.S. embassy or consulate officer, a UK notary with an apostille, or a remote notary commissioned in a state that allows it), and wait for title's approval",
+       "Have Eleanor sign Tomas's name, since they are married",
+       "Have Tomas sign, scan and email the deed without a notary"
+      ],
+      "answer": 1,
+      "explanation": "California notaries cannot yet perform remote online notarization; the SB 696 system is not operative. A deed must be acknowledged to be recorded, and the title company must accept the signing method. The VA collects the options for the attorney and title. No one may sign for Tomas without an approved power of attorney.",
+      "slideRef": 123
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you handle Tomas's FIRPTA question?",
+      "options": [
+       "Tell him to keep the non-foreign box ticked, because Eleanor is a U.S. citizen",
+       "Tell him FIRPTA does not apply to sales under $1 million",
+       "Do not tell him which box to tick; tell Atty. Langford that he says he gave up his green card in 2024 and lives in London, so his certification may be wrong and withholding on his share may apply, and that escrow must know before closing",
+       "Withhold 15% of the price from his share yourself"
+      ],
+      "answer": 2,
+      "explanation": "Every seller signs the FIRPTA certification, and a non-foreign certification must be true under penalty of perjury. Whether Tomas is a foreign person is a legal and tax judgment for the attorney, and escrow, as the qualified substitute, needs to know before closing. Withholding can apply to a foreign seller's share even on a sale under $1 million.",
+      "slideRef": 116
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL items that belong on your signing checklist for the grant deed.",
+      "options": [
+       "Correct 'THOMAS' to 'TOMAS' so the grantor names match the vesting",
+       "Arrange two witnesses to sign the deed",
+       "Remind the notary that the deed needs a California acknowledgment and each signer's thumbprint in the notary journal",
+       "Get Larkspur's approval of how Tomas will sign before Eleanor's 12/10 appointment",
+       "Ask each seller to bring current government-issued photo ID",
+       "Change the transfer tax to the county amount only, because city tax is not shown on deeds"
+      ],
+      "answer": [
+       0,
+       2,
+       3,
+       4
+      ],
+      "explanation": "The VA verifies that names match the vesting and the IDs, and that notarization meets California law: an acknowledgment with the journal thumbprint for a deed, and no witnesses. The signing method needs title's approval, and signers need proper ID. The deed correctly shows both the county and City of Los Angeles taxes.",
+      "slideRef": 129
+     },
+     {
+      "type": "order",
+      "prompt": "After Eleanor's appointment, put the steps of your signature check in order.",
+      "items": [
+       "Compare the signed package to your signature checklist of signers and documents",
+       "Check every signature, initial and date against the vesting name and her ID",
+       "Check that each acknowledgment is complete: venue, date, signer's name, notary signature and seal",
+       "Report any missing or wrong item to Atty. Langford and escrow at once",
+       "Deliver the originals to Crescent Escrow and log the delivery"
+      ],
+      "explanation": "The training's signature verification checklist lists each signer, signature, initial, date and notary block. Missing items are reported immediately so they can be fixed before closing, and the package is then delivered and tracked.",
+      "slideRef": 130
+     }
+    ]
+   },
+   {
+    "id": "d4a5",
+    "title": "Wire-Fraud Check, Disbursement and the Recording Log",
+    "minutes": 10,
+    "slideRefs": [
+     10,
+     134,
+     137,
+     138,
+     141,
+     145
+    ],
+    "brief": "It is closing week. On Monday afternoon, December 14, an email arrives about the sellers' proceeds. On December 15 Larkspur sends its recording log. Check both and decide on the next steps. Never change wire instructions on the strength of an email.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Email received 12/14/2026, 4:52 p.m.",
+      "content": "From: Eleanor Whitcombe <eleanor.whitcombe.home@example.com>\nTo: Legal Assistant\nCc: Gloria Benavides <gbenavides@crescent-escrow.example.com>\nSubject: URGENT - new bank for our proceeds\n\nHi, we switched banks last week after fraud on our old account. Please have escrow wire our proceeds to Coastline Federal Bank, account 4471029913, account name E. Whitcombe Holdings. It must be done before closing tomorrow. I'm in meetings all day, so please don't call; email only. My new mobile is (818) 555-0199."
+     },
+     {
+      "label": "Exhibit 2 - File contact sheet",
+      "content": "LANGFORD REAL ESTATE LAW GROUP - CONTACT SHEET, Whitcombe sale\nEleanor Whitcombe: eleanor.whitcombe@example.com, mobile (818) 555-0142 (verified at intake)\nTomas Whitcombe: tomas.whitcombe@example.com, +44 20 5550 0187\nCrescent Escrow, Gloria Benavides: gbenavides@crescentescrow.example.com, direct (818) 555-0170 (from the signed escrow instructions)\nSellers' proceeds instructions: signed in person 12/10/2026 - Golden Bay Bank, account ending 2208, in the names of Eleanor Whitcombe and Tomas Whitcombe"
+     },
+     {
+      "label": "Exhibit 3 - Recording log (Larkspur Title), 12/15/2026",
+      "content": "Doc 1: Grant Deed, Whitcombe to Ortiz - eRecorded 8:00 a.m., LA County Registrar-Recorder\n   Doc No. 20261418820; DTT county $1,083.50, City of LA $4,432.50; PCOR filed: YES; SB 2 fee: none (transfer subject to DTT)\nDoc 2: Deed of Trust, Ortiz to Westgate Home Lending - eRecorded 8:00 a.m.\n   Doc No. 20261418821; APN typed on document: 2263-014-078\nPayoff Pacific Crest Bank ($415,263.73): wired 12/15, 11:40 a.m.; full reconveyance: PENDING\nSilverline CU: zero-balance demand received 12/09; request for full reconveyance sent to trustee 12/09; reconveyance: NOT YET RECORDED\nOwner's policy (Ortiz) and loan policy (Westgate): PENDING"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Select ALL red flags in the 12/14 email.",
+      "options": [
+       "It comes from an address that differs from Eleanor's address in the file",
+       "The escrow officer is copied at a look-alike domain (crescent-escrow instead of crescentescrow)",
+       "It changes the proceeds account at the last minute and claims urgency",
+       "It asks you not to call and gives a new phone number",
+       "The new account is in the name of 'E. Whitcombe Holdings', not both sellers",
+       "It mentions the correct escrow officer's name"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "Wire fraud uses spoofed or look-alike addresses, urgent last-minute changes, requests to avoid phone contact and new payees. Using the escrow officer's real name is not a red flag in itself; criminals often know the parties' names from compromised email.",
+      "slideRef": 134
+     },
+     {
+      "type": "mc",
+      "prompt": "What is your first step?",
+      "options": [
+       "Forward the new instructions to Gloria so escrow can update the wire before closing",
+       "Call (818) 555-0199, the number in the email, to confirm with Eleanor",
+       "Reply to the email and ask Eleanor to confirm in writing",
+       "Do not act on the email; call Eleanor at (818) 555-0142 from the file and Gloria at (818) 555-0170 from the signed escrow instructions, then report to Atty. Langford with the email preserved"
+      ],
+      "answer": 3,
+      "explanation": "Wire instructions are verified only by calling numbers confirmed independently, never the number or address in the suspicious message. Escrow must be warned through its verified line so the signed 12/10 instructions stay in place. The attorney is told at once and the email is kept as evidence.",
+      "slideRef": 134
+     },
+     {
+      "type": "order",
+      "prompt": "Put the closing-day steps in order for the Whitcombe file.",
+      "items": [
+       "Escrow confirms the buyers' cash to close and Westgate's loan funds are on deposit",
+       "Larkspur records the grant deed and then the buyers' deed of trust",
+       "The recorder's document numbers are confirmed to escrow",
+       "Escrow pays the payoffs, commissions, transfer taxes and fees and wires the proceeds per the verified 12/10 instructions",
+       "You update the recording log and send recorded copies to the clients and Atty. Langford"
+      ],
+      "explanation": "All required funds must be in escrow before recording. The grant deed records before the deed of trust so the lender's lien attaches after the buyers take title. Escrow disburses once recording is confirmed, checked against the final statement, and the VA keeps the log and delivers the documents.",
+      "slideRef": 137
+     },
+     {
+      "type": "mc",
+      "prompt": "In the recording log, the buyers' deed of trust shows APN 2263-014-078, but the property's APN is 2263-014-087. What do you do?",
+      "options": [
+       "Report it to Atty. Langford and Larkspur right away, with the document number, so title can decide whether a correction is needed",
+       "Nothing; the APN does not matter once a document records",
+       "Ask the recorder's office to change the number on the recorded document",
+       "Write the correct APN on the firm's copy and close the file"
+      ],
+      "answer": 0,
+      "explanation": "Parcel numbers and legal descriptions must match across the deed, deed of trust and title report. A recorded document cannot be edited by hand, and whether a correction or re-recording is needed is a decision for title and the attorney, so the VA reports it promptly with the details from the log.",
+      "slideRef": 144
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A buyer's lender says the loan is approved, but the buyer's inspection and appraisal contingencies are still open. According to the training, when is the closing appointment scheduled?",
+   "options": [
+    "As soon as the lender approves the loan",
+    "As soon as the deed is drafted",
+    "Once all contingencies are cleared",
+    "Only after the deed records"
+   ],
+   "answer": 2,
+   "explanation": "All conditions of the purchase agreement must be satisfied before closing; the closing appointment is scheduled once all contingencies are cleared.",
+   "slideRef": 7
+  },
+  {
+   "q": "A seller in Pasadena is conveying her house to a buyer in an ordinary sale. Which deed will escrow most likely prepare?",
+   "options": [
+    "A grant deed, which carries the limited implied covenants of Civil Code 1113",
+    "A general warranty deed",
+    "A quitclaim deed",
+    "An executor's deed"
+   ],
+   "answer": 0,
+   "explanation": "Warranty deeds are common in other states, but California sales normally use the grant deed, whose implied covenants come from Civil Code 1113.",
+   "slideRef": 16
+  },
+  {
+   "q": "A daughter is transferring her interest in a property to her mother and makes no promises about title. Which deed fits?",
+   "options": [
+    "Grant deed",
+    "Special warranty deed",
+    "Executor's deed",
+    "Quitclaim deed"
+   ],
+   "answer": 3,
+   "explanation": "A quitclaim deed transfers only whatever interest the grantor has, with no warranties. It is often used between family members, in divorces or to clear title issues.",
+   "slideRef": 20
+  },
+  {
+   "q": "A trustee of a family trust is selling the trust's property. What kind of deed does the training call this, and what does it convey?",
+   "options": [
+    "A warranty deed with full personal warranties",
+    "A special purpose deed, conveying title only as far as the trustee's authority allows",
+    "A quitclaim deed signed by every beneficiary",
+    "A grant deed signed by the trustee personally"
+   ],
+   "answer": 1,
+   "explanation": "A special purpose deed (such as an executor's, trustee's or guardian's deed) is used when the grantor holds property in a representative capacity and conveys only as far as that authority allows, without personal warranties.",
+   "slideRef": 22
+  },
+  {
+   "q": "Which of these transactions requires a Closing Disclosure?",
+   "options": [
+    "A home equity line of credit",
+    "A reverse mortgage",
+    "An all-cash purchase",
+    "A 30-year fixed-rate purchase loan to a consumer, secured by a house"
+   ],
+   "answer": 3,
+   "explanation": "The CD is required for most closed-end consumer mortgage loans secured by real property. HELOCs, reverse mortgages and all-cash purchases do not use it.",
+   "slideRef": 24
+  },
+  {
+   "q": "A buyer receives the Closing Disclosure by email on Thursday and the lender has proof of receipt. With no holidays that week, what is the earliest day of consummation?",
+   "options": [
+    "Saturday",
+    "Monday",
+    "Sunday",
+    "Tuesday"
+   ],
+   "answer": 1,
+   "explanation": "The three-business-day period counts every day except Sundays and federal holidays: Friday, Saturday and Monday. Consummation can occur on Monday.",
+   "slideRef": 32
+  },
+  {
+   "q": "On a seller's settlement statement, the listing agreement calls for 2.5% to the listing broker but the statement shows 3%. Which checklist step catches this?",
+   "options": [
+    "Check that commission disbursements match the listing agreement",
+    "Confirm prorations to the closing date",
+    "Review payoff statements",
+    "Verify recording fees"
+   ],
+   "answer": 0,
+   "explanation": "The VA review checklist includes checking that commission disbursements match the listing agreement.",
+   "slideRef": 45
+  },
+  {
+   "q": "A seller prepaid annual HOA dues through December 31, and escrow closes on December 15. How does the proration appear on the settlement statement?",
+   "options": [
+    "As a debit to the seller",
+    "It does not appear; HOA dues are never prorated",
+    "As a credit to the seller and a debit to the buyer for the days after closing",
+    "As a credit to the buyer"
+   ],
+   "answer": 2,
+   "explanation": "Prorations split expenses as of the closing date. When the seller has prepaid past closing, the buyer reimburses the seller for the remaining days, shown as a seller credit and a buyer debit.",
+   "slideRef": 36
+  },
+  {
+   "q": "The title commitment lists 'Pay and satisfy the deed of trust recorded as Instrument 2018-0511427'. Under the ALTA commitment form, where does this item appear?",
+   "options": [
+    "Schedule A",
+    "Schedule C",
+    "Schedule B Part II, exceptions",
+    "Schedule B Part I, requirements"
+   ],
+   "answer": 3,
+   "explanation": "On the ALTA commitment, Schedule B Part I lists requirements to be met before the policy issues, and Schedule B Part II lists exceptions. Paying off an existing lien is a requirement.",
+   "slideRef": 105
+  },
+  {
+   "q": "A buyer asks what an owner's title policy protects against. Which answer matches the training?",
+   "options": [
+    "Zoning violations discovered after closing",
+    "Losses from covered title defects that existed before the policy date, such as forgery or unknown liens",
+    "Encroachments that arise after closing",
+    "Any property condition problem"
+   ],
+   "answer": 1,
+   "explanation": "Title insurance covers losses from pre-existing title defects such as forged documents, undisclosed heirs, record errors and unknown liens. Zoning, eminent domain and matters created after the policy date are excluded.",
+   "slideRef": 112
+  },
+  {
+   "q": "A seller is an LLC formed in Delaware. What should the VA expect regarding FIRPTA?",
+   "options": [
+    "An entity non-foreign certification, signed under penalty of perjury, for the LLC",
+    "No FIRPTA document, because FIRPTA covers individuals only",
+    "A Form W-9 from each LLC member",
+    "An occupancy affidavit"
+   ],
+   "answer": 0,
+   "explanation": "The non-foreign certification is needed from every seller, including entities. Entities certify their own non-foreign status. Without a valid certification, the buyer may have to withhold.",
+   "slideRef": 73
+  },
+  {
+   "q": "A seller's FIRPTA certificate is signed. What happens to it?",
+   "options": [
+    "It is recorded with the deed",
+    "It is filed with the county assessor",
+    "It is given to the buyer or the closing agent and kept, not recorded",
+    "It is mailed to the HOA"
+   ],
+   "answer": 2,
+   "explanation": "The certification of non-foreign status is given to the buyer or the closing agent (qualified substitute) and kept with the closing file. It is not recorded.",
+   "slideRef": 116
+  },
+  {
+   "q": "Who is the 'trustor' on a California deed of trust?",
+   "options": [
+    "The lender",
+    "The title company",
+    "The borrower who gives the deed of trust",
+    "The escrow officer"
+   ],
+   "answer": 2,
+   "explanation": "In California the deed of trust has three parties: the trustor (borrower), the trustee and the beneficiary (lender). The slide's grantor/grantee labels correspond to trustor and beneficiary.",
+   "slideRef": 96
+  },
+  {
+   "q": "A notary is preparing to notarize a seller's grant deed in Los Angeles. Which requirement applies?",
+   "options": [
+    "A California acknowledgment, with the signer's thumbprint in the notary journal; no witnesses are needed",
+    "Two witnesses must sign",
+    "The deed must be signed in front of the county recorder",
+    "The notary may do it by video call"
+   ],
+   "answer": 0,
+   "explanation": "California does not require witnesses on deeds. A deed must be acknowledged to be recorded, and the notary must take the signer's thumbprint in the journal. California notaries cannot yet notarize remotely.",
+   "slideRef": 97
+  },
+  {
+   "q": "A seller signs the deed using a middle initial that does not appear in the vesting on the preliminary report. What does the training suggest?",
+   "options": [
+    "Ignore it; small name differences do not matter",
+    "Verify the name against ID and prior recorded documents and raise it with the attorney or title, which may require an affidavit of identity",
+    "Correct the vesting on the preliminary report yourself",
+    "Have the buyer sign for the seller"
+   ],
+   "answer": 1,
+   "explanation": "Names inconsistent with ID or title are a common challenge: verify against ID, title and prior recorded documents. An affidavit of identity (name affidavit) resolves name variations.",
+   "slideRef": 101
+  },
+  {
+   "q": "A company that holds title to the property will sign through its manager. What should the VA confirm before the signing appointment?",
+   "options": [
+    "Nothing; anyone can sign for a company",
+    "Only the manager's driver's license",
+    "That the buyer approves",
+    "That authorization documents for the manager are in place and approved by title before signing"
+   ],
+   "answer": 3,
+   "explanation": "Confirm signatory authority for all entities by making sure authorization documents are provided and approved before signing.",
+   "slideRef": 124
+  },
+  {
+   "q": "An email from 'the escrow officer' gives new wire instructions for the buyer's cash to close and lists a phone number to call. What should you do?",
+   "options": [
+    "Call the number in the email to confirm",
+    "Call the escrow officer at a number you verified independently, such as the one on the signed escrow instructions or the company's website",
+    "Forward the email to the buyer with a note to send the wire",
+    "Reply to the email asking if it is genuine"
+   ],
+   "answer": 1,
+   "explanation": "Verify wire instructions with the escrow officer by phone, at a number confirmed independently. The number in a suspicious email may connect to the criminal.",
+   "slideRef": 134
+  },
+  {
+   "q": "At closing, escrow pays out money to several parties. Which payment is NOT one of the disbursements the training lists?",
+   "options": [
+    "Net sale proceeds to the seller",
+    "Loan payoff to the seller's lender",
+    "Commissions to the real estate brokers",
+    "The buyer's earnest money returned to the buyer"
+   ],
+   "answer": 3,
+   "explanation": "Funds are disbursed to the seller (net proceeds), the lender (payoff), the agents (commissions), title or escrow (fees), the county or city (taxes and recording fees) and the HOA or utilities. The buyer's deposit is credited toward the price, not returned.",
+   "slideRef": 137
+  },
+  {
+   "q": "A grant deed for a $1,200,000 sale in an unincorporated area of Los Angeles County is being recorded. What county documentary transfer tax applies, and what must go with the deed?",
+   "options": [
+    "$1,320, with a Preliminary Change of Ownership Report",
+    "$1,320, with a FIRPTA certification",
+    "$5,400, with a PCOR",
+    "No tax, because the deed is a grant deed"
+   ],
+   "answer": 0,
+   "explanation": "Los Angeles County's tax is $0.55 per $500 ($1.10 per $1,000): $1,200,000 x 0.0011 = $1,320. Because the area is unincorporated, no city tax applies. A PCOR should go with the deed, or the recorder charges an extra $20 fee.",
+   "slideRef": 143
+  },
+  {
+   "q": "Which entry does the training say a recording log should include?",
+   "options": [
+    "The seller's net proceeds",
+    "The buyer's credit score",
+    "The date of submission, method, fees paid, confirmation number and recorded document reference",
+    "The HOA manager's name"
+   ],
+   "answer": 2,
+   "explanation": "The recording log tracks the date of submission, method (e-recording, mail or drop-off), fees paid, confirmation number and recorded document reference.",
+   "slideRef": 145
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Using the Whitcombe file, explain how you handle Tomas Whitcombe's request that the firm's notary sign him over a video call, and his question about which FIRPTA box to tick. Say what you tell Tomas and what you send to Atty. Langford.",
+   "modelAnswer": "I would thank Tomas and tell him I cannot give him legal or tax advice or tell him which box to tick, and that I will pass both questions to Atty. Langford right away. I would not book a video notarization: California notaries cannot yet perform remote online notarization, and a deed must be acknowledged before it can be recorded. To Atty. Langford I would send the facts and the options to put to Larkspur Title: signing before a U.S. embassy or consular officer in London, a UK notary with an apostille, a remote notary commissioned in a state that allows it, or a power of attorney, which title must approve before use. On FIRPTA, I would tell her that Tomas is a British citizen who says he gave up his green card in 2024 and lives in London, so his non-foreign certification may be wrong. A foreign seller's share can be subject to withholding even on a sale under $1 million, and escrow, as qualified substitute, must know before the December 15 closing. I would also flag that California Form 593 must be completed by both sellers.",
+   "rubric": [
+    "Declines to advise Tomas on the FIRPTA box or his tax status and routes both questions to the attorney",
+    "States that a California notary cannot notarize remotely yet and that the deed must be acknowledged to record",
+    "Lists acceptable alternatives for the attorney and title to approve (embassy or consulate, foreign notary with apostille, out-of-state remote notary, approved power of attorney)",
+    "Explains why the FIRPTA certification is a concern (green card surrendered, lives abroad, certification under penalty of perjury) and that escrow must know before closing",
+    "Mentions California withholding (Form 593) or that withholding may apply even under $1 million"
+   ],
+   "slideRef": 123,
+   "keys": [
+    [
+     [
+      "legal advice",
+      "can't advise",
+      "cannot advise",
+      "not advise",
+      "tax advice"
+     ],
+     [
+      "langford",
+      "attorney"
+     ]
+    ],
+    [
+     [
+      "remote",
+      "video"
+     ],
+     [
+      "acknowledgment",
+      "acknowledg",
+      "notariz"
+     ],
+     [
+      "record"
+     ]
+    ],
+    [
+     [
+      "consulate",
+      "consul"
+     ],
+     [
+      "apostille",
+      "foreign notary",
+      "uk notary"
+     ],
+     [
+      "out-of-state",
+      "another state",
+      "other state",
+      "a state that allows",
+      "remote notary commissioned"
+     ],
+     [
+      "power of attorney",
+      "poa"
+     ]
+    ],
+    [
+     [
+      "green card",
+      "permanent resident"
+     ],
+     [
+      "perjury",
+      "certification"
+     ],
+     [
+      "escrow"
+     ]
+    ],
+    [
+     [
+      "593",
+      "california withholding",
+      "ftb",
+      "3 1/3",
+      "3.33"
+     ]
+    ]
+   ]
+  },
+  {
+   "prompt": "On December 14 an email that looks like it is from Eleanor Whitcombe asks escrow to wire the sellers' proceeds to a new bank account. Describe the steps you take, and explain how you check the recording log the next day after closing.",
+   "modelAnswer": "I would not reply, click any link or pass the new instructions to escrow. The email has red flags: a different address from the one in our file, the escrow officer copied at a look-alike domain, a last-minute urgent change, a request not to call, a new phone number and an account in a different name. I would call Eleanor at (818) 555-0142, the number verified at intake, and Gloria Benavides at (818) 555-0170 from the signed escrow instructions, so escrow keeps the 12/10 instructions to Golden Bay Bank. I would report to Atty. Langford in writing and keep the email. On December 15 I would check the recording log: the grant deed recorded first (Doc No. 20261418820) with the county and City of Los Angeles transfer taxes and the PCOR, then the deed of trust. I would flag right away that the deed of trust shows APN 2263-014-078 instead of 2263-014-087. I would also track the Pacific Crest and Silverline reconveyances and the title policies, and send recorded copies to the clients.",
+   "rubric": [
+    "Identifies at least three red flags in the email",
+    "Does not act on the email and verifies by calling numbers from the file and the signed escrow instructions, not the number in the email",
+    "Reports to the attorney and preserves the email; escrow keeps the original verified instructions",
+    "Checks the recording log: grant deed recorded before the deed of trust, taxes and PCOR, document numbers",
+    "Flags the APN mismatch and tracks the pending reconveyances and title policies"
+   ],
+   "slideRef": 134,
+   "keys": [
+    [
+     [
+      "red flag",
+      "new account",
+      "new bank",
+      "urgent",
+      "spoof",
+      "domain",
+      "changed",
+      "different"
+     ]
+    ],
+    [
+     [
+      "verify",
+      "verif",
+      "call"
+     ],
+     [
+      "number from the file",
+      "known number",
+      "number on file",
+      "escrow instructions",
+      "not the number in the email",
+      "independently"
+     ]
+    ],
+    [
+     [
+      "langford",
+      "attorney"
+     ],
+     [
+      "preserve",
+      "save the email",
+      "keep the email",
+      "forward"
+     ]
+    ],
+    [
+     [
+      "recording log",
+      "recorded"
+     ],
+     [
+      "deed of trust"
+     ],
+     [
+      "pcor",
+      "transfer tax",
+      "documentary"
+     ]
+    ],
+    [
+     [
+      "apn"
+     ],
+     [
+      "reconveyance",
+      "reconvey"
+     ],
+     [
+      "title policies",
+      "title polic",
+      "owner's policy",
+      "lender's policy"
+     ]
+    ]
+   ]
+  }
+ ]
+}
