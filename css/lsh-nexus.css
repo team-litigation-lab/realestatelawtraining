@@ -86,3 +86,9 @@ html:root body .cp-hero h1,html:root body .cp-card h2,html:root body .kt-top h1,
   html:root body .lsc-mine .lsc-key{font-size:13px !important;line-height:1.45 !important;}
 }
 html:root body:not(#re-x):not(#re-y) .px-head,html:root body:not(#re-x):not(#re-y) .px-head .mono{color:#1A2238 !important;font-weight:800 !important;opacity:1 !important;}
+
+/* 🔠 The lesson content's standard font: League Spartan, for every lesson step (the deck, the agenda, the Knowledge
+   Check, Written Scenarios, Day complete), the Objectives page and the Practice Lab workspace. The shell (top bar, nav,
+   footer) stays Plus Jakarta Sans. */
+html:root body:not(#ls-a):not(#ls-b) :is(.stage, .stage *, .stage-shell, .stage-shell *, .day-headline, .day-headline *, .rl-tool, .rl-tool *, .rl-page, .rl-page *):not(.mono):not(.kt-url):not(.rl-paper){font-family:'League Spartan','Plus Jakarta Sans',sans-serif !important;}
+html:root body:not(#ls-a):not(#ls-b) :is(.stage, .stage-shell, .rl-tool, .rl-page) :is(textarea, input, select, button){font-family:'League Spartan','Plus Jakarta Sans',sans-serif !important;}
