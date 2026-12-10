@@ -652,14 +652,15 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/re-bold.css?v=2026.12.03-flag">
 <link rel="stylesheet" href="/css/re-lab.css?v=2026.12.04b">
 <link rel="stylesheet" href="/css/re-tools.css?v=2026.12.04c">
-<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04f">   <!-- LSH Nexus design standard: the presentation layer, last -->   <!-- 🔠 big and bold: the LSH type standard -->
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04f">   <!-- LSH Nexus design standard: the presentation layer -->
+<link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.09f">   <!-- the LSH Academy layout (Views 1–4): last -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
 <script src="/js/re-practice.js?v=2026.12.03-lab"></script>
-<script src="/js/re-lab.js?v=2026.12.04d"></script>
+<script src="/js/re-lab.js?v=2026.12.09d"></script>
 <script src="/js/re-tools-data.js?v=2026.12.04c"></script>
-<script src="/js/re-tools.js?v=2026.12.04c"></script>
+<script src="/js/re-tools.js?v=2026.12.09a"></script>
 <script src="/js/re-profile.js?v=2026.12.04f"></script>
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
@@ -891,17 +892,22 @@ function recordStep(d, from, to){
 
 /* ---------- views ---------- */
 function topbar(){
+  // 🧭 The LSH Academy nav (Variant B, the Case Management Training's): Dashboard · Case Profile · Practice · Tools ▾ ·
+  // Guides ▾ · Open Lessons · Switch View · Scorecard · Admin · LSH Academy Index. Every route is the one it always was.
   const nav = [];
   if(state.isAdmin || state.traineeId){
-    nav.push(`<button class="${state.view === "dashboard" ? "active" : ""}" onclick="goto('dashboard')">📚 Dashboard</button>`);
-    if(window.REProfile && window.RE_PROFILES) nav.push(`<button class="${state.view === "profile" ? "active" : ""}" onclick="goto('profile')">📁 Case Profile</button>`);
-    if(window.RETools) nav.push(`<button class="${state.view === "tools" ? "active" : ""}" onclick="goto('tools')">🧰 Tools</button>`);
-    if(window.RELab && window.RE_LAB) nav.push(`<button class="${state.view === "lab" || state.view === "labtool" ? "active" : ""}" onclick="goto('lab')">🛠 Practice Lab</button>`);
+    nav.push(`<button class="${state.view === "dashboard" ? "active" : ""}" onclick="goto('dashboard')">Dashboard</button>`);
+    if(window.REProfile && window.RE_PROFILES) nav.push(`<button class="${state.view === "profile" ? "active" : ""}" onclick="goto('profile')">Case Profile</button>`);
+    if(window.RELab && window.RE_LAB) nav.push(`<button class="${state.view === "lab" || state.view === "labtool" ? "active" : ""}" onclick="goto('lab')">Practice</button>`);
+    if(window.RETools) nav.push(navMenu("tools", "Tools", state.view === "tools", RETools.tools.map((x) => [`${x.icon} ${esc(x.name)}`, `RETools.open('${x.id}')`]).concat([["🧰 All tools →", "goto('tools')"]])));
+    nav.push(navMenu("guides", "Guides", false, COURSE.days.map((d) => [`${d.icon} Day ${d.day} · ${esc(d.title)}`, `showTopics(${d.day})`]).concat([["🗺 LSH Atlas", "showAtlas()"], ["📋 Training Expectations", "showExpectations()"]])));
     if(HAS_DESK()) nav.push(`<button class="${state.view === "desk" ? "active" : ""}" onclick="goto('desk')">🗂 Lien Desk</button>`);
-    nav.push(state.isAdmin ? `<button class="${state.view === "scorecards" ? "active" : ""}" onclick="CSScore.openAdmin()">🏅 Scorecards</button>` : `<button class="${state.view === "scorecard" ? "active" : ""}" onclick="goto('scorecard')">🏅 Scorecard</button>`);
-    if(state.isAdmin) nav.push(`<button class="${state.view === "admin" ? "active" : ""}" onclick="goto('admin')">🛡 Admin</button>`);
-    nav.push(`<a class="nav-out nav-portal" href="${PORTAL_HOME}">🎓 LSH Academy Index</a>`);
-    nav.push(`<button onclick="logout()">Sign out</button>`);
+    nav.push(`<button class="${state.view === "day" || state.view === "player" ? "active" : ""}" onclick="openLessons()">Open Lessons</button>`);
+    nav.push(`<button class="nav-switch" onclick="switchView()" title="${state.view === "player" ? "Open the Presenter view of this lesson" : "Full screen on or off"}">Switch View</button>`);
+    nav.push(state.isAdmin ? `<button class="${state.view === "scorecards" ? "active" : ""}" onclick="CSScore.openAdmin()">Scorecards</button>` : `<button class="${state.view === "scorecard" ? "active" : ""}" onclick="goto('scorecard')">Scorecard</button>`);
+    if(state.isAdmin) nav.push(`<button class="${state.view === "admin" ? "active" : ""}" onclick="goto('admin')">Admin</button>`);
+    nav.push(`<a class="nav-out nav-portal" href="${PORTAL_HOME}">LSH Academy Index</a>`);
+    nav.push(`<button class="nav-signout" onclick="logout()">Sign out</button>`);
   }
   const who = state.isAdmin ? "Trainer" : (state.trainee && state.trainee.name) || "";
   return `<header class="topbar ${state.mobileNavOpen ? "nav-open" : ""}"><div class="topbar-inner">
@@ -909,6 +915,28 @@ function topbar(){
     ${nav.length ? `<button type="button" class="mobile-menu-btn" aria-label="Menu" aria-expanded="${state.mobileNavOpen ? "true" : "false"}" onclick="toggleMobileNav()">${state.mobileNavOpen ? "✕" : "☰"}<span>Menu</span></button>` : ""}
     <div class="topbar-right">${who ? `<span class="who">${esc(who)}</span>` : ""}${nav.length ? `<nav class="nav">${nav.join("")}</nav>` : ""}</div>
   </div></header>`;
+}
+// ▾ a nav drop-down: its items are the same calls the rest of the app makes (RETools.open, showTopics …)
+function navMenu(id, label, active, items){
+  return `<div class="nav-dd" data-dd="${id}"><button type="button" class="nav-dd-btn${active ? " active" : ""}" aria-haspopup="true" aria-expanded="false" onclick="event.stopPropagation();navDrop('${id}')">${label} <span aria-hidden="true">▾</span></button>
+    <div class="nav-dd-menu${id === "tools" ? " kt-bar-tools" : ""}" role="menu">${items.map(([l, on]) => `<button type="button" role="menuitem" onclick="navDrop('');${on}">${l}</button>`).join("")}</div></div>`;
+}
+function navDrop(id){
+  document.querySelectorAll(".nav-dd").forEach((el) => { const on = !!id && el.dataset.dd === id && !el.classList.contains("open"); el.classList.toggle("open", on); el.querySelector(".nav-dd-btn").setAttribute("aria-expanded", on ? "true" : "false"); });
+}
+document.addEventListener("click", () => navDrop(""));
+document.addEventListener("keydown", (e) => { if(e.key === "Escape") navDrop(""); });
+// 📖 Open Lessons: where the trainee left off, else the first day not done (a trainer: Day 1)
+function openLessons(){
+  const r = resumeTarget(); if(r) return resumeDay();
+  const d = state.isAdmin ? COURSE.days[0] : COURSE.days.find((x) => !dayProg(x).done) || COURSE.days[0];
+  goto("day", d.day);
+}
+// ⇄ Switch View: a lesson opens in the Presenter view; anywhere else the page goes full screen (and back)
+function switchView(){
+  if(state.view === "player") return openPresenter();
+  if(document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  else if(document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {});
 }
 // The Lien Desk (case work) shows only in a course that has case-work modules.
 function HAS_DESK(){ return COURSE.days.some((d) => d.modules.some((m) => m.kind === "lab" || m.kind === "netsheet")); }
@@ -985,54 +1013,86 @@ function dayStatusLine(d, st, sc){
   if(st === "done") return "✓ Completed";
   return "";
 }
-function ktBanner(){
-  const d = COURSE.days.find((x) => x.modules.some((m) => m.kind === "tools")); if(!d) return "";
-  const m = d.modules.find((x) => x.kind === "tools");
-  return `<div class="kt-card"><span class="kt-card-ic" aria-hidden="true">🧰</span><div><b>Know Your Tools</b><small>Every tool the ${esc(COURSE.role || "legal assistant")} uses, and where to find each one.</small></div>
-    <button type="button" class="btn btn-ghost" onclick="openModule(${d.day},'${m.id}')">Review</button></div>`;
+// 🗺 LSH Atlas: the course's subjects, color-coded, each opening the day that teaches it
+const ATLAS = [["Intake", 1, "a"], ["Ownership", 1, "b"], ["Title", 2, "c"], ["Contracts", 3, "d"], ["Closing", 4, "e"], ["Disputes", 5, "f"]];
+function showAtlas(){
+  overlay(`<div class="mh-day">LSH Atlas · ${COURSE.days.length} days</div><div class="mh-title">${esc(COURSE.track || "")}: every topic, by day</div>`,
+    `<div class="atlas-grid">${COURSE.days.map((d) => `<section class="atlas-day"><h3>${d.icon} Day ${d.day} · ${esc(d.title)}</h3><ol>${d.topics.map((t) => `<li>${esc(t.h)}</li>`).join("")}</ol>
+      <button class="btn btn-sm btn-navy" onclick="closeOverlay();goto('day',${d.day})">Open Day ${d.day} →</button></section>`).join("")}</div>`);
 }
-function statsBand(sc){
-  // the EA / PA Track's stats: white-on-navy tiles in the side band under the Day cards
-  const n = COURSE.days.length, tile = (num, lbl, sub, click) => `<div class="card stat${click ? " stat-link" : ""}"${click ? ` role="button" tabindex="0" onclick="${click}"` : ""}><div class="num">${num}</div><div class="lbl">${lbl}${sub ? `<span class="stat-sub" style="display:block;font-weight:400;margin-top:2px;">${sub}</span>` : ""}</div></div>`;
+// 📋 Setting of Training Expectations and Company Policies: how the course runs and is scored, and the two rules every
+// legal assistant here works under (no legal advice; client files stay confidential). Facts from the course itself.
+function showExpectations(){
+  const n = COURSE.days.length;
+  overlay(`<div class="mh-day">Before Day 1</div><div class="mh-title">Setting of Training Expectations and Company Policies</div>`,
+    `<div class="exp-grid">
+      <section><h3>📅 How the training runs</h3><ul>
+        <li><b>${n} days</b>, one subject a day. Each day: the lesson deck, a <b>Practice Lab</b> on a live client file, a <b>Knowledge Check</b> and <b>Written Scenarios</b>.</li>
+        <li>Start each day on its <b>Objectives</b> page, then work the steps in order with <b>Next →</b>.</li>
+        <li>Your progress saves to your account once you sign in from the LSH Academy Index.</li></ul></section>
+      <section><h3>🏅 How you're scored</h3><ul>
+        <li><b>${CSScore.PASS}%</b> passes: each graded piece, each day and the course.</li>
+        <li>Three graded pieces a day: the Practice Lab, the Knowledge Check and the Written Scenarios.</li>
+        <li>Your Scorecard shows every score as it comes in. Your trainer sees the same sheet.</li></ul></section>
+      <section><h3>⚖️ You don't give legal advice</h3><ul>
+        <li>You gather facts, organize the file and track deadlines. <b>Every legal judgment goes to the supervising attorney.</b></li>
+        <li>When a client asks “should I…?”, take the question down and route it to the attorney.</li></ul></section>
+      <section><h3>🔒 Client files stay confidential</h3><ul>
+        <li>Names, addresses, account and loan numbers stay inside the file and the firm's systems.</li>
+        <li>The training's clients and firms are fictional; treat them as real files anyway.</li></ul></section>
+    </div>`);
+}
+function kpiTile(num, lbl, sub, click, cls){
+  return `<div class="kpi${click ? " kpi-link" : ""}${cls ? " " + cls : ""}"${click ? ` role="button" tabindex="0" onclick="${click}"` : ""}><div class="kpi-num">${num}</div><div class="kpi-lbl">${lbl}</div>${sub ? `<div class="kpi-sub">${sub}</div>` : ""}</div>`;
+}
+// Tier 2: the two utility cards (Expectations · Know Your Tools) | the five metric tiles
+function dashTier2(sc){
+  const n = COURSE.days.length, today = new Date().toLocaleDateString(undefined, { month: "short", day: "numeric" });
+  let tiles;
   if(state.isAdmin){
-    const mods = COURSE.days.reduce((a, d) => a + d.modules.length, 0), px = COURSE.days.reduce((a, d) => a + d.modules.filter((m) => m.kind === "practice").length, 0);
-    return `<aside class="dash-side" aria-label="Course at a glance"><div class="dash-side-inner">
-      ${tile(n, "Training days")}${tile(mods, "Modules")}${tile(px, "Practice Labs &amp; Knowledge Checks")}${tile(CSScore.PASS + "%", "Pass mark", "On every graded piece")}
-      ${tile("🏅", "Scorecards", "Each trainee's day scores and result →", "CSScore.openAdmin()")}
-    </div></aside>`;
+    const mods = COURSE.days.reduce((a, d) => a + d.modules.length, 0);
+    tiles = kpiTile(n, "Training days") + kpiTile(mods, "Lessons &amp; modules") + kpiTile("🏆", "Ranking", "The batch, ranked →", "goto('admin');LSHAdmin.sub('ranks')")
+      + kpiTile("📊", "Batch sheet", "Progress, scores, daily outputs, rank →", "CSScore.openAdmin()") + kpiTile("3", "Tests a day", `${CSScore.PASS}% to pass each`);
+  } else {
+    const cur = COURSE.days.find((d) => !dayProg(d).done) || COURSE.days[n - 1], x = sc.days.find((y) => y.day === cur.day) || { pieces: [] };
+    const tot = x.pieces.length || 3, got = x.pieces.filter((p) => typeof p.score === "number").length;
+    tiles = kpiTile(Math.round(sc.daysDone / n * 100) + "%", "Program complete") + kpiTile(`${sc.daysDone}/${n}`, "Lessons finished")
+      + kpiTile("—", "Ranking", "Posted by your trainer") + kpiTile("📊", "Batch sheet", "Progress, scores, daily outputs, rank →", "goto('scorecard')")
+      + kpiTile(`${got}/${tot}`, `Tests today · ${esc(today)}`, got >= tot ? `All ${tot} done ✓` : `Day ${cur.day} · ${tot - got} to go`, "", got >= tot ? "kpi-ok" : "");
   }
-  const all = sc.days.flatMap((x) => x.pieces);
-  const isKc = (p) => /knowledge check/i.test(p.title || "");
-  const avgList = (l) => { const v = l.filter((p) => typeof p.score === "number").map((p) => p.score); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null; };
-  const px = all.filter((p) => p.kind === "practice" && !isKc(p)), kcs = all.filter((p) => p.kind === "practice" && isKc(p));
-  const pct = Math.round(sc.daysDone / n * 100), pc = (v) => v == null ? "0%" : v + "%";
-  return `<aside class="dash-side" aria-label="Your progress"><div class="dash-side-inner">
-    ${tile(pct + "%", "Program complete")}
-    ${tile(pc(sc.average), "Average day score", `Pass mark ${CSScore.PASS}%`)}
-    ${tile(pc(avgList(kcs)), "Knowledge Checks", `${kcs.filter((p) => typeof p.score === "number").length} of ${kcs.length} taken · best scores`)}
-    ${tile(sc.daysDone + " / " + n, "Days completed")}
-    ${tile(pc(avgList(px)), "Practice Labs", `${px.filter((p) => typeof p.score === "number").length} of ${px.length} run · best scores`)}
-    ${tile(pc(sc.average), "🏅 My Score Card", `${esc(sc.result)} · ${sc.piecesPassed}/${sc.piecesTotal} graded pieces passed →`, "goto('scorecard')")}
-  </div></aside>`;
+  const util = (head, line, btn, on) => `<div class="util-card"><span class="util-pill">${head}</span><p>${line}</p><button type="button" class="util-start${btn}" onclick="${on}">Start →</button></div>`;
+  return `<section class="acad-t2">
+    <div class="acad-util">${util("Setting of Training Expectations and Company Policies", "How the days run, how you're scored, and the rules you work under.", "", "showExpectations()")}
+      ${util("Know Your Tools", window.RETools ? `${RETools.tools.length} simulators · state: ${esc(RETools.state().name)}` : "Every tool you use, and where to find it.", " kt-start", "goto('tools')")}</div>
+    <div class="acad-kpis" aria-label="${state.isAdmin ? "Course at a glance" : "Your progress"}">${tiles}</div>
+  </section>`;
 }
 function viewDashboard(){
   const sc = state.isAdmin ? null : CSScore.compute(state.trainee, state.progress);
-  // the EA / PA Track's Day cards: the day kicker, the day's title in a pill, the icon, a navy START band, then ☰ Topics | 🧪 Practice
-  return dashBanner() + (window.RETools ? RETools.bar() : ktBanner()) + `<div class="dash-layout"><div class="dash-main"><div class="module-grid day-grid" style="--days:${COURSE.days.length}">${COURSE.days.map((d) => {
+  // Tier 3: 4 × 2 cards: the Day cards (the day kicker, the title in a bordered box, the icon, a navy START bar, then
+  // ☰ Topics | 🧪 Practice), the Practice Lab and Case Profile cards, and the LSH Atlas in the bottom-right corner
+  const days = COURSE.days.map((d) => {
     const st = state.isAdmin ? "new" : dayStatus(d), line = dayStatusLine(d, st, sc);
     const lab = d.modules.find((m) => m.kind === "practice" && !/knowledge check/i.test(m.title)) || d.modules.find((m) => m.kind === "files");
-    return `<div class="module-card day-card mc-clean mc-open mc-${st}" id="day-${d.day}">
-      <div class="module-head">
-        <div class="mh-day">Day ${d.day}</div>
-        <div class="mh-title">${esc(d.title)}</div>
-      </div>
-      <div class="module-body">
-        <div class="module-icon" aria-hidden="true">${d.icon}</div>
-        ${line ? `<div class="dc-status">${line}</div>` : ""}
-      </div>
+    return `<div class="module-card day-card acad-card mc-clean mc-open mc-${st}" id="day-${d.day}">
+      <div class="module-head"><div class="mh-day">Day ${d.day}</div><div class="mh-title">${esc(d.title)}</div></div>
+      <div class="module-body"><div class="module-icon" aria-hidden="true">${d.icon}</div>${line ? `<div class="dc-status">${line}</div>` : ""}</div>
       <div class="mc-grid mc-n2"><button class="btn module-start-btn btn-navy" onclick="goto('day',${d.day})">${st === "done" ? "Review" : st === "open" ? "Continue" : "Start"}</button><button type="button" class="btn btn-ghost btn-sm module-finish-btn module-topics-btn" onclick="event.stopPropagation(); showTopics(${d.day})">☰ Topics <span>· ${d.topics.length}</span></button>${lab ? `<button type="button" class="btn btn-ghost btn-sm module-finish-btn ea-dv-btn dc-foot" onclick="event.stopPropagation(); openModule(${d.day},'${lab.id}')">🧪 Practice</button>` : ""}</div>
     </div>`;
-  }).join("")}</div>${statsBand(sc)}</div></div>`;
+  });
+  const extra = (kick, title, icon, line, start, f1, f2) => `<div class="module-card acad-card acad-xcard mc-clean">
+      <div class="module-head"><div class="mh-day">${kick}</div><div class="mh-title">${title}</div></div>
+      <div class="module-body"><div class="module-icon" aria-hidden="true">${icon}</div><div class="dc-status">${line}</div></div>
+      <div class="mc-grid mc-n2"><button class="btn module-start-btn btn-navy" onclick="${start}">Start</button>
+        <button type="button" class="btn btn-ghost btn-sm module-finish-btn" onclick="${f1[1]}">${f1[0]}</button><button type="button" class="btn btn-ghost btn-sm module-finish-btn" onclick="${f2[1]}">${f2[0]}</button></div>
+    </div>`;
+  const cards = days.slice(0, 7);
+  if(window.RELab && window.RE_LAB && cards.length < 7) cards.push(extra("Practice", "Practice Lab: Five Client Files", "🛠", `${Object.keys(RE_LAB).length} labs · 5 activities each`, "goto('lab')", ["📁 Case Profile", "goto('profile')"], [state.isAdmin ? "🏅 Scorecards" : "🏅 Scorecard", state.isAdmin ? "CSScore.openAdmin()" : "goto('scorecard')"]));
+  if(window.REProfile && window.RE_PROFILES && cards.length < 7) cards.push(extra("Case Profile", "Client &amp; Case Profiles", "📁", "Each day's client file as a dossier", "goto('profile')", ["🧰 Tools", "goto('tools')"], ["🛠 Practice", "goto('lab')"]));
+  const atlas = `<div class="module-card acad-card acad-atlas mc-clean"><div class="module-head"><div class="mh-day">Reference</div><div class="mh-title">LSH Atlas</div></div>
+      <div class="module-body atlas-pills">${ATLAS.map(([l, d, c]) => `<button type="button" class="atlas-pill atlas-${c}" onclick="showTopics(${d})" title="Day ${d}">${l}</button>`).join("")}</div>
+      <div class="atlas-foot"><button type="button" class="btn btn-navy atlas-open" onclick="showAtlas()">Open ↗</button></div></div>`;
+  return `<div class="acad-dash">${dashBanner()}${dashTier2(sc)}<div class="acad-grid module-grid day-grid">${cards.join("")}${atlas}</div></div>`;
 }
 /* 📐 One screen, no scrolling: a panel whose content is taller than its room is scaled down (CSS zoom) until it fits,
    never below 55%. The page itself never scrolls on a desktop; a phone keeps the normal flow. */
@@ -1142,6 +1202,9 @@ function agendaHtml(d){
   let keys = [...new Set(d.topics.map((x) => short(x.h)))].filter((x) => !/handouts?$|process questions/i.test(x));
   if(keys.length < 4) keys = keys.concat(d.objectives.map((o) => short(o.replace(/^(Explain|Tell|Know|Build|Hold|Name|Use|Draft|Work|Read|Follow|Apply|Identify)\s+(the\s+)?/i, "")).replace(/^./, (c) => c.toUpperCase())));
   const takeaways = (d.takeaways || [...new Set(keys)]).slice(0, 6);
+  // the graphic anchor: the day's flow, step by step, with animated arrows (the first module pulses as where to start)
+  const arrow = `<svg viewBox="0 0 22 10" aria-hidden="true"><path d="M1 5 H19 M15 1 L20 5 L15 9"/></svg>`;
+  const flow = d.modules.map((m, k) => `<span class="${k === 0 ? "on" : ""}">${m.offdeck ? "🛠" : KIND[m.kind].icon} ${esc(m.offdeck ? "Practice Lab" : modLabel(m))}</span>`).concat([`<span>🏁 Day complete</span>`]).join(arrow);
   return `<div class="ag">
     <section class="ag-seq"><h3>Activity &amp; Task Sequence</h3><div class="ag-list">${rows}</div></section>
     <section class="ag-focus"><h3>Today's Focus</h3>
@@ -1149,6 +1212,7 @@ function agendaHtml(d){
       <h4>🎯 Objective</h4><p class="ag-obj">${esc(objective)}</p>
       <h4>Process Questions / Key Takeaways</h4>
       <ul class="ag-keys">${takeaways.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+      <div class="ag-flow" aria-label="Today's flow">${flow}</div>
     </section></div>`;
 }
 
@@ -1159,13 +1223,13 @@ function viewPlayer(){
   const i = Math.max(0, Math.min(steps.length - 1, state.step || 0)), s = steps[i];
   let head = "", banner = "", chip = "", chipExtra = "", body = "";
   if(s.type === "agenda"){
-    head = COURSE.track || "Closing Specialist Track"; banner = `Day ${d.day} · Training Agenda`; chip = "📅 Training Agenda";
+    head = COURSE.track || "Closing Specialist Track"; banner = `Day ${d.day} · Training Agenda`; chip = "🏫 Classroom Activity";
     body = agendaHtml(d);
     chipExtra = "";
   } else if(s.type === "module"){
     const m = s.module;
     if(s.slide != null){ state.slideAt = state.slideAt || {}; state.slideAt[m.id] = s.slide; }
-    head = m.title; banner = `Day ${d.day} · Module ${s.n} · ${m.group ? m.group : modLabel(m)}${s.slide != null ? ` · Slide ${s.slide + 1} of ${deckOf(m).slides.length}` : ""}`; chip = m.kind === "video" && m.label ? `▶ ${m.label}` : KIND[m.kind].chip;
+    head = m.title; banner = `Day ${d.day} · Module ${s.n} · ${m.group ? m.group : modLabel(m)}${s.slide != null ? ` · Slide ${s.slide + 1} of ${deckOf(m).slides.length}` : ""}`; chip = s.slide != null ? `Slide ${s.slide + 1} of ${deckOf(m).slides.length}` : m.kind === "video" && m.label ? `▶ ${m.label}` : KIND[m.kind].chip;
     body = moduleBody(m);
   } else {
     const all = d.modules.every((m) => moduleDone(Object.assign({ day: d.day }, m)));
@@ -1180,26 +1244,51 @@ function viewPlayer(){
       <div class="done-actions"><button class="btn btn-ghost" onclick="goto('dashboard')">Back to the Dashboard</button>${d.modules.some((m) => m.offdeck) ? `<button class="btn btn-orange" onclick="RELab.open(${d.day})">🛠 Practice Lab</button>` : ""}${next ? `<button class="btn btn-primary" onclick="goto('day',${next.day})">Day ${next.day} →</button>` : ""}</div>
     </div>`;
   }
+  // the footer's progress dots: the agenda, each module, Day complete (the current one pulses); NEXT UP names the next step
+  const groups = [0].concat(d.modules.filter((m) => !m.offdeck).map((m) => steps.findIndex((st) => st.type === "module" && st.module.id === m.id)), [steps.length - 1]);
+  const gi = groups.reduce((at, g, k) => (i >= g ? k : at), 0);
+  const dotName = (k) => k === 0 ? "Training Agenda" : k === groups.length - 1 ? "Day Complete" : modLabel(steps[groups[k]].module);
+  const dots = groups.map((g, k) => `<button type="button" class="pb-dot${k === gi ? " on" : k < gi ? " past" : ""}" onclick="stepTo(${g})" aria-label="${esc(dotName(k))}" title="${esc(dotName(k))}"></button>`).join("");
+  const nx = steps[i + 1], nextUp = !nx ? "Back to the Dashboard" : nx.type === "done" ? "Day Complete" : nx.slide != null ? `Slide ${nx.slide + 1} · ${deckOf(nx.module).slides[nx.slide].title}` : modLabel(nx.module);
+  const pct = Math.round((i + 1) / steps.length * 100);
   return `<div class="player">
     <div class="player-main">
       <section class="stage stage-${s.type}">
         <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        <h1 class="stage-title" title="${esc(head)}">${esc(head)}</h1>
-        <div class="stage-banner">${esc(banner)}</div>
-        <div class="stage-chiprow"><span class="stage-chip">${esc(chip)}</span>${chipExtra}</div>
+        <header class="stage-hero">
+          <div class="stage-banner">${esc(banner)}</div>
+          <h1 class="stage-title" title="${esc(head)}">${esc(head)}</h1>
+          <div class="stage-prog" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="Day ${d.day} progress"><i style="width:${pct}%"></i></div>
+          <div class="stage-chiprow"><span class="stage-chip">${esc(chip)}</span>${chipExtra}</div>
+        </header>
         <div class="stage-body">${body}</div>
       </section>
       <div class="player-bar">
-        <button class="btn btn-ghost" ${i === 0 ? "disabled" : ""} onclick="stepTo(${i - 1})">← Previous</button>
-        <button class="btn btn-ghost pb-obj" onclick="goto('day',${d.day})">📋 Objectives</button>
-        <button class="btn btn-orange" onclick="showSlideMap()">🗺 Slide Map</button>
+        <div class="pb-left">
+          <button class="btn btn-ghost" ${i === 0 ? "disabled" : ""} onclick="stepTo(${i - 1})">← Previous</button>
+          <button class="btn btn-orange pb-map" onclick="showSlideMap()">🗺 Map</button>
+          <button class="btn btn-ghost pb-obj" onclick="goto('day',${d.day})">📋 Objectives</button>
+          <span class="pb-dots" aria-label="Today's steps">${dots}</span>
+        </div>
         <span class="mono step-count">Step ${i + 1} of ${steps.length}</span>
-        <button class="btn btn-ghost pb-full" onclick="stageFullScreen()">⛶ Full screen</button>
-        <button class="btn btn-ghost pb-pres" onclick="openPresenter()">🖥 Presenter view</button>
-        ${i < steps.length - 1 ? `<button class="btn btn-primary next-btn" onclick="stepTo(${i + 1})">Next →</button>` : `<button class="btn btn-primary next-btn" onclick="goto('dashboard')">Finish →</button>`}
+        <div class="pb-right">
+          <button class="btn btn-ghost pb-full pb-ic" onclick="stageFullScreen()" title="Full screen" aria-label="Full screen">⛶</button>
+          <button class="btn btn-ghost pb-pres pb-ic" onclick="openPresenter()" title="Presenter view" aria-label="Presenter view">🖥</button>
+          <span class="pb-nextup" title="${esc(nextUp)}"><small>Next up</small>${esc(nextUp)}</span>
+          ${i < steps.length - 1 ? `<button class="btn btn-primary next-btn" onclick="stepTo(${i + 1})">Next →</button>` : `<button class="btn btn-primary next-btn" onclick="goto('dashboard')">Finish →</button>`}
+        </div>
       </div>
     </div>
   </div>`;
+}
+// A slide's key takeaway: the first sentence of its speaker notes (the lesson's own words), else its section
+// (a section divider or a picture slide's notes only describe the picture: then the section it opens)
+function slideKey(sl){
+  const t = String(sl.notes || "").replace(/\s+/g, " ").trim(), m = t.match(/^(.{20,220}?[.!?])(\s|$)/);
+  let k = m ? m[1] : t ? (t.length > 200 ? t.slice(0, 197).replace(/\s+\S*$/, "") + "…" : t) : "";
+  [sl.section, sl.title].forEach((x) => { if(x && k.startsWith(x + ": ")) k = k.slice(x.length + 2); });   // "Overview: Objectives: …" → the point itself
+  if(!k || /section (title|divider)|title slide|with an image|an image of|over a photo|photo of|:\s*image\b/i.test(k)) return `This section: ${sl.section && sl.section !== "Overview" ? sl.section : sl.title}.`;
+  return k;
 }
 // What a module's step shows, by its kind.
 function frameNote(text, page){ return `<p class="frame-note">${esc(text)} ${page ? `<a href="${esc(page)}" target="_blank" rel="noopener">Open in a new tab ↗</a>` : ""}</p>`; }
@@ -1218,10 +1307,11 @@ function moduleBody(m){
     const deck = deckOf(m);
     if(!deck) return `<div class="empty">This deck isn't set up yet. Please tell your trainer.</div>`;
     const i = slideAt(m), sl = deck.slides[i], fid = "fr-" + m.id;
-    return `<div class="frame-box"><div class="frame slide-frame" id="${fid}"><img id="sl-img-${m.id}" src="${esc(sl.img)}" alt="${esc(sl.title)}">
+    return `<h2 class="sl-head" id="sl-head-${m.id}">${esc(sl.title)}</h2><div class="frame-box"><div class="frame slide-frame" id="${fid}"><img id="sl-img-${m.id}" src="${esc(sl.img)}" alt="${esc(sl.title)}">
         ${sl.update ? `<button class="sl-upd" type="button" onclick="slideUpdate('${m.id}')" title="What changed on this slide, and the sources">✎ Updated · ${esc(sl.update.kind)}</button>` : ""}
         <button class="slide-nav prev" id="sl-prev-${m.id}" type="button" onclick="slideGo('${m.id}', -1)" aria-label="Previous slide"${i === 0 ? " disabled" : ""}></button>
         <button class="slide-nav next" id="sl-next-${m.id}" type="button" onclick="slideGo('${m.id}', 1)" aria-label="Next slide"${i === deck.slides.length - 1 ? " disabled" : ""}></button></div></div>
+      <p class="sl-key" id="sl-key-${m.id}"><b>Key takeaway</b>${esc(slideKey(sl))}</p>
       <span class="sr-only" id="sl-cap-${m.id}" aria-live="polite">${slideCaption(deck, i)}</span>`;
   }
   if(m.kind === "deck" || m.kind === "video"){
