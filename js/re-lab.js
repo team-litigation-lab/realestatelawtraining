@@ -146,7 +146,7 @@
     const r = actRec(ui.day, a), n = a.tasks.length;
     if(ui.task >= n){
       const score = r.score, next = L.activities.findIndex((x, i) => i !== ui.act && !(rec(ui.day).acts[x.id] || {}).done), ls = labScore(ui.day);
-      return `<div class="rl-wohead"><b>📝 Work Order · ${esc(a.title)}</b><span>Submitted</span></div>
+      return `<div class="rl-bar rl-wobar"><i></i><i></i><i></i><b>📝 Work Order · submitted</b><span>${esc(a.title)}</span></div>
         <div class="rl-report rl-fit">
           <div class="rl-big ${score >= CSScore.PASS ? "ok" : "low"}">${score}%</div>
           <p><b>${score >= CSScore.PASS ? "Atty. Langford: “Good work. This is what I needed.”" : "Atty. Langford: “Let's go over this one again before it goes in the file.”"}</b></p>
@@ -171,51 +171,56 @@
     }
     const kind = t.type === "order" ? "Put these in order (▲ ▼)" : t.type === "multi" ? "Select all that apply" : "Choose one";
     const ready = t.type === "order" || (t.type === "multi" ? (ans || []).length : ans != null);
-    return `<div class="rl-wohead"><b>📝 What to do · Task ${ui.task + 1} of ${n}</b><span class="rl-steps">${a.tasks.map((_, i) => `<i class="${r.sc[i] == null ? "" : r.sc[i] === 1 ? "ok" : "low"} ${i === ui.task ? "cur" : ""}">${i + 1}</i>`).join("")}</span><span>${kind}</span></div>
-      <div class="rl-task rl-fit"><p class="rl-q">${esc(t.prompt)}</p>${body}
+    return `<div class="rl-bar rl-wobar"><i></i><i></i><i></i><b>📝 Work Order</b><span class="rl-steps">${a.tasks.map((_, i) => `<i class="${r.sc[i] == null ? "" : r.sc[i] === 1 ? "ok" : "low"} ${i === ui.task ? "cur" : ""}">${i + 1}</i>`).join("")}</span></div>
+      <div class="rl-task rl-fit"><p class="rl-move">Your move <span>· ${kind}</span></p><p class="rl-q">${esc(t.prompt)}</p>${body}
         ${sub ? `<div class="rl-fb ${r.sc[ui.task] === 1 ? "ok" : "low"}"><b>${r.sc[ui.task] === 1 ? "✓ Correct" : r.sc[ui.task] > 0 ? `Partly right · ${pct(r.sc[ui.task])}%` : "✗ Not this time"}</b> · Atty. Langford's review: ${esc(t.explanation)}</div>` : ""}</div>
-      <div class="rl-actions"><span class="rl-dots">${a.tasks.map((_, i) => `<i class="${r.sc[i] == null ? "" : r.sc[i] === 1 ? "ok" : "low"} ${i === ui.task ? "cur" : ""}"></i>`).join("")}</span>
+      <div class="rl-actions"><span class="rl-dots-note">Task ${ui.task + 1} of ${n}</span>
         ${sub ? `<button class="btn btn-primary" onclick="RELab.nextTask()">${ui.task === n - 1 ? "Send to Atty. Langford →" : "Next task →"}</button>` : `<button class="btn btn-primary" ${ready ? "" : "disabled"} onclick="RELab.submit()">Submit</button>`}</div>`;
   }
-  // 🛠 One activity, in the LSH Academy's Practice Lab layout: the breadcrumb bar (← Back to Day X · PRACTICE LAB · DAY X ·
-  // ACTIVITY n OF 5 · title), the day's activities down the left (25%), and the stage (75%): the activity's header with
-  // SKILL ACTIVITY and 💡 Tips, 📁 Your Case, the mail & case file beside the Work Order (WHAT TO DO), and the resources.
+  // 🛠 One activity, laid out as the LSH Academy's Practice Lab (the Settlement & Liens course's): the breadcrumb bar
+  // (← Back to the Practice Lab · PRACTICE LAB · DAY X · ACTIVITY n OF 5 · title · Return to Day X), the day's activities
+  // down the left with each one's status and 🧪 Every activity, and the stage: the activity's title, its badges
+  // (Activity n of 5 ●●○○○ · Task n of m · Score so far · 💡 Tips), then the case file beside the work order.
   function tool(){
     const L = lab(ui.day);
     if(!L) return list();
-    const a = L.activities[ui.act], r = rec(ui.day);
-    const side = L.activities.map((x, i) => { const ar = r.acts[x.id] || {}; return `<li><button class="rl-pill ${i === ui.act ? "on" : ""} ${ar.done ? "done" : ""}" onclick="RELab.goAct(${i})"><span>${ar.done ? "✓" : i + 1}</span><b>${esc(x.title)}</b>${ar.done ? `<small>${ar.score}%</small>` : ""}</button></li>`; }).join("");
+    const a = L.activities[ui.act], r = rec(ui.day), ar0 = actRec(ui.day, a);
+    const status = (x) => { const ar = r.acts[x.id] || {}, got = (ar.sc || []).filter((v) => v != null).length;
+      return ar.done ? `✓ Done · ${ar.score}%` : got ? `In progress · ${got} of ${x.tasks.length} tasks` : "Not started"; };
+    const side = L.activities.map((x, i) => { const ar = r.acts[x.id] || {}; return `<li><button class="rl-pill ${i === ui.act ? "on" : ""} ${ar.done ? "done" : ""}" onclick="RELab.goAct(${i})" aria-current="${i === ui.act ? "step" : "false"}"><span>${ar.done ? "✓" : i + 1}</span><b>${esc(x.title)}</b><small>${status(x)}</small></button></li>`; }).join("");
     const mails = a.exhibits.map((e, i) => e.kind === "mail" ? i : -1).filter((i) => i >= 0), docs = a.exhibits.map((e, i) => e.kind === "doc" ? i : -1).filter((i) => i >= 0);
     // one row of tabs: a short name on the tab, the full one in its tooltip and over the document itself
     const tab = (id, ic, label, full) => `<button class="rl-tab ${ui.pane === id ? "on" : ""}" title="${esc(full || label)}" onclick="RELab.pane('${id}')">${ic} ${esc(label)}</button>`;
     const short = (e) => { const m = e.label.match(/^Exhibit\s+(\d+)/i); return m ? `Ex. ${m[1]}` : e.label.slice(0, 18); };
-    const ls = labScore(ui.day), who = L.caseFile.client.split(/[,(]/)[0].trim(), file = L.title.replace(/^Practice Lab:\s*/, "");
+    const ls = labScore(ui.day), file = L.title.replace(/^Practice Lab:\s*/, "");
+    const dots = L.activities.map((x, i) => `<i class="${(r.acts[x.id] || {}).done ? "ok" : i === ui.act ? "cur" : ""}"></i>`).join("");
+    const answered = ar0.sc.filter((v) => v != null).length, sofar = pct(ar0.sc.reduce((t, v) => t + (v || 0), 0) / a.tasks.length);
     return `<div class="rl-tool rl-acad">
       <div class="rl-top rl-crumb">
-        <button class="btn btn-ghost btn-sm rl-back" onclick="goto('day',${L.day})">← Back to Day ${L.day}</button>
-        <nav class="rl-trail" aria-label="Breadcrumb"><button type="button" onclick="goto('lab')">Practice Lab</button><i>·</i><span class="rl-kick">Day ${L.day} · Practice Lab</span><i>·</i><span>Activity ${ui.act + 1} of ${L.activities.length}</span><i>·</i><h1>${esc(file)}</h1></nav>
-        <span class="rl-meta">Activity ${ui.act + 1} of ${L.activities.length} · ~${a.minutes} min · ${doneActs(ui.day)}/${L.activities.length} done${ls != null ? ` · Lab ${ls}%` : ""}</span>
+        <button class="btn btn-ghost btn-sm rl-back" onclick="goto('lab')">← Back to the Practice Lab</button>
+        <nav class="rl-trail" aria-label="Breadcrumb"><span>Practice Lab</span><i>·</i><span class="rl-kick">Day ${L.day}</span><i>·</i><span>Activity ${ui.act + 1} of ${L.activities.length}</span><i>·</i><h1>${esc(file)}</h1></nav>
+        <button class="btn btn-ghost btn-sm rl-ret" onclick="goto('day',${L.day})">Return to Day ${L.day}</button>
       </div>
       <div class="rl-split">
         <aside class="rl-side" aria-label="Day ${L.day}'s activities"><h3>Day ${L.day}'s Activities</h3><ol class="rl-pills">${side}</ol>
+          <button type="button" class="rl-every" onclick="goto('lab')">🧪 Every activity</button>
+          <div class="rl-res" aria-label="Resources">
+            ${window.REProfile ? `<button type="button" onclick="REProfile.pick(${L.day});goto('profile')">📁 Case Profile</button>` : ""}
+            ${window.RETools ? `<button type="button" onclick="RETools.open('recorder')">🏛 Recorder</button><button type="button" onclick="RETools.open('assessor')">🗺 Assessor</button><button type="button" onclick="goto('tools')">🧰 All tools</button>` : ""}
+          </div>
           <p class="rl-side-foot">${doneActs(ui.day)} of ${L.activities.length} done${ls != null ? ` · <b>Lab ${ls}%</b>` : ""}</p></aside>
         <section class="rl-stagecard">
-          <header class="rl-shead"><div class="rl-sh-t"><h2>${esc(a.title)}</h2><span class="rl-badge">Skill Activity</span>
-            <p>Your Task: ${a.tasks.length} tasks · ~${a.minutes} min · submit each one to ${esc(ATTY.name)}</p></div>
-            <button type="button" class="rl-tipsbtn" onclick="RELab.tips()">💡 Tips</button></header>
-          <div class="rl-case"><span class="rl-case-ic" aria-hidden="true">📁</span><div><b>Your Case</b><span>${esc(who)} · ${esc(L.caseFile.matter)}</span></div></div>
+          <header class="rl-shead"><h2>${esc(a.title)}</h2>
+            <div class="rl-badges"><span class="rl-meta">🎯 Activity ${ui.act + 1} of ${L.activities.length} <span class="rl-adots" aria-hidden="true">${dots}</span> Task ${Math.min(ui.task + 1, a.tasks.length)} of ${a.tasks.length} · ~${a.minutes} min</span>
+              <span class="rl-sofar">Score so far: ${answered ? sofar + "%" : "0"}</span>
+              <button type="button" class="rl-tipsbtn" onclick="RELab.tips()">💡 Tips</button></div></header>
           <div class="rl-work">
-            <section class="rl-win rl-mail" aria-label="Mail and case file">
-              <div class="rl-bar"><i></i><i></i><i></i><b>✉ Mail &amp; Case File</b><span>Langford Real Estate Law Group</span></div>
+            <section class="rl-win rl-mail" aria-label="Case file">
+              <div class="rl-bar"><i></i><i></i><i></i><b>📁 Case file</b><span>${esc(L.caseFile.client.split(/[,(]/)[0].trim())} · Langford Real Estate Law Group</span></div>
               <div class="rl-tabs">${tab("assign", "✉", "Assignment", "Atty. Langford: today's assignment")}${mails.map((i) => tab("ex" + i, "✉", short(a.exhibits[i]), a.exhibits[i].label)).join("")}${docs.map((i) => tab("ex" + i, "📄", short(a.exhibits[i]), a.exhibits[i].label)).join("")}${tab("file", "📁", "Client file")}</div>
               <div class="rl-view">${viewer(L, a)}</div>
             </section>
             <section class="rl-win rl-wo" aria-label="Work order">${taskHtml(L, a)}</section>
-          </div>
-          <div class="rl-res">
-            <button type="button" class="btn btn-navy btn-sm" onclick="RELab.pane('file')">🗂 Case Backup File</button>
-            ${window.REProfile ? `<button type="button" class="btn btn-navy btn-sm" onclick="REProfile.pick(${L.day});goto('profile')">📁 Case Profile</button>` : ""}
-            ${window.RETools ? `<button type="button" class="btn btn-navy btn-sm" onclick="RETools.open('recorder')">🏛 County Recorder</button><button type="button" class="btn btn-navy btn-sm" onclick="RETools.open('assessor')">🗺 Assessor</button><button type="button" class="btn btn-navy btn-sm" onclick="goto('tools')">🧰 All tools</button>` : ""}
           </div>
         </section>
       </div>
