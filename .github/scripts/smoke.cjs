@@ -145,9 +145,18 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
       await p.waitForSelector('.day-card');
       assert.equal(await p.locator(`#day-${day}.mc-done`).count(), 1, `day ${day} shows as completed once its Practice Lab is done`);
     }
-    // 🧰 Know Your Tools: the bar above the day cards opens the simulators; a state changes the rules shown
-    assert.equal(await p.locator('.kt-bar-tools button').count(), 7, 'the Know Your Tools bar lists the seven tools');
-    if(await p.locator('.mobile-menu-btn').isVisible()) await p.evaluate(() => RETools.open('recorder')); else await p.click('.kt-bar-tools button:has-text("Recorder")');
+    // 🏛 the LSH Academy dashboard: the hero, the two utility cards and the five metric tiles, then 4 × 2 cards (the five
+    // days, the Practice Lab, the Case Profile and the LSH Atlas)
+    assert.equal(await p.locator('.util-card').count(), 2, 'two utility cards: Expectations and Know Your Tools');
+    assert.equal(await p.locator('.acad-kpis .kpi').count(), 5, 'five metric tiles');
+    assert.equal(await p.locator('.acad-grid > .acad-card').count(), 8, 'eight cards in the module grid');
+    assert.equal(await p.locator('.acad-grid > .acad-atlas').count(), 1, 'the LSH Atlas card');
+    await p.click('.util-card:has-text("Expectations") .util-start'); await p.waitForSelector('#overlay .exp-grid');
+    await p.click('#overlay .overlay-foot button');
+    await p.click('.atlas-open'); await p.waitForSelector('#overlay .atlas-day'); await p.click('#overlay .overlay-foot button');
+    // 🧰 Know Your Tools: the Tools ▾ menu lists the seven simulators (and All tools); a state changes the rules shown
+    assert.equal(await p.locator('.kt-bar-tools button').count(), 8, 'the Tools menu lists the seven tools and All tools');
+    if(await p.locator('.mobile-menu-btn').isVisible()) await p.evaluate(() => RETools.open('recorder')); else { await p.click('.nav-dd-btn:has-text("Tools")'); await p.click('.kt-bar-tools button:has-text("Recorder")'); }
     await p.waitForSelector('.kt-wrap');
     await p.click('.kt-try button >> nth=0'); await p.waitForSelector('.kt-click');
     await p.click('.kt-click >> nth=0'); await p.waitForSelector('.kt-doc');
@@ -165,7 +174,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     // The Slide Map jumps to a step.
     await p.click('#day-1 .module-start-btn'); await p.waitForSelector('.obj-list li');
     await p.click('.stage-bar .btn-primary'); await p.waitForSelector('.stage');
-    await p.click('text=Slide Map'); await p.click('#overlay .map-list li:nth-child(3) button');
+    await p.click('.pb-map'); await p.click('#overlay .map-list li:nth-child(3) button');
     await p.waitForSelector('.stage-module'); assert.match(await p.textContent('.step-count'), /Step \d+ of/, 'the Slide Map jumps to a step');
     if(await p.locator('.mobile-menu-btn').isVisible()) await p.click('.mobile-menu-btn');
     await p.click('.nav button:has-text("Dashboard")'); await p.waitForSelector('.day-card');

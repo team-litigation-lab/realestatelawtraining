@@ -14,11 +14,15 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
 (async () => {
   const browser = await chromium.launch();
   const fail = [];
-  for (const vp of [{ width: 1366, height: 768 }, { width: 1920, height: 1080 }, { width: 1280, height: 720 }]) {
+  for (const vp of [{ width: 1366, height: 768 }, { width: 1440, height: 900 }, { width: 1920, height: 1080 }, { width: 1280, height: 720 }]) {
     const p = await browser.newPage({ viewport: vp });
     await p.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
     await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'Fit', last: 'Check' + vp.width, b: 'B100926', exp: Date.now() + 300000 })));
     await p.waitForSelector('.day-card');
+    // 🏛 the dashboard on one screen: no page scroll, and every card of the 4 × 2 grid shows all of itself
+    { const [v, cut] = await p.evaluate(() => [document.documentElement.scrollHeight - innerHeight, [...document.querySelectorAll('.acad-card')].filter((c) => c.scrollHeight > c.clientHeight + 2 || [...c.querySelectorAll('.module-start-btn,.atlas-open')].some((b) => b.getBoundingClientRect().bottom > c.getBoundingClientRect().bottom + 1)).length]);
+      if (v > 1) fail.push(`${vp.width}×${vp.height} Dashboard: the page scrolls ${v}px`);
+      if (cut) fail.push(`${vp.width}×${vp.height} Dashboard: ${cut} card(s) cut off`); }
     for (const n of await p.$$eval('.day-card', (els) => els.map((e) => e.id.replace('day-', '')))) {
       await p.click(`#day-${n} .module-start-btn`);
       await p.waitForSelector('.obj-list');
@@ -54,7 +58,7 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
     await p.evaluate(() => goto('scorecard')); await p.waitForSelector('.lsc-mine'); await p.waitForTimeout(600); await noScroll('My Scorecard');
     await p.evaluate(() => goto('profile')); await p.waitForSelector('.cp-wrap');
     for (let d = 0; d < 5; d++) { await p.click(`.cp-files button >> nth=${d}`); for (let t = 0; t < 12; t++) { await p.click(`.cp-tabs button >> nth=${t}`); await noScroll(`Case Profile day ${d + 1} tab ${t + 1}`); } }
-    await p.click('.nav button:has-text("Practice Lab")'); await p.waitForSelector('.rl-card');
+    await p.click('.nav > button:text-is("Practice")'); await p.waitForSelector('.rl-card');
     await noScroll('Practice Lab page');
     for (const n of await p.$$eval('.rl-card', (els) => els.map((e) => e.id.replace('lab-', '')))) {
       await p.evaluate((d) => RELab.open(Number(d), 0), n); await p.waitForSelector('.rl-tool');

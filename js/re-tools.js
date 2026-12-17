@@ -203,5 +203,5 @@
   window.RETools = { after, view, bar, open, setState, search: doSearch, doc, topic: (k) => { ui.topic = k; render(); },
     env: (k, v) => { ui.env[k] = v; ui.env.err = []; render(); }, signer: (i, k, v) => { ui.env.signers[i][k] = v; },
     addSigner: () => { ui.env.signers.push({ name: "", email: "", order: ui.env.signers.length + 1 }); render(); }, send, envReset: () => { ui.env = null; render(); },
-    fp: (k, v) => { ui.fp[k] = v; render(); }, profile: (n) => window.REProfile && REProfile.pick(n), state: st };
+    fp: (k, v) => { ui.fp[k] = v; render(); }, profile: (n) => window.REProfile && REProfile.pick(n), state: st, tools: TOOLS };
 })();

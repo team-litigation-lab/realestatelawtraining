@@ -140,13 +140,13 @@
     const e = a.exhibits[Number(ui.pane.slice(2))];
     if(!e) return "";
     if(e.kind === "mail"){ const m = mailOf(e); return mailHead(m.from, m.to, m.date, m.subj) + `<div class="rl-doc rl-fit">${esc(m.body)}</div>`; }
-    return `<div class="rl-dochead"><b>📄 ${esc(e.label)}</b><span>${esc(L.caseFile.client.split(/[,(]/)[0].trim())} file</span></div><div class="rl-doc rl-paper rl-fit">${esc(e.content)}</div>`;
+    return `<div class="rl-dochead"><b>📄 ${esc(e.label)}</b><span>${esc(L.caseFile.client.split(/[,(]/)[0].trim())} file</span><button type="button" class="rl-full" onclick="RELab.read()" title="Read this document at full size">⤢ Full size</button></div><div class="rl-doc rl-paper rl-fit">${esc(e.content)}</div>`;
   }
   function taskHtml(L, a){
     const r = actRec(ui.day, a), n = a.tasks.length;
     if(ui.task >= n){
       const score = r.score, next = L.activities.findIndex((x, i) => i !== ui.act && !(rec(ui.day).acts[x.id] || {}).done), ls = labScore(ui.day);
-      return `<div class="rl-wohead"><b>📝 Work Order · ${esc(a.title)}</b><span>Submitted</span></div>
+      return `<div class="rl-bar rl-wobar"><i></i><i></i><i></i><b>📝 Work Order · submitted</b><span>${esc(a.title)}</span></div>
         <div class="rl-report rl-fit">
           <div class="rl-big ${score >= CSScore.PASS ? "ok" : "low"}">${score}%</div>
           <p><b>${score >= CSScore.PASS ? "Atty. Langford: “Good work. This is what I needed.”" : "Atty. Langford: “Let's go over this one again before it goes in the file.”"}</b></p>
@@ -171,38 +171,80 @@
     }
     const kind = t.type === "order" ? "Put these in order (▲ ▼)" : t.type === "multi" ? "Select all that apply" : "Choose one";
     const ready = t.type === "order" || (t.type === "multi" ? (ans || []).length : ans != null);
-    return `<div class="rl-wohead"><b>📝 Work Order · Task ${ui.task + 1} of ${n}</b><span>${kind}</span></div>
-      <div class="rl-task rl-fit"><p class="rl-q">${esc(t.prompt)}</p>${body}
+    return `<div class="rl-bar rl-wobar"><i></i><i></i><i></i><b>📝 Work Order</b><span class="rl-steps">${a.tasks.map((_, i) => `<i class="${r.sc[i] == null ? "" : r.sc[i] === 1 ? "ok" : "low"} ${i === ui.task ? "cur" : ""}">${i + 1}</i>`).join("")}</span></div>
+      <div class="rl-task rl-fit"><p class="rl-move">Your move <span>· ${kind}</span></p><p class="rl-q">${esc(t.prompt)}</p>${body}
         ${sub ? `<div class="rl-fb ${r.sc[ui.task] === 1 ? "ok" : "low"}"><b>${r.sc[ui.task] === 1 ? "✓ Correct" : r.sc[ui.task] > 0 ? `Partly right · ${pct(r.sc[ui.task])}%` : "✗ Not this time"}</b> · Atty. Langford's review: ${esc(t.explanation)}</div>` : ""}</div>
-      <div class="rl-actions"><span class="rl-dots">${a.tasks.map((_, i) => `<i class="${r.sc[i] == null ? "" : r.sc[i] === 1 ? "ok" : "low"} ${i === ui.task ? "cur" : ""}"></i>`).join("")}</span>
+      <div class="rl-actions"><span class="rl-dots-note">Task ${ui.task + 1} of ${n}</span>
         ${sub ? `<button class="btn btn-primary" onclick="RELab.nextTask()">${ui.task === n - 1 ? "Send to Atty. Langford →" : "Next task →"}</button>` : `<button class="btn btn-primary" ${ready ? "" : "disabled"} onclick="RELab.submit()">Submit</button>`}</div>`;
   }
+  // 🛠 One activity, laid out as the LSH Academy's Practice Lab (the Settlement & Liens course's): the breadcrumb bar
+  // (← Back to the Practice Lab · PRACTICE LAB · DAY X · ACTIVITY n OF 5 · title · Return to Day X), the day's activities
+  // down the left with each one's status and 🧪 Every activity, and the stage: the activity's title, its badges
+  // (Activity n of 5 ●●○○○ · Task n of m · Score so far · 💡 Tips), then the case file beside the work order.
   function tool(){
     const L = lab(ui.day);
     if(!L) return list();
-    const a = L.activities[ui.act], r = rec(ui.day);
-    const pills = L.activities.map((x, i) => { const ar = r.acts[x.id] || {}; return `<button class="rl-pill ${i === ui.act ? "on" : ""} ${ar.done ? "done" : ""}" onclick="RELab.goAct(${i})"><span>${ar.done ? "✓" : i + 1}</span>${esc(x.title)}${ar.done ? ` <small>${ar.score}%</small>` : ""}</button>`; }).join("");
+    const a = L.activities[ui.act], r = rec(ui.day), ar0 = actRec(ui.day, a);
+    const status = (x) => { const ar = r.acts[x.id] || {}, got = (ar.sc || []).filter((v) => v != null).length;
+      return ar.done ? `✓ Done · ${ar.score}%` : got ? `In progress · ${got} of ${x.tasks.length} tasks` : "Not started"; };
+    const side = L.activities.map((x, i) => { const ar = r.acts[x.id] || {}; return `<li><button class="rl-pill ${i === ui.act ? "on" : ""} ${ar.done ? "done" : ""}" onclick="RELab.goAct(${i})" aria-current="${i === ui.act ? "step" : "false"}"><span>${ar.done ? "✓" : i + 1}</span><b>${esc(x.title)}</b><small>${status(x)}</small></button></li>`; }).join("");
     const mails = a.exhibits.map((e, i) => e.kind === "mail" ? i : -1).filter((i) => i >= 0), docs = a.exhibits.map((e, i) => e.kind === "doc" ? i : -1).filter((i) => i >= 0);
-    const tab = (id, ic, label) => `<button class="rl-tab ${ui.pane === id ? "on" : ""}" onclick="RELab.pane('${id}')">${ic} ${esc(label)}</button>`;
-    const short = (e) => e.label.replace(/^Exhibit\s+(\d+)\s*[-–:]\s*/i, "Ex. $1 · ");
-    const ls = labScore(ui.day);
-    return `<div class="rl-tool">
-      <div class="rl-top">
-        <button class="btn btn-ghost btn-sm" onclick="goto('lab')">← Practice Lab</button>
-        <span class="rl-kick">Day ${L.day} · Practice Lab</span>
-        <h1>${esc(L.title.replace(/^Practice Lab:\s*/, ""))}</h1>
-        <span class="rl-meta">Activity ${ui.act + 1} of ${L.activities.length} · ~${a.minutes} min · ${doneActs(ui.day)}/${L.activities.length} done${ls != null ? ` · Lab ${ls}%` : ""}</span>
+    // one row of tabs: a short name on the tab, the full one in its tooltip and over the document itself
+    const tab = (id, ic, label, full) => `<button class="rl-tab ${ui.pane === id ? "on" : ""}" title="${esc(full || label)}" onclick="RELab.pane('${id}')">${ic} ${esc(label)}</button>`;
+    const short = (e) => { const m = e.label.match(/^Exhibit\s+(\d+)/i); return m ? `Ex. ${m[1]}` : e.label.slice(0, 18); };
+    const ls = labScore(ui.day), file = L.title.replace(/^Practice Lab:\s*/, "");
+    const dots = L.activities.map((x, i) => `<i class="${(r.acts[x.id] || {}).done ? "ok" : i === ui.act ? "cur" : ""}"></i>`).join("");
+    const answered = ar0.sc.filter((v) => v != null).length, sofar = pct(ar0.sc.reduce((t, v) => t + (v || 0), 0) / a.tasks.length);
+    return `<div class="rl-tool rl-acad">
+      <div class="rl-top rl-crumb">
+        <button class="btn btn-ghost btn-sm rl-back" onclick="goto('lab')">← Back to the Practice Lab</button>
+        <nav class="rl-trail" aria-label="Breadcrumb"><span>Practice Lab</span><i>·</i><span class="rl-kick">Day ${L.day}</span><i>·</i><span>Activity ${ui.act + 1} of ${L.activities.length}</span><i>·</i><h1>${esc(file)}</h1></nav>
+        <button class="btn btn-ghost btn-sm rl-ret" onclick="goto('day',${L.day})">Return to Day ${L.day}</button>
       </div>
-      <div class="rl-pills">${pills}</div>
-      <div class="rl-work">
-        <section class="rl-win rl-mail" aria-label="Mail and case file">
-          <div class="rl-bar"><i></i><i></i><i></i><b>✉ Mail &amp; Case File</b><span>Langford Real Estate Law Group</span></div>
-          <div class="rl-tabs">${tab("assign", "✉", "Atty. Langford: today's assignment")}${mails.map((i) => tab("ex" + i, "✉", short(a.exhibits[i]))).join("")}${docs.map((i) => tab("ex" + i, "📄", short(a.exhibits[i]))).join("")}${tab("file", "📁", "Client file")}</div>
-          <div class="rl-view">${viewer(L, a)}</div>
+      <div class="rl-split">
+        <aside class="rl-side" aria-label="Day ${L.day}'s activities"><h3>Day ${L.day}'s Activities</h3><ol class="rl-pills">${side}</ol>
+          <button type="button" class="rl-every" onclick="goto('lab')">🧪 Every activity</button>
+          <div class="rl-res" aria-label="Resources">
+            ${window.REProfile ? `<button type="button" onclick="REProfile.pick(${L.day});goto('profile')">📁 Case Profile</button>` : ""}
+            ${window.RETools ? `<button type="button" onclick="RETools.open('recorder')">🏛 Recorder</button><button type="button" onclick="RETools.open('assessor')">🗺 Assessor</button><button type="button" onclick="goto('tools')">🧰 All tools</button>` : ""}
+          </div>
+          <p class="rl-side-foot">${doneActs(ui.day)} of ${L.activities.length} done${ls != null ? ` · <b>Lab ${ls}%</b>` : ""}</p></aside>
+        <section class="rl-stagecard">
+          <header class="rl-shead"><h2>${esc(a.title)}</h2>
+            <div class="rl-badges"><span class="rl-meta">🎯 Activity ${ui.act + 1} of ${L.activities.length} <span class="rl-adots" aria-hidden="true">${dots}</span> Task ${Math.min(ui.task + 1, a.tasks.length)} of ${a.tasks.length} · ~${a.minutes} min</span>
+              <span class="rl-sofar">Score so far: ${answered ? sofar + "%" : "0"}</span>
+              <button type="button" class="rl-tipsbtn" onclick="RELab.tips()">💡 Tips</button></div></header>
+          <div class="rl-work">
+            <section class="rl-win rl-mail" aria-label="Case file">
+              <div class="rl-bar"><i></i><i></i><i></i><b>📁 Case file</b><span>${esc(L.caseFile.client.split(/[,(]/)[0].trim())} · Langford Real Estate Law Group</span></div>
+              <div class="rl-tabs">${tab("assign", "✉", "Assignment", "Atty. Langford: today's assignment")}${mails.map((i) => tab("ex" + i, "✉", short(a.exhibits[i]), a.exhibits[i].label)).join("")}${docs.map((i) => tab("ex" + i, "📄", short(a.exhibits[i]), a.exhibits[i].label)).join("")}${tab("file", "📁", "Client file")}</div>
+              <div class="rl-view">${viewer(L, a)}</div>
+            </section>
+            <section class="rl-win rl-wo" aria-label="Work order">${taskHtml(L, a)}</section>
+          </div>
         </section>
-        <section class="rl-win rl-wo" aria-label="Work order">${taskHtml(L, a)}</section>
       </div>
     </div>`;
+  }
+  // ⤢ the open document at reading size: the whole page in columns, no scrolling
+  function read(){
+    const L = lab(ui.day), a = L.activities[ui.act], e = a.exhibits[Number(String(ui.pane).slice(2))];
+    if(!e) return;
+    overlay(`<div class="mh-day">📄 ${esc(L.caseFile.client.split(/[,(]/)[0].trim())} file · Day ${L.day}</div><div class="mh-title">${esc(e.label)}</div>`, `<div class="rl-read">${esc(e.content)}</div>`);
+    const el = document.querySelector(".rl-read"), box = el && el.closest(".overlay-body");
+    if(!el || !box) return;
+    for(const n of [1, 2, 3]){ el.style.columnCount = n; if(box.scrollHeight <= box.clientHeight + 1) return; }
+    let f = 16; while(box.scrollHeight > box.clientHeight + 1 && f > 12){ f -= 0.5; el.style.fontSize = f + "px"; }
+  }
+  // 💡 Tips: what the attorney wants from this activity, where the deck covers it, and how it is graded
+  function tips(){
+    const L = lab(ui.day), a = L.activities[ui.act], sl = a.slides || [];
+    overlay(`<div class="mh-day">💡 Tips · Day ${L.day} · Activity ${ui.act + 1}</div><div class="mh-title">${esc(a.title)}</div>`,
+      `<ul class="rl-tiplist"><li><b>The assignment:</b> ${esc(a.brief)}</li>
+        ${sl.length ? `<li><b>Review first:</b> slides ${sl[0]}–${sl[sl.length - 1]} of the Day ${L.day} deck.</li>` : ""}
+        <li><b>Read every exhibit</b> (the tabs over the mail window) before you answer; the answers are in the file.</li>
+        <li><b>Grading:</b> each task is scored when you submit it; an order task earns credit for each step in place, a “select all” task loses credit for a wrong pick. ${CSScore.PASS}% passes.</li>
+        <li><b>Stay in your lane:</b> you organize and flag; ${esc(ATTY.name)} gives the legal advice.</li></ul>`);
   }
 
   // ---------- actions ----------
@@ -261,11 +303,11 @@
       let size = parseFloat(getComputedStyle(el).fontSize);
       while(el.scrollHeight > el.clientHeight + 1 && size > 10){ size -= 0.5; el.style.fontSize = size + "px"; }
       el.style.zoom = ""; let z = 1;   // still too long (a 24-line statement on a small window): scale the window's content
-      while(el.scrollHeight > el.clientHeight + 1 && z > 0.6){ z -= 0.04; el.style.zoom = z; }
+      while(el.scrollHeight > el.clientHeight + 1 && z > 0.52){ z -= 0.04; el.style.zoom = z; }
     });
   }
   let rz = null;
   window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(after, 120); });
 
-  window.RELab = { list, tool, open, goAct, pane, pick, move, submit, nextTask, redo, after, has: (n) => !!lab(n), status: statusOf, grade };
+  window.RELab = { list, tool, tips, read, open, goAct, pane, pick, move, submit, nextTask, redo, after, has: (n) => !!lab(n), status: statusOf, grade };
 })();
