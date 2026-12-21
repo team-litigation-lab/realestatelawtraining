@@ -58,9 +58,9 @@ const bottom = (p, sel) => p.evaluate((s) => document.querySelector(s).getBoundi
     await p.evaluate(() => goto('scorecard')); await p.waitForSelector('.lsc-mine'); await p.waitForTimeout(600); await noScroll('My Scorecard');
     await p.evaluate(() => goto('profile')); await p.waitForSelector('.cp-wrap');
     for (let d = 0; d < 5; d++) { await p.click(`.cp-files button >> nth=${d}`); for (let t = 0; t < 12; t++) { await p.click(`.cp-tabs button >> nth=${t}`); await noScroll(`Case Profile day ${d + 1} tab ${t + 1}`); } }
-    await p.click('.nav > button:text-is("Practice")'); await p.waitForSelector('.rl-card');
-    await noScroll('Practice Lab page');
-    for (const n of await p.$$eval('.rl-card', (els) => els.map((e) => e.id.replace('lab-', '')))) {
+    await p.click('.nav > button:has-text("Practice")'); await p.waitForSelector('.px-tab');
+    for (let t = 0; t < await p.locator('.px-tab').count(); t++) { await p.locator('.px-tab').nth(t).click(); await noScroll(`Practice page, day tab ${t + 1}`); }
+    for (const n of await p.$$eval('.px-tab', (els) => els.map((e) => e.id.replace('lab-', '')))) {
       await p.evaluate((d) => RELab.open(Number(d), 0), n); await p.waitForSelector('.rl-tool');
       for (let act = 0; act < 5; act++) {
         await p.click(`.rl-pill >> nth=${act}`);

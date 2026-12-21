@@ -27,6 +27,16 @@ html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .nav .nav-swi
 html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .nav .nav-portal{border-color:rgba(255,255,255,.35) !important;}
 html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .who{font-size:12.5px;max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 @media (max-width:1599px) and (min-width:1001px){ html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .who{display:none !important;} }
+/* as CM's top bar: the logo alone on a desktop, then separate outlined pills, each with its icon */
+@media (min-width:1001px){
+  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .brand-text{display:none !important;}
+  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .nav{background:transparent !important;border:0 !important;box-shadow:none !important;gap:6px !important;padding:0 !important;}
+  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .nav > button:not(.active),html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .nav > a,html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .nav-dd-btn:not(.active){border-color:rgba(255,255,255,.28) !important;background:rgba(255,255,255,.04) !important;}
+}
+@media (min-width:1001px) and (max-width:1439px){
+  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .nav{gap:4px !important;}
+  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .nav > button,html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .nav > a,html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .nav-dd-btn{padding:7px 8px !important;font-size:12px !important;}
+}
 .nav-dd{position:relative;}
 .nav-dd-menu{display:none;position:absolute;top:calc(100% + 8px);left:0;z-index:60;min-width:240px;padding:6px;background:#fff;border:1px solid #CBD5E1;border-radius:12px;box-shadow:0 18px 40px -12px rgba(15,23,42,.45);}
 .nav-dd.open .nav-dd-menu{display:flex;flex-direction:column;animation:acIn .16s ease-out;}
@@ -98,6 +108,8 @@ html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .acad-
   main.main-dash > .acad-dash{height:100%;min-height:0;}
   html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .acad-grid{flex:1 1 0 !important;min-height:0;grid-template-rows:repeat(2,minmax(0,1fr)) !important;grid-auto-rows:minmax(0,1fr) !important;}
   main.main-dash > .acad-dash > *:not(.acad-grid){flex:0 0 auto;}
+  /* as the CM dashboard: the five days and the Atlas in one row, then the Next activity pill */
+  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .acad-grid.acad-row{grid-template-columns:repeat(6,minmax(0,1fr)) !important;grid-template-rows:minmax(0,1fr) !important;}
   html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .dash-top{padding:6px 20px !important;}
   html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) :is(.topbar,main.main-dash,.footer-note) .dash-hero{grid-template-columns:auto auto minmax(0,1fr) !important;gap:16px !important;margin:0 !important;padding:0 !important;min-height:0 !important;}
   html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .dash-hero > .lsh-hero-logo{order:0;position:static !important;} html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .dash-hero > .dash-hero-ribbon{order:1;position:static !important;margin:0 !important;} html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .dash-hero > .dash-hero-text{order:2;}
@@ -174,6 +186,67 @@ html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .player-bar .next-btn
   html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .stage-agenda .ag-focus-line{font-size:20px !important;}
   html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .stage-agenda .ag-obj{font-size:17px !important;}
   html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .stage-agenda .ag-keys li{font-size:15.5px !important;}
+}
+
+/* the day card's first topics (as CM's day cards) and the 🧪 Next activity pill under the row */
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .acad-card .dc-topics{list-style:none;margin:2px 0 0;padding:0;width:100%;display:flex;flex-direction:column;gap:3px;min-height:0;overflow:hidden;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .acad-card .dc-topics li{flex:none;margin:0 !important;font:700 12.5px/1.3 'Plus Jakarta Sans',sans-serif !important;color:#334155;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:3px 6px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:8px;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .acad-card .dc-more{border:0;background:none;padding:2px 4px;font:800 12px/1.2 'Plus Jakarta Sans',sans-serif;color:#B45309;cursor:pointer;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .acad-card .dc-more:hover{text-decoration:underline;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .acad-row .module-finish-btn{white-space:nowrap;font-size:12.5px !important;padding:7px 4px !important;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .acad-row .module-finish-btn span{display:none;}
+@media (max-height:800px) and (min-width:1001px){ html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .acad-card .dc-topics li:nth-child(n+3){display:none;} }
+.acad-next{display:flex;justify-content:center;flex:0 0 auto;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .acad-next-btn{display:inline-flex;align-items:center;gap:10px;max-width:100%;border:1px solid #F59E0B;background:linear-gradient(90deg,#FEF3C7,#FDE68A);color:#0F172A;border-radius:9999px;padding:7px 18px;cursor:pointer;box-shadow:0 6px 16px rgba(245,158,11,.25);font:700 14px/1.2 'Plus Jakarta Sans',sans-serif;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .acad-next-btn b{font-weight:800;white-space:nowrap;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .acad-next-btn span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#334155;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .acad-next-btn i{font-style:normal;font-weight:800;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .acad-next-btn:hover{transform:translateY(-1px);box-shadow:0 10px 20px rgba(245,158,11,.35);}
+.acad-next-done{font:800 14px/1.2 'Plus Jakarta Sans',sans-serif;color:#047857;background:#ECFDF5;border:1px solid #6EE7B7;border-radius:9999px;padding:6px 16px;}
+
+/* ---------- 🧪 PRACTICE, as the CM course lays its page out: one header line with the any-day links, a tab for
+   each day, then the chosen day's activities as tiles (kicker, title, tag, what's in it, Open →) ---------- */
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-page{display:flex;flex-direction:column;gap:10px;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:linear-gradient(135deg,#0F172A,#1E293B);border-radius:16px;padding:12px 18px;border-bottom:4px solid #F59E0B;box-shadow:0 10px 26px rgba(15,23,42,.25);}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-head h1{margin:0;flex:1 1 420px;min-width:0;color:#fff !important;-webkit-text-fill-color:#fff;font:800 28px/1.15 'Plus Jakarta Sans',sans-serif;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-head h1 span{display:block;margin-top:3px;font:600 15px/1.35 'Plus Jakarta Sans',sans-serif;color:#E2E8F0;-webkit-text-fill-color:#E2E8F0;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-any{display:flex;gap:8px;flex-wrap:wrap;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-any .btn{background:#fff !important;color:#0F172A !important;border:1px solid #CBD5E1 !important;border-radius:9999px !important;font:800 14px/1 'Plus Jakarta Sans',sans-serif !important;padding:9px 14px !important;white-space:nowrap;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-any .btn:hover{border-color:#F59E0B !important;background:#FFFBEB !important;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tab{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;text-align:left;background:#fff;border:1px solid #CBD5E1;border-radius:12px;padding:8px 12px;cursor:pointer;color:#0F172A;box-shadow:0 2px 8px rgba(15,23,42,.06);}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tab b{font:800 16px/1.1 'Plus Jakarta Sans',sans-serif;color:#0F172A;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tab small{font:600 12.5px/1.2 'Plus Jakarta Sans',sans-serif;color:#475569;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tab:hover{border-color:#F59E0B;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tab.on{background:#0F172A;border-color:#0F172A;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tab.on b,html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tab.on small{color:#fff;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tab.px-done:not(.on) b{color:#047857;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-day{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;background:rgba(255,255,255,.96);border:1px solid #CBD5E1;border-radius:16px;padding:12px 16px;box-shadow:0 8px 22px rgba(15,23,42,.10);}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-dh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-dh h2{margin:0;font:800 22px/1.2 'Plus Jakarta Sans',sans-serif;color:#0F172A;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-prog{font:800 14px/1 'JetBrains Mono',monospace;color:#B45309;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-day.rl-done .px-prog{color:#047857;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-client{margin:0;font:600 14.5px/1.4 'Plus Jakarta Sans',sans-serif;color:#334155;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-client b{display:inline-block;margin-right:6px;font:800 11.5px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#1E293B;border-radius:9999px;padding:4px 9px;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tile{display:flex;flex-direction:column;gap:6px;min-width:0;min-height:0;background:#fff;border:1px solid #CBD5E1;border-top:4px solid #F59E0B;border-radius:12px;padding:10px 12px;cursor:pointer;box-shadow:0 4px 12px rgba(15,23,42,.07);transition:transform .12s,box-shadow .12s;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tile:hover,html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tile:focus-visible{transform:translateY(-2px);box-shadow:0 10px 22px rgba(15,23,42,.14);outline:none;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tile.px-done{border-top-color:#10B981;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-k{font:800 11.5px/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#92400E;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tile > b{font:800 17px/1.25 'Plus Jakarta Sans',sans-serif;color:#0F172A;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tag{align-self:flex-start;font:700 12.5px/1 'Plus Jakarta Sans',sans-serif;color:#065F46;background:#ECFDF5;border:1px solid #6EE7B7;border-radius:9999px;padding:4px 9px;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-brief{flex:1;min-height:0;margin:0;overflow:hidden;font:600 14px/1.45 'Plus Jakarta Sans',sans-serif;color:#334155;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:9;border:0 !important;box-shadow:none !important;background:none !important;padding:0 !important;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-m{margin-top:auto;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font:700 13px/1.2 'Plus Jakarta Sans',sans-serif;color:#334155;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-m .ok{color:#047857;font-weight:800;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-m .wip{color:#B45309;font-weight:800;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-m .go{margin-left:auto;font-weight:800;color:#0F172A;background:#F59E0B;border-radius:9999px;padding:5px 11px;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-foot{display:flex;align-items:center;gap:14px;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-foot p{flex:1;margin:0;font:600 13px/1.4 'Plus Jakarta Sans',sans-serif;font-style:italic;color:#334155;}
+html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-foot .rl-open{margin:0 !important;flex:none;font-size:16px;padding:10px 18px;}
+@media (max-width:1000px){
+  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-tabs{grid-template-columns:repeat(auto-fill,minmax(120px,1fr));}
+  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));}
+  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .px-foot{flex-direction:column;align-items:stretch;}
 }
 
 /* ---------- VIEW 4 · the Practice Lab, as the Settlement & Liens course lays it out: a light breadcrumb bar

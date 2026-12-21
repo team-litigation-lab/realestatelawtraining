@@ -21,11 +21,12 @@ The flow is Day cards → the day's **Before you start** objectives page → the
 - **📁 Case Profile** (`js/re-profile.js`): each day's client file as an LSH Nexus dossier (hero, 12 tabs, dossier card), from `content/profiles/dayN.json`, consistent with the Practice Lab exhibits.
 - **LSH Nexus design layer** (`css/lsh-nexus.css`): navy #1A2238, gold gradient, Plus Jakarta Sans and Merriweather, a 14% flag watermark. Presentation only.
 - **LSH Academy layout** (`css/lsh-academy.css`, loaded last, with the markup in `index.html` and `js/re-lab.js`): the locked Academy views on one screen at 1366×768 and 1440×900.
-  - Nav (Variant B): Dashboard · Case Profile · Practice · Tools ▾ · Guides ▾ · Open Lessons · Switch View · Scorecard · Admin · LSH Academy Index.
-  - Dashboard, in four tiers: the hero; Expectations + Know Your Tools beside five metric tiles; a 4 × 2 grid of the five days, the Practice Lab, the Case Profile and the LSH Atlas.
+  - Nav (Variant B, as the Case Management course's): the logo, then separate pills with icons: 📚 Dashboard · 📇 Case Profile · 🧪 Practice · 🧰 Tools ▾ · 📚 Guides ▾ · 📘 Open Lessons · 🖥 Switch View · 🏅 Scorecard · 🛡 Admin · 🎓 LSH Academy Index.
+  - Dashboard, as the Case Management course's: the hero; Expectations + Know Your Tools beside five metric tiles; one row of the five day cards (each with its first topics) and the LSH Atlas; then 🧪 Next activity, which opens the trainee's first unfinished Practice Lab activity.
   - Module overview: a 35/65 split under a navy module banner.
   - Slides: the slide's headline, the slide, and a gold key-takeaway callout taken from the speaker notes.
   - Footer bar: Previous · Map · Objectives · progress dots | NEXT UP · Next.
+  - 🧪 Practice page, as the Case Management course's: one header line with the any-day links, a tab for each day, and the day's five activities as tiles, each opening its own activity.
   - Practice Lab: a breadcrumb bar, the day's activities (25%) and the stage (75%) with Skill Activity, 💡 Tips, 📁 Your Case, What to do, the resource buttons and a ⤢ Full size document reader.
   - Routes, scoring and saved progress are unchanged.
 - **🛠 Practice Lab page** (`js/re-lab.js`, `css/re-lab.css`): one card per day (Open Tool). The tool is a simulated desk: ✉ Mail & Case File (Atty. Langford's assignment, the file's emails and documents, the client file) beside the 📝 Work Order (one task at a time, submitted once, with the attorney's review). It fits one screen with no scrolling; long documents are set smaller until they fit. All five activities done: the lab score goes to the Scorecard (`progress.practice[dN-sim]`) and the day's module is marked done. A day is complete once its steps and its Practice Lab are done.

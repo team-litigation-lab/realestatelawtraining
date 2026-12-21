@@ -75,23 +75,41 @@
   const pct = (x) => Math.round(x * 100);
 
   // ---------- the Practice Lab page ----------
+  // As the CM course's 🧪 Practice page: one header line (the any-day links ride in it), a tab for each day,
+  // then the chosen day's activities as tiles, each opening on its own activity. The page opens on the
+  // trainee's current lab: the first one not finished.
   function list(){
-    const cards = days().map((n) => {
-      const L = lab(n), st = state.isAdmin ? { cls: "new", text: `${L.activities.length} activities` } : statusOf(n);
-      return `<div class="rl-card rl-${st.cls}" id="lab-${n}">
-        <div class="rl-head${n % 2 ? "" : " rl-orange"}"><span>Day ${n} · Practice Lab</span><b>${esc(L.title.replace(/^Practice Lab:\s*/, ""))}</b></div>
-        <div class="rl-body"><div class="rl-ic" aria-hidden="true">${L.icon}</div>
-          <p>${esc(L.caseFile.client)}</p>
-          <ol class="rl-acts rl-fit">${L.activities.map((x) => `<li class="${(rec(n).acts[x.id] || {}).done ? "done" : ""}">${esc(x.title)}</li>`).join("")}</ol>
-          <span class="rl-st">${esc(st.text)}</span></div>
-        <button class="btn btn-navy rl-open" onclick="RELab.open(${n})">Open Tool</button>
+    const all = days();
+    const cur = all.find((n) => statusOf(n).cls !== "done") || all[0];
+    const sel = all.includes(ui.listDay) ? ui.listDay : cur;
+    const tabs = all.map((n) => { const s = state.isAdmin ? "new" : statusOf(n).cls;
+      return `<button type="button" role="tab" aria-selected="${n === sel}" class="px-tab${n === sel ? " on" : ""} px-${s}" id="lab-${n}" onclick="RELab.listDay(${n})"><b>Day ${n}${s === "done" ? " ✓" : ""}</b><small>${esc(lab(n).title.replace(/^Practice Lab:\s*/, ""))}</small></button>`; }).join("");
+    const L = lab(sel), st = state.isAdmin ? { cls: "new", text: `${L.activities.length} activities` } : statusOf(sel);
+    const tiles = L.activities.map((a, i) => {
+      const r = rec(sel).acts[a.id] || {}, k = (r.sc || []).filter((x) => x != null).length;
+      const state_ = r.done ? `<span class="ok">✓ ${r.score}%</span>` : k ? `<span class="wip">In progress · ${k} of ${a.tasks.length}</span>` : "";
+      return `<div class="px-tile${r.done ? " px-done" : ""}" role="button" tabindex="0" onclick="RELab.open(${sel},${i})" onkeydown="if(event.key==='Enter')RELab.open(${sel},${i})">
+        <span class="px-k">Activity ${i + 1} of ${L.activities.length} · ~${a.minutes || 10} min</span>
+        <b>${esc(a.title)}</b>
+        <span class="px-tag">🧪 Skill activity ${i + 1} of ${L.activities.length}</span>
+        <p class="px-brief">${esc(a.brief || "")}</p>
+        <span class="px-m"><span>📁 ${(a.exhibits || []).length} in the file</span><span>📝 ${a.tasks.length} tasks</span>${state_}<span class="go">Open →</span></span>
       </div>`;
     }).join("");
-    return `<div class="rl-page">
-      <div class="rl-hero"><h1>Let's Practice the Work</h1><p>Each day's Practice Lab puts you at the desk of a real estate legal assistant at Langford Real Estate Law Group: Atty. Langford's assignment in your inbox, the client's file in front of you, and the work to do. Every lab is open: start any of them at any time.</p></div>
-      <div class="rl-note"><b>A note before you begin</b><p>You are the legal assistant, not the lawyer. Flag, organize, calendar and draft for review: every legal judgment, and every word of advice to a client, is Atty. Langford's. The clients, properties and companies on these files are fictional.</p></div>
-      <div class="rl-grid">${cards}</div></div>`;
+    const any = `<button class="btn btn-ghost btn-sm" onclick="REProfile.pick(${sel});goto('profile')">📁 Case Profile</button>`
+      + `<button class="btn btn-ghost btn-sm" onclick="goto('tools')">🧰 Know Your Tools</button>`
+      + `<button class="btn btn-ghost btn-sm" onclick="goto('day',${sel})">📘 Day ${sel} lessons</button>`;
+    return `<div class="rl-page px-page">
+      <div class="px-head"><h1>🧪 Practice <span>Five client files at Langford Real Estate Law Group: each activity opens at the attorney's desk.</span></h1><div class="px-any">${any}</div></div>
+      <div class="px-tabs" role="tablist">${tabs}</div>
+      <section class="px-day rl-${st.cls}"><div class="px-dh"><h2>${L.icon} Day ${sel} · ${esc(L.title.replace(/^Practice Lab:\s*/, ""))}</h2><span class="px-prog">${esc(st.text)}</span></div>
+        <p class="px-client"><b>Client</b> ${esc(L.caseFile.client)}</p>
+        <div class="px-grid">${tiles}</div>
+        <div class="px-foot"><p><b>A note before you begin:</b> you are the legal assistant, not the lawyer. Every legal judgment, and every word of advice to a client, is Atty. Langford's. The clients, properties and companies are fictional.</p>
+          <button class="btn btn-navy rl-open" onclick="RELab.open(${sel})">${st.cls === "done" ? "Review the lab" : st.cls === "open" ? "Continue the lab →" : "Start the lab →"}</button></div>
+      </section></div>`;
   }
+  function listDay(n){ ui.listDay = Number(n); render(); }
 
   // ---------- the tool ----------
   function open(n, act){
@@ -309,5 +327,11 @@
   let rz = null;
   window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(after, 120); });
 
-  window.RELab = { list, tool, tips, read, open, goAct, pane, pick, move, submit, nextTask, redo, after, has: (n) => !!lab(n), status: statusOf, grade };
+  // 🧪 Next activity (the dashboard's pill, as in CM): the first activity, Day 1 first, not finished yet
+  function next(){
+    for(const n of days()){ const L = lab(n), i = L.activities.findIndex((a) => !(rec(n).acts[a.id] || {}).done);
+      if(i >= 0) return { day: n, act: i, title: L.activities[i].title, file: L.title.replace(/^Practice Lab:\s*/, "") }; }
+    return null;
+  }
+  window.RELab = { list, listDay, next, tool, tips, read, open, goAct, pane, pick, move, submit, nextTask, redo, after, has: (n) => !!lab(n), status: statusOf, grade };
 })();

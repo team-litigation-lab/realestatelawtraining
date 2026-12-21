@@ -145,12 +145,22 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
       await p.waitForSelector('.day-card');
       assert.equal(await p.locator(`#day-${day}.mc-done`).count(), 1, `day ${day} shows as completed once its Practice Lab is done`);
     }
-    // 🏛 the LSH Academy dashboard: the hero, the two utility cards and the five metric tiles, then 4 × 2 cards (the five
-    // days, the Practice Lab, the Case Profile and the LSH Atlas)
+    // 🏛 the LSH Academy dashboard, as the CM course's: the hero, the two utility cards and the five metric tiles, then
+    // one row of cards (the five days and the LSH Atlas) and the 🧪 Next activity pill
     assert.equal(await p.locator('.util-card').count(), 2, 'two utility cards: Expectations and Know Your Tools');
     assert.equal(await p.locator('.acad-kpis .kpi').count(), 5, 'five metric tiles');
-    assert.equal(await p.locator('.acad-grid > .acad-card').count(), 8, 'eight cards in the module grid');
+    assert.equal(await p.locator('.acad-grid > .acad-card').count(), 6, 'six cards in the row: five days and the Atlas');
     assert.equal(await p.locator('.acad-grid > .acad-atlas').count(), 1, 'the LSH Atlas card');
+    assert.equal(await p.locator('.acad-next').count(), 1, 'the Next activity row');
+    // 🧪 Practice, as CM's: a tab for each day, five activity tiles, and a tile opens its own activity
+    await p.evaluate(() => goto('lab')); await p.waitForSelector('.px-tab');
+    assert.equal(await p.locator('.px-tab').count(), 5, 'a tab for each day');
+    await p.click('.px-tab >> nth=2'); assert.match(await p.textContent('.px-dh h2'), /Day 3/, 'a tab shows its day');
+    assert.equal(await p.locator('.px-tile').count(), 5, 'five activity tiles');
+    await p.click('.px-tile >> nth=3'); await p.waitForSelector('.rl-tool');
+    assert.match(await p.textContent('.rl-meta'), /Activity 4 of 5/, 'a tile opens its own activity');
+    assert.match(await p.textContent('.rl-kick'), /Day 3/, 'on its own day');
+    await p.evaluate(() => goto('dashboard')); await p.waitForSelector('.day-card');
     await p.click('.util-card:has-text("Expectations") .util-start'); await p.waitForSelector('#overlay .exp-grid');
     await p.click('#overlay .overlay-foot button');
     await p.click('.atlas-open'); await p.waitForSelector('#overlay .atlas-day'); await p.click('#overlay .overlay-foot button');
