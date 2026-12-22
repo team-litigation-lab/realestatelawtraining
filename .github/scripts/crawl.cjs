@@ -43,7 +43,7 @@ async function page(name,setup){cur=name;
     const A=JSON.parse(after),B=JSON.parse(before);
     const m=oc.match(/goto\(\s*['"](\w+)['"]/); if(m&&A.v!==m[1]&&!(m[1]==='scorecard'&&A.v==='scorecards')) issues.push(`[${name}] "${it.txt}" aims at ${m[1]} but lands on ${A.v}  (${oc.slice(0,90)})`);
     if(issues.length>nErr) issues.push(`   ↳ after clicking "${it.txt}" (${oc.slice(0,80)})`);
-    if(A.op>B.op){const u=await p.evaluate(()=>window.__opened[window.__opened.length-1]); if(u.startsWith(BASE)||!/^https?:/.test(u)){const r=await p.request.get(u.startsWith('http')?u:BASE+u.replace(/^\//,'')).catch(()=>null); if(!r||r.status()>=400)issues.push(`[${name}] "${it.txt}" opens ${u} → ${r?r.status():'fail'}`);}}
+    if(A.op>B.op){const u=await p.evaluate(()=>window.__opened[window.__opened.length-1]); if(/^(blob|data|mailto|tel):/.test(u)){/* a download or a mail link the browser handles itself */}else if(u.startsWith(BASE)||!/^https?:/.test(u)){const r=await p.request.get(u.startsWith('http')?u:BASE+u.replace(/^\//,'')).catch(()=>null); if(!r||r.status()>=400)issues.push(`[${name}] "${it.txt}" opens ${u} → ${r?r.status():'fail'}`);}}
     if(before===after) issues.push(`[${name}] (dead?) "${it.txt}" did nothing  (${oc.slice(0,80)})`);
     await p.evaluate(()=>{try{closeOverlay();}catch(e){} try{if(document.fullscreenElement)document.exitFullscreen();}catch(e){} document.querySelectorAll('.overlay').forEach(o=>o.remove());});
   }}
