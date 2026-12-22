@@ -22,7 +22,7 @@ The flow is Day cards → the day's **Before you start** objectives page → the
 - **LSH Nexus design layer** (`css/lsh-nexus.css`): navy #1A2238, gold gradient, Plus Jakarta Sans and Merriweather, a 14% flag watermark. Presentation only.
 - **LSH Academy layout** (`css/lsh-academy.css`, loaded last, with the markup in `index.html` and `js/re-lab.js`): the locked Academy views on one screen at 1366×768 and 1440×900.
   - Nav (Variant B, as the Case Management course's): the logo, then separate pills with icons: 📚 Dashboard · 📇 Case Profile · 🧪 Practice · 🧰 Tools ▾ · 📚 Guides ▾ · 📘 Open Lessons · 🖥 Switch View · 🏅 Scorecard · 🛡 Admin · 🎓 LSH Academy Index.
-  - Dashboard, as the Case Management course's: the hero; Expectations + Know Your Tools beside five metric tiles; one row of the five day cards (each with its first topics) and the LSH Atlas; then 🧪 Next activity, which opens the trainee's first unfinished Practice Lab activity.
+  - Dashboard, as the Case Management course's: the hero; Know Your Tools beside five metric tiles (Setting of Training Expectations lives in the Foundational course only); one row of the five day cards (each with its first topics) and the LSH Atlas; then 🧪 Next activity, which opens the trainee's first unfinished Practice Lab activity.
   - Module overview: a 35/65 split under a navy module banner.
   - Slides: the slide's headline, the slide, and a gold key-takeaway callout taken from the speaker notes.
   - Footer bar: Previous · Map · Objectives · progress dots | NEXT UP · Next.

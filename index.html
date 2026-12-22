@@ -653,7 +653,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/re-lab.css?v=2026.12.04b">
 <link rel="stylesheet" href="/css/re-tools.css?v=2026.12.04c">
 <link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04f">   <!-- LSH Nexus design standard: the presentation layer -->
-<link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.21a">   <!-- the LSH Academy layout (Views 1–4): last -->
+<link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.22a">   <!-- the LSH Academy layout (Views 1–4): last -->
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
@@ -900,7 +900,7 @@ function topbar(){
     if(window.REProfile && window.RE_PROFILES) nav.push(`<button class="${state.view === "profile" ? "active" : ""}" onclick="goto('profile')">📇 Case Profile</button>`);
     if(window.RELab && window.RE_LAB) nav.push(`<button class="${state.view === "lab" || state.view === "labtool" ? "active" : ""}" onclick="goto('lab')">🧪 Practice</button>`);
     if(window.RETools) nav.push(navMenu("tools", "🧰 Tools", state.view === "tools", RETools.tools.map((x) => [`${x.icon} ${esc(x.name)}`, `RETools.open('${x.id}')`]).concat([["🧰 All tools →", "goto('tools')"]])));
-    nav.push(navMenu("guides", "📚 Guides", false, COURSE.days.map((d) => [`${d.icon} Day ${d.day} · ${esc(d.title)}`, `showTopics(${d.day})`]).concat([["🗺 LSH Atlas", "showAtlas()"], ["📋 Training Expectations", "showExpectations()"]])));
+    nav.push(navMenu("guides", "📚 Guides", false, COURSE.days.map((d) => [`${d.icon} Day ${d.day} · ${esc(d.title)}`, `showTopics(${d.day})`]).concat([["🗺 LSH Atlas", "showAtlas()"]])));
     if(HAS_DESK()) nav.push(`<button class="${state.view === "desk" ? "active" : ""}" onclick="goto('desk')">🗂 Lien Desk</button>`);
     nav.push(`<button class="${state.view === "day" || state.view === "player" ? "active" : ""}" onclick="openLessons()">📘 Open Lessons</button>`);
     nav.push(`<button class="nav-switch" onclick="switchView()" title="${state.view === "player" ? "Open the Presenter view of this lesson" : "Full screen on or off"}">🖥 Switch View</button>`);
@@ -1020,32 +1020,10 @@ function showAtlas(){
     `<div class="atlas-grid">${COURSE.days.map((d) => `<section class="atlas-day"><h3>${d.icon} Day ${d.day} · ${esc(d.title)}</h3><ol>${d.topics.map((t) => `<li>${esc(t.h)}</li>`).join("")}</ol>
       <button class="btn btn-sm btn-navy" onclick="closeOverlay();goto('day',${d.day})">Open Day ${d.day} →</button></section>`).join("")}</div>`);
 }
-// 📋 Setting of Training Expectations and Company Policies: how the course runs and is scored, and the two rules every
-// legal assistant here works under (no legal advice; client files stay confidential). Facts from the course itself.
-function showExpectations(){
-  const n = COURSE.days.length;
-  overlay(`<div class="mh-day">Before Day 1</div><div class="mh-title">Setting of Training Expectations and Company Policies</div>`,
-    `<div class="exp-grid">
-      <section><h3>📅 How the training runs</h3><ul>
-        <li><b>${n} days</b>, one subject a day. Each day: the lesson deck, a <b>Practice Lab</b> on a live client file, a <b>Knowledge Check</b> and <b>Written Scenarios</b>.</li>
-        <li>Start each day on its <b>Objectives</b> page, then work the steps in order with <b>Next →</b>.</li>
-        <li>Your progress saves to your account once you sign in from the LSH Academy Index.</li></ul></section>
-      <section><h3>🏅 How you're scored</h3><ul>
-        <li><b>${CSScore.PASS}%</b> passes: each graded piece, each day and the course.</li>
-        <li>Three graded pieces a day: the Practice Lab, the Knowledge Check and the Written Scenarios.</li>
-        <li>Your Scorecard shows every score as it comes in. Your trainer sees the same sheet.</li></ul></section>
-      <section><h3>⚖️ You don't give legal advice</h3><ul>
-        <li>You gather facts, organize the file and track deadlines. <b>Every legal judgment goes to the supervising attorney.</b></li>
-        <li>When a client asks “should I…?”, take the question down and route it to the attorney.</li></ul></section>
-      <section><h3>🔒 Client files stay confidential</h3><ul>
-        <li>Names, addresses, account and loan numbers stay inside the file and the firm's systems.</li>
-        <li>The training's clients and firms are fictional; treat them as real files anyway.</li></ul></section>
-    </div>`);
-}
 function kpiTile(num, lbl, sub, click, cls){
   return `<div class="kpi${click ? " kpi-link" : ""}${cls ? " " + cls : ""}"${click ? ` role="button" tabindex="0" onclick="${click}"` : ""}><div class="kpi-num">${num}</div><div class="kpi-lbl">${lbl}</div>${sub ? `<div class="kpi-sub">${sub}</div>` : ""}</div>`;
 }
-// Tier 2: the two utility cards (Expectations · Know Your Tools) | the five metric tiles
+// Tier 2: the Know Your Tools card | the five metric tiles (Setting of Training Expectations lives in the Foundational course only)
 function dashTier2(sc){
   const n = COURSE.days.length, today = new Date().toLocaleDateString(undefined, { month: "short", day: "numeric" });
   let tiles;
@@ -1062,8 +1040,7 @@ function dashTier2(sc){
   }
   const util = (head, line, btn, on) => `<div class="util-card"><span class="util-pill">${head}</span><p>${line}</p><button type="button" class="util-start${btn}" onclick="${on}">Start →</button></div>`;
   return `<section class="acad-t2">
-    <div class="acad-util">${util("Setting of Training Expectations and Company Policies", "How the days run, how you're scored, and the rules you work under.", "", "showExpectations()")}
-      ${util("Know Your Tools", window.RETools ? `${RETools.tools.length} simulators · state: ${esc(RETools.state().name)}` : "Every tool you use, and where to find it.", " kt-start", "goto('tools')")}</div>
+    <div class="acad-util">${util("Know Your Tools", window.RETools ? `${RETools.tools.length} simulators · state: ${esc(RETools.state().name)}` : "Every tool you use, and where to find it.", " kt-start", "goto('tools')")}</div>
     <div class="acad-kpis" aria-label="${state.isAdmin ? "Course at a glance" : "Your progress"}">${tiles}</div>
   </section>`;
 }

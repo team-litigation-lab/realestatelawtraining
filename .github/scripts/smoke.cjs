@@ -147,7 +147,8 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     }
     // 🏛 the LSH Academy dashboard, as the CM course's: the hero, the two utility cards and the five metric tiles, then
     // one row of cards (the five days and the LSH Atlas) and the 🧪 Next activity pill
-    assert.equal(await p.locator('.util-card').count(), 2, 'two utility cards: Expectations and Know Your Tools');
+    assert.equal(await p.locator('.util-card').count(), 1, 'one utility card: Know Your Tools (Training Expectations lives in the Foundational course)');
+    assert.equal(await p.locator('text=Training Expectations').count(), 0, 'no Training Expectations here');
     assert.equal(await p.locator('.acad-kpis .kpi').count(), 5, 'five metric tiles');
     assert.equal(await p.locator('.acad-grid > .acad-card').count(), 6, 'six cards in the row: five days and the Atlas');
     assert.equal(await p.locator('.acad-grid > .acad-atlas').count(), 1, 'the LSH Atlas card');
@@ -161,8 +162,6 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     assert.match(await p.textContent('.rl-meta'), /Activity 4 of 5/, 'a tile opens its own activity');
     assert.match(await p.textContent('.rl-kick'), /Day 3/, 'on its own day');
     await p.evaluate(() => goto('dashboard')); await p.waitForSelector('.day-card');
-    await p.click('.util-card:has-text("Expectations") .util-start'); await p.waitForSelector('#overlay .exp-grid');
-    await p.click('#overlay .overlay-foot button');
     await p.click('.atlas-open'); await p.waitForSelector('#overlay .atlas-day'); await p.click('#overlay .overlay-foot button');
     // 🧰 Know Your Tools: the Tools ▾ menu lists the seven simulators (and All tools); a state changes the rules shown
     assert.equal(await p.locator('.kt-bar-tools button').count(), 8, 'the Tools menu lists the seven tools and All tools');

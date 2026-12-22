@@ -54,8 +54,8 @@ html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .topbar .who{font-siz
 html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .dash-top{margin:0 !important;background:#0F172A !important;background-image:radial-gradient(120% 160% at 100% 50%,rgba(245,158,11,.2),transparent 55%) !important;border-radius:14px !important;}
 html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .dash-hero{background:transparent !important;box-shadow:none !important;}
 html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .dash-hero h1{color:#fff !important;font-weight:800 !important;}
-.acad-t2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;}
-.acad-util{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.acad-t2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:12px;}
+.acad-util{display:grid;grid-template-columns:1fr;gap:12px;}
 .util-card{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border-radius:12px;background:linear-gradient(160deg,#0F172A,#1E293B);color:#fff;text-align:center;box-shadow:0 8px 22px -14px rgba(15,23,42,.8);}
 .util-pill{display:inline-block;padding:6px 12px;border:1.5px solid #F59E0B;border-radius:9999px;font:800 13px/1.25 'Plus Jakarta Sans',sans-serif;letter-spacing:.02em;color:#FDE68A;}
 .util-card p{margin:0;font-size:13.5px;font-weight:600;line-height:1.35;color:#E2E8F0;}
@@ -95,10 +95,7 @@ html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .acad-
 .atlas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;}
 .atlas-day{border:1px solid #CBD5E1;border-top:3px solid #F59E0B;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;}
 .atlas-day h3{margin:0;font-size:15px;color:#0F172A;} .atlas-day ol{margin:0;padding-left:20px;font-size:13.5px;line-height:1.4;flex:1;} .atlas-day .btn{align-self:flex-start;}
-.exp-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.exp-grid section{border:1px solid #CBD5E1;border-top:3px solid #F59E0B;border-radius:12px;padding:12px 14px;}
-.exp-grid h3{margin:0 0 6px;font-size:17px;color:#0F172A;} .exp-grid ul{margin:0;padding-left:18px;font-size:15px;line-height:1.45;font-weight:500;} .exp-grid li + li{margin-top:4px;}
-@media (max-width:1000px){ .acad-t2,.exp-grid{grid-template-columns:1fr;} html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .acad-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;} .acad-kpis{grid-template-columns:repeat(3,minmax(0,1fr));} }
+@media (max-width:1000px){ .acad-t2{grid-template-columns:1fr;} html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .acad-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;} .acad-kpis{grid-template-columns:repeat(3,minmax(0,1fr));} }
 @media (max-width:560px){ .acad-util{grid-template-columns:1fr;} html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) main.main-dash .acad-grid{grid-template-columns:1fr !important;} }
 /* one screen: the dashboard is the window's height; the grid's two rows share what is left */
 @media (min-width:1001px) and (min-height:560px){
