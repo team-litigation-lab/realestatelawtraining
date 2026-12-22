@@ -1,0 +1,59 @@
+# 🕷 Three crawlers, run side by side, so a broken button or link is found before a trainee finds it:
+#   • Trainee crawler: signs in as a trainee and clicks every distinct button and link on every page.
+#   • Trainer crawler: the same, signed in to 🛡 Admin.
+#   • Link crawler: opens every outside address in the course (only on the weekly run and by hand: outside sites
+#     change on their own schedule, so they never block a pull request).
+# Runs on every pull request, every push to main, every Monday, and from Actions → Crawlers → Run workflow.
+# Nothing here deploys.
+name: Crawlers
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * 1"   # Mondays 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: crawlers-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  click:
+    name: ${{ matrix.who }} crawler
+    runs-on: ubuntu-24.04   # Playwright cannot install Chromium on ubuntu-latest (now 26.04)
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        who: [Trainee, Trainer]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Click every button and link (${{ matrix.who }})
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+          MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
+          for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8787/ && break; sleep 1; done
+          node .github/scripts/crawl.cjs ${{ matrix.who == 'Trainer' && 'admin' || 'trainee' }} http://localhost:8787/
+
+  links:
+    name: Link crawler
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Open every outside address
+        run: node .github/scripts/links.mjs
