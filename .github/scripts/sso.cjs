@@ -26,7 +26,7 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
   const exp = () => Date.now() + 5 * 60 * 1000;
 
   let r = await call(base, '/api/auth/status');
-  assert.deepEqual(r.j, { secure: true, portalOnly: true, portalSecret: true });
+  assert.deepEqual(r.j, { secure: true, portalOnly: true, portalSecret: true, ai: false });
 
   r = await call(base, '/api/auth/portal', { ticket: ticket({ first: 'Jane', last: 'Doe', b: 'B100926', exp: exp() }) });
   assert.equal(r.status, 200, JSON.stringify(r.j));

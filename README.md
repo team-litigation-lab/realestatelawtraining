@@ -52,6 +52,7 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 - **Worker:** `realestatelawtraining` (`wrangler.json`), at https://realestatelawtraining.legalsupporthelp.workers.dev/. Workers Builds deploys every push to `main`.
 - **Storage:** the shared `LSH_KV` namespace under the `re:` prefix.
 - **Secrets on the Worker:** `MASTER_ADMIN_PASSWORD`, and `PORTAL_SSO_SECRET` (the same value the Training Portal signs its tickets with).
+- **🤖 Claude grading** (`worker-ai.js`, as the Case Management course's): with the secret `ANTHROPIC_API_KEY` on the Worker, 🏅 Check my answers on the written process questions goes to Claude, which scores each answer against its rubric and model answer and writes a short note. `ANTHROPIC_MODEL` (optional) picks the model; the default is `claude-opus-5-6`, which needs the API organization's 30-day data retention (`claude-opus-5-5` otherwise). Without the key, or when Claude doesn't answer, the key-concept grader scores the answers as before. Admin → 🛡 Admin Master Control → ⚙ Course Links → 🤖 Run the AI check confirms the key works; `/version` says whether Claude grading is on. The Worker's dependency is the Anthropic SDK (`package.json`; Cloudflare's build installs it, and locally `npm ci`).
 - **The Portal side:** the Training Portal lists `REAL ESTATE LAW` in `functions/api/launch.js`, `functions/_programs.js`, `functions/api/program-progress.js`, `functions/_attendance.js`, `portal-nav.js` and the Program Access names.
 
 ## Checks

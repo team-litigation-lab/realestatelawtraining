@@ -25,10 +25,14 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
+      - name: The Worker's dependencies (the Anthropic SDK)
+        run: npm ci
       - name: JavaScript syntax, local files, every module's deck and video embed
         run: node .github/scripts/check-site.mjs
       - name: Single sign-on and storage rules (the Portal is the only way a trainee gets in; a trainee touches only their own records)
         run: node .github/scripts/sso.cjs
+      - name: Claude grading (Anthropic's API stubbed; no key, no cost)
+        run: node .github/scripts/ai.mjs
       - name: The Worker builds (nothing is deployed)
         run: npx --yes wrangler@4 deploy --dry-run --outdir=/tmp/wrangler-out
       - name: Smoke test in a browser, every step fits on one screen, and colour contrast clears WCAG AA

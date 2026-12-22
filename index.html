@@ -664,7 +664,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <script src="/js/re-profile.js?v=2026.12.04f"></script>
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
-<script src="/js/cs-scorecard.js?v=2026.12.03-re"></script>
+<script src="/js/cs-scorecard.js?v=2026.12.22a"></script>
 <script src="/js/cs-course.js?v=2026.12.03a"></script>
 <script src="/js/lsh-scorecard.js?v=2026.12.03-blue"></script>   <!-- 🏅 the standard LSH Scorecard (EA / PA) -->
 <script src="/js/lsh-admin-shell.js?v=2026.12.03a"></script>   <!-- 🛡 Admin in the EA / PA sections -->
@@ -757,7 +757,7 @@ async function authStatus(){
   try{
     const r = await fetch("/api/auth/status", {method:"POST"});
     const j = await r.json();
-    state.secure = !!j.secure; state.portalOnly = !!j.portalOnly; state.portalSecret = !!j.portalSecret;
+    state.secure = !!j.secure; state.portalOnly = !!j.portalOnly; state.portalSecret = !!j.portalSecret; state.ai = !!j.ai;
   }catch(e){ /* offline: keep the defaults */ }
 }
 function tokenSubject(tok){ const p = String(tok || "").split("."); return p.length === 4 ? decodeURIComponent(p[1]) : ""; }
@@ -1351,8 +1351,8 @@ function moduleBody(m){
     const a = answersOf(m.id);
     const n = m.questions.filter((q, j) => (a[j] || "").trim()).length;
     return `<div class="qa-head"><span>Answer each question in your own words. ${state.isAdmin ? "" : "Your answers save to your account as you type."} Name your document <b class="mono">${esc(m.naming)}</b>.</span>
-        ${state.isAdmin ? "" : `<span class="qa-count">${n}/${m.questions.length} answered</span><button class="btn btn-sm btn-primary" onclick="checkAnswers('${m.id}')">🏅 Check my answers</button><button class="btn btn-sm btn-orange" onclick="copyAnswers('${m.id}')">⧉ Copy all answers</button>`}</div>
-      ${!state.isAdmin && ((state.progress || {}).answerGrades || {})[m.id] ? (() => { const g = state.progress.answerGrades[m.id]; return `<div class="qa-grade"><b>🏅 ${g.score}/100</b> · ${g.covered} of ${g.total} key concepts covered · checked ${esc(new Date(g.at).toLocaleString())}</div>`; })() : ""}
+        ${state.isAdmin ? "" : `<span class="qa-count">${n}/${m.questions.length} answered</span><button class="btn btn-sm btn-primary" ${checkAnswers.busy ? "disabled" : ""} onclick="checkAnswers('${m.id}')">${checkAnswers.busy ? "🤖 Grading…" : "🏅 Check my answers"}</button><button class="btn btn-sm btn-orange" onclick="copyAnswers('${m.id}')">⧉ Copy all answers</button>`}</div>
+      ${!state.isAdmin && ((state.progress || {}).answerGrades || {})[m.id] ? (() => { const g = state.progress.answerGrades[m.id]; return `<div class="qa-grade"><b>🏅 ${g.score}/100</b> · ${g.ai ? "🤖 graded by Claude against the rubric" : `${g.covered} of ${g.total} key concepts covered`} · checked ${esc(new Date(g.at).toLocaleString())}</div>`; })() : ""}
       <ol class="qa-list">${m.questions.map((q, j) => `<li><p>${q.core ? '<span class="core-tag">★ Core</span> ' : ""}${esc(q.q)}</p>${qaFeedback(m, j)}${state.isAdmin ? "" : `<textarea rows="3" aria-label="Your answer to question ${j + 1}" oninput="saveAnswer('${m.id}',${j},this.value)">${esc(a[j] || "")}</textarea>`}</li>`).join("")}</ol>`;
   }
   if(m.kind === "guide"){
@@ -1398,19 +1398,45 @@ function gradeAnswer(q, text){
   const hit = keys.map((g) => g.some((w) => t.includes(String(w).toLowerCase())));
   return { hit, covered: hit.filter(Boolean).length, total: keys.length, words: String(text || "").trim().split(/\s+/).filter(Boolean).length };
 }
-function checkAnswers(id){
-  const m = moduleById(id), a = answersOf(id); if(!m) return;
+// 🤖 With ANTHROPIC_API_KEY on the Worker (worker-ai.js), Claude grades each answer against its rubric and model answer:
+// a score out of 100, the rubric points met and missed, and a short note. When Claude isn't set up or doesn't answer,
+// the key-concept grader above scores it, as before. Saved as answerGrades[id] = {score, covered, total, at, per, ai?}:
+// per[j] = {c, t, w} (+ s, fb, met, miss from Claude); ai is the model that graded, absent for the key-concept grader.
+function keywordGrade(m, a){
   const per = m.questions.map((q, j) => gradeAnswer(q, a[j]));
   const covered = per.reduce((s, x) => s + x.covered, 0), total = per.reduce((s, x) => s + x.total, 0);
   // a one-line answer can't carry the reasoning: under 25 words, the question earns at most half
   const score = Math.round(per.reduce((s, x) => s + (x.total ? x.covered / x.total : 0) * (x.words < 25 ? 0.5 : 1), 0) / per.length * 100);
+  return { score, covered, total, at: new Date().toISOString(), per: per.map((x) => ({ c: x.covered, t: x.total, w: x.words })) };
+}
+async function claudeGrade(m, a){
+  const words = (t) => String(t || "").trim().split(/\s+/).filter(Boolean).length;
+  const r = await api("/api/ai/grade", { title: `Day ${m.day} · ${m.title}`, questions: m.questions.map((q, j) => ({ q: q.q, rubric: q.rubric || [], model: q.model || "", answer: a[j] || "" })) });
+  if(!r || !r.ok || !Array.isArray(r.results) || r.results.length !== m.questions.length) throw new Error((r && r.error) || "no grading came back");
+  const per = r.results.map((x, j) => ({ c: x.met.length, t: x.met.length + x.missed.length, w: words(a[j]), s: x.score, fb: x.feedback, met: x.met, miss: x.missed }));
+  return { score: Math.round(per.reduce((s, x) => s + x.s, 0) / per.length), covered: per.reduce((s, x) => s + x.c, 0), total: per.reduce((s, x) => s + x.t, 0),
+    at: new Date().toISOString(), per, ai: r.model || "Claude" };
+}
+async function checkAnswers(id){
+  const m = moduleById(id), a = answersOf(id); if(!m || checkAnswers.busy) return;
+  let g = null, why = "";
+  if(state.ai){
+    checkAnswers.busy = true; render(); toast("🤖 Claude is reading your answers…");
+    try{ g = await claudeGrade(m, a); }catch(e){ why = String(e && e.message || e); }
+    checkAnswers.busy = false;
+  }
+  if(!g) g = keywordGrade(m, a);
   state.progress = state.progress || {}; state.progress.answerGrades = state.progress.answerGrades || {};
-  state.progress.answerGrades[id] = { score, covered, total, at: new Date().toISOString(), per: per.map((x) => ({ c: x.covered, t: x.total, w: x.words })) };
-  saveProgress(); render(); toast(`Your answers: ${score}/100.`);
+  state.progress.answerGrades[id] = g;
+  saveProgress(); render();
+  toast(g.ai ? `🤖 Claude graded your answers: ${g.score}/100.` : why ? `Claude couldn't grade just now, so the key-concept grader did: ${g.score}/100.` : `Your answers: ${g.score}/100.`);
 }
 function qaFeedback(m, j){
   const g = ((state.progress || {}).answerGrades || {})[m.id]; if(!g || state.isAdmin) return "";
-  const q = m.questions[j], r = gradeAnswer(q, answersOf(m.id)[j]);
+  const q = m.questions[j], x = g.ai && g.per && g.per[j];
+  const modelBtn = q.model ? ` <button type="button" class="btn btn-sm btn-ghost qa-model-btn" onclick="showModel('${m.id}',${j})">📖 Model answer &amp; rubric</button>` : "";
+  if(x && typeof x.s === "number") return `<div class="qa-fb ${x.s >= 80 ? "ok" : ""}">🤖 <b>${x.s}/100</b>${x.fb ? ` · ${esc(x.fb)}` : ""}${x.miss && x.miss.length ? ` · <i>still to cover: ${esc(x.miss.join("; "))}</i>` : ""}${modelBtn}</div>`;
+  const r = gradeAnswer(q, answersOf(m.id)[j]);
   const miss = (q.keys || []).filter((_, k) => !r.hit[k]).map((grp) => grp[0]);
   return `<div class="qa-fb ${r.covered === r.total && r.words >= 25 ? "ok" : ""}">${r.covered}/${r.total} key concepts${r.words < 25 ? " · add more detail (25 words or more)" : ""}${miss.length ? ` · think about: ${esc(miss.join(", "))}` : ""}${q.model ? ` <button type="button" class="btn btn-sm btn-ghost qa-model-btn" onclick="showModel('${m.id}',${j})">📖 Model answer &amp; rubric</button>` : ""}</div>`;
 }
@@ -1554,12 +1580,26 @@ function viewAdmin(){
         <button class="btn btn-ghost btn-sm" onclick="loadAdmin()">↻ Refresh</button></div>
       </div>`,
     videos: CSVideos.adminSection(),
-    links: `<div class="ad-links">
+    links: `${aiCheckBox()}<div class="ad-links">
       <p>Paste the Canva <b>view</b> link or the Drive file link. Leave a box blank to use the address in <span class="mono">js/cs-course.js</span>.</p>
       ${links}
       <button class="btn btn-primary" onclick="saveCourseLinks()">Save course links</button>
       </div>`
   });
+}
+// 🤖 AI check: one small grading through Claude (worker-ai.js), to see that ANTHROPIC_API_KEY works
+function aiCheckBox(){
+  const r = state.aiCheck, busy = state.aiCheckBusy;
+  const said = !r ? (state.ai ? "Claude grades the written process questions. Run the check to confirm it answers." : "Claude isn't set up: the key-concept grader scores the written answers. Add ANTHROPIC_API_KEY to this Worker in Cloudflare to switch Claude on.")
+    : r.ok ? `✅ Claude works: ${esc(r.model || "")} answered in ${((r.ms || 0) / 1000).toFixed(1)} s and scored the sample answer ${r.score}/100.`
+    : `⚠ ${esc(r.error || "Claude didn't answer.")}${r.on ? " Until it's fixed, the key-concept grader scores the written answers." : ""}`;
+  return `<div class="ad-links ai-check"><h3 style="margin:0 0 6px;font-size:16px;color:var(--navy)">🤖 AI grading</h3><p>${said}</p>
+    <button class="btn btn-primary btn-sm" ${busy ? "disabled" : ""} onclick="runAiCheck()">${busy ? "Checking…" : "🤖 Run the AI check"}</button></div>`;
+}
+async function runAiCheck(){
+  state.aiCheckBusy = true; render();
+  try{ state.aiCheck = await api("/api/ai/check", {}); }catch(e){ state.aiCheck = { ok: false, error: String(e && e.message || e) }; }
+  state.aiCheckBusy = false; render();
 }
 function adminFilter(v){ state.admin.filter = state.admin.filter === v ? "" : v; render(); }
 function adminBatch(v){ state.admin.batch = v; render(); }

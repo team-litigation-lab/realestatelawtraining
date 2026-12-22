@@ -18,8 +18,11 @@
  *                        with the Portal's ticket; until it is set no trainee can be signed in.
  *   SESSION_SECRET     — optional; signs session tokens (defaults to MASTER_ADMIN_PASSWORD).
  *
+ *   ANTHROPIC_API_KEY  — optional; Claude grades the written process questions (worker-ai.js). ANTHROPIC_MODEL
+ *                        (a plain variable) picks the model; the default is claude-opus-5-6.
  * Without MASTER_ADMIN_PASSWORD the Worker runs in open mode so nothing breaks before it is configured.
  */
+import { aiOn, aiModel, aiGrade, aiCheck, cleanQuestions } from "./worker-ai.js";   // 🤖 Claude grades the process questions
 /* ---------- KV with the "re:" namespace prefix ---------- */
 const KV_PREFIX = "re:";
 function kvOf(env) {
@@ -290,7 +293,7 @@ export default {
         const html = await page.text();
         const m = html.match(/APP_BUILD = "([^"]+)"/);
         const deployment = (env.CF_VERSION_METADATA && env.CF_VERSION_METADATA.id) || "unknown";
-        return new Response(`Build deployed: ${m ? m[1] : "unknown"}\nDeployment: ${deployment}\nWorker: secure-mode worker.js\nSecure mode: ${secure ? "ON" : "OFF"}\nAdmin password: ${adminPassStatus(env)}\nPortal sign-in secret: ${portalSecret(env) ? "set" : "not set"}\n`, { headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
+        return new Response(`Build deployed: ${m ? m[1] : "unknown"}\nDeployment: ${deployment}\nWorker: secure-mode worker.js\nSecure mode: ${secure ? "ON" : "OFF"}\nAdmin password: ${adminPassStatus(env)}\nPortal sign-in secret: ${portalSecret(env) ? "set" : "not set"}\nClaude grading (ANTHROPIC_API_KEY): ${aiOn(env) ? "on, " + aiModel(env) : "off"}\n`, { headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
       }
       if (!path.startsWith("/api/")) {
         const res = await env.ASSETS.fetch(request);
@@ -305,7 +308,7 @@ export default {
       if (!kv) return json({ error: "LSH_KV namespace is not bound on this Worker." }, 500);
 
       /* ---------- auth ---------- */
-      if (path === "/api/auth/status") return json({ secure, portalOnly: portalOnly(env), portalSecret: !!portalSecret(env) });
+      if (path === "/api/auth/status") return json({ secure, portalOnly: portalOnly(env), portalSecret: !!portalSecret(env), ai: secure && aiOn(env) });
       if (path === "/api/auth/admin") {
         if (!secure) return json({ error: "not-configured" }, 501);
         const { passphrase } = await request.json().catch(() => ({}));
@@ -410,6 +413,19 @@ export default {
         const id = tok.role === "t" ? tok.id : (!secure && typeof b.id === "string" ? b.id.slice(0, 100) : "");
         if (!id) return json({ ok: false, error: "Trainees only" }, 403);
         return json(await checkIn(kv, id, b.training));
+      }
+
+      /* ---------- 🤖 Claude grades the process questions (worker-ai.js); signed-in users only, so strangers can't spend the credits ---------- */
+      if (path === "/api/ai/grade") {
+        if (!secure || !aiOn(env)) return json({ ok: false, error: "AI grading isn't set up on this Worker." }, 501);
+        const b = await request.json().catch(() => ({}));
+        const r = await aiGrade(env, String(b.title || ""), cleanQuestions(b));
+        return json(r, r.ok ? 200 : (r.status === 429 ? 429 : 502));
+      }
+      if (path === "/api/ai/check") {
+        if (tok.role !== "a") return json({ error: "Only a trainer can run the AI check." }, 403);
+        if (!secure) return json({ ok: false, on: aiOn(env), model: aiModel(env), error: "Set MASTER_ADMIN_PASSWORD first: AI grading runs only in secure mode." });
+        return json(await aiCheck(env));
       }
 
       /* ---------- storage ---------- */

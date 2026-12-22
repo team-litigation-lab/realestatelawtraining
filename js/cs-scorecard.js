@@ -124,6 +124,19 @@ function questionsRow(d, m, prog){
     const r = window.gradeAnswer(q, answers[j]); if(r.covered !== x.c || r.total !== x.t) return [];
     return (q.keys || []).filter((_, k) => !r.hit[k]).map((grp) => grp[0]);
   };
+  // 🤖 graded by Claude (worker-ai.js): each answer's own score, note and the rubric points it missed
+  if(g.ai && per && per.every((x) => isNum(x.s))){
+    const great = [], wrong = [], better = [];
+    per.forEach((x, j) => {
+      const n = `Q${j + 1}`, miss = Array.isArray(x.miss) ? x.miss : [];
+      if(x.s >= 80) great.push(`${n}: ${x.s}/100${x.fb ? `. ${x.fb}` : ""}`);
+      else wrong.push(`${n}: ${x.s}/100${miss.length ? `; missed: ${miss.join("; ")}` : ""}.`);
+      if(x.s < 100 && miss.length) better.push(`${n}: cover ${miss.join("; ")}.`);
+    });
+    if(better.length) better.push("Then press Check again.");
+    return { name: m.title, sub: `Process questions · ${plural(per.length, "question")} · graded by Claude`, score: s,
+      why: [`Claude graded each answer against its rubric and model answer; the score is the average of ${plural(per.length, "question")}.`, passLine(s)], great, wrong, better };
+  }
   const why = [`The answer grader: ${isNum(g.covered) && isNum(g.total) ? `${g.covered} of ${g.total} key concepts covered` : "the share of key concepts covered"}${per ? ` across ${plural(per.length, "question")}` : ""}.`];
   const short = per ? per.filter((x) => x.w < 25).length : 0;
   if(short) why.push(`${plural(short, "answer")} under 25 words earned at most half.`);
