@@ -761,7 +761,12 @@ async function authStatus(){
   }catch(e){ /* offline: keep the defaults */ }
 }
 function tokenSubject(tok){ const p = String(tok || "").split("."); return p.length === 4 ? decodeURIComponent(p[1]) : ""; }
-function setAdminToken(tok){ state.adminToken = tok || ""; state.isAdmin = !!tok; store(TOKEN_KEYS.admin, state.adminToken); }
+function setAdminToken(tok){
+  state.adminToken = tok || ""; state.isAdmin = !!tok; store(TOKEN_KEYS.admin, state.adminToken);
+  // a trainer who signs in with the admin password on this page: the course links weren't readable before (no token), so read
+  // them now (as the Lien Negotiator course does)
+  if(tok && state.view === "login") loadCourseLinks().then(render);
+}
 function setTraineeToken(tok){ state.authToken = tok || ""; state.traineeId = tokenSubject(tok); store(TOKEN_KEYS.trainee, state.authToken); }
 async function logout(){
   setAdminToken(""); setTraineeToken("");
@@ -805,13 +810,20 @@ function resumeWhereLeftOff(){
 /* ---------- the trainee's record ----------
    trainee:<id> carries dayProgress, the field the Portal's program-progress and attendance read for every course:
    { "<day>": { done, doneAt, step, modules: { <module id>: true } } }, plus lastActive (see recordStep). */
+// Never save over a record that couldn't be read: one failed read (a 500, a network blip) used to save an empty record
+// over the trainee's real one, wiping their finished days and work (the Lien Negotiator course's fix, platform QA 2026-11-19).
+let loadedOk = false;
 async function loadTrainee(){
   if(!state.traineeId) return;
-  try{ state.trainee = await kvGet("trainee:" + state.traineeId); }catch(e){ state.trainee = null; }
+  loadedOk = false;
+  try{ state.trainee = await kvGet("trainee:" + state.traineeId); }
+  catch(e){ toast("Couldn't load your progress. Reload the page before you go on: nothing is saved until it loads."); state.trainee = state.trainee || { id: state.traineeId, name: state.traineeId, dayProgress: {} }; state.progress = state.progress || {}; return; }
   if(!state.trainee) state.trainee = { id: state.traineeId, name: state.traineeId, dayProgress: {} };
   state.trainee.dayProgress = state.trainee.dayProgress || {};
   state.trainee.lastActive = new Date().toISOString();
-  try{ state.progress = (await kvGet("progress:" + state.traineeId)) || {}; }catch(e){ state.progress = {}; }
+  try{ state.progress = (await kvGet("progress:" + state.traineeId)) || {}; }
+  catch(e){ toast("Couldn't load your work. Reload the page before you go on: nothing is saved until it loads."); state.progress = state.progress || {}; return; }
+  loadedOk = true;
   // the Lien Desk: the case a trainer assigned (assign:<id>), and a fully executed release they uploaded (release:<id>)
   try{
     const a = (await kvGet("assign:" + state.traineeId)) || {};
@@ -825,7 +837,7 @@ async function loadTrainee(){
 }
 let saveTimer = null;
 function saveTrainee(){
-  if(!state.traineeId || !state.trainee) return;
+  if(!state.traineeId || !state.trainee || !loadedOk) return;
   clearTimeout(saveTimer);
   saveTimer = setTimeout(() => { kvSet("trainee:" + state.traineeId, state.trainee).catch(() => toast("Couldn't save your progress. Check your connection.")); }, 300);
 }
@@ -873,7 +885,6 @@ function dayProg(d, rec){ const dp = ((rec || state.trainee) || {}).dayProgress 
 function moduleDone(m, rec){ const p = dayProg(dayByNum(m.day), rec); return !!(p.modules && p.modules[m.id]); }
 function dayCount(d, rec){ return d.modules.filter((m) => moduleDone(Object.assign({ day: d.day }, m), rec)).length; }
 function dayStatus(d, rec){ const p = dayProg(d, rec); return p.done ? "done" : (dayCount(d, rec) || p.step) ? "open" : "new"; }
-function pillFor(st){ return st === "done" ? '<span class="pill pill-done">✓ Completed</span>' : st === "open" ? '<span class="pill pill-open">In progress</span>' : '<span class="pill pill-new">Not started</span>'; }
 // The trainee's place in a day, and what moving on from a step records: a module is complete once they go past it,
 // the day once they finish its last step. A trainer moves freely and nothing is recorded.
 function recordStep(d, from, to){
@@ -1004,7 +1015,6 @@ function openModule(day, id){
   const i = stepsOf(d).findIndex((st) => st.type === "module" && st.module.id === id);
   state.dayNum = day; state.step = Math.max(0, i); goto("player");
 }
-function footModule(d){ return d.modules.find((m) => m.kind === "video") || d.modules.find((m) => m.kind === "practice"); }
 function dayStatusLine(d, st, sc){
   if(state.isAdmin) return `<b>${d.modules.length}</b> modules · <b>${d.topics.length}</b> topics`;
   const x = sc && sc.days.find((y) => y.day === d.day);
@@ -1265,7 +1275,6 @@ function slideKey(sl){
   return k;
 }
 // What a module's step shows, by its kind.
-function frameNote(text, page){ return `<p class="frame-note">${esc(text)} ${page ? `<a href="${esc(page)}" target="_blank" rel="noopener">Open in a new tab ↗</a>` : ""}</p>`; }
 function moduleBody(m){
   if(m.kind === "lab"){
     const c = LNDesk.caseOf(), list = LNDesk.tasks(m.stage), done = list.filter((t) => t.ok).length;
@@ -1355,7 +1364,7 @@ function answersOf(id, rec){ const a = ((rec || state.progress) || {}).answers |
 // progress:<id> (the process-question answers and the Lien Desk), saved a moment after the last change.
 let progressTimer = null;
 function saveProgress(){
-  if(state.isAdmin || !state.traineeId || !state.progress) return;
+  if(state.isAdmin || !state.traineeId || !state.progress || !loadedOk) return;
   clearTimeout(progressTimer);
   progressTimer = setTimeout(() => { kvSet("progress:" + state.traineeId, state.progress).catch(() => toast("Couldn't save your work. Check your connection.")); }, 600);
 }
@@ -1439,11 +1448,6 @@ function slideGo(id, delta){
   if(!t || t.type !== "module" || t.module.id !== id) return false;
   stepTo(j); return true;
 }
-function slideText(id){
-  const m = moduleById(id), deck = m && deckOf(m); if(!deck) return;
-  const sl = deck.slides[slideAt(m)];
-  overlay(`<div class="mh-day">📝 Slide ${sl.n} of ${deck.slides.length}${sl.section ? " · " + esc(sl.section) : ""}</div><div class="mh-title">${esc(sl.title)}</div>`, (sl.text.length ? `<ul class="slide-text">${sl.text.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : `<p>This slide is a picture with no text of its own.</p>`) + (sl.from ? `<p style="margin-top:10px;font-size:13px">From <b>${esc(sl.from)}</b>${sl.handout ? ` · <a href="${esc(sl.handout)}" target="_blank" rel="noopener">open the full deck ↗</a>` : ""}</p>` : ""));
-}
 // ✎ A slide revised in the legal review: what changed, why, and the sources (the slide itself already shows the corrected wording).
 function slideUpdate(id){
   const m = moduleById(id), deck = m && deckOf(m); if(!deck) return;
@@ -1490,15 +1494,13 @@ async function loadAdmin(){
   state.admin.loading = false; render();
 }
 const QUESTION_MODULES = ALL_MODULES.filter((m) => m.kind === "questions");
-// 🎯 A trainee's practice sessions (progress:<id> practice), best score per day: "🎯 D1 90 · D3 100".
+// 🎯 A trainee's practice sessions (progress:<id> practice), listed in Admin → a trainee's ✍️ Answers tab (answersHtml).
 const PRACTICE_MODULES = ALL_MODULES.filter((m) => m.kind === "practice");
-function practiceLine(p){ const px = (p || {}).practice || {}; const got = PRACTICE_MODULES.filter((m) => px[m.id]); return got.length ? "🎯 " + got.map((m) => `D${m.day} ${px[m.id].best}`).join(" · ") : ""; }
 function answersHtml(id){
   const r = (state.admin.rows || []).find((x) => x.id === id), p = (state.admin.progress || {})[id], px = (p || {}).practice || {};
   const prac = PRACTICE_MODULES.filter((m) => px[m.id]).map((m) => `<li><b>Day ${m.day} · ${esc(m.title)}</b>: best ${px[m.id].best}/100, last ${px[m.id].last}/100 · ${px[m.id].runs} run${px[m.id].runs === 1 ? "" : "s"}</li>`).join("");
   return (prac ? `<h3 style="margin:4px 0 8px;color:var(--navy)">🎯 Practice sessions & simulations</h3><ul class="topic-list">${prac}</ul>` : "") + QUESTION_MODULES.map((m) => `<h3 style="margin:4px 0 8px;color:var(--navy)">Day ${m.day} · ${esc(m.title)}${p && p.answerGrades && p.answerGrades[m.id] ? ` · 🏅 ${p.answerGrades[m.id].score}/100` : ""}</h3><ol class="topic-list">${m.questions.map((q, j) => `<li><b>${q.core ? "★ " : ""}${esc(q.q)}</b><div class="ans">${esc((answersOf(m.id, p)[j] || "").trim() || "(no answer)")}</div></li>`).join("")}</ol>`).join("");
 }
-function showAnswers(id){ openTrainee(id, "answers"); }
 async function assignCase(id, caseId){
   const a = Object.assign({}, (state.admin.assign || {})[id] || {}, { caseId });
   try{ await kvSet("assign:" + id, a); state.admin.assign[id] = a; toast(caseId ? "Case assigned." : "Assignment cleared: the trainee gets their own case."); }catch(e){ toast(e.message); }
@@ -1578,8 +1580,6 @@ async function runAiCheck(){
   try{ state.aiCheck = await api("/api/ai/check", {}); }catch(e){ state.aiCheck = { ok: false, error: String(e && e.message || e) }; }
   state.aiCheckBusy = false; render();
 }
-function adminFilter(v){ state.admin.filter = state.admin.filter === v ? "" : v; render(); }
-function adminBatch(v){ state.admin.batch = v; render(); }
 function adminSearch(v){ state.admin.q = v; clearTimeout(adminSearch.t); adminSearch.t = setTimeout(() => { render(); const i = document.querySelector(".ad-q"); if(i){ i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }, 250); }
 // One trainee, in one panel: 🏅 Scorecard · 🗂 Lien Desk · ✍️ Answers · 🔑 Access (tabs, one shown at a time).
 function openTrainee(id, tab){
@@ -1652,7 +1652,9 @@ window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
   await renewSession();   // a token that ran out (8 hours with no activity) signs out here, before the dashboard is drawn
   // Open mode (no MASTER_ADMIN_PASSWORD on the Worker yet): the Worker treats every request as an admin's.
   if(!state.secure && !state.traineeId){ state.isAdmin = true; }
-  await loadCourseLinks();
+  // Signed out, there is nothing to read yet (setAdminToken reads the links once a trainer signs in). Reading anyway was refused
+  // (401), which signed the page out and drew the sign-in card a second time, losing the reason a Portal link was refused.
+  if(state.adminToken || state.authToken || !state.secure) await loadCourseLinks();
   if(state.traineeId && !state.isAdmin){
     await loadTrainee();
     if(traineeBlocked()) state.view = "pendingApproval";
