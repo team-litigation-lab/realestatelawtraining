@@ -42,7 +42,7 @@ Each day lives in `content/dayN.json`: the slide text and sections, the objectiv
 
 Use `--no-images` to skip re-encoding the slide images and the PDF handouts when only text changed.
 
-The PDF handouts (`handouts/re-dayN.pdf`, the full decks) are served only to a signed-in session: `wrangler.json`'s `run_worker_first` sends `/handouts/*` to `worker.js`, which wants the session's token (401 without it, 403 for a trainee whose access the Portal closed). No page links them today; a 📄 Handouts step (`js/ln-viewer.js`) fetches one with the token and shows it from a `blob:` URL with the PDF toolbar hidden and no link to the file for a trainee (a trainer gets ⬇). `.github/scripts/handouts-lock.cjs` holds it.
+The PDF handouts (`handouts/re-dayN.pdf`, the full decks) are served only to a signed-in session: `wrangler.json`'s `run_worker_first` sends `/handouts/*` to `worker.js`, which wants the session's token (401 without it, 403 for a trainee whose access the Portal closed or an administrator removed). No page links them today; a 📄 Handouts step (`js/ln-viewer.js`) fetches one with the token and shows it from a `blob:` URL with the PDF toolbar hidden and no link to the file for a trainee (a trainer gets ⬇). `.github/scripts/handouts-lock.cjs` holds it.
 
 ## Slide corrections
 - **Originals:** `assets/slides/original/dayN/K.webp` (never edited).

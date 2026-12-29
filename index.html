@@ -654,7 +654,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/re-tools.css?v=2026.12.04c">
 <link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04f">   <!-- LSH Nexus design standard: the presentation layer -->
 <link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.22a">   <!-- the LSH Academy layout (Views 1–4): last -->
-<script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
+<script src="/js/portal-gate.js?v=2026.12.29removed"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
 <script src="/js/re-practice.js?v=2026.12.03-lab"></script>
@@ -719,6 +719,7 @@ async function api(path, body){
   if(tok) h.Authorization = "Bearer " + tok;
   const r = await fetch(path, {method:"POST", headers:h, body:JSON.stringify(body || {})});
   const j = await r.json().catch(() => ({}));
+  if(r.status === 401 && j.code === "access-removed" && window.portalGate && portalGate.notice) portalGate.notice(j.error);
   if(r.status === 401 && path.startsWith("/api/storage")){ await logout(); throw new Error("Sign-in required"); }
   if(!r.ok) throw new Error(j.error || ("Request failed (" + r.status + ")"));
   return j;
@@ -740,7 +741,7 @@ async function renewSession(){
       if(left <= 0){ await logout(); return; }                                       // 8 hours with no activity: signed out
       if(left < SESSION_IDLE_MS - SESSION_RENEW_MS || left > SESSION_IDLE_MS){          // not renewed in the last few minutes
         const r = await fetch("/api/auth/refresh", {method:"POST", headers:{"Content-Type":"application/json", Authorization:"Bearer " + tok}, body:"{}"});
-        if(r.status === 401){ await logout(); return; }                              // run out, or the secret changed: sign in again
+        if(r.status === 401){ const j401 = await r.json().catch(() => ({})); if(j401.code === "access-removed" && window.portalGate && portalGate.notice) portalGate.notice(j401.error); await logout(); return; }                              // run out, or the secret changed: sign in again
         const j = await r.json().catch(() => ({}));
         if(j.token && (state.adminToken === tok || state.authToken === tok)) set(j.token);
       }
