@@ -535,7 +535,7 @@ function vFile(c, w){
   if(cur && !w.viewed[cur.id]){ w.viewed[cur.id] = true; save(); }
   const groups = [...new Set(all.map((d) => d.group))];
   return `<div class="ld-split"><nav class="ld-list">${groups.map((g) => `<h3>${E(g)}</h3>${all.filter((d) => d.group === g).map((d) => `<button class="${cur && d.id === cur.id ? "on" : ""}" onclick="LNDesk.doc('${E(d.id)}')">${w.viewed[d.id] ? "" : "<i></i>"}${E(d.title)}</button>`).join("")}`).join("")}</nav>
-    <div class="ld-view"><div class="ld-view-bar"><b>${E(cur ? cur.title : "")}</b><button class="btn btn-sm btn-ghost" onclick="LNDesk.print()">⬇ Download / Print (Save as PDF)</button></div>${viewer(cur)}</div></div>`;
+    <div class="ld-view"><div class="ld-view-bar"><b>${E(cur ? cur.title : "")}</b><button class="btn btn-sm btn-ghost ld-print" onclick="LNDesk.print()">⬇ Download / Print (Save as PDF)</button></div>${viewer(cur)}</div></div>`;
 }
 function vMail(c, w){
   arrived(w);
@@ -640,7 +640,8 @@ window.LNDesk = {
   tab(k){ UI.tab = k; UI.compose = null; window.render(); },
   round(k){ UI.stage = k; window.render(); },
   doc(id){ UI.doc = id; window.render(); },
-  print(){ const f = document.querySelector(".ld-doc"); try{ f.contentWindow.focus(); f.contentWindow.print(); }catch(e){ window.toast("Open the document in a new tab to print it."); } },
+  // 🛡 a course document stays in the course: for a signed-in trainee (lsh-no-copy.js on) there is no Download / Print
+  print(){ if(window.lshNoCopy && window.lshNoCopy.active){ window.toast("Course documents stay in the course: they can't be printed or downloaded."); return; } const f = document.querySelector(".ld-doc"); try{ f.contentWindow.focus(); f.contentWindow.print(); }catch(e){ window.toast("Open the document in a new tab to print it."); } },
   open(id){ UI.mail = id; UI.compose = null; window.render(); },
   compose(pre){ UI.compose = Object.assign({ to: "", subject: "", body: "", att: [] }, pre || {}); window.render(); },
   reply(id){ const m = W().mail.find((x) => x.id === id); if(m) this.compose({ to: m.fromEmail, subject: /^re:/i.test(m.subject) ? m.subject : "RE: " + m.subject }); },
@@ -702,6 +703,7 @@ css.textContent = `.ld{display:flex;flex-direction:column;gap:12px}
 .ld-list button span{font-size:12px;color:var(--ink-soft)}.ld-list button small{font-size:11px;color:var(--ink-soft);font-weight:500}.ld-list button.unread b{color:var(--orange-deep)}.ld-new{margin:2px 2px 6px}
 .ld-view{background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;min-width:0}
 .ld-view-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:2px 4px 8px;font-size:14px;flex-wrap:wrap}
+html.lsh-no-copy .ld-print{display:none}
 .ld-doc{flex:1;width:100%;min-height:calc(100vh - 360px);border:1px solid var(--line);border-radius:8px;background:#fff}
 .ld-ov .ld-doc{min-height:70vh}.ld-empty{padding:40px;text-align:center;color:var(--ink-soft);font-weight:600}.ld-muted{color:var(--ink-soft);font-size:13px;font-weight:500;margin:4px}
 .ld-compose,.ld-read{padding:4px 8px;display:flex;flex-direction:column;gap:8px}.ld-compose h2,.ld-read h2{margin:0;font-size:18px;color:var(--navy)}
