@@ -6,7 +6,7 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/", "/index.html"]
+    "run_worker_first": ["/", "/index.html", "/handouts/*"]
   },
   "kv_namespaces": [
     {

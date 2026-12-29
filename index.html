@@ -1322,7 +1322,7 @@ function moduleBody(m){
   }
   if(m.kind === "files"){
     // the handouts as the Foundational Training presents them: what to do beside numbered cards, each opening in the
-    // pop-out viewer (Ctrl/Cmd-click opens it in a new tab)
+    // pop-out viewer (Ctrl/Cmd-click opens a Drive file in a new tab; a handout PDF, behind the sign-in, always opens in the viewer)
     const solo = !/group/i.test(m.note || "");
     const cards = m.items.map((x, j) => `<a class="ho-card viewer-link" data-kind="doc" data-title="${esc(x.title)}" href="${esc(/^\/[a-z0-9/_.-]+\.pdf$/i.test(x.link) ? x.link : fileSrc(x.link, true))}"><span>${j + 1}</span><b>${esc(x.title)}</b><i>Open</i></a>`).join("");
     return `<div class="ho-wrap">
@@ -1438,7 +1438,7 @@ function copyText(t){ try{ navigator.clipboard.writeText(t).then(() => toast("Co
 function copyAnswers(id){ const m = moduleById(id); copyText(answersText(m, answersOf(id))); }
 
 /* ---------- 📚 lesson decks kept on this site (kind "slides", js/cs-decks.js) ---------- */
-// A handout kept on this site ("/handouts/…pdf") opens as it is; a Drive file opens in Drive's viewer.
+// A handout kept on this site ("/handouts/…pdf", served to a signed-in session only: js/ln-viewer.js fetches it with the token); a Drive file opens in Drive's viewer.
 function fileSrc(link, page){ const l = String(link || ""); return /^\/[a-z0-9/_.-]+\.pdf$/i.test(l) ? l : page ? lnEmbed.page("video", l) : lnEmbed.video(l); }
 function deckOf(m){ return (window.CS_DECKS || {})[m.deck] || null; }
 function slideAt(m){ const d = deckOf(m), n = d ? d.slides.length : 1; state.slideAt = state.slideAt || {}; return Math.max(0, Math.min(n - 1, state.slideAt[m.id] || 0)); }
@@ -1673,7 +1673,7 @@ window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
   if(state.view !== "login") setTimeout(() => { [].forEach.call(document.documentElement.children, (el) => { if(el.tagName === "DIV" && el.style.zIndex === "2147483000") el.remove(); }); }, 150);
 })();
 </script>
-<script src="/js/ln-viewer.js?v=2026.11.12"></script>
+<script src="/js/ln-viewer.js?v=2026.12.29h"></script>
 <script src="/js/ln-deck.js?v=2026.11.26"></script>
 <script src="/js/ln-desk.js?v=2026.11.26-gold"></script>
 <script src="/js/lsh-hero-logo.js?v=2"></script>
