@@ -263,7 +263,7 @@ function mineHtml(){
   if(!M.loading && (!M.row || Date.now() - M.at > 20000)) loadMine();
   if(!M.row) return `<div class="lsc-page lsc-mine">${hero("My Scorecard", "Collecting your grades…", "", "")}</div>`;
   const r = M.row;
-  return `<div class="lsc-page lsc-mine">${hero("My Scorecard", `${E(r.name)}${r.batch ? ` · Batch <b>${E(r.batch)}</b>` : ""}`, `<button type="button" onclick="window.print()">🖨 Print</button>`,
+  return `<div class="lsc-page lsc-mine">${hero("My Scorecard", `${E(r.name)}${r.batch ? ` · Batch <b>${E(r.batch)}</b>` : ""}`, `<button type="button" onclick="(window.lshNoCopy&&lshNoCopy.printOwn?lshNoCopy.printOwn():window.print())">🖨 Print</button>`,
     `<span>Overall ${pct(r.c.overall)}</span><span>${E(r.c.result || "Not started")}</span>`)}
     <p class="lsc-passline">✅ <b>${E(passTxt())}</b> passes, a day and the course. Your Overall: <b>${pct(r.c.overall)}</b>.</p>
     ${scoresHtml([r], true)}${cardHtml(r, true)}</div>`;
