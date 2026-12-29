@@ -48,12 +48,19 @@ const ASSETS = {
         return new Response(fs.readFileSync(f), { headers: { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' } });
     }
 };
+// Cloudflare answers a GET for a file by a roundabout address (a letter, digit or "/" written %XX, or "//") with a 307 to the
+// plain address before it looks at run_worker_first (seen with wrangler dev), so /%68andouts/x.pdf can't step round worker.js.
+const plainPath = (p) => p.replace(/%[0-9a-fA-F]{2}/g, (m) => { const c = String.fromCharCode(parseInt(m.slice(1), 16)); return /[A-Za-z0-9\-._~\/]/.test(c) ? c : m; }).replace(/\/{2,}/g, '/');
 const env = { LSH_KV: KV, ASSETS, SESSION_SECRET: 'ci-only-secret' };
 for (const k of ['MASTER_ADMIN_PASSWORD', 'PORTAL_SSO_SECRET']) if (process.env[k]) env[k] = process.env[k];
 http.createServer(async (req, res) => {
     const chunks = []; for await (const c of req) chunks.push(c);
     const r = new Request(`http://localhost:${PORT}${req.url}`, { method: req.method, headers: req.headers, body: ['GET', 'HEAD'].includes(req.method) ? undefined : Buffer.concat(chunks) });
     try {
+        if (['GET', 'HEAD'].includes(req.method)) {
+            const u = new URL(r.url), plain = plainPath(u.pathname);
+            if (plain !== u.pathname && (await ASSETS.fetch(new Request(new URL(plain, u)))).status !== 404) { res.writeHead(307, { Location: plain + u.search }); res.end(); return; }
+        }
         if (['GET', 'HEAD'].includes(req.method) && !WORKER_FIRST(decodeURIComponent(new URL(r.url).pathname))) {
             const a = await ASSETS.fetch(r);
             if (a.status !== 404) { res.writeHead(a.status, Object.fromEntries(a.headers)); res.end(req.method === 'HEAD' ? undefined : Buffer.from(await a.arrayBuffer())); return; }

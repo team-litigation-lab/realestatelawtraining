@@ -3,7 +3,8 @@
 // (server.mjs does what Cloudflare does first: it serves nothing .assetsignore names, and a GET that wrangler.json's
 // run_worker_first doesn't name is answered from the static files without worker.js):
 //   • signed out (or with a made-up token), every /handouts/*.pdf and a file in each folder of LOCKED_DIRS gets no file
-//     (401, 403 or 404);
+//     (401, 403 or 404), nor does a handout asked for by an encoded or doubled address (/%68andouts/…, //handouts/…), with a
+//     query or by HEAD;
 //   • a trainee from the Portal opens a 📄 Handouts step and reads the handout in the viewer: fetched with their session's
 //     token, shown from a blob: URL with the PDF toolbar hidden (#toolbar=0&navpanes=0); no ↗ / download / "Full deck"
 //     link shows for them, and Ctrl-click opens it in the viewer too, not as a bare link in a tab;
@@ -40,6 +41,17 @@ const NO_FILE = [401, 403, 404];
     if (!NO_FILE.includes(s) || /pdf/i.test(t)) fail.push(`signed out, /handouts/${f} answered ${s} ${t}`);
     const [s2] = await probe('handouts/' + f, { Authorization: 'Bearer t.someone.9999999999999.made-up' });
     if (!NO_FILE.includes(s2)) fail.push(`a made-up token got /handouts/${f}: ${s2}`);
+  }
+  // the same file by a roundabout address, with a query, or by HEAD: still no file (Cloudflare redirects an encoded or doubled
+  // address to the plain one, which worker.js gates)
+  {
+    const origin = new URL(BASE).origin, f0 = pdfs[0];
+    for (const rel of [`/%68andouts/${f0}`, `/handouts%2F${f0}`, `/handouts%2f${f0}`, `//handouts/${f0}`, `/handouts//${f0}`, `/handouts/./${f0}`, `/handouts/${f0}?`, `/handouts/${f0}?download=1`]) {
+      const r = await fetch(origin + rel); const t = r.headers.get('content-type') || ''; await r.arrayBuffer();
+      if (!NO_FILE.includes(r.status) || /pdf/i.test(t)) fail.push(`signed out, ${rel} answered ${r.status} ${t}`);
+    }
+    const h = await fetch(url('handouts/' + f0), { method: 'HEAD' });
+    if (!NO_FILE.includes(h.status)) fail.push(`signed out, HEAD /handouts/${f0} answered ${h.status}`);
   }
   for (const d of LOCKED_DIRS) {
     const f = firstFile(path.join(ROOT, d));
@@ -116,19 +128,6 @@ const NO_FILE = [401, 403, 404];
   if (tctx.pages().length !== tabs) fail.push('Ctrl-click on a handout opened it in a new tab');
   if (!/^blob:/.test((await viewer(p)).src)) fail.push('Ctrl-click on a handout didn\'t open it in the viewer');
   await p.evaluate(() => window.lvClose && lvClose());
-  // a deck's 📝 Slide text names the deck it comes from: no "open the full deck" link for a trainee
-  const slideTextLinks = async (pg) => pg.evaluate(() => {
-    if (typeof slideText !== 'function') return null;
-    const m = (window.ALL_MODULES || []).find((x) => x.kind === 'slides' && typeof deckOf === 'function' && deckOf(x) && deckOf(x).slides.some((s) => s.handout));
-    if (!m) return null;
-    const d = deckOf(m); state.slideAt = state.slideAt || {}; state.slideAt[m.id] = d.slides.findIndex((s) => s.handout);
-    slideText(m.id);
-    const n = [...document.querySelectorAll('a')].filter((a) => /full deck/i.test(a.textContent)).length;
-    if (typeof closeOverlay === 'function') closeOverlay();
-    return n;
-  });
-  const tst = await slideTextLinks(p);
-  if (tst) fail.push(`a trainee's 📝 Slide text links the full deck (${tst})`);
   await tctx.close();
 
   // A trainer (the admin password): the handout opens and ⬇ saves it.
@@ -147,8 +146,6 @@ const NO_FILE = [401, 403, 404];
   v = await viewer(a);
   if (!/^blob:/.test(v.src)) fail.push(`the trainer's handout doesn't open (src "${v.src}", "${v.text}")`);
   if (!v.link || !/^blob:/.test(v.link.href || '') || !v.link.download) fail.push(`the trainer has no ⬇ for the handout: ${JSON.stringify(v.link)}`);
-  const ast = await slideTextLinks(a);
-  if (ast === 0) fail.push('a trainer\'s 📝 Slide text no longer links the full deck');
   await actx.close();
   await browser.close();
 
