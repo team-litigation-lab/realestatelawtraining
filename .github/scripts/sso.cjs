@@ -51,6 +51,7 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
   // and a trainee on access:blocked is signed in no more and leaves every list.
   const tT = ticket({ first: 'Sam', last: 'Lee', b: 'B100926', p: 'REAL ESTATE LAW', exp: exp() });
   r = await call(base, '/api/auth/portal', { ticket: tT }); assert.equal(r.status, 200, JSON.stringify(r.j));
+  const samTok = r.j.token;
   r = await call(base, '/api/auth/portal', { ticket: tT }); assert.equal(r.j.code, 'used', 'a trainee ticket works once');
   r = await call(base, '/api/auth/portal', { ticket: ticket({ first: 'Sam', last: 'Lee', b: 'B100926', p: 'HEALTH SUBRO', exp: exp() }) });
   assert.equal(r.status, 401); assert.equal(r.j.code, 'audience', 'a ticket for another program is refused');
@@ -59,6 +60,7 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
   store.set('re:access:blocked', JSON.stringify({ ids: { 'sam-lee--b100926': { why: 'offboarded' } } }));
   r = await call(base, '/api/auth/portal', { ticket: ticket({ first: 'Sam', last: 'Lee', b: 'B100926', p: 'REAL ESTATE LAW', exp: exp() }) });
   assert.equal(r.status, 403); assert.equal(r.j.code, 'access-offboarded', 'a blocked trainee is refused');
+  { const h = await worker.fetch(new Request('https://x/handouts/a.pdf', { headers: { Authorization: 'Bearer ' + samTok } }), base); assert.equal(h.status, 403, 'a blocked trainee gets no handout'); }
   r = await call(base, '/api/storage/list', { prefix: 'trainee:' }, aTok);
   assert.ok(!JSON.stringify(r.j).includes('sam-lee--b100926'), 'a blocked trainee leaves the lists');
   store.delete('re:access:blocked');
