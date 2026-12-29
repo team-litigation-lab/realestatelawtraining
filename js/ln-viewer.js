@@ -6,6 +6,9 @@
    sharing the screen in Google Meet shows only the video), ↗ opens the original in a new tab,
    ✕ closes it. The player is the largest 16:9 the pane allows.
    Any <a class="viewer-link" data-kind="video" data-title="…" href="…"> opens in it.
+   📄 A handout PDF (/handouts/…pdf, the full deck) is served only to a signed-in session (worker.js): it is fetched
+   with the session's token and shown from a blob: URL with the PDF toolbar hidden (#toolbar=0&navpanes=0). A trainee
+   gets no ↗ / download for it; a trainer's ↗ becomes ⬇, which saves the file.
    ============================================================ */
 (function(){
 "use strict";
@@ -70,7 +73,43 @@ function toggleMax(){
   } else { exitFs(); setMax(false); }
 }
 document.addEventListener("fullscreenchange", () => { if(!fsEl() && pane.classList.contains("maximized")) setMax(false); });
+// 📄 a handout PDF kept behind the sign-in (worker.js /handouts/*)
+const HANDOUT = /^\/handouts\/[a-z0-9/_.-]+\.pdf$/i;
+let blobUrl = "", openSeq = 0;
+function dropBlob(){ if(blobUrl){ try{ URL.revokeObjectURL(blobUrl); }catch(_){} blobUrl = ""; } }
+const isTrainer = () => !!(window.state && window.state.isAdmin);
+async function openHandout(item, seq){
+  const body = $("lecture-viewer-body"), link = $("lecture-viewer-open-link");
+  link.style.display = "none"; link.removeAttribute("download"); link.textContent = "↗";
+  body.innerHTML = `<div style="color:#cbd5e1;font-size:13px;padding:40px">Opening the handout…</div>`;
+  let msg = "This handout couldn't be opened. Try again, or sign in again from the LSH Training Portal.";
+  try {
+    const st = window.state || {}, tok = st.adminToken || st.authToken, h = tok ? { Authorization: "Bearer " + tok } : {};
+    const r = await fetch(item.url, { headers: h, cache: "no-store", credentials: "same-origin" });
+    if(r.status === 401) msg = "Sign in to read this handout.";
+    if(r.status === 403) msg = "Your access to this course is closed or paused, so the handout can't be shown.";
+    if(!r.ok) throw new Error(String(r.status));
+    const b = await r.blob();
+    if(seq !== openSeq) return;   // closed, or another one opened, while it loaded
+    dropBlob(); blobUrl = URL.createObjectURL(new Blob([b], { type: "application/pdf" }));
+    body.innerHTML = `<iframe src="${esc(blobUrl + "#toolbar=0&navpanes=0")}" title="${esc(item.title || "Handout")}" allowfullscreen></iframe>`;
+    if(isTrainer()){ link.href = blobUrl; link.download = String(item.url).split("/").pop(); link.textContent = "⬇"; link.title = "Download the handout (trainers only)"; link.style.display = "inline-block"; }
+    fit();
+  } catch(e) {
+    if(seq !== openSeq) return;
+    body.innerHTML = `<div style="color:#94a3b8;font-size:12px;padding:40px">${esc(msg)}</div>`;
+  }
+}
 function open(item){
+  const seq = ++openSeq; dropBlob();
+  if(HANDOUT.test(String(item.url || "").trim())){
+    $("lecture-viewer-title").textContent = item.title || "Handout";
+    pane.classList.remove("maximized"); $("lecture-viewer-fullscreen").textContent = "⛶";
+    reset(); pane.classList.add("open");
+    openHandout(Object.assign({}, item, { url: String(item.url).trim() }), seq);
+    return;
+  }
+  const link0 = $("lecture-viewer-open-link"); link0.removeAttribute("download"); link0.textContent = "↗"; link0.title = "Open the original link in a new tab";
   const src = embedUrl(item.url);
   $("lecture-viewer-title").textContent = item.title || "Recorded Lecture";
   const link = $("lecture-viewer-open-link");
@@ -80,7 +119,7 @@ function open(item){
   pane.classList.remove("maximized"); $("lecture-viewer-fullscreen").textContent = "⛶";
   reset(); pane.classList.add("open"); fit();
 }
-function close(){ exitFs(); pane.classList.remove("open", "maximized"); $("lecture-viewer-body").innerHTML = ""; }
+function close(){ openSeq++; exitFs(); pane.classList.remove("open", "maximized"); $("lecture-viewer-body").innerHTML = ""; dropBlob(); }
 $("lecture-viewer-fullscreen").addEventListener("click", toggleMax);
 $("lecture-viewer-close").addEventListener("click", close);
 document.addEventListener("keydown", (e) => { if(e.key === "Escape" && pane.classList.contains("open") && !fsEl()) close(); });
@@ -102,7 +141,9 @@ document.addEventListener("keydown", (e) => { if(e.key === "Escape" && pane.clas
 // a.viewer-link (a video card, ⛶ Pop out) opens here; Ctrl/Cmd-click still opens the link in a tab
 document.addEventListener("click", (e) => {
   const a = e.target.closest && e.target.closest("a.viewer-link");
-  if(a && !(e.ctrlKey || e.metaKey || e.shiftKey)){ e.preventDefault(); open({ title: a.getAttribute("data-title"), url: a.getAttribute("href") }); }
+  if(!a) return;
+  // a handout always opens here, never as a bare link in a tab (it needs the session's token)
+  if(!(e.ctrlKey || e.metaKey || e.shiftKey) || HANDOUT.test(a.getAttribute("href") || "")){ e.preventDefault(); open({ title: a.getAttribute("data-title"), url: a.getAttribute("href") }); }
 });
 window.lvOpen = open; window.lvClose = close; window.lvEmbedUrl = embedUrl;
 })();

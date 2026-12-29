@@ -18,12 +18,33 @@ const KV = {
     list: async ({ prefix = '' } = {}) => ({ keys: [...store.keys()].filter(k => k.startsWith(prefix)).map(name => ({ name })), list_complete: true })
 };
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.pdf': 'application/pdf', '.png': 'image/png', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg' };
+// What Cloudflare does before worker.js runs (wrangler.json "assets"), so a check sees what the live site serves: a file
+// .assetsignore names (gitignore syntax) is never uploaded, so it is served to nobody; a GET that run_worker_first doesn't
+// name is answered from the static files when one is there, and reaches worker.js only when none is.
+const globRe = (g, star) => new RegExp('^' + g.replace(/[.+^${}()|[\]\\]/g, '\\$&').replace(/\*\*/g, '\u0000').replace(/\*/g, star).replace(/\?/g, '[^/]').replace(/\u0000/g, '.*') + '$');
+const IGNORE = (fs.existsSync(path.join(ROOT, '.assetsignore')) ? fs.readFileSync(path.join(ROOT, '.assetsignore'), 'utf8') : '').split(/\r?\n/)
+    .map((l) => l.trim()).filter((l) => l && !l.startsWith('#') && !l.startsWith('!'))
+    .map((l) => { const p = l.replace(/^\/|\/$/g, ''); return { dirOnly: l.endsWith('/'), slash: p.includes('/'), re: globRe(p, '[^/]*') }; });
+function assetIgnored(rel) {
+    const parts = rel.split('/').filter(Boolean);
+    for (let i = 1; i <= parts.length; i++) for (const g of IGNORE) {
+        if (g.dirOnly && i === parts.length) continue;
+        if (g.slash ? g.re.test(parts.slice(0, i).join('/')) : g.re.test(parts[i - 1])) return true;
+    }
+    return false;
+}
+const WORKER_FIRST = (() => {
+    let r = []; try { r = JSON.parse(fs.readFileSync(path.join(ROOT, 'wrangler.json'), 'utf8')).assets.run_worker_first; } catch (e) {}
+    if (r === true) return () => true;
+    const list = Array.isArray(r) ? r : [], yes = list.filter((x) => !x.startsWith('!')).map((x) => globRe(x, '.*')), no = list.filter((x) => x.startsWith('!')).map((x) => globRe(x.slice(1), '.*'));
+    return (p) => yes.some((re) => re.test(p)) && !no.some((re) => re.test(p));
+})();
 const ASSETS = {
     fetch: async (req) => {
         let p = decodeURIComponent(new URL(req.url).pathname);
         if (p.endsWith('/')) p += 'index.html';
         const f = path.join(ROOT, p);
-        if (!f.startsWith(ROOT) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) return new Response('Not found', { status: 404 });
+        if (!f.startsWith(ROOT) || !fs.existsSync(f) || fs.statSync(f).isDirectory() || assetIgnored(path.relative(ROOT, f).split(path.sep).join('/'))) return new Response('Not found', { status: 404 });
         return new Response(fs.readFileSync(f), { headers: { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' } });
     }
 };
@@ -33,6 +54,10 @@ http.createServer(async (req, res) => {
     const chunks = []; for await (const c of req) chunks.push(c);
     const r = new Request(`http://localhost:${PORT}${req.url}`, { method: req.method, headers: req.headers, body: ['GET', 'HEAD'].includes(req.method) ? undefined : Buffer.concat(chunks) });
     try {
+        if (['GET', 'HEAD'].includes(req.method) && !WORKER_FIRST(decodeURIComponent(new URL(r.url).pathname))) {
+            const a = await ASSETS.fetch(r);
+            if (a.status !== 404) { res.writeHead(a.status, Object.fromEntries(a.headers)); res.end(req.method === 'HEAD' ? undefined : Buffer.from(await a.arrayBuffer())); return; }
+        }
         const out = await worker.fetch(r, env, { waitUntil() {} });
         res.writeHead(out.status, Object.fromEntries(out.headers)); res.end(Buffer.from(await out.arrayBuffer()));
     } catch (e) { res.writeHead(500); res.end(String(e && e.stack || e)); }

@@ -35,7 +35,7 @@ jobs:
         run: node .github/scripts/ai.mjs
       - name: The Worker builds (nothing is deployed)
         run: npx --yes wrangler@4 deploy --dry-run --outdir=/tmp/wrangler-out
-      - name: Smoke test in a browser, a trainee can't copy or screenshot the course, every step fits on one screen, and colour contrast clears WCAG AA
+      - name: Smoke test in a browser, a trainee can't copy or screenshot the course, every step fits on one screen, and colour contrast clears WCAG AA (and the handout PDFs are served to a signed-in session only)
         run: |
           npm install --no-save playwright@1
           npx playwright install --with-deps chromium
@@ -43,6 +43,7 @@ jobs:
           for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8787/ && break; sleep 1; done
           node .github/scripts/smoke.cjs http://localhost:8787/
           node .github/scripts/no-copy.cjs http://localhost:8787/
+          node .github/scripts/handouts-lock.cjs http://localhost:8787/
           node .github/scripts/fit.cjs http://localhost:8787/
           node .github/scripts/load-fail.cjs http://localhost:8787/
           node .github/scripts/contrast.cjs http://localhost:8787/
