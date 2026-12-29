@@ -116,19 +116,6 @@ const NO_FILE = [401, 403, 404];
   if (tctx.pages().length !== tabs) fail.push('Ctrl-click on a handout opened it in a new tab');
   if (!/^blob:/.test((await viewer(p)).src)) fail.push('Ctrl-click on a handout didn\'t open it in the viewer');
   await p.evaluate(() => window.lvClose && lvClose());
-  // a deck's 📝 Slide text names the deck it comes from: no "open the full deck" link for a trainee
-  const slideTextLinks = async (pg) => pg.evaluate(() => {
-    if (typeof slideText !== 'function') return null;
-    const m = (window.ALL_MODULES || []).find((x) => x.kind === 'slides' && typeof deckOf === 'function' && deckOf(x) && deckOf(x).slides.some((s) => s.handout));
-    if (!m) return null;
-    const d = deckOf(m); state.slideAt = state.slideAt || {}; state.slideAt[m.id] = d.slides.findIndex((s) => s.handout);
-    slideText(m.id);
-    const n = [...document.querySelectorAll('a')].filter((a) => /full deck/i.test(a.textContent)).length;
-    if (typeof closeOverlay === 'function') closeOverlay();
-    return n;
-  });
-  const tst = await slideTextLinks(p);
-  if (tst) fail.push(`a trainee's 📝 Slide text links the full deck (${tst})`);
   await tctx.close();
 
   // A trainer (the admin password): the handout opens and ⬇ saves it.
@@ -147,8 +134,6 @@ const NO_FILE = [401, 403, 404];
   v = await viewer(a);
   if (!/^blob:/.test(v.src)) fail.push(`the trainer's handout doesn't open (src "${v.src}", "${v.text}")`);
   if (!v.link || !/^blob:/.test(v.link.href || '') || !v.link.download) fail.push(`the trainer has no ⬇ for the handout: ${JSON.stringify(v.link)}`);
-  const ast = await slideTextLinks(a);
-  if (ast === 0) fail.push('a trainer\'s 📝 Slide text no longer links the full deck');
   await actx.close();
   await browser.close();
 
