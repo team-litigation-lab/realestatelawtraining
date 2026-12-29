@@ -43,6 +43,26 @@ const mark = (p) => p.evaluate(() => { const m = document.getElementById('lsh-no
   await p.emulateMedia({ media: 'print' });
   assert.equal(await p.$eval('#app', (a) => getComputedStyle(a).display), 'none', 'a printed page is blank');
   await p.emulateMedia({ media: 'screen' });
+  // 🖨 a trainee's own scorecard (🏅 My Scorecard) prints: its Print button calls lshNoCopy.printOwn (watermark and all);
+  // printing anything else stays blank, and is blank again once that print is over
+  await p.waitForFunction(() => window.LSHScorecard && /🖨 Print/.test(LSHScorecard.mineHtml()), null, { timeout: 15000 }).catch(() => {});
+  await p.emulateMedia({ media: 'print' });
+  const own = await p.evaluate(() => {
+    const host = document.getElementById('app'), box = document.createElement('div');
+    box.innerHTML = window.LSHScorecard ? LSHScorecard.mineHtml() : ''; host.appendChild(box);
+    const btn = [...box.querySelectorAll('button')].find((b) => /Print/.test(b.textContent));
+    const out = { btn: !!btn }, print0 = window.print;
+    window.print = () => { const m = document.getElementById('lsh-no-copy-mark'); out.shown = getComputedStyle(host).display; out.mark = m ? getComputedStyle(m).display : 'none'; };
+    if (btn) btn.click();
+    window.print = print0; window.dispatchEvent(new Event('afterprint'));
+    out.after = getComputedStyle(host).display; box.remove();
+    return out;
+  });
+  await p.emulateMedia({ media: 'screen' });
+  assert.ok(own.btn, "a trainee's My Scorecard has a 🖨 Print button");
+  assert.notEqual(own.shown || 'none', 'none', 'a trainee printing their own scorecard gets it on paper');
+  assert.notEqual(own.mark, 'none', "a trainee's printed scorecard carries the watermark");
+  assert.equal(own.after, 'none', 'after printing their scorecard, a printed page is blank again for a trainee');
 
   // An answer box (a day's written questions) still takes typing, selecting and a paste.
   await p.evaluate(() => { state.dayNum = 1; state.step = stepsOf(dayByNum(1)).findIndex((s) => s.type === 'module' && s.module.kind === 'questions'); goto('player'); });
