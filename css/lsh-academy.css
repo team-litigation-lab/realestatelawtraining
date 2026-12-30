@@ -355,7 +355,7 @@ html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .rl-acad .rl-tab{whit
   .rl-acad .rl-crumb{flex-wrap:wrap;}
   .rl-stagecard,.rl-side{min-width:0;}
   .rl-acad .rl-trail{flex:1 1 100%;order:3;}
-  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .rl-trail h1{overflow-wrap:anywhere;min-width:0;}
+  html:root body:not(#ac-a):not(#ac-b):not(#ac-c):not(#ac-d) .rl-trail h1{overflow-wrap:break-word;min-width:0;flex:1 1 100%;}
   .rl-mh,.rl-mh > div,.rl-mh b{min-width:0;overflow-wrap:anywhere;}
 }
 /* the nav on a laptop: tighter pills so the trainer's extra Admin pill clears the track title */
