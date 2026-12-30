@@ -655,14 +655,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04f">   <!-- LSH Nexus design standard: the presentation layer -->
 <link rel="stylesheet" href="/css/lsh-academy.css?v=2026.12.22a">   <!-- the LSH Academy layout (Views 1–4): last -->
 <script src="/js/portal-gate.js?v=2026.12.29removed"></script>
-<script src="/js/cs-decks.js?v=2026.12.03a"></script>
+<script src="/js/cs-decks.js?v=2026.12.29notes"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
 <script src="/js/re-practice.js?v=2026.12.03-lab"></script>
 <script src="/js/re-lab.js?v=2026.12.21a"></script>
 <script src="/js/re-tools-data.js?v=2026.12.04c"></script>
 <script src="/js/re-tools.js?v=2026.12.09a"></script>
 <script src="/js/re-profile.js?v=2026.12.04f"></script>
-<script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
+<script src="/js/cs-presenter.js?v=2026.12.29notes"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.22a"></script>
 <script src="/js/cs-course.js?v=2026.12.03a"></script>
@@ -1267,14 +1267,11 @@ function viewPlayer(){
     </div>
   </div>`;
 }
-// A slide's key takeaway: the first sentence of its speaker notes (the lesson's own words), else its section
-// (a section divider or a picture slide's notes only describe the picture: then the section it opens)
+// A slide's key takeaway: the first sentence of its speaker notes (the lesson's own words), built into js/cs-decks.js as
+// "key" by decks/build_decks.py (the rest of the notes are for the trainer only); else the section it opens (a section
+// divider or a picture slide's notes only describe the picture)
 function slideKey(sl){
-  const t = String(sl.notes || "").replace(/\s+/g, " ").trim(), m = t.match(/^(.{20,220}?[.!?])(\s|$)/);
-  let k = m ? m[1] : t ? (t.length > 200 ? t.slice(0, 197).replace(/\s+\S*$/, "") + "…" : t) : "";
-  [sl.section, sl.title].forEach((x) => { if(x && k.startsWith(x + ": ")) k = k.slice(x.length + 2); });   // "Overview: Objectives: …" → the point itself
-  if(!k || /section (title|divider)|title slide|with an image|an image of|over a photo|photo of|:\s*image\b/i.test(k)) return `This section: ${sl.section && sl.section !== "Overview" ? sl.section : sl.title}.`;
-  return k;
+  return sl.key || `This section: ${sl.section && sl.section !== "Overview" ? sl.section : sl.title}.`;
 }
 // What a module's step shows, by its kind.
 function moduleBody(m){

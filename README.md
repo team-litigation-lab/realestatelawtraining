@@ -24,7 +24,7 @@ The flow is Day cards → the day's **Before you start** objectives page → the
   - Nav (Variant B, as the Case Management course's): the logo, then separate pills with icons: 📚 Dashboard · 📇 Case Profile · 🧪 Practice · 🧰 Tools ▾ · 📚 Guides ▾ · 📘 Open Lessons · 🖥 Switch View · 🏅 Scorecard · 🛡 Admin · 🎓 LSH Academy Index.
   - Dashboard, as the Case Management course's: the hero; Know Your Tools beside five metric tiles (Setting of Training Expectations lives in the Foundational course only); one row of the five day cards (each with its first topics) and the LSH Atlas; then 🧪 Next activity, which opens the trainee's first unfinished Practice Lab activity.
   - Module overview: a 35/65 split under a navy module banner.
-  - Slides: the slide's headline, the slide, and a gold key-takeaway callout taken from the speaker notes.
+  - Slides: the slide's headline, the slide, and a gold key-takeaway callout: the first sentence of the slide's speaker notes, built into `js/cs-decks.js` as its `key` by `decks/build_decks.py` (a picture or section-divider slide names its section instead). The rest of the notes are the trainer's (below).
   - Footer bar: Previous · Map · Objectives · progress dots | NEXT UP · Next.
   - 🧪 Practice page, as the Case Management course's: one header line with the any-day links, a tab for each day, and the day's five activities as tiles, each opening its own activity.
   - Practice Lab: a breadcrumb bar, the day's activities (25%) and the stage (75%) with Skill Activity, 💡 Tips, 📁 Your Case, What to do, the resource buttons and a ⤢ Full size document reader.
@@ -43,6 +43,8 @@ Each day lives in `content/dayN.json`: the slide text and sections, the objectiv
 Use `--no-images` to skip re-encoding the slide images and the PDF handouts when only text changed.
 
 The PDF handouts (`handouts/re-dayN.pdf`, the full decks) are served only to a signed-in session: `wrangler.json`'s `run_worker_first` sends `/handouts/*` to `worker.js`, which wants the session's token (401 without it, 403 for a trainee whose access the Portal closed or an administrator removed). No page links them today; a 📄 Handouts step (`js/ln-viewer.js`) fetches one with the token and shows it from a `blob:` URL with the PDF toolbar hidden and no link to the file for a trainee (a trainer gets ⬇). `.github/scripts/handouts-lock.cjs` holds it.
+
+The speaker's notes (`decks/re-dayN/notes.json`) are not in `js/cs-decks.js`, which every trainee downloads: `decks/build_decks.py` writes them to `decks/deck-notes.mjs`, which only `worker.js` reads (`.assetsignore` keeps it and every `notes.json` off the site), and `/api/deck-notes?deck=<deck>` serves a deck's notes to an admin's token only (401 signed out, 403 for a trainee; open mode, before an admin password is set, serves them). 🖥 Presenter view fetches them with the trainer's token; a trainee who opens it sees the slides and "The speaker's notes are shown to the trainer only." `.github/scripts/notes-lock.cjs` holds it.
 
 ## Slide corrections
 - **Originals:** `assets/slides/original/dayN/K.webp` (never edited).

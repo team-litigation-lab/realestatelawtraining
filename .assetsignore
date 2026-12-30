@@ -12,6 +12,8 @@ assets/slides
 decks/*.py
 decks/*/text.json
 decks/*/notes.json
+# the presenter's speaker notes: worker.js serves them to a trainer only (/api/deck-notes); js/cs-decks.js has none
+decks/deck-notes.mjs
 decks/*/deck.json
 package.json
 package-lock.json
