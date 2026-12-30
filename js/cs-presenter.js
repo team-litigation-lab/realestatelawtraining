@@ -1,7 +1,8 @@
 /* ============================================================
    🖥 Presenter view: a second window for the trainer, opened from the bar under the lesson (🖥 Presenter view).
-   On a deck: the slide that's up, the next one, the speaker's notes for the slide (decks/<deck>/notes.json, built into
-   js/cs-decks.js), the slide count and a timer. On any other step: the step, its note and the trainer's notes.
+   On a deck: the slide that's up, the next one, the speaker's notes for the slide (for a trainer only: worker.js serves
+   them at /api/deck-notes to the admin token; js/cs-decks.js, which every trainee downloads, has none), the slide count
+   and a timer. On any other step: the step, its note and the trainer's notes.
    ‹ Previous / Next › (or the ← → keys) in either window move both: the main window shows the slide to the room while
    the presenter reads the notes. The presenter window follows every change the main window makes (CSPresenter.refresh,
    called after each render and each slide move).
@@ -44,6 +45,34 @@ footer .count{font-family:'IBM Plex Mono',monospace;font-size:15px;color:#D9DCEA
 @media (max-width:900px){ main{grid-template-columns:1fr;} }
 `;
 
+// 🔒 The speaker's notes, fetched once per deck with the admin token (worker.js /api/deck-notes refuses anyone else).
+// deck id -> [note per slide] | "loading" | "error"; a slide is "/decks/<deck>/NN.webp", its note is the deck's NN-th.
+const NOTES = {};
+function notesFor(sl){
+  const m = /^\/decks\/([a-z0-9-]+)\/(\d+)\.webp$/.exec(String((sl && sl.img) || "")), st = window.state || {};
+  if(!m) return { text: "" };
+  // (open mode, before an admin password is set: the trainer has no token, and worker.js serves the notes without one)
+  if(!st.isAdmin || (!st.adminToken && st.secure !== false)) return { locked: true };
+  const deck = m[1], got = NOTES[deck];
+  if(Array.isArray(got)) return { text: got[+m[2] - 1] || "" };
+  if(got === "error") return { error: true };
+  if(got !== "loading"){
+    NOTES[deck] = "loading";
+    fetch("/api/deck-notes?deck=" + encodeURIComponent(deck), { headers: st.adminToken ? { Authorization: "Bearer " + st.adminToken } : {}, cache: "no-store" })
+      .then((r) => r.ok ? r.json() : Promise.reject(new Error(String(r.status))))
+      .then((j) => { NOTES[deck] = j && Array.isArray(j.notes) ? j.notes : "error"; }, () => { NOTES[deck] = "error"; })
+      .then(refresh);
+  }
+  return { loading: true };
+}
+function notesHtml(sl){
+  const n = notesFor(sl);
+  return n.text ? `<div>${E(n.text)}</div>`
+    : n.locked ? `<p class="empty">The speaker's notes are shown to the trainer only.</p>`
+    : n.loading ? `<p class="empty">Loading the speaker's notes…</p>`
+    : n.error ? `<p class="empty">The speaker's notes couldn't be loaded. Close Presenter view and open it again to retry.</p>`
+    : `<p class="empty">No notes for this slide.</p>`;
+}
 function where(){
   const S = window.state, d = window.dayByNum(S.dayNum); if(!d) return null;
   const steps = window.stepsOf(d), i = Math.max(0, Math.min(steps.length - 1, S.step || 0)), s = steps[i];
@@ -66,7 +95,7 @@ function body(){
         where: `${place} · ${E(m.title)}`,
         main: `<div class="lbl">Now showing · slide ${k + 1} of ${deck.slides.length}${sl.section ? " · " + E(sl.section) : ""}</div><div class="slide"><img src="${U(sl.img)}" alt="${E(sl.title)}"></div>`,
         side: `<div class="lbl">Next</div>${nx ? `<div class="next"><img src="${U(nx.img)}" alt="${E(nx.title)}"></div>` : `<div class="next end">End of the deck · Next moves on to step ${i + 2}</div>`}
-          <div class="lbl">Speaker's notes</div><div class="notes"><p class="t">${E(sl.title)}</p>${sl.notes ? `<div>${E(sl.notes)}</div>` : `<p class="empty">No notes for this slide.</p>`}${extra}</div>`,
+          <div class="lbl">Speaker's notes</div><div class="notes"><p class="t">${E(sl.title)}</p>${notesHtml(sl)}${extra}</div>`,
         count: `Slide ${k + 1} / ${deck.slides.length}`
       };
     }
